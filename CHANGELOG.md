@@ -5,6 +5,26 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M06 — Local AI Engine (complete)
+- New `ai/` package: provider interface, Ollama, LM Studio, OpenAI-compatible
+  and file providers, prompt builder, response parser, AI validator and engine
+  orchestrator.
+- Normalized prompt payload from parser/analyzer output; raw KiCad files are
+  never sent to the model.
+- Strict JSON schema validation for AI responses (components, confidence,
+  evidence, uncertainties, requires_review, block notes, designer questions).
+- Netlist validation of every suggestion: unknown components or pins are
+  REJECTED; rule-engine conflicts, low confidence and self-declared review are
+  NEEDS_REVIEW; consistent suggestions are ACCEPTED.
+- Failure handling: disabled AI, unreachable endpoint, timeout, invalid JSON,
+  schema violations and unexpected provider errors are contained; the rule
+  engine result is always produced.
+- New validation rules AI-001..AI-004 and `ai_analysis.json` output.
+- CLI options `--ai-config` and `--no-ai`; manifest records AI provider, model
+  and status.
+- The `file` provider is the integration channel for analyses produced by an
+  external local AI assistant; its content passes the same validation pipeline.
+
 ### M05 — Functional Block Analyzer (complete)
 - New `blocks/` package: rule loading, component classifier and hierarchy
   builder.

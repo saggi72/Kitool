@@ -63,3 +63,15 @@ rules:
   - id: CIR-002
     severity: INFO
     description: "Circuit insight is not conclusive."
+  - id: AI-001
+    severity: INFO
+    description: "Local AI analysis failed; rule engine results are unaffected."
+  - id: AI-002
+    severity: WARNING
+    description: "AI suggestion rejected by netlist validation."
+  - id: AI-003
+    severity: INFO
+    description: "AI suggestion requires human review."
+  - id: AI-004
+    severity: WARNING
+    description: "AI suggestion conflicts with the rule engine."

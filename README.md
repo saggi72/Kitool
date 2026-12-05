@@ -23,7 +23,12 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   sub-blocks. Components can have a primary block and secondary roles; each
   block record carries components, input/output/internal nets, dependencies,
   confidence, evidence and review status.
-- M06: Validate input consistency and generate machine-readable reports.
+- M06: Optional local AI analysis through Ollama, LM Studio, any
+  OpenAI-compatible endpoint, or a pre-computed analysis file. The AI receives
+  a normalized payload (never raw KiCad files), must answer with schema-valid
+  JSON, and every suggestion is validated against the netlist. AI can be
+  disabled and the rule engine still runs unchanged.
+- M07: Validate input consistency and generate machine-readable reports.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 
@@ -85,6 +90,7 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
 - `graph_analysis.json`: net fanout, isolated components, connected groups, signal paths, power paths and feedback loops.
 - `functional_blocks.yaml`: block hierarchy with components, nets, dependencies, confidence, evidence and review status.
 - `validation_report.json`: findings with severity, rule IDs and status.
+- `ai_analysis.json`: local AI status, validated suggestions and questions for the designer.
 - `analysis_report.html`: human-readable summary.
 - `manifest.json`: input hashes, tool version, engine version and run metadata.
 
@@ -127,6 +133,44 @@ Pin Logic validation (rules PIN-001..PIN-005):
 - PIN-005: YAML contains a duplicate mapping key.
 
 The loader records provenance (path, SHA-256, load time) for the manifest.
+
+## Local AI (optional)
+
+The engine works fully without AI. To enable local AI analysis, edit
+`config/ai.yaml`:
+
+```yaml
+local_ai:
+  enabled: true
+  provider: ollama          # ollama | lmstudio | openai_compat | file
+  endpoint: http://localhost:11434
+  model: qwen2.5:7b
+  temperature: 0.1
+  timeout: 120
+  max_retries: 2
+  analysis_mode: hybrid
+```
+
+Run with a custom AI config or disable AI explicitly:
+
+```bash
+phase1 analyze project.kicad_sch --ai-config my_ai.yaml --out build
+phase1 analyze project.kicad_sch --no-ai --out build
+```
+
+The `file` provider loads a pre-computed analysis JSON from `file_path`
+instead of calling a runtime. It goes through the same schema and netlist
+validation as a live model.
+
+AI rules:
+
+- The AI receives a normalized payload (components, pins, nets, insights,
+  relationships, blocks), never raw KiCad files.
+- Responses must be a single JSON object matching the documented schema.
+- Suggestions referencing unknown components or pins are rejected.
+- Suggestions that conflict with the rule engine are marked NEEDS_REVIEW.
+- AI never changes net assignment, pin status or rule-engine conclusions.
+- AI failure (offline, timeout, invalid JSON) never aborts the analysis.
 
 ## Important limitations
 

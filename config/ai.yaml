@@ -1,0 +1,27 @@
+schema_version: 1
+# Local AI configuration (M06).
+# The model name is an example; it is not assumed to be installed.
+# Set enabled: false to run the deterministic rule engine only.
+local_ai:
+  enabled: false
+
+  # ollama | lmstudio | openai_compat | file
+  provider: ollama
+
+  endpoint: http://localhost:11434
+
+  model: qwen2.5:7b
+
+  temperature: 0.1
+
+  timeout: 120
+
+  max_retries: 2
+
+  analysis_mode: hybrid
+
+  # Optional API key for OpenAI-compatible endpoints.
+  api_key: ""
+
+  # Used only when provider is "file": path to a pre-computed analysis JSON.
+  file_path: ""
