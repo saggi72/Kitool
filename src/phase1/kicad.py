@@ -224,6 +224,8 @@ def _resolve_pins(
     for comp in components.values():
         libpart = _resolve_libpart(comp, libparts, part_index)
         comp.libpart_found = libpart is not None
+        if libpart is not None and not comp.description:
+            comp.description = libpart.description
         pins: dict[str, Pin] = {}
 
         if libpart is not None:

@@ -14,6 +14,7 @@ from .analysis import (
     load_rules,
     load_validation_severities,
 )
+from .circuit import analyze_topology
 from .graph import build_connectivity_graph
 from .kicad import export_netlist, parse_netlist_xml
 from .models import Finding
@@ -51,12 +52,16 @@ def analyze(
         pin_logic = load_pin_logic(pin_logic_path)
         pin_logic_result = apply_pin_logic(components, pin_logic)
         classify_components(components, block_rules)
+        topology = analyze_topology(components, nets)
         findings = validate_netlist(data, severities)
         findings.extend(_pin_logic_findings(pin_logic_result, severities))
         findings.extend(_pin_logic_findings_from_issues(
             check_block_hint_conflicts(components), severities
         ))
+        findings.extend(_circuit_findings(topology, severities))
         summary = infer_circuit_summary(components, nets)
+        summary["circuit_insight_count"] = len(topology.insights)
+        summary["circuit_relationship_count"] = len(topology.relationships)
 
         circuit_model = {
             "schema_version": 1,
@@ -72,6 +77,12 @@ def analyze(
                 "applied_components": pin_logic_result.applied_components,
                 "applied_pins": pin_logic_result.applied_pins,
             },
+            "circuit_insights": [asdict(i) for i in topology.insights],
+            "circuit_relationships": [asdict(r) for r in topology.relationships],
+        }
+        component_analysis = {
+            "schema_version": 1,
+            "components": [asdict(a) for a in topology.component_analysis],
         }
         graph = build_connectivity_graph(components, nets)
         blocks = {}
@@ -94,6 +105,7 @@ def analyze(
         }
 
         write_json(out_dir / "circuit_model.json", circuit_model)
+        write_json(out_dir / "component_analysis.json", component_analysis)
         write_json(out_dir / "connectivity_graph.json", graph)
         write_yaml(out_dir / "functional_blocks.yaml", functional_blocks)
         write_json(out_dir / "validation_report.json", validation)
@@ -106,9 +118,9 @@ def analyze(
             "pin_logic": pin_logic.provenance if pin_logic_path else None,
             "kicad_version": kicad_version,
             "outputs": [
-                "circuit_model.json", "connectivity_graph.json",
-                "functional_blocks.yaml", "validation_report.json",
-                "analysis_report.html"
+                "circuit_model.json", "component_analysis.json",
+                "connectivity_graph.json", "functional_blocks.yaml",
+                "validation_report.json", "analysis_report.html"
             ],
         }
         write_json(out_dir / "manifest.json", manifest)
@@ -142,4 +154,29 @@ def _pin_logic_findings_from_issues(issues, severities: dict[str, str]) -> list[
             evidence=issue.evidence,
             status="NOT_VERIFIED",
         ))
+    return findings
+
+
+def _circuit_findings(topology, severities: dict[str, str]) -> list[Finding]:
+    findings = []
+    for analysis in topology.component_analysis:
+        if analysis.status == "NEEDS_REVIEW":
+            findings.append(Finding(
+                rule_id="CIR-001",
+                severity=severities.get("CIR-001", "WARNING"),
+                message="Component circuit role needs review.",
+                subject=analysis.reference,
+                evidence={"reference": analysis.reference, "roles": analysis.roles},
+                status="NEEDS_REVIEW",
+            ))
+    for insight in topology.insights:
+        if insight.status == "NEEDS_REVIEW":
+            findings.append(Finding(
+                rule_id="CIR-002",
+                severity=severities.get("CIR-002", "INFO"),
+                message="Circuit insight is not conclusive.",
+                subject=insight.insight_id,
+                evidence={"kind": insight.kind, "components": insight.components},
+                status="NEEDS_REVIEW",
+            ))
     return findings

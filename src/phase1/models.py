@@ -82,6 +82,44 @@ class Finding:
 
 
 @dataclass
+class CircuitInsight:
+    """One evidence-backed conclusion about a circuit structure (M03)."""
+
+    insight_id: str
+    category: str
+    kind: str
+    components: list[str] = field(default_factory=list)
+    nets: list[str] = field(default_factory=list)
+    evidence: list[str] = field(default_factory=list)
+    confidence: float = 0.0
+    status: str = "NEEDS_REVIEW"
+
+
+@dataclass
+class CircuitRelationship:
+    """Directed functional relationship between two components (M03)."""
+
+    source: str
+    target: str
+    kind: str
+    via_net: str = ""
+    evidence: list[str] = field(default_factory=list)
+    confidence: float = 0.0
+
+
+@dataclass
+class ComponentAnalysis:
+    """Aggregated functional roles for one component (M03)."""
+
+    reference: str
+    roles: list[str] = field(default_factory=list)
+    primary_role: str = ""
+    evidence: list[str] = field(default_factory=list)
+    confidence: float = 0.0
+    status: str = "NEEDS_REVIEW"
+
+
+@dataclass
 class NetlistData:
     """Everything parsed from one KiCad netlist XML export."""
 

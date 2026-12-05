@@ -120,7 +120,6 @@
     </net>
     <net code="2" name="VIN_PROT">
       <node ref="F1" pin="2" pinfunction="~" pintype="passive"/>
-      <node ref="D1" pin="2" pinfunction="A2" pintype="passive"/>
       <node ref="U1" pin="2" pinfunction="VIN" pintype="power_in"/>
       <node ref="U1" pin="3" pinfunction="EN" pintype="input"/>
     </net>
@@ -144,6 +143,7 @@
       <node ref="C1" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R2" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="U1" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="D1" pin="2" pinfunction="A2" pintype="passive"/>
     </net>
   </nets>
 </export>

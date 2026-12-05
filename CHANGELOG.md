@@ -5,6 +5,27 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M03 — Circuit Analysis Engine (complete)
+- New `circuit/` package: structural helpers, power analyzer, signal analyzer,
+  relationship analyzer and topology orchestrator.
+- Power analysis: power input connectors, fuses, TVS/ESD protection, reverse
+  polarity candidates, buck/boost/LDO conversion, feedback dividers, power
+  outputs and power distribution nets.
+- Signal analysis: MCU, clock crystal, reset pull-up, boot pins, debug
+  interface, decoupling capacitors, CAN/UART/USB/RS485/Ethernet interfaces,
+  sensors, op-amp/ADC conditioning, RC filters, MOSFET/BJT/gate drivers and
+  flyback diodes.
+- Relationship analysis: DRIVES, CLOCKS, RESETS, FEEDBACK, SENSES, SIGNAL_TO
+  and PROTECTS edges, each backed by a shared net and structural evidence.
+- Component analysis output (`component_analysis.json`) with functional roles,
+  primary role, evidence, confidence and SUGGESTED/NEEDS_REVIEW status.
+- Identification uses pin names, electrical pin types, library IDs, values and
+  connectivity; a component name alone is never treated as proof of function.
+- New validation rules CIR-001 (component role needs review) and CIR-002
+  (inconclusive circuit insight).
+- Test fixtures corrected to electrically consistent topologies (TVS across
+  VIN/GND, motor connector on the switched output).
+
 ### M02 — Pin Logic Engine (complete)
 - Pin Logic moved to a package (`pin_logic/`) with schema, loader and validator.
 - Versioned role schema (`PinRole`) with validation; unknown roles are rejected

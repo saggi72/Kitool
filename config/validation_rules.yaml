@@ -57,3 +57,9 @@ rules:
   - id: PIN-005
     severity: WARNING
     description: "Pin Logic YAML contains a duplicate mapping key."
+  - id: CIR-001
+    severity: WARNING
+    description: "Component circuit role needs review."
+  - id: CIR-002
+    severity: INFO
+    description: "Circuit insight is not conclusive."

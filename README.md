@@ -8,7 +8,12 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   including library pin definitions, pin connection status
   (CONNECTED/UNCONNECTED/UNKNOWN), properties, sheet paths and component UUIDs.
 - M02: Load optional Pin Logic YAML and cross-check it against actual netlist pins.
-- M03: Infer basic circuit relationships from components, pins and nets.
+- M03: Analyze circuit topology from component structure, pin names, electrical
+  pin types and net connectivity: power input/protection/conversion/feedback,
+  MCU clock/reset/boot/debug/decoupling, communication (CAN/UART/USB/RS485/
+  Ethernet), sensor conditioning (op-amp/ADC/RC filter) and actuator drivers
+  (MOSFET/BJT/gate driver). Every conclusion carries evidence and an explicit
+  SUGGESTED or NEEDS_REVIEW status.
 - M04: Build a bipartite connectivity graph (components/pins/nets).
 - M05: Suggest functional blocks using configurable, explainable rules.
 - M06: Validate input consistency and generate machine-readable reports.
@@ -67,7 +72,8 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
 
 ## Output
 
-- `circuit_model.json`: normalized components, pins, nets, library parts and analysis.
+- `circuit_model.json`: normalized components, pins, nets, library parts, circuit insights and relationships.
+- `component_analysis.json`: per-component functional roles with evidence and review status.
 - `connectivity_graph.json`: graph nodes and edges.
 - `functional_blocks.yaml`: inferred blocks and confidence/evidence.
 - `validation_report.json`: findings with severity, rule IDs and status.
