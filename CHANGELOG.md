@@ -5,6 +5,19 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M02 — Pin Logic Engine (complete)
+- Pin Logic moved to a package (`pin_logic/`) with schema, loader and validator.
+- Versioned role schema (`PinRole`) with validation; unknown roles are rejected
+  with a PIN-003 finding and never applied.
+- Loader detects duplicate YAML mapping keys (PIN-005) instead of silently
+  dropping them, and records provenance (path, SHA-256, load time).
+- Cross-checks component references, pin numbers and entry structure
+  (PIN-001, PIN-002).
+- Detects `block_hint` conflicts with the rule-based classification (PIN-004);
+  the conflict is recorded in component evidence.
+- Pin Logic never modifies net assignment or pin connection status.
+- Pin Logic provenance is written to `circuit_model.json` and `manifest.json`.
+
 ### M01 — KiCad Project Parser (complete)
 - Parse `<libparts>` library pin definitions (number, name, electrical type, unit).
 - Resolve pin connection status: `CONNECTED`, `UNCONNECTED`, `UNKNOWN` with a

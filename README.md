@@ -87,7 +87,7 @@ components:
         role: POWER_IN
         domain: 3V3
       "2":
-        role: GPIO
+        role: DIGITAL_OUTPUT
         signal: CAN_TX
   J1:
     block_hint: CONNECTOR
@@ -98,6 +98,21 @@ components:
 ```
 
 Pin numbers are matched against the exported KiCad netlist. A Pin Logic entry never changes the actual net assignment.
+
+Supported pin roles: `POWER_IN`, `POWER_OUT`, `GROUND`, `DIGITAL_INPUT`,
+`DIGITAL_OUTPUT`, `DIGITAL_BIDIR`, `ANALOG_INPUT`, `ANALOG_OUTPUT`,
+`ANALOG_BIDIR`, `BUS_IO`, `CLOCK`, `RESET`, `BOOT`, `DEBUG`, `PASSIVE`,
+`NO_CONNECT`, `UNKNOWN`.
+
+Pin Logic validation (rules PIN-001..PIN-005):
+
+- PIN-001: entry references a component or pin absent from the netlist.
+- PIN-002: entry has an invalid structure.
+- PIN-003: role is not in the supported role list.
+- PIN-004: `block_hint` conflicts with the rule-based classification.
+- PIN-005: YAML contains a duplicate mapping key.
+
+The loader records provenance (path, SHA-256, load time) for the manifest.
 
 ## Important limitations
 

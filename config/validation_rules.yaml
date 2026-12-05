@@ -42,3 +42,18 @@ rules:
   - id: INP-014
     severity: WARNING
     description: "Single-node net driven by an active pin type."
+  - id: PIN-001
+    severity: WARNING
+    description: "Pin Logic references a component or pin absent from the netlist."
+  - id: PIN-002
+    severity: WARNING
+    description: "Pin Logic entry has an invalid structure."
+  - id: PIN-003
+    severity: WARNING
+    description: "Pin Logic role is not in the supported role list."
+  - id: PIN-004
+    severity: WARNING
+    description: "Pin Logic block_hint conflicts with the rule-based classification."
+  - id: PIN-005
+    severity: WARNING
+    description: "Pin Logic YAML contains a duplicate mapping key."

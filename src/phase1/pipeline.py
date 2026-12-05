@@ -16,8 +16,9 @@ from .analysis import (
 )
 from .graph import build_connectivity_graph
 from .kicad import export_netlist, parse_netlist_xml
+from .models import Finding
 from .parser_validator import validate_netlist
-from .pin_logic import apply_pin_logic, load_pin_logic
+from .pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
 from .report import write_html, write_json, write_yaml
 
 
@@ -48,10 +49,13 @@ def analyze(
         data = parse_netlist_xml(xml_path)
         components, nets = data.components, data.nets
         pin_logic = load_pin_logic(pin_logic_path)
-        mismatches = apply_pin_logic(components, pin_logic)
+        pin_logic_result = apply_pin_logic(components, pin_logic)
         classify_components(components, block_rules)
         findings = validate_netlist(data, severities)
-        findings.extend(_pin_logic_findings(mismatches, severities))
+        findings.extend(_pin_logic_findings(pin_logic_result, severities))
+        findings.extend(_pin_logic_findings_from_issues(
+            check_block_hint_conflicts(components), severities
+        ))
         summary = infer_circuit_summary(components, nets)
 
         circuit_model = {
@@ -63,6 +67,11 @@ def analyze(
             "components": [asdict(c) for c in components],
             "nets": [asdict(n) for n in nets],
             "libparts": {key: asdict(lp) for key, lp in data.libparts.items()},
+            "pin_logic": {
+                "provenance": pin_logic.provenance,
+                "applied_components": pin_logic_result.applied_components,
+                "applied_pins": pin_logic_result.applied_pins,
+            },
         }
         graph = build_connectivity_graph(components, nets)
         blocks = {}
@@ -94,10 +103,7 @@ def analyze(
             "engine_version": __version__,
             "created_utc": datetime.now(timezone.utc).isoformat(),
             "input": {"schematic": str(schematic), "sha256": sha256(schematic)},
-            "pin_logic": ({
-                "path": str(pin_logic_path.resolve()),
-                "sha256": sha256(pin_logic_path.resolve())
-            } if pin_logic_path else None),
+            "pin_logic": pin_logic.provenance if pin_logic_path else None,
             "kicad_version": kicad_version,
             "outputs": [
                 "circuit_model.json", "connectivity_graph.json",
@@ -111,17 +117,29 @@ def analyze(
         shutil.rmtree(xml_path.parent, ignore_errors=True)
 
 
-def _pin_logic_findings(mismatches: list[dict], severities: dict[str, str]) -> list:
-    from .models import Finding
-
+def _pin_logic_findings(pin_logic_result, severities: dict[str, str]) -> list[Finding]:
     findings = []
-    for mismatch in mismatches:
+    for issue in pin_logic_result.issues:
         findings.append(Finding(
-            rule_id="INP-003",
-            severity=severities.get("INP-003", "WARNING"),
-            message="Pin Logic entry does not match exported netlist.",
-            subject=mismatch.get("reference", ""),
-            evidence=mismatch,
+            rule_id=issue.rule_id,
+            severity=severities.get(issue.rule_id, issue.severity),
+            message=issue.message,
+            subject=issue.subject,
+            evidence=issue.evidence,
+            status="NOT_VERIFIED",
+        ))
+    return findings
+
+
+def _pin_logic_findings_from_issues(issues, severities: dict[str, str]) -> list[Finding]:
+    findings = []
+    for issue in issues:
+        findings.append(Finding(
+            rule_id=issue.rule_id,
+            severity=severities.get(issue.rule_id, issue.severity),
+            message=issue.message,
+            subject=issue.subject,
+            evidence=issue.evidence,
             status="NOT_VERIFIED",
         ))
     return findings

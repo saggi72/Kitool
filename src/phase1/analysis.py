@@ -28,12 +28,6 @@ def load_validation_severities(path: Path | None) -> dict[str, str]:
 def classify_components(components, rules: list[dict]) -> None:
     ordered = sorted(rules, key=lambda r: int(r.get("priority", 0)), reverse=True)
     for comp in components:
-        hint = comp.fields.get("block_hint", "").strip()
-        if hint:
-            comp.block = hint.upper()
-            comp.block_confidence = 0.95
-            comp.block_evidence = ["Pin Logic block_hint"]
-            continue
         matched = None
         for rule in ordered:
             ref_prefixes = rule.get("any_ref_prefix", [])
@@ -44,6 +38,23 @@ def classify_components(components, rules: list[dict]) -> None:
             if ref_ok and value_ok and (ref_prefixes or value_patterns):
                 matched = rule
                 break
+        if matched:
+            comp.fields["rule_block"] = matched["block"]
+            comp.fields["rule_id"] = matched.get("id", "")
+        else:
+            comp.fields.pop("rule_block", None)
+            comp.fields.pop("rule_id", None)
+
+        hint = comp.fields.get("block_hint", "").strip()
+        if hint:
+            comp.block = hint.upper()
+            comp.block_confidence = 0.95
+            comp.block_evidence = ["Pin Logic block_hint"]
+            if matched and matched["block"].upper() != hint.upper():
+                comp.block_evidence.append(
+                    f"CONFLICT: rule {matched.get('id', '')} suggests {matched['block']}"
+                )
+            continue
         if matched:
             comp.block = matched["block"]
             comp.block_confidence = 0.75
