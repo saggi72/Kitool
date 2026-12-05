@@ -55,6 +55,13 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   an AI assistant panel, a datasheet browser, an SVG schematic viewer, a
   background worker model, validated settings and structured logging. See
   `docs/M11_ARCHITECTURE.md`.
+- M12: PCB layout preparation engine: PCB project integration through KiCad's
+  pcbnew API (subprocess) with a pure-Python S-expression fallback, PCB
+  component and footprint models, functional placement zones, component
+  grouping, board geometry, hard and soft placement constraints, routing
+  requirement preparation, placement priorities, a preparation validator, a
+  unified layout specification and a controlled AI layout assistant. See
+  `docs/M12_ARCHITECTURE.md`.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 
@@ -125,6 +132,7 @@ Other commands:
 
 ```bash
 phase1 gui                                 # desktop engineering workspace (M11)
+phase1 layout project.kicad_sch --pcb project.kicad_pcb   # PCB layout prep (M12)
 phase1 understand project.kicad_sch        # circuit understanding (M09)
 phase1 review project.kicad_sch            # design review (M10)
 phase1 validate project.kicad_sch          # validation only

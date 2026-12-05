@@ -28,6 +28,7 @@ from .panels import (
     ConnectivityExplorer,
     DatasheetBrowser,
     LogPanel,
+    PCBWorkspace,
     PowerTreeViewer,
     ProjectExplorer,
     PropertiesPanel,
@@ -94,6 +95,7 @@ class MainWindow(QMainWindow):
         self.ai_assistant = AIAssistant()
         self.datasheet_browser = DatasheetBrowser()
         self.schematic_viewer = SchematicViewer()
+        self.pcb_workspace = PCBWorkspace()
 
         self.tabs.addTab(self.component_explorer, "Components")
         self.tabs.addTab(self.block_explorer, "Functional Blocks")
@@ -104,6 +106,7 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self.ai_assistant, "AI Assistant")
         self.tabs.addTab(self.datasheet_browser, "Datasheets")
         self.tabs.addTab(self.schematic_viewer, "Schematic")
+        self.tabs.addTab(self.pcb_workspace, "PCB")
         self.setCentralWidget(self.tabs)
 
     def _build_docks(self) -> None:
@@ -296,6 +299,9 @@ class MainWindow(QMainWindow):
         self.datasheet_browser.load(
             outcome.context.extras.get("component_knowledge", [])
         )
+        layout_result = outcome.context.extras.get("layout_result")
+        if layout_result is not None:
+            self.pcb_workspace.load(layout_result)
         self.ai_assistant.set_status(
             self.settings.ai_enabled, self.settings.ai_provider,
             self.settings.ai_model,

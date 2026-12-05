@@ -81,7 +81,9 @@ def test_pipeline_log_records_every_stage(tmp_path, monkeypatch, board):
         "knowledge_graph", "ai_reasoning",
     ]
     # M10 design review follows the understanding stages.
-    assert names[17:] == ["design_review"]
+    assert names[17:18] == ["design_review"]
+    # M12 layout preparation follows the design review.
+    assert names[18:] == ["layout_preparation"]
     assert all(s["status"] == "COMPLETED" for s in log["stages"])
 
 

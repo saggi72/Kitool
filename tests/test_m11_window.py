@@ -60,7 +60,7 @@ def window(qtbot):
 
 
 def test_main_window_builds(window):
-    assert window.tabs.count() == 9
+    assert window.tabs.count() == 10
     assert window.project_dock is not None
     assert window.properties_dock is not None
     assert window.log_dock is not None

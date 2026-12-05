@@ -172,6 +172,53 @@ def _cmd_gui(args) -> int:
     return run([])
 
 
+def _cmd_layout(args) -> int:
+    from .orchestration import AnalysisOptions, run_pipeline
+    from .reporting.output import write_structured_output
+
+    options = AnalysisOptions(
+        out_dir=args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+        project_name=args.project_name or "",
+        component_db_path=args.component_db,
+        user_db_path=args.user_db,
+        knowledge_rules_path=args.knowledge_rules,
+        enable_understanding=True,
+        enable_review=True,
+        enable_layout=True,
+        pcb_path=args.pcb,
+    )
+    result, ctx, runner = run_pipeline(args.schematic, options)
+    out_dir = write_structured_output(ctx, result, runner, args.output)
+    layout = ctx.extras.get("layout_result")
+    payload = {
+        "analysis_id": out_dir.name,
+        "output_dir": str(out_dir),
+        "layout_dir": str(out_dir / "pcb_layout"),
+        "pipeline_status": runner.status,
+        "mode": layout.pcb_project.mode if layout else "",
+        "source": layout.pcb_project.source if layout else "",
+        "component_count": len(layout.components) if layout else 0,
+        "zone_count": len(layout.zones) if layout else 0,
+        "group_count": len(layout.groups) if layout else 0,
+        "constraint_count": len(layout.constraints) if layout else 0,
+        "validation_status": layout.validation.status if layout else "",
+        "can_handoff": layout.validation.can_handoff if layout else False,
+        "ai_status": (
+            layout.ai_result.status if layout and layout.ai_result else "DISABLED"
+        ),
+    }
+    _print(payload)
+    if runner.status == "FAILED":
+        return 2
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
 
@@ -367,6 +414,14 @@ def main(argv: list[str] | None = None) -> int:
     _add_understanding(p)
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_review)
+
+    p = sub.add_parser("layout",
+                       help="PCB layout preparation engine")
+    _add_common(p)
+    _add_understanding(p)
+    p.add_argument("--pcb", type=Path, help="Existing .kicad_pcb file")
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_layout)
 
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)

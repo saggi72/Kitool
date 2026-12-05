@@ -111,6 +111,23 @@
 - [x] Documentation: `docs/M11_ARCHITECTURE.md`.
 - [x] Backend M01–M10 unchanged.
 
+## M12 — PCB layout preparation
+- [x] Reads real PCB projects through pcbnew (subprocess) and S-expression fallback.
+- [x] Extracts footprint geometry, pads and board outline.
+- [x] Maps schematic components to PCB footprints by reference and UUID.
+- [x] Functional placement zones with evidence.
+- [x] Component grouping (electrical, functional, critical placement).
+- [x] Board geometry and connector placement.
+- [x] Hard and soft placement constraints.
+- [x] Routing requirements and net classification.
+- [x] Placement priorities with evidence.
+- [x] Preparation validator that blocks handoff on hard conflicts.
+- [x] Unified layout specification with twelve output files.
+- [x] GUI PCB tab.
+- [x] End-to-end tests on a real KiCad PCB.
+- [x] Documentation: `docs/M12_ARCHITECTURE.md`.
+- [x] Backend M01–M11 unchanged.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.

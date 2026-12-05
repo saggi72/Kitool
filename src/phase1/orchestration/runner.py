@@ -39,6 +39,7 @@ from ..models import Finding
 from ..parser_validator import validate_netlist
 from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
 from ..reporting import build_manifest, write_html_report
+from ..pcb import run_layout_preparation
 from ..review import run_design_review
 from ..understanding import (
     analyze_topologies,
@@ -70,6 +71,8 @@ class AnalysisOptions:
     knowledge_rules_path: Path | None = None
     enable_understanding: bool = True
     enable_review: bool = True
+    enable_layout: bool = True
+    pcb_path: Path | None = None
 
 
 @dataclass
@@ -415,6 +418,17 @@ def _stage_design_review(ctx: PipelineContext):
     return review_result
 
 
+def _stage_layout_preparation(ctx: PipelineContext):
+    """Run PCB layout preparation."""
+    layout_result = run_layout_preparation(
+        ctx,
+        pcb_path=ctx.options.pcb_path,
+        ai_config=ctx.ai_config,
+    )
+    ctx.extras["layout_result"] = layout_result
+    return layout_result
+
+
 def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisResult, PipelineContext, PipelineRunner]:
     """Run the unified analysis pipeline with stage tracking."""
     schematic = Path(schematic).resolve()
@@ -459,6 +473,11 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
         runner.run("design_review", _stage_design_review, ctx)
     else:
         runner.skip("design_review", "review disabled")
+
+    if options.enable_layout and options.enable_understanding:
+        runner.run("layout_preparation", _stage_layout_preparation, ctx)
+    else:
+        runner.skip("layout_preparation", "layout disabled")
 
     ctx.summary = infer_circuit_summary(ctx.data.components, ctx.data.nets)
     ctx.summary["circuit_insight_count"] = (

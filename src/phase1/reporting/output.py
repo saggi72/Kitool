@@ -195,6 +195,24 @@ def write_structured_output(
                 "pipeline_status": runner.status,
             },
         )
+
+    # M12 PCB layout preparation output in a dedicated subdirectory.
+    layout_result = ctx.extras.get("layout_result")
+    if layout_result is not None:
+        from ..pcb import write_layout_output
+
+        write_layout_output(
+            out_dir,
+            layout_result.specification,
+            layout_result.pcb_project,
+            layout_result.zones,
+            layout_result.groups,
+            layout_result.board,
+            layout_result.constraints,
+            layout_result.routing,
+            layout_result.priorities,
+            layout_result.validation,
+        )
     return out_dir
 
 

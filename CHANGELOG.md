@@ -5,6 +5,36 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M12 — PCB Layout Preparation Engine (complete)
+- New `pcb/` package: pcbnew subprocess bridge, pure-Python S-expression
+  parser, PCB project integration, component and footprint models, functional
+  zones, component grouping, board geometry, placement constraints, routing
+  requirements, placement priorities, validator, layout specification and AI
+  layout assistant.
+- pcbnew bridge runs KiCad's Python 3.11 interpreter through subprocess so the
+  main venv stays on Python 3.12; the S-expression parser is the fallback.
+- Schematic components are matched to PCB footprints by reference and by the
+  schematic symbol UUID stored in the footprint path (94/94 on the StickHub
+  demo).
+- Ten functional zones with self-role priority over context roles; shared
+  components are marked for review.
+- Electrical, functional and critical placement groups including switching
+  loops, crystal oscillators, decoupling, gate drive, CAN termination and
+  feedback dividers.
+- Hard and soft placement constraints; soft constraints are never promoted to
+  hard without user approval.
+- Net classification into eleven classes with routing priorities; track widths
+  and clearances come from KiCad net classes or stay UNDEFINED.
+- Placement priority engine with ten categories and evidence for every score.
+- Preparation validator that blocks handoff on hard constraint conflicts.
+- Unified layout specification with twelve output files in
+  `<analysis>/pcb_layout/`.
+- Controlled AI layout assistant with schema, reference, net, constraint and
+  evidence validation.
+- New `layout` CLI command and a PCB tab in the GUI workspace.
+- New tests: `test_m12_pcb_parser.py`, `test_m12_layout.py`.
+- Documentation: `docs/M12_ARCHITECTURE.md`.
+
 ### M11 — KiCad GUI Integration & Engineering Workspace (complete)
 - New `gui/` package: PyQt6 desktop application with a service layer that is
   plain Python and testable headless.
