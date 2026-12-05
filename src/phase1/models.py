@@ -142,10 +142,3 @@ def _jsonable(value: Any) -> Any:
     if isinstance(value, (list, tuple)):
         return [_jsonable(item) for item in value]
     return value
-
-
-def to_dict(obj: Any) -> Any:
-    """Convert a dataclass instance to a JSON/YAML-friendly dict."""
-    if is_dataclass(obj) and not isinstance(obj, type):
-        return _jsonable(asdict(obj))
-    raise TypeError(f"Unsupported object: {type(obj)!r}")

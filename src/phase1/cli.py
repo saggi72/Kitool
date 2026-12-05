@@ -1,43 +1,265 @@
+"""Command-line interface (M08.6).
+
+Commands: analyze, validate, export, inspect, config, doctor.
+"""
+from __future__ import annotations
+
 import argparse
 import json
+import shutil
 import sys
 from pathlib import Path
 
+from . import __version__
 from .ai import AIConfigError
 from .blocks import BlockConfigError
-from .kicad import KiCadError
+from .kicad import KiCadError, find_kicad_cli
 from .pin_logic import PinLogicError
-from .pipeline import analyze
+from .validation import WaiverError
 
 
-def main():
-    parser = argparse.ArgumentParser(prog="phase1", description="KiCad Phase 1 Circuit Intelligence Engine")
-    sub = parser.add_subparsers(dest="command", required=True)
-    p = sub.add_parser("analyze", help="Analyze a KiCad schematic")
+def _package_config_dir() -> Path:
+    return Path(__file__).resolve().parents[2] / "config"
+
+
+def _print(data) -> None:
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+def _cmd_analyze(args) -> int:
+    from .orchestration import AnalysisOptions, run_pipeline
+    from .reporting.output import write_structured_output
+
+    options = AnalysisOptions(
+        out_dir=args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+        project_name=args.project_name or "",
+    )
+    result, ctx, runner = run_pipeline(args.schematic, options)
+    out_dir = write_structured_output(ctx, result, runner, args.output)
+    _print({
+        "analysis_id": out_dir.name,
+        "output_dir": str(out_dir),
+        "pipeline_status": runner.status,
+        "validation_status": result.validation.get("status", ""),
+        "consistency_status": result.consistency.get("status", ""),
+        "conflict_count": len(result.conflicts),
+        "summary": result.summary,
+    })
+    if runner.status == "FAILED":
+        return 2
+    if result.validation.get("status") == "FAIL":
+        return 2
+    return 0
+
+
+def _cmd_validate(args) -> int:
+    from .pipeline import analyze
+
+    result = analyze(
+        args.schematic,
+        args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+    )
+    _print({
+        "status": result["validation"].get("status", ""),
+        "counts": result["validation"].get("counts", {}),
+        "consistency": result.get("consistency", {}).get("status", ""),
+        "conflict_count": len(result.get("conflicts", [])),
+    })
+    return 0 if result["validation"].get("status") != "FAIL" else 2
+
+
+def _cmd_export(args) -> int:
+    from .pipeline import analyze
+
+    result = analyze(
+        args.schematic,
+        args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+    )
+    out_dir = Path(result["out_dir"])
+    available = sorted(p.name for p in out_dir.iterdir() if p.is_file())
+    if args.format == "list":
+        _print({"output_dir": str(out_dir), "files": available})
+        return 0
+    target = out_dir / args.format
+    if not target.is_file():
+        print(f"ERROR: {args.format} not found. Available: {', '.join(available)}",
+              file=sys.stderr)
+        return 1
+    print(target.read_text(encoding="utf-8"))
+    return 0
+
+
+def _cmd_inspect(args) -> int:
+    from .orchestration.runner import export_netlist, parse_netlist_xml
+
+    xml_path, version = export_netlist(args.schematic, args.kicad_cli)
+    try:
+        data = parse_netlist_xml(xml_path)
+    finally:
+        shutil.rmtree(xml_path.parent, ignore_errors=True)
+    pin_counts: dict[str, int] = {}
+    for comp in data.components:
+        for pin in comp.pins:
+            pin_counts[pin.status] = pin_counts.get(pin.status, 0) + 1
+    _print({
+        "schematic": str(Path(args.schematic).resolve()),
+        "kicad_version": version,
+        "netlist_metadata": data.meta,
+        "component_count": len(data.components),
+        "net_count": len(data.nets),
+        "unconnected_marker_nets": len(data.unconnected_nets),
+        "libpart_count": len(data.libparts),
+        "pin_status_counts": pin_counts,
+        "components": [
+            {"reference": c.reference, "value": c.value,
+             "library_id": c.library_id, "pins": len(c.pins)}
+            for c in data.components
+        ],
+    })
+    return 0
+
+
+def _cmd_config(args) -> int:
+    from .analysis import load_rules
+    from .blocks import load_block_config
+    from .validation import load_rule_config
+
+    config_dir = args.config_dir or _package_config_dir()
+    report: dict = {"config_dir": str(config_dir), "files": {}, "errors": []}
+    checks = [
+        ("block_rules.yaml", lambda p: {"rules": len(load_rules(p))}),
+        ("block_hierarchy.yaml", lambda p: {"blocks": len(load_block_config(p).blocks)}),
+        ("validation_rules.yaml", lambda p: {"rules": len(load_rule_config(p))}),
+        ("ai.yaml", lambda p: {"present": p.is_file()}),
+    ]
+    for name, check in checks:
+        path = config_dir / name
+        try:
+            report["files"][name] = check(path)
+        except Exception as exc:
+            report["errors"].append(f"{name}: {exc}")
+    _print(report)
+    return 0 if not report["errors"] else 1
+
+
+def _cmd_doctor(args) -> int:
+    checks: dict[str, dict] = {}
+
+    checks["python"] = {
+        "status": "OK" if sys.version_info >= (3, 10) else "FAIL",
+        "version": sys.version.split()[0],
+    }
+    try:
+        import yaml
+
+        checks["pyyaml"] = {"status": "OK", "version": yaml.__version__}
+    except ImportError as exc:
+        checks["pyyaml"] = {"status": "FAIL", "error": str(exc)}
+
+    try:
+        cli = find_kicad_cli(args.kicad_cli)
+        checks["kicad_cli"] = {"status": "OK", "path": cli}
+    except KiCadError as exc:
+        checks["kicad_cli"] = {"status": "FAIL", "error": str(exc)}
+
+    config_dir = args.config_dir or _package_config_dir()
+    checks["config_dir"] = {
+        "status": "OK" if config_dir.is_dir() else "FAIL",
+        "path": str(config_dir),
+        "yaml_files": sorted(p.name for p in config_dir.glob("*.yaml"))
+        if config_dir.is_dir() else [],
+    }
+
+    from .ai import load_ai_config
+
+    try:
+        ai_config = load_ai_config(config_dir / "ai.yaml")
+        checks["local_ai"] = {
+            "status": "OK",
+            "enabled": ai_config.enabled,
+            "provider": ai_config.provider,
+            "model": ai_config.model,
+        }
+    except AIConfigError as exc:
+        checks["local_ai"] = {"status": "FAIL", "error": str(exc)}
+
+    checks["engine"] = {"status": "OK", "version": __version__}
+    overall = "OK" if all(c["status"] == "OK" for c in checks.values()) else "FAIL"
+    _print({"overall": overall, "checks": checks})
+    return 0 if overall == "OK" else 1
+
+
+def _add_common(p: argparse.ArgumentParser) -> None:
     p.add_argument("schematic", type=Path)
-    p.add_argument("--out", type=Path, default=Path("phase1_output"))
+    p.add_argument("--output", "--out", dest="output", type=Path,
+                   default=Path("analysis_output"))
     p.add_argument("--pin-logic", type=Path)
     p.add_argument("--kicad-cli")
     p.add_argument("--config-dir", type=Path)
-    p.add_argument("--ai-config", type=Path,
-                   help="Path to ai.yaml (default: <config-dir>/ai.yaml)")
-    p.add_argument("--no-ai", action="store_true",
-                   help="Disable local AI even if ai.yaml enables it")
-    args = parser.parse_args()
+    p.add_argument("--ai-config", type=Path)
+    p.add_argument("--no-ai", action="store_true")
+    p.add_argument("--waivers", type=Path)
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        prog="phase1", description="KiCad Phase 1 Circuit Intelligence Engine"
+    )
+    parser.add_argument("--version", action="version", version=__version__)
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p = sub.add_parser("analyze", help="Analyze a KiCad project end to end")
+    _add_common(p)
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_analyze)
+
+    p = sub.add_parser("validate", help="Run validation only")
+    _add_common(p)
+    p.set_defaults(func=_cmd_validate)
+
+    p = sub.add_parser("export", help="Export one analysis output file")
+    _add_common(p)
+    p.add_argument("--format", default="list",
+                   help="Output file name, or 'list' to list available files")
+    p.set_defaults(func=_cmd_export)
+
+    p = sub.add_parser("inspect", help="Inspect a schematic without full analysis")
+    p.add_argument("schematic", type=Path)
+    p.add_argument("--kicad-cli")
+    p.set_defaults(func=_cmd_inspect)
+
+    p = sub.add_parser("config", help="Check configuration files")
+    p.add_argument("--config-dir", type=Path)
+    p.set_defaults(func=_cmd_config)
+
+    p = sub.add_parser("doctor", help="Check environment and dependencies")
+    p.add_argument("--kicad-cli")
+    p.add_argument("--config-dir", type=Path)
+    p.set_defaults(func=_cmd_doctor)
+
+    args = parser.parse_args(argv)
     try:
-        result = analyze(
-            args.schematic,
-            args.out,
-            args.pin_logic,
-            args.kicad_cli,
-            args.config_dir,
-            args.ai_config,
-            args.no_ai,
-        )
-        print(json.dumps(result, indent=2, ensure_ascii=False))
-        return 0 if result["validation"]["status"] != "ERROR" else 2
+        return args.func(args)
     except (KiCadError, PinLogicError, BlockConfigError, AIConfigError,
-            FileNotFoundError, ValueError) as exc:
+            WaiverError, FileNotFoundError, ValueError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
 

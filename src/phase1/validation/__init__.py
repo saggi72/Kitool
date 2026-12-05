@@ -23,6 +23,7 @@ from .findings import (
     ValidationFinding,
     from_engine_finding,
 )
+from .waiver import Waiver, WaiverError, apply_waivers, load_waivers
 
 __all__ = [
     "Conflict",
@@ -36,10 +37,14 @@ __all__ = [
     "ValidationResult",
     "WAIVED",
     "WARNING",
+    "Waiver",
+    "WaiverError",
+    "apply_waivers",
     "compute_status",
     "conflicts_to_findings",
     "from_engine_finding",
     "load_rule_config",
+    "load_waivers",
     "resolve_ai_netlist_conflicts",
     "resolve_block_conflicts",
     "run_validation",

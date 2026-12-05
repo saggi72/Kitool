@@ -5,6 +5,35 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M08 — System Integration & End-to-End Validation (complete)
+- New `orchestration/` package: staged pipeline runner with per-stage status
+  (PENDING, RUNNING, COMPLETED, COMPLETED_WITH_WARNINGS, FAILED, SKIPPED),
+  start/finish timestamps, duration, error and output key. Required stages
+  (config, export, parse) abort on failure; optional stages are isolated.
+- New `model/` package: unified circuit model (project, components,
+  connectivity, functional blocks, validation) and cross-module consistency
+  checks (CONS-001..CONS-006) plus conflict records.
+- Waiver support: `config/waivers.yaml`, `validation/waiver.py`; waived
+  findings keep evidence and no longer affect the overall status.
+- Findings gain `rule_version`, `suggested_action`, `related_components` and
+  `related_nets`; `validation_rules.yaml` gains versions and suggested actions.
+- Structured output generator: `analysis_output/<project>/<analysis_id>/` with
+  12 files including `components.json`, `functional_blocks.json`,
+  `power_tree.json`, `signal_paths.json`, `conflicts.json` and
+  `pipeline_log.json`. Power tree and signal paths report INSUFFICIENT_DATA
+  with a reason when the data does not support them.
+- HTML report expanded to the ten M08 sections plus pipeline log.
+- CLI expanded to six commands: `analyze`, `validate`, `export`, `inspect`,
+  `config`, `doctor`; `--waivers` and `--project-name` options added.
+- `pipeline.py` is now a backward-compatible wrapper over the new runner; the
+  legacy flat output layout is still produced.
+- Removed dead code: `report.write_html`, `analysis.load_validation_severities`,
+  `models.to_dict`.
+- New tests: `test_m08_pipeline.py`, `test_m08_consistency.py`,
+  `test_m08_cli.py`, `test_m08_e2e.py` (five boards, twelve failure scenarios,
+  reproducibility).
+- Documentation: `docs/M08_ARCHITECTURE.md`.
+
 ### KiCad 10 real-project validation (M01 extension)
 - Validated against KiCad 10.0.7 and eight official demo projects, including
   industrial-scale boards (vme-wren: 1507 components / 1800 nets / 6811 pins

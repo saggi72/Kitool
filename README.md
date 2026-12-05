@@ -32,6 +32,11 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   engine and AI, and generate machine-readable reports with a complete
   manifest (engine/module versions, KiCad version, AI provider/model, input
   and configuration hashes, analysis status).
+- M08: Integrate every module into one staged pipeline with per-stage status,
+  timing and error tracking; a unified circuit model; cross-module consistency
+  checks; conflict records; waivers; structured output directories; and a
+  six-command CLI (`analyze`, `validate`, `export`, `inspect`, `config`,
+  `doctor`). See `docs/M08_ARCHITECTURE.md`.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 
@@ -83,32 +88,53 @@ pip install -e .
 ## Run
 
 ```bash
-phase1 analyze path/to/project.kicad_sch --out build
+phase1 analyze path/to/project.kicad_sch --output analysis_output
 ```
 
 If `kicad-cli` is not on PATH:
 
 ```bash
-phase1 analyze project.kicad_sch --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe" --out build
+phase1 analyze project.kicad_sch --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe" --output analysis_output
 ```
 
 Optional Pin Logic file:
 
 ```bash
-phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
+phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --output analysis_output
+```
+
+Other commands:
+
+```bash
+phase1 validate project.kicad_sch          # validation only
+phase1 export project.kicad_sch --format manifest.json
+phase1 inspect project.kicad_sch           # parser-level summary
+phase1 config                              # check configuration files
+phase1 doctor                              # check environment and dependencies
 ```
 
 ## Output
 
-- `circuit_model.json`: normalized components, pins, nets, library parts, circuit insights and relationships.
-- `component_analysis.json`: per-component functional roles with evidence and review status.
-- `connectivity_graph.json`: multi-type graph nodes and edges.
-- `graph_analysis.json`: net fanout, isolated components, connected groups, signal paths, power paths and feedback loops.
-- `functional_blocks.yaml`: block hierarchy with components, nets, dependencies, confidence, evidence and review status.
-- `validation_report.json`: findings with severity, rule IDs and status.
-- `ai_analysis.json`: local AI status, validated suggestions and questions for the designer.
-- `analysis_report.html`: human-readable summary.
-- `manifest.json`: engine/module versions, KiCad version, AI provider/model, input and configuration hashes, timestamp and analysis status.
+Structured output (M08):
+
+```
+analysis_output/<project_name>/<timestamp>_<config_hash8>/
+├── circuit_model.json       unified circuit model
+├── components.json          component inventory
+├── connectivity_graph.json  multi-type graph
+├── functional_blocks.json   block hierarchy
+├── power_tree.json          power distribution (or INSUFFICIENT_DATA)
+├── signal_paths.json        signal relationships (or INSUFFICIENT_DATA)
+├── validation_report.json   findings with severity, rule version and status
+├── ai_analysis.json         local AI status and validated suggestions
+├── conflicts.json           conflict records for human review
+├── pipeline_log.json        per-stage status, timing and errors
+├── manifest.json            versions, hashes, analysis status
+└── analysis_report.html     human-readable report
+```
+
+The legacy flat layout is still produced by `phase1.pipeline.analyze()` for
+backward compatibility.
 
 ## Pin Logic YAML format
 

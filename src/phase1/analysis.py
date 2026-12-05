@@ -11,20 +11,6 @@ def load_rules(path: Path) -> list[dict]:
     return data.get("rules", [])
 
 
-def load_validation_severities(path: Path | None) -> dict[str, str]:
-    """Load rule_id -> severity from validation_rules.yaml."""
-    if path is None or not path.is_file():
-        return {}
-    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-    severities: dict[str, str] = {}
-    for rule in data.get("rules", []):
-        rule_id = str(rule.get("id", "")).strip()
-        severity = str(rule.get("severity", "")).strip().upper()
-        if rule_id and severity:
-            severities[rule_id] = severity
-    return severities
-
-
 def classify_components(components, rules: list[dict]) -> None:
     ordered = sorted(rules, key=lambda r: int(r.get("priority", 0)), reverse=True)
     for comp in components:

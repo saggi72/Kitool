@@ -47,6 +47,21 @@
 - [x] Tests pass.
 - [x] No unsupported claim of ERC, DRC, simulation, electrical safety or EMC compliance.
 
+## M08 — System integration
+- [x] Single entry point with staged pipeline and per-stage status/timing/error.
+- [x] Stage isolation: optional stage failure does not abort the pipeline.
+- [x] Unified circuit model with project, component, connectivity, block and validation sections.
+- [x] Cross-module consistency checks (CONS-001..CONS-006).
+- [x] Conflict records for human review; no automatic overwrite.
+- [x] Waiver mechanism; waived findings keep evidence.
+- [x] Structured output directory with 12 files.
+- [x] Six CLI commands: analyze, validate, export, inspect, config, doctor.
+- [x] Offline mode: AI disabled, rule engine fully functional.
+- [x] AI cannot override connectivity or pin status.
+- [x] Reproducible deterministic outputs.
+- [x] Manifest with provenance, versions and hashes.
+- [x] Documentation: `docs/M08_ARCHITECTURE.md`.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.

@@ -1,83 +1,167 @@
 schema_version: 1
 rules:
   - id: INP-001
+    version: 1
     severity: ERROR
     description: "Component reference is missing or duplicated."
+    suggested_action: "Fix the duplicate reference in the schematic and re-export the netlist."
   - id: INP-002
+    version: 1
     severity: WARNING
     description: "Component has no footprint assigned."
+    suggested_action: "Assign a footprint in the symbol properties."
   - id: INP-003
+    version: 1
     severity: WARNING
     description: "Pin Logic references a component or pin absent from netlist."
+    suggested_action: "Correct or remove the Pin Logic entry."
   - id: INP-004
+    version: 1
     severity: WARNING
     description: "A component was not confidently assigned to a functional block."
+    suggested_action: "Add a Pin Logic block_hint or review the classification rule."
   - id: INP-005
+    version: 1
     severity: INFO
     description: "Unconnected pin detected in exported netlist."
+    suggested_action: "Confirm the pin is intentionally unconnected or add a no-connect flag."
   - id: INP-006
+    version: 1
     severity: WARNING
     description: "Component has no library part definition in the netlist."
+    suggested_action: "Check that the symbol library is available when exporting the netlist."
   - id: INP-007
+    version: 1
     severity: WARNING
     description: "Pin connected in nets but absent from library definition."
+    suggested_action: "Verify the symbol pin definition matches the footprint."
   - id: INP-008
+    version: 1
     severity: WARNING
     description: "Net node references a component absent from the netlist."
+    suggested_action: "Re-export the netlist; the schematic may be inconsistent."
   - id: INP-009
+    version: 1
     severity: WARNING
     description: "Net has fewer than two nodes."
+    suggested_action: "Check for a dangling wire or a missing connection."
   - id: INP-010
+    version: 1
     severity: WARNING
     description: "Pin is assigned to more than one net."
+    suggested_action: "Check for a short between nets in the schematic."
   - id: INP-011
+    version: 1
     severity: WARNING
     description: "Library part defines the same pin number twice."
+    suggested_action: "Fix the symbol library pin definitions."
   - id: INP-012
+    version: 1
     severity: INFO
     description: "Pin connection status is UNKNOWN due to insufficient source data."
+    suggested_action: "Provide the missing library or unit data to resolve the status."
   - id: INP-013
+    version: 1
     severity: INFO
     description: "Pin definition is not complete for this component."
+    suggested_action: "Check the symbol library for missing pin definitions."
   - id: INP-014
+    version: 1
     severity: WARNING
     description: "Single-node net driven by an active pin type."
+    suggested_action: "Check for a missing connection on an active output."
   - id: PIN-001
+    version: 1
     severity: WARNING
     description: "Pin Logic references a component or pin absent from the netlist."
+    suggested_action: "Correct or remove the Pin Logic entry."
   - id: PIN-002
+    version: 1
     severity: WARNING
     description: "Pin Logic entry has an invalid structure."
+    suggested_action: "Fix the Pin Logic YAML structure."
   - id: PIN-003
+    version: 1
     severity: WARNING
     description: "Pin Logic role is not in the supported role list."
+    suggested_action: "Use a role from the documented role list."
   - id: PIN-004
+    version: 1
     severity: WARNING
     description: "Pin Logic block_hint conflicts with the rule-based classification."
+    suggested_action: "Confirm which functional block is correct."
   - id: PIN-005
+    version: 1
     severity: WARNING
     description: "Pin Logic YAML contains a duplicate mapping key."
+    suggested_action: "Remove the duplicate key from the Pin Logic YAML."
   - id: CIR-001
+    version: 1
     severity: WARNING
     description: "Component circuit role needs review."
+    suggested_action: "Review the component function and add a Pin Logic entry if known."
   - id: CIR-002
+    version: 1
     severity: INFO
     description: "Circuit insight is not conclusive."
+    suggested_action: "Provide additional design data or confirm the circuit function."
   - id: AI-001
+    version: 1
     severity: INFO
     description: "Local AI analysis failed; rule engine results are unaffected."
+    suggested_action: "Check the local AI runtime, endpoint and model."
   - id: AI-002
+    version: 1
     severity: WARNING
     description: "AI suggestion rejected by netlist validation."
+    suggested_action: "Review the AI suggestion; it referenced data not present in the netlist."
   - id: AI-003
+    version: 1
     severity: INFO
     description: "AI suggestion requires human review."
+    suggested_action: "Confirm or reject the AI suggestion manually."
   - id: AI-004
+    version: 1
     severity: WARNING
     description: "AI suggestion conflicts with the rule engine."
+    suggested_action: "Compare both conclusions and confirm the correct one."
   - id: CFL-001
+    version: 1
     severity: WARNING
     description: "Block assignment conflict between analysis sources."
+    suggested_action: "Resolve the conflict by confirming the functional block."
   - id: CFL-002
+    version: 1
     severity: WARNING
     description: "AI suggestion conflicts with netlist data and was rejected."
+    suggested_action: "No action required; netlist data takes precedence."
+  - id: CONS-001
+    version: 1
+    severity: ERROR
+    description: "Functional block references an unknown component."
+    suggested_action: "Report this as an engine defect; block data is inconsistent."
+  - id: CONS-002
+    version: 1
+    severity: ERROR
+    description: "Graph pin node does not exist in the component model."
+    suggested_action: "Report this as an engine defect; graph data is inconsistent."
+  - id: CONS-003
+    version: 1
+    severity: ERROR
+    description: "Graph net node does not exist in the netlist."
+    suggested_action: "Report this as an engine defect; graph data is inconsistent."
+  - id: CONS-004
+    version: 1
+    severity: ERROR
+    description: "AI suggestion references an unknown component."
+    suggested_action: "Report this as an engine defect; AI validation is incomplete."
+  - id: CONS-005
+    version: 1
+    severity: WARNING
+    description: "Finding rule ID is not defined in validation_rules.yaml."
+    suggested_action: "Add the rule to the configuration or fix the rule ID."
+  - id: CONS-006
+    version: 1
+    severity: ERROR
+    description: "Graph pin status differs from the component model."
+    suggested_action: "Report this as an engine defect; pin status was altered."

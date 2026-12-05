@@ -21,6 +21,7 @@ from .findings import (
     NEEDS_REVIEW,
     NOT_VERIFIED,
     PASS,
+    WAIVED,
     WARNING,
     ValidationFinding,
     from_engine_finding,
@@ -46,7 +47,7 @@ class ValidationResult:
 
 
 def load_rule_config(path: Path | None) -> dict[str, dict]:
-    """Load validation_rules.yaml into rule_id -> {severity, description}."""
+    """Load validation_rules.yaml into rule_id -> {severity, description, version, action}."""
     if path is None or not Path(path).is_file():
         return {}
     data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
@@ -58,6 +59,8 @@ def load_rule_config(path: Path | None) -> dict[str, dict]:
         rules[rule_id] = {
             "severity": str(rule.get("severity", "WARNING")).upper(),
             "description": str(rule.get("description", "")),
+            "version": int(rule.get("version", 1)),
+            "action": str(rule.get("suggested_action", "")),
         }
     return rules
 
@@ -66,19 +69,24 @@ def _apply_config_severity(
     finding: ValidationFinding, rules: dict[str, dict]
 ) -> ValidationFinding:
     configured = rules.get(finding.rule_id)
-    if configured and configured["severity"] in _SEVERITY_RANK:
-        finding.severity = configured["severity"]
+    if configured:
+        if configured["severity"] in _SEVERITY_RANK:
+            finding.severity = configured["severity"]
+        finding.rule_version = configured.get("version", 1)
+        if configured.get("action"):
+            finding.suggested_action = configured["action"]
     return finding
 
 
 def compute_status(findings: list[ValidationFinding]) -> str:
-    """Overall status: FAIL > WARNING > NEEDS_REVIEW > PASS."""
-    severities = {f.severity for f in findings}
+    """Overall status: FAIL > WARNING > NEEDS_REVIEW > PASS. WAIVED is ignored."""
+    active = [f for f in findings if f.status != WAIVED]
+    severities = {f.severity for f in active}
     if "ERROR" in severities:
         return FAIL
     if "WARNING" in severities:
         return WARNING
-    if any(f.status == NEEDS_REVIEW for f in findings):
+    if any(f.status == NEEDS_REVIEW for f in active):
         return NEEDS_REVIEW
     return PASS
 
@@ -88,6 +96,7 @@ def run_validation(
     components,
     ai_result=None,
     rules: dict[str, dict] | None = None,
+    waivers=None,
 ) -> ValidationResult:
     """Run the full validation stage and return a normalized result."""
     rules = rules or {}
@@ -110,6 +119,12 @@ def run_validation(
         for f in resolve_ai_netlist_conflicts(ai_result)
     )
 
+    waived_count = 0
+    if waivers:
+        from .waiver import apply_waivers
+
+        waived_count = apply_waivers(findings, waivers)
+
     counts: dict[str, int] = {}
     for finding in findings:
         counts[finding.severity] = counts.get(finding.severity, 0) + 1
@@ -120,5 +135,9 @@ def run_validation(
     return ValidationResult(
         status=compute_status(findings),
         findings=findings,
-        counts={**counts, **{f"status:{k}": v for k, v in status_counts.items()}},
+        counts={
+            **counts,
+            **{f"status:{k}": v for k, v in status_counts.items()},
+            "waived": waived_count,
+        },
     )

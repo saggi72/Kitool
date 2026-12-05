@@ -1,0 +1,16 @@
+schema_version: 1
+# Waiver file (M08).
+# A waiver marks a known, accepted finding so it no longer affects the overall
+# analysis status. Waived findings keep their evidence and gain a waiver record.
+#
+# Matching: rule_id is required; subject is optional. When subject is empty the
+# waiver applies to every finding with that rule_id.
+#
+# Example:
+# waivers:
+#   - rule_id: INP-002
+#     subject: TP1
+#     reason: "Test point intentionally has no footprint."
+#     approved_by: "design lead"
+#     date: "2026-12-05"
+waivers: []

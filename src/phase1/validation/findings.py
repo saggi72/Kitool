@@ -41,6 +41,10 @@ class ValidationFinding:
     evidence: Any = field(default_factory=dict)
     status: str = NOT_VERIFIED
     source: str = ""
+    rule_version: int = 1
+    suggested_action: str = ""
+    related_components: list[str] = field(default_factory=list)
+    related_nets: list[str] = field(default_factory=list)
 
     def __post_init__(self) -> None:
         self.severity = str(self.severity).upper()
@@ -59,6 +63,17 @@ def from_engine_finding(finding, source: str = "engine") -> ValidationFinding:
     status = getattr(finding, "status", "") or _STATUS_BY_SEVERITY.get(
         finding.severity.upper(), NOT_VERIFIED
     )
+    evidence = finding.evidence if isinstance(finding.evidence, dict) else {}
+    related_components = []
+    related_nets = []
+    if finding.subject:
+        related_components.append(finding.subject.split(".", 1)[0])
+    for key in ("net", "nets"):
+        value = evidence.get(key)
+        if isinstance(value, str):
+            related_nets.append(value)
+        elif isinstance(value, list):
+            related_nets.extend(str(v) for v in value)
     return ValidationFinding(
         rule_id=finding.rule_id,
         severity=finding.severity,
@@ -67,4 +82,6 @@ def from_engine_finding(finding, source: str = "engine") -> ValidationFinding:
         evidence=finding.evidence,
         status=status,
         source=source,
+        related_components=related_components,
+        related_nets=related_nets,
     )

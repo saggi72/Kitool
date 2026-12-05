@@ -1,27 +1,20 @@
+"""Backward-compatible analysis entry point (M08 wrapper).
+
+Delegates to the unified orchestration pipeline while keeping the original
+`analyze()` signature and flat output layout for existing callers and tests.
+"""
 from __future__ import annotations
 
-import shutil
 from dataclasses import asdict
 from pathlib import Path
 
-from . import __version__
-from .ai import load_ai_config, run_ai_analysis
-from .analysis import (
-    classify_components,
-    infer_circuit_summary,
-    load_rules,
-)
-from .blocks import build_hierarchy, classify_blocks, load_block_config
-from .circuit import analyze_topology
-from .graph import build_connectivity_graph
-from .graph_analyzer import analyze_graph
 from .kicad import export_netlist, parse_netlist_xml
-from .models import Finding
-from .parser_validator import validate_netlist
-from .pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
+from .orchestration import AnalysisOptions, ai_analysis_output, run_pipeline
 from .report import write_json, write_yaml
 from .reporting import build_manifest, write_html_report
-from .validation import load_rule_config, run_validation
+
+# Re-exported for backward compatibility: tests and callers patch these names.
+__all__ = ["analyze", "export_netlist", "parse_netlist_xml"]
 
 
 def analyze(
@@ -32,240 +25,107 @@ def analyze(
     config_dir: Path | None = None,
     ai_config_path: Path | None = None,
     disable_ai: bool = False,
+    waiver_path: Path | None = None,
 ) -> dict:
-    schematic = schematic.resolve()
-    out_dir.mkdir(parents=True, exist_ok=True)
-    package_root = Path(__file__).resolve().parents[2]
-    config_dir = config_dir or package_root / "config"
-    block_rules = load_rules(config_dir / "block_rules.yaml")
-    block_config = load_block_config(config_dir / "block_hierarchy.yaml")
-    rule_config = load_rule_config(config_dir / "validation_rules.yaml")
-    ai_config = load_ai_config(ai_config_path or config_dir / "ai.yaml")
-    if disable_ai:
-        ai_config.enabled = False
+    """Analyze a KiCad schematic and write the flat output set.
 
-    xml_path, kicad_version = export_netlist(schematic, kicad_cli)
-    try:
-        data = parse_netlist_xml(xml_path)
-        components, nets = data.components, data.nets
-        pin_logic = load_pin_logic(pin_logic_path)
-        pin_logic_result = apply_pin_logic(components, pin_logic)
-        classify_components(components, block_rules)
-        topology = analyze_topology(components, nets)
-        block_assignments = classify_blocks(components, topology, block_config)
-        functional_blocks = build_hierarchy(
-            components, nets, block_assignments, block_config
-        )
-        ai_result = run_ai_analysis(
-            ai_config, components, nets, topology, functional_blocks
-        )
+    Returns summary, validation, pipeline status and output directory.
+    """
+    options = AnalysisOptions(
+        out_dir=Path(out_dir),
+        pin_logic_path=pin_logic_path,
+        kicad_cli=kicad_cli,
+        config_dir=config_dir,
+        ai_config_path=ai_config_path,
+        disable_ai=disable_ai,
+        waiver_path=waiver_path,
+        write_outputs=True,
+        export_func=export_netlist,
+    )
+    result, ctx, runner = run_pipeline(schematic, options)
+    out_dir = Path(result.out_dir)
 
-        engine_findings = validate_netlist(data, _severity_map(rule_config))
-        engine_findings.extend(_pin_logic_findings(pin_logic_result))
-        engine_findings.extend(_pin_logic_findings_from_issues(
-            check_block_hint_conflicts(components)
-        ))
-        engine_findings.extend(_circuit_findings(topology))
-        engine_findings.extend(_ai_findings(ai_result))
-        validation = run_validation(
-            engine_findings, components, ai_result, rule_config
-        )
-
-        summary = infer_circuit_summary(components, nets)
-        summary["circuit_insight_count"] = len(topology.insights)
-        summary["circuit_relationship_count"] = len(topology.relationships)
-        summary["ai_status"] = ai_result.status
-
-        circuit_model = {
-            "schema_version": 1,
-            "engine_version": __version__,
-            "source": {"schematic": str(schematic), "sha256": _sha256(schematic)},
-            "netlist_metadata": data.meta,
-            "summary": summary,
-            "components": [asdict(c) for c in components],
-            "nets": [asdict(n) for n in nets],
-            "libparts": {key: asdict(lp) for key, lp in data.libparts.items()},
-            "pin_logic": {
-                "provenance": pin_logic.provenance,
-                "applied_components": pin_logic_result.applied_components,
-                "applied_pins": pin_logic_result.applied_pins,
-            },
-            "circuit_insights": [asdict(i) for i in topology.insights],
-            "circuit_relationships": [asdict(r) for r in topology.relationships],
-        }
-        component_analysis = {
-            "schema_version": 1,
-            "components": [asdict(a) for a in topology.component_analysis],
-        }
-        ai_analysis = _ai_analysis_output(ai_result)
-        graph = build_connectivity_graph(components, nets, topology)
-        graph_analysis = analyze_graph(graph)
-
-        outputs = [
-            "circuit_model.json", "component_analysis.json", "ai_analysis.json",
-            "connectivity_graph.json", "graph_analysis.json",
-            "functional_blocks.yaml", "validation_report.json",
-            "analysis_report.html", "manifest.json",
-        ]
-        manifest = build_manifest(
-            engine_version=__version__,
-            schematic=schematic,
-            config_dir=config_dir,
-            kicad_version=kicad_version,
-            analysis_status=validation.status,
-            ai_result=ai_result,
-            pin_logic_path=pin_logic_path,
-            outputs=outputs,
-        )
-
-        write_json(out_dir / "circuit_model.json", circuit_model)
-        write_json(out_dir / "component_analysis.json", component_analysis)
-        write_json(out_dir / "ai_analysis.json", ai_analysis)
-        write_json(out_dir / "connectivity_graph.json", graph)
-        write_json(out_dir / "graph_analysis.json", graph_analysis)
-        write_yaml(out_dir / "functional_blocks.yaml", functional_blocks)
-        write_json(out_dir / "validation_report.json", validation.to_dict())
-        write_html_report(
-            out_dir / "analysis_report.html",
-            summary=summary,
-            validation=validation.to_dict(),
-            functional_blocks=functional_blocks,
-            circuit_insights=circuit_model["circuit_insights"],
-            ai_analysis=ai_analysis,
-            manifest=manifest,
-        )
-        write_json(out_dir / "manifest.json", manifest)
-        return {
-            "summary": summary,
-            "validation": validation.to_dict(),
-            "out_dir": str(out_dir),
-        }
-    finally:
-        shutil.rmtree(xml_path.parent, ignore_errors=True)
-
-
-def _sha256(path: Path) -> str:
-    from .reporting import sha256_file
-
-    return sha256_file(path)
-
-
-def _severity_map(rule_config: dict[str, dict]) -> dict[str, str]:
-    return {rule_id: rule["severity"] for rule_id, rule in rule_config.items()}
-
-
-def _pin_logic_findings(pin_logic_result) -> list[Finding]:
-    return [
-        Finding(
-            rule_id=issue.rule_id,
-            severity=issue.severity,
-            message=issue.message,
-            subject=issue.subject,
-            evidence=issue.evidence,
-            status="WARNING" if issue.severity == "WARNING" else "INFO",
-        )
-        for issue in pin_logic_result.issues
-    ]
-
-
-def _pin_logic_findings_from_issues(issues) -> list[Finding]:
-    return [
-        Finding(
-            rule_id=issue.rule_id,
-            severity=issue.severity,
-            message=issue.message,
-            subject=issue.subject,
-            evidence=issue.evidence,
-            status="WARNING" if issue.severity == "WARNING" else "INFO",
-        )
-        for issue in issues
-    ]
-
-
-def _circuit_findings(topology) -> list[Finding]:
-    findings = []
-    for analysis in topology.component_analysis:
-        if analysis.status == "NEEDS_REVIEW":
-            findings.append(Finding(
-                rule_id="CIR-001",
-                severity="WARNING",
-                message="Component circuit role needs review.",
-                subject=analysis.reference,
-                evidence={"reference": analysis.reference, "roles": analysis.roles},
-                status="NEEDS_REVIEW",
-            ))
-    for insight in topology.insights:
-        if insight.status == "NEEDS_REVIEW":
-            findings.append(Finding(
-                rule_id="CIR-002",
-                severity="INFO",
-                message="Circuit insight is not conclusive.",
-                subject=insight.insight_id,
-                evidence={"kind": insight.kind, "components": insight.components},
-                status="NEEDS_REVIEW",
-            ))
-    return findings
-
-
-def _ai_analysis_output(ai_result) -> dict:
-    output = {
+    circuit_model = {
         "schema_version": 1,
-        "enabled": ai_result.enabled,
-        "provider": ai_result.provider,
-        "model": ai_result.model,
-        "status": ai_result.status,
-        "error": ai_result.error,
-        "attempts": ai_result.attempts,
-        "elapsed_seconds": ai_result.elapsed_seconds,
-        "notes": ai_result.notes,
-        "suggestions": [],
-        "block_notes": [],
-        "questions_for_designer": [],
+        "engine_version": ctx.unified_model["project"]["engine_version"],
+        "source": {
+            "schematic": str(ctx.schematic),
+            "sha256": ctx.unified_model["project"].get("schematic_sha256", ""),
+        },
+        "netlist_metadata": ctx.data.meta,
+        "summary": ctx.summary,
+        "components": [asdict(c) for c in ctx.data.components],
+        "nets": [asdict(n) for n in ctx.data.nets],
+        "libparts": {key: asdict(lp) for key, lp in ctx.data.libparts.items()},
+        "pin_logic": {
+            "provenance": ctx.pin_logic.provenance,
+            "applied_components": ctx.pin_logic_result.applied_components,
+            "applied_pins": ctx.pin_logic_result.applied_pins,
+        },
+        "circuit_insights": [asdict(i) for i in ctx.topology.insights],
+        "circuit_relationships": [asdict(r) for r in ctx.topology.relationships],
     }
-    if ai_result.validation is not None:
-        output["suggestions"] = [
-            asdict(s) for s in ai_result.validation.suggestions
-        ]
-        output["block_notes"] = ai_result.validation.block_notes
-        output["questions_for_designer"] = ai_result.validation.questions_for_designer
-    return output
+    component_analysis = {
+        "schema_version": 1,
+        "components": [asdict(a) for a in ctx.topology.component_analysis],
+    }
+    ai_analysis = ai_analysis_output(ctx.ai_result)
 
+    outputs = [
+        "circuit_model.json", "component_analysis.json", "ai_analysis.json",
+        "connectivity_graph.json", "graph_analysis.json",
+        "functional_blocks.yaml", "validation_report.json",
+        "analysis_report.html", "manifest.json", "pipeline_log.json",
+        "conflicts.json", "consistency_report.json",
+    ]
+    manifest = build_manifest(
+        engine_version=ctx.unified_model["project"]["engine_version"],
+        schematic=ctx.schematic,
+        config_dir=ctx.config_dir,
+        kicad_version=ctx.kicad_version,
+        analysis_status=ctx.validation.status if ctx.validation else "FAILED",
+        ai_result=ctx.ai_result,
+        pin_logic_path=pin_logic_path,
+        outputs=outputs,
+    )
+    manifest["pipeline_status"] = runner.status
+    manifest["consistency_status"] = (ctx.consistency or {}).get("status", "")
+    manifest["conflict_count"] = len(ctx.conflicts or [])
 
-def _ai_findings(ai_result) -> list[Finding]:
-    findings = []
-    if ai_result.status == "FAILED":
-        findings.append(Finding(
-            rule_id="AI-001",
-            severity="INFO",
-            message="Local AI analysis failed; rule engine results are unaffected.",
-            subject="local_ai",
-            evidence={"provider": ai_result.provider, "error": ai_result.error},
-            status="NOT_VERIFIED",
-        ))
-        return findings
-    if ai_result.validation is None:
-        return findings
-    for suggestion in ai_result.validation.suggestions:
-        if suggestion.status == "REJECTED":
-            findings.append(Finding(
-                rule_id="AI-002",
-                severity="WARNING",
-                message="AI suggestion rejected by netlist validation.",
-                subject=suggestion.component,
-                evidence={"reason": suggestion.rejection_reason},
-                status="REJECTED",
-            ))
-        elif suggestion.status == "NEEDS_REVIEW":
-            findings.append(Finding(
-                rule_id="AI-003",
-                severity="INFO",
-                message="AI suggestion requires human review.",
-                subject=suggestion.component,
-                evidence={
-                    "suggested_block": suggestion.suggested_block,
-                    "confidence": suggestion.confidence,
-                    "conflicts": suggestion.conflicts,
-                },
-                status="NEEDS_REVIEW",
-            ))
-    return findings
+    write_json(out_dir / "circuit_model.json", circuit_model)
+    write_json(out_dir / "component_analysis.json", component_analysis)
+    write_json(out_dir / "ai_analysis.json", ai_analysis)
+    write_json(out_dir / "connectivity_graph.json", ctx.graph or {})
+    write_json(out_dir / "graph_analysis.json", ctx.graph_analysis or {})
+    write_yaml(out_dir / "functional_blocks.yaml", ctx.functional_blocks or {})
+    write_json(out_dir / "validation_report.json", result.validation)
+    write_json(out_dir / "pipeline_log.json", runner.to_dict())
+    write_json(out_dir / "conflicts.json", {
+        "schema_version": 1,
+        "conflict_count": len(ctx.conflicts or []),
+        "conflicts": ctx.conflicts or [],
+    })
+    write_json(out_dir / "consistency_report.json", ctx.consistency or {})
+    write_html_report(
+        out_dir / "analysis_report.html",
+        summary=ctx.summary,
+        validation=result.validation,
+        functional_blocks=ctx.functional_blocks,
+        circuit_insights=circuit_model["circuit_insights"],
+        ai_analysis=ai_analysis,
+        manifest=manifest,
+        power_tree=None,
+        signal_paths=None,
+        conflicts=ctx.conflicts,
+        consistency=ctx.consistency,
+        pipeline=runner.to_dict(),
+    )
+    write_json(out_dir / "manifest.json", manifest)
+    return {
+        "summary": ctx.summary,
+        "validation": result.validation,
+        "out_dir": str(out_dir),
+        "pipeline": runner.to_dict(),
+        "consistency": ctx.consistency or {},
+        "conflicts": ctx.conflicts or [],
+    }
