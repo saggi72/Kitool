@@ -28,7 +28,10 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   a normalized payload (never raw KiCad files), must answer with schema-valid
   JSON, and every suggestion is validated against the netlist. AI can be
   disabled and the rule engine still runs unchanged.
-- M07: Validate input consistency and generate machine-readable reports.
+- M07: Validate input consistency, resolve conflicts between Pin Logic, rule
+  engine and AI, and generate machine-readable reports with a complete
+  manifest (engine/module versions, KiCad version, AI provider/model, input
+  and configuration hashes, analysis status).
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 
@@ -92,7 +95,7 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
 - `validation_report.json`: findings with severity, rule IDs and status.
 - `ai_analysis.json`: local AI status, validated suggestions and questions for the designer.
 - `analysis_report.html`: human-readable summary.
-- `manifest.json`: input hashes, tool version, engine version and run metadata.
+- `manifest.json`: engine/module versions, KiCad version, AI provider/model, input and configuration hashes, timestamp and analysis status.
 
 ## Pin Logic YAML format
 

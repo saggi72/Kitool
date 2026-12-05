@@ -38,13 +38,17 @@ def _finding(
     evidence: dict,
     severities: dict[str, str],
 ) -> Finding:
+    severity = severities.get(rule_id, DEFAULT_SEVERITIES.get(rule_id, "WARNING"))
+    status = {"ERROR": "FAIL", "WARNING": "WARNING", "INFO": "INFO"}.get(
+        severity, "NOT_VERIFIED"
+    )
     return Finding(
         rule_id=rule_id,
-        severity=severities.get(rule_id, DEFAULT_SEVERITIES.get(rule_id, "WARNING")),
+        severity=severity,
         message=message,
         subject=subject,
         evidence=evidence,
-        status="NOT_VERIFIED",
+        status=status,
     )
 
 

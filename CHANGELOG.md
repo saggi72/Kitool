@@ -5,6 +5,26 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M07 — Validation, Conflict Resolution and Reporting (complete)
+- New `validation/` package: normalized findings, validation engine and
+  conflict resolver.
+- Findings carry rule ID, severity, subject, evidence, source and review
+  status (PASS, FAIL, WARNING, INFO, NOT_VERIFIED, NEEDS_REVIEW, WAIVED,
+  ACCEPTED, REJECTED).
+- Validation engine loads `config/validation_rules.yaml`, applies configured
+  severities, aggregates findings from every stage and computes the overall
+  status (FAIL > WARNING > NEEDS_REVIEW > PASS).
+- Conflict resolver implements the data priority order (netlist > library >
+  Pin Logic > rule engine > AI > user review) and reports block assignment
+  conflicts (CFL-001) and AI/netlist conflicts (CFL-002).
+- New `reporting/` package: manifest builder (engine and module versions,
+  KiCad version, AI provider/model, input and configuration hashes, timestamp,
+  analysis status) and a full HTML report with blocks, insights, AI
+  suggestions, findings and run metadata.
+- Pipeline rewritten to use the validation engine and reporting package.
+- End-to-end tests for all five representative boards, AI disabled/enabled,
+  AI failure containment, Pin Logic integration and netlist immutability.
+
 ### M06 — Local AI Engine (complete)
 - New `ai/` package: provider interface, Ollama, LM Studio, OpenAI-compatible
   and file providers, prompt builder, response parser, AI validator and engine

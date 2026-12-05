@@ -1,10 +1,7 @@
 from __future__ import annotations
 
-import hashlib
-import json
 import shutil
 from dataclasses import asdict
-from datetime import datetime, timezone
 from pathlib import Path
 
 from . import __version__
@@ -13,7 +10,6 @@ from .analysis import (
     classify_components,
     infer_circuit_summary,
     load_rules,
-    load_validation_severities,
 )
 from .blocks import build_hierarchy, classify_blocks, load_block_config
 from .circuit import analyze_topology
@@ -23,15 +19,9 @@ from .kicad import export_netlist, parse_netlist_xml
 from .models import Finding
 from .parser_validator import validate_netlist
 from .pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
-from .report import write_html, write_json, write_yaml
-
-
-def sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
+from .report import write_json, write_yaml
+from .reporting import build_manifest, write_html_report
+from .validation import load_rule_config, run_validation
 
 
 def analyze(
@@ -49,7 +39,7 @@ def analyze(
     config_dir = config_dir or package_root / "config"
     block_rules = load_rules(config_dir / "block_rules.yaml")
     block_config = load_block_config(config_dir / "block_hierarchy.yaml")
-    severities = load_validation_severities(config_dir / "validation_rules.yaml")
+    rule_config = load_rule_config(config_dir / "validation_rules.yaml")
     ai_config = load_ai_config(ai_config_path or config_dir / "ai.yaml")
     if disable_ai:
         ai_config.enabled = False
@@ -69,13 +59,18 @@ def analyze(
         ai_result = run_ai_analysis(
             ai_config, components, nets, topology, functional_blocks
         )
-        findings = validate_netlist(data, severities)
-        findings.extend(_pin_logic_findings(pin_logic_result, severities))
-        findings.extend(_pin_logic_findings_from_issues(
-            check_block_hint_conflicts(components), severities
+
+        engine_findings = validate_netlist(data, _severity_map(rule_config))
+        engine_findings.extend(_pin_logic_findings(pin_logic_result))
+        engine_findings.extend(_pin_logic_findings_from_issues(
+            check_block_hint_conflicts(components)
         ))
-        findings.extend(_circuit_findings(topology, severities))
-        findings.extend(_ai_findings(ai_result, severities))
+        engine_findings.extend(_circuit_findings(topology))
+        engine_findings.extend(_ai_findings(ai_result))
+        validation = run_validation(
+            engine_findings, components, ai_result, rule_config
+        )
+
         summary = infer_circuit_summary(components, nets)
         summary["circuit_insight_count"] = len(topology.insights)
         summary["circuit_relationship_count"] = len(topology.relationships)
@@ -84,7 +79,7 @@ def analyze(
         circuit_model = {
             "schema_version": 1,
             "engine_version": __version__,
-            "source": {"schematic": str(schematic), "sha256": sha256(schematic)},
+            "source": {"schematic": str(schematic), "sha256": _sha256(schematic)},
             "netlist_metadata": data.meta,
             "summary": summary,
             "components": [asdict(c) for c in components],
@@ -105,13 +100,23 @@ def analyze(
         ai_analysis = _ai_analysis_output(ai_result)
         graph = build_connectivity_graph(components, nets, topology)
         graph_analysis = analyze_graph(graph)
-        validation = {
-            "schema_version": 1,
-            "status": "ERROR" if any(f.severity == "ERROR" for f in findings)
-                     else "WARNING" if any(f.severity == "WARNING" for f in findings)
-                     else "PASS",
-            "findings": [asdict(f) for f in findings],
-        }
+
+        outputs = [
+            "circuit_model.json", "component_analysis.json", "ai_analysis.json",
+            "connectivity_graph.json", "graph_analysis.json",
+            "functional_blocks.yaml", "validation_report.json",
+            "analysis_report.html", "manifest.json",
+        ]
+        manifest = build_manifest(
+            engine_version=__version__,
+            schematic=schematic,
+            config_dir=config_dir,
+            kicad_version=kicad_version,
+            analysis_status=validation.status,
+            ai_result=ai_result,
+            pin_logic_path=pin_logic_path,
+            outputs=outputs,
+        )
 
         write_json(out_dir / "circuit_model.json", circuit_model)
         write_json(out_dir / "component_analysis.json", component_analysis)
@@ -119,69 +124,71 @@ def analyze(
         write_json(out_dir / "connectivity_graph.json", graph)
         write_json(out_dir / "graph_analysis.json", graph_analysis)
         write_yaml(out_dir / "functional_blocks.yaml", functional_blocks)
-        write_json(out_dir / "validation_report.json", validation)
-        write_html(out_dir / "analysis_report.html", summary, findings)
-        manifest = {
-            "schema_version": 1,
-            "engine_version": __version__,
-            "created_utc": datetime.now(timezone.utc).isoformat(),
-            "input": {"schematic": str(schematic), "sha256": sha256(schematic)},
-            "pin_logic": pin_logic.provenance if pin_logic_path else None,
-            "kicad_version": kicad_version,
-            "ai": {
-                "enabled": ai_result.enabled,
-                "provider": ai_result.provider,
-                "model": ai_result.model,
-                "status": ai_result.status,
-            },
-            "outputs": [
-                "circuit_model.json", "component_analysis.json",
-                "ai_analysis.json", "connectivity_graph.json",
-                "graph_analysis.json", "functional_blocks.yaml",
-                "validation_report.json", "analysis_report.html"
-            ],
-        }
+        write_json(out_dir / "validation_report.json", validation.to_dict())
+        write_html_report(
+            out_dir / "analysis_report.html",
+            summary=summary,
+            validation=validation.to_dict(),
+            functional_blocks=functional_blocks,
+            circuit_insights=circuit_model["circuit_insights"],
+            ai_analysis=ai_analysis,
+            manifest=manifest,
+        )
         write_json(out_dir / "manifest.json", manifest)
-        return {"summary": summary, "validation": validation, "out_dir": str(out_dir)}
+        return {
+            "summary": summary,
+            "validation": validation.to_dict(),
+            "out_dir": str(out_dir),
+        }
     finally:
         shutil.rmtree(xml_path.parent, ignore_errors=True)
 
 
-def _pin_logic_findings(pin_logic_result, severities: dict[str, str]) -> list[Finding]:
-    findings = []
-    for issue in pin_logic_result.issues:
-        findings.append(Finding(
+def _sha256(path: Path) -> str:
+    from .reporting import sha256_file
+
+    return sha256_file(path)
+
+
+def _severity_map(rule_config: dict[str, dict]) -> dict[str, str]:
+    return {rule_id: rule["severity"] for rule_id, rule in rule_config.items()}
+
+
+def _pin_logic_findings(pin_logic_result) -> list[Finding]:
+    return [
+        Finding(
             rule_id=issue.rule_id,
-            severity=severities.get(issue.rule_id, issue.severity),
+            severity=issue.severity,
             message=issue.message,
             subject=issue.subject,
             evidence=issue.evidence,
-            status="NOT_VERIFIED",
-        ))
-    return findings
+            status="WARNING" if issue.severity == "WARNING" else "INFO",
+        )
+        for issue in pin_logic_result.issues
+    ]
 
 
-def _pin_logic_findings_from_issues(issues, severities: dict[str, str]) -> list[Finding]:
-    findings = []
-    for issue in issues:
-        findings.append(Finding(
+def _pin_logic_findings_from_issues(issues) -> list[Finding]:
+    return [
+        Finding(
             rule_id=issue.rule_id,
-            severity=severities.get(issue.rule_id, issue.severity),
+            severity=issue.severity,
             message=issue.message,
             subject=issue.subject,
             evidence=issue.evidence,
-            status="NOT_VERIFIED",
-        ))
-    return findings
+            status="WARNING" if issue.severity == "WARNING" else "INFO",
+        )
+        for issue in issues
+    ]
 
 
-def _circuit_findings(topology, severities: dict[str, str]) -> list[Finding]:
+def _circuit_findings(topology) -> list[Finding]:
     findings = []
     for analysis in topology.component_analysis:
         if analysis.status == "NEEDS_REVIEW":
             findings.append(Finding(
                 rule_id="CIR-001",
-                severity=severities.get("CIR-001", "WARNING"),
+                severity="WARNING",
                 message="Component circuit role needs review.",
                 subject=analysis.reference,
                 evidence={"reference": analysis.reference, "roles": analysis.roles},
@@ -191,7 +198,7 @@ def _circuit_findings(topology, severities: dict[str, str]) -> list[Finding]:
         if insight.status == "NEEDS_REVIEW":
             findings.append(Finding(
                 rule_id="CIR-002",
-                severity=severities.get("CIR-002", "INFO"),
+                severity="INFO",
                 message="Circuit insight is not conclusive.",
                 subject=insight.insight_id,
                 evidence={"kind": insight.kind, "components": insight.components},
@@ -224,12 +231,12 @@ def _ai_analysis_output(ai_result) -> dict:
     return output
 
 
-def _ai_findings(ai_result, severities: dict[str, str]) -> list[Finding]:
+def _ai_findings(ai_result) -> list[Finding]:
     findings = []
     if ai_result.status == "FAILED":
         findings.append(Finding(
             rule_id="AI-001",
-            severity=severities.get("AI-001", "INFO"),
+            severity="INFO",
             message="Local AI analysis failed; rule engine results are unaffected.",
             subject="local_ai",
             evidence={"provider": ai_result.provider, "error": ai_result.error},
@@ -242,7 +249,7 @@ def _ai_findings(ai_result, severities: dict[str, str]) -> list[Finding]:
         if suggestion.status == "REJECTED":
             findings.append(Finding(
                 rule_id="AI-002",
-                severity=severities.get("AI-002", "WARNING"),
+                severity="WARNING",
                 message="AI suggestion rejected by netlist validation.",
                 subject=suggestion.component,
                 evidence={"reason": suggestion.rejection_reason},
@@ -251,7 +258,7 @@ def _ai_findings(ai_result, severities: dict[str, str]) -> list[Finding]:
         elif suggestion.status == "NEEDS_REVIEW":
             findings.append(Finding(
                 rule_id="AI-003",
-                severity=severities.get("AI-003", "INFO"),
+                severity="INFO",
                 message="AI suggestion requires human review.",
                 subject=suggestion.component,
                 evidence={

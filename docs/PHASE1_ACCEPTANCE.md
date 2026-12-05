@@ -1,34 +1,51 @@
 # Phase 1 Acceptance Checklist
 
 ## M01 — KiCad parser
-- [ ] Export netlist through KiCad CLI, no hand-written approximation of electrical connectivity.
-- [ ] Parse references, values, footprints, library IDs, fields, pins and nets.
-- [ ] Fail clearly on missing CLI, invalid schematic or failed export.
-- [ ] Test at least one project from the target KiCad major version.
+- [x] Export netlist through KiCad CLI, no hand-written approximation of electrical connectivity.
+- [x] Parse references, values, footprints, library IDs, fields, properties, pins and nets.
+- [x] Parse library pin definitions (`<libparts>`) and resolve pin status CONNECTED/UNCONNECTED/UNKNOWN with a recorded basis.
+- [x] Fail clearly on missing CLI, invalid schematic or failed export.
+- [ ] Test at least one project from the target KiCad major version (requires a real KiCad install; fixtures cover the XML contract).
 
 ## M02 — Pin Logic
-- [ ] Validate schema version.
-- [ ] Match component references and pin numbers.
-- [ ] Report unknown component/pin entries.
-- [ ] Never modify actual net membership from Pin Logic.
+- [x] Validate schema version.
+- [x] Match component references and pin numbers.
+- [x] Report unknown component/pin entries.
+- [x] Validate pin roles against a versioned role list.
+- [x] Report block_hint conflicts with the rule engine.
+- [x] Never modify actual net membership from Pin Logic.
 
 ## M03/M04 — Circuit model and graph
-- [ ] Every exported component and net is represented.
-- [ ] Every net node links to the corresponding component pin.
-- [ ] Stable IDs and versioned schemas.
-- [ ] Preserve evidence and source provenance.
+- [x] Every exported component and net is represented.
+- [x] Every net node links to the corresponding component pin.
+- [x] Stable IDs and versioned schemas.
+- [x] Preserve evidence and source provenance.
+- [x] Circuit insights and relationships carry evidence and review status.
+- [x] Graph has component, pin, net and block nodes with HAS_PIN, CONNECTED_TO, BELONGS_TO, POWERED_BY, DEPENDS_ON and SIGNAL_TO edges.
 
 ## M05 — Functional blocks
-- [ ] Rules are external/configurable.
-- [ ] Every assignment includes evidence.
-- [ ] Ambiguous components remain NEEDS_REVIEW.
+- [x] Rules are external/configurable (`config/block_hierarchy.yaml`).
+- [x] Every assignment includes evidence.
+- [x] Ambiguous components remain NEEDS_REVIEW.
+- [x] Multi-level hierarchy with primary and secondary roles.
+- [x] Block records include input/output/internal nets and dependencies.
 - [ ] User override mechanism is planned before production integration.
 
-## M06 — Validation and reports
-- [ ] Findings have rule ID, severity, subject and evidence.
-- [ ] Machine-readable JSON and human-readable HTML are generated.
-- [ ] Tests pass.
-- [ ] No unsupported claim of ERC, DRC, simulation, electrical safety or EMC compliance.
+## M06 — Local AI
+- [x] Providers for Ollama, LM Studio, OpenAI-compatible endpoints and pre-computed files.
+- [x] Normalized payload; raw KiCad files are never sent.
+- [x] Structured JSON output with schema validation.
+- [x] AI suggestions validated against the netlist; unknown references rejected.
+- [x] AI failures contained; rule engine always runs.
+- [x] AI never changes netlist data or rule-engine conclusions.
+
+## M07 — Validation and reports
+- [x] Findings have rule ID, severity, subject, evidence and status.
+- [x] Conflict resolution follows the documented data priority.
+- [x] Machine-readable JSON/YAML and human-readable HTML are generated.
+- [x] Manifest records engine/module versions, KiCad version, AI provider/model, input and configuration hashes, timestamp and analysis status.
+- [x] Tests pass.
+- [x] No unsupported claim of ERC, DRC, simulation, electrical safety or EMC compliance.
 
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
@@ -37,5 +54,9 @@ Phase 1 is accepted only after tests pass against representative projects:
 3. Sensor/analog board.
 4. MOSFET/actuator driver board.
 5. Mixed-signal board.
+
+Fixtures for all five boards are in `tests/fixtures/` and covered by the
+end-to-end test suite. Running against real KiCad projects additionally
+requires a KiCad installation with `kicad-cli`.
 
 A successful parser run alone is not Phase 1 acceptance.

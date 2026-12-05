@@ -75,3 +75,9 @@ rules:
   - id: AI-004
     severity: WARNING
     description: "AI suggestion conflicts with the rule engine."
+  - id: CFL-001
+    severity: WARNING
+    description: "Block assignment conflict between analysis sources."
+  - id: CFL-002
+    severity: WARNING
+    description: "AI suggestion conflicts with netlist data and was rejected."
