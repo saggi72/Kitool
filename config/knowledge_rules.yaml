@@ -1,0 +1,93 @@
+schema_version: 1
+# Engineering knowledge rules (M09.5).
+# A rule whose required inputs are missing returns NOT_VERIFIED, never PASS.
+rules:
+  - id: KN-CAN-001
+    version: 1
+    category: COMMUNICATION
+    description: "CAN bus requires a 120 ohm termination resistor between CANH and CANL."
+    required_inputs: ["CANH net", "CANL net"]
+    severity: WARNING
+    suggested_correction: "Add a 120 ohm termination resistor between CANH and CANL."
+    applicability: "CAN transceiver present"
+
+  - id: KN-PWR-001
+    version: 1
+    category: POWER
+    description: "Every IC with a power_in pin should have a decoupling capacitor."
+    required_inputs: ["power_in pin", "power net", "ground net"]
+    severity: WARNING
+    suggested_correction: "Add a 100nF decoupling capacitor near the supply pin."
+    applicability: "IC with power_in pin"
+
+  - id: KN-MCU-001
+    version: 1
+    category: MCU
+    description: "MCU reset pin should have a pull-up resistor to a power net."
+    required_inputs: ["reset pin", "power net"]
+    severity: WARNING
+    suggested_correction: "Add a 10k pull-up resistor from reset to the supply rail."
+    applicability: "MCU with a reset pin"
+
+  - id: KN-MCU-002
+    version: 1
+    category: MCU
+    description: "MCU supply pins should connect to a power net and ground."
+    required_inputs: ["power net", "ground net"]
+    severity: WARNING
+    suggested_correction: "Connect all MCU supply pins to the correct rails."
+    applicability: "MCU present"
+
+  - id: KN-DRV-001
+    version: 1
+    category: DRIVER
+    description: "FET gate should be driven through a series resistor."
+    required_inputs: ["gate net"]
+    severity: WARNING
+    suggested_correction: "Add a 10-100 ohm series gate resistor."
+    applicability: "MOSFET present"
+
+  - id: KN-PWR-002
+    version: 1
+    category: POWER
+    description: "Regulator feedback pin should connect to a resistor divider."
+    required_inputs: ["feedback pin", "resistors"]
+    severity: WARNING
+    suggested_correction: "Add the upper and lower feedback resistors."
+    applicability: "Regulator with a feedback pin"
+
+  - id: KN-PWR-003
+    version: 1
+    category: POWER
+    description: "Voltage divider: two resistors in series between power and ground."
+    required_inputs: ["power net", "ground net", "resistors"]
+    severity: INFO
+    suggested_correction: "Confirm the divider ratio matches the intended voltage."
+    applicability: "Two resistors in series"
+
+  - id: KN-PWR-004
+    version: 1
+    category: POWER
+    description: "Current sensing requires a shunt resistor on a power path."
+    required_inputs: ["shunt resistor"]
+    severity: INFO
+    suggested_correction: "Confirm the shunt value and power rating."
+    applicability: "Current measurement"
+
+  - id: KN-PWR-005
+    version: 1
+    category: POWER
+    description: "Capacitor voltage rating must exceed the net voltage when known."
+    required_inputs: ["capacitor rating", "net voltage"]
+    severity: ERROR
+    suggested_correction: "Use a capacitor rated at least 1.2x the net voltage."
+    applicability: "Capacitor on a named voltage net"
+
+  - id: KN-ANA-001
+    version: 1
+    category: ANALOG
+    description: "Op-amp supply pins should connect to power and ground nets."
+    required_inputs: ["power net", "ground net"]
+    severity: WARNING
+    suggested_correction: "Connect the op-amp supply pins to the correct rails."
+    applicability: "Op-amp present"

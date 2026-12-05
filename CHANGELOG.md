@@ -5,6 +5,37 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M09 — Circuit Understanding & Engineering Knowledge Base (complete)
+- New `knowledge/` package: evidence records with provenance, component
+  knowledge with six provenance levels, circuit functions, twelve relationship
+  kinds, datasheet integration, engineering rule engine, two-layer knowledge
+  graph and SQLite knowledge storage with migrations.
+- New `understanding/` package: 39 topology matchers across five domains with
+  CONFIRMED/PARTIAL_MATCH status, operating principles with ten sections, and
+  controlled AI reasoning with FACT/INFERENCE/HYPOTHESIS classification and
+  evidence-ID validation.
+- Datasheet integration: YAML/JSON component databases, parameters with value,
+  unit, source and page, absolute maximum ratings kept separate from
+  recommended operating conditions, conflict records for disagreeing sources.
+- Engineering rules (`config/knowledge_rules.yaml`): CAN termination,
+  decoupling, MCU reset pull-up, MCU supply, gate resistor, feedback divider,
+  voltage divider, current sensing, capacitor voltage rating, op-amp supply.
+  Rules with missing inputs return NOT_VERIFIED.
+- Knowledge graph keeps the electrical layer (HAS_PIN, CONNECTED_TO) strictly
+  separate from the engineering layer.
+- SQLite knowledge base with schema version, migrations, upsert, unique keys,
+  analysis history and JSON import/export.
+- New `understand` CLI command with `--component-db`, `--user-db` and
+  `--knowledge-rules` options.
+- Twelve M09 output files in `<analysis>/understanding/` plus an HTML report
+  with ten sections.
+- New circuit helpers: comparator, relay, LED, current sense, half-bridge,
+  H-bridge, SPI, I2C, LIN, RS485, Ethernet PHY, DAC and voltage divider.
+- New tests: `test_m09_knowledge.py`, `test_m09_topology.py`,
+  `test_m09_datasheet.py`, `test_m09_rules.py`, `test_m09_graph.py`,
+  `test_m09_store.py`, `test_m09_ai_reasoning.py`, `test_m09_e2e.py`.
+- Documentation: `docs/M09_ARCHITECTURE.md`.
+
 ### M08 — System Integration & End-to-End Validation (complete)
 - New `orchestration/` package: staged pipeline runner with per-stage status
   (PENDING, RUNNING, COMPLETED, COMPLETED_WITH_WARNINGS, FAILED, SKIPPED),

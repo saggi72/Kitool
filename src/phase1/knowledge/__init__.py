@@ -1,0 +1,96 @@
+"""Engineering Knowledge Base package (M09)."""
+from .component import (
+    ComponentKnowledge,
+    Parameter,
+    apply_datasheet_entry,
+    apply_user_entry,
+    build_component_knowledge,
+)
+from .datasheet import (
+    ComponentDatabase,
+    DatasheetConflict,
+    DatasheetError,
+    datasheet_provenance,
+    enrich_components,
+    extract_pdf_text,
+    load_component_database,
+)
+from .evidence import (
+    AI_SUGGESTED,
+    DATASHEET_VERIFIED,
+    LIBRARY_DERIVED,
+    PROVENANCE_LEVELS,
+    RULE_INFERRED,
+    UNKNOWN,
+    USER_DEFINED,
+    EvidenceRecord,
+    EvidenceStore,
+)
+from .function import FUNCTION_CATALOG, CircuitFunction, build_functions
+from .graph import (
+    build_knowledge_graph,
+    component_functions,
+    component_parameters,
+    function_components,
+    powered_components,
+    rule_findings,
+    signal_destinations,
+)
+from .relationship import (
+    RELATIONSHIP_KINDS,
+    KnowledgeRelationship,
+    build_relationships,
+)
+from .rules import (
+    KnowledgeRule,
+    KnowledgeRuleError,
+    RuleEvaluation,
+    evaluate_rules,
+    load_knowledge_rules,
+)
+from .store import SCHEMA_VERSION, KnowledgeStore, KnowledgeStoreError
+
+__all__ = [
+    "AI_SUGGESTED",
+    "ComponentDatabase",
+    "ComponentKnowledge",
+    "CircuitFunction",
+    "DATASHEET_VERIFIED",
+    "DatasheetConflict",
+    "DatasheetError",
+    "EvidenceRecord",
+    "EvidenceStore",
+    "FUNCTION_CATALOG",
+    "KnowledgeRelationship",
+    "KnowledgeRule",
+    "KnowledgeRuleError",
+    "KnowledgeStore",
+    "KnowledgeStoreError",
+    "LIBRARY_DERIVED",
+    "PROVENANCE_LEVELS",
+    "Parameter",
+    "RELATIONSHIP_KINDS",
+    "RULE_INFERRED",
+    "RuleEvaluation",
+    "SCHEMA_VERSION",
+    "UNKNOWN",
+    "USER_DEFINED",
+    "apply_datasheet_entry",
+    "apply_user_entry",
+    "build_component_knowledge",
+    "build_functions",
+    "build_knowledge_graph",
+    "build_relationships",
+    "component_functions",
+    "component_parameters",
+    "datasheet_provenance",
+    "enrich_components",
+    "evaluate_rules",
+    "extract_pdf_text",
+    "function_components",
+    "load_component_database",
+    "load_knowledge_rules",
+    "powered_components",
+    "rule_findings",
+    "signal_destinations",
+]

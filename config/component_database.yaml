@@ -1,0 +1,31 @@
+schema_version: 1
+# Component database (M09.4).
+# Datasheet-derived component knowledge keyed by part number.
+# Every parameter keeps value, unit, source and page. Absolute maximum ratings
+# are kept separate from recommended operating conditions.
+#
+# Example entry:
+# components:
+#   - part_number: MCP2551
+#     manufacturer: Microchip
+#     category: CAN_TRANSCEIVER
+#     description: High-speed CAN transceiver
+#     datasheet: mcp2551.pdf
+#     recommended_operating:
+#       - name: supply_voltage
+#         value: 5.0
+#         unit: V
+#         page: "3"
+#     absolute_maximum_ratings:
+#       - name: supply_voltage_max
+#         value: 6.0
+#         unit: V
+#         page: "2"
+#     electrical_characteristics:
+#       - name: data_rate
+#         value: 1
+#         unit: Mbps
+#         page: "1"
+#     operating_modes: [normal, standby]
+#     protection_features: [thermal_shutdown]
+components: []

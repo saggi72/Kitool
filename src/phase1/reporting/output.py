@@ -160,6 +160,26 @@ def write_structured_output(
         pipeline=runner.to_dict(),
     )
     write_json(out_dir / "manifest.json", manifest)
+
+    # M09 understanding output in a dedicated subdirectory.
+    if ctx.extras.get("topology_matches") is not None:
+        from .understanding_report import write_understanding_output
+
+        write_understanding_output(
+            out_dir,
+            unified_model=unified,
+            component_knowledge=ctx.extras.get("component_knowledge", []),
+            topology_matches=ctx.extras.get("topology_matches", []),
+            principles=ctx.extras.get("principles", []),
+            knowledge_graph=ctx.extras.get("knowledge_graph", {}),
+            rule_evaluations=ctx.extras.get("rule_evaluations", []),
+            evidence_store=ctx.extras["evidence_store"],
+            datasheet_conflicts=ctx.extras.get("datasheet_conflicts", []),
+            datasheet_summary=ctx.extras.get("datasheet_summary", {}),
+            reasoning=ctx.extras.get("reasoning"),
+            functions=ctx.extras.get("functions", []),
+            relationships=ctx.extras.get("knowledge_relationships", []),
+        )
     return out_dir
 
 

@@ -62,6 +62,20 @@
 - [x] Manifest with provenance, versions and hashes.
 - [x] Documentation: `docs/M08_ARCHITECTURE.md`.
 
+## M09 — Circuit understanding and knowledge base
+- [x] Engineering Knowledge Model with six provenance levels.
+- [x] 39 topology matchers with CONFIRMED/PARTIAL_MATCH status.
+- [x] Operating principles with ten sections and evidence.
+- [x] Datasheet integration with parameters, pages and conflict records.
+- [x] Engineering rule engine returning NOT_VERIFIED when inputs are missing.
+- [x] Two-layer knowledge graph (electrical vs engineering).
+- [x] SQLite knowledge base with schema version, migrations and import/export.
+- [x] Controlled AI reasoning with FACT/INFERENCE/HYPOTHESIS and evidence IDs.
+- [x] Twelve M09 output files plus HTML report.
+- [x] `understand` CLI command.
+- [x] End-to-end tests on five boards plus failure scenarios.
+- [x] Documentation: `docs/M09_ARCHITECTURE.md`.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.

@@ -71,9 +71,14 @@ def test_pipeline_log_records_every_stage(tmp_path, monkeypatch, board):
     out_dir, _, _, _ = _run(tmp_path, monkeypatch, board)
     log = json.loads((out_dir / "pipeline_log.json").read_text(encoding="utf-8"))
     names = [s["name"] for s in log["stages"]]
-    assert names == [
+    assert names[:12] == [
         "config", "export", "parse", "pin_logic", "classify", "topology",
         "blocks", "ai", "validation", "graph", "consistency", "unified_model",
+    ]
+    # M09 understanding stages follow the M08 stages.
+    assert names[12:] == [
+        "knowledge", "knowledge_rules", "topology_understanding",
+        "knowledge_graph", "ai_reasoning",
     ]
     assert all(s["status"] == "COMPLETED" for s in log["stages"])
 

@@ -58,6 +58,53 @@ def _cmd_analyze(args) -> int:
     return 0
 
 
+def _cmd_understand(args) -> int:
+    from .orchestration import AnalysisOptions, run_pipeline
+    from .reporting.output import write_structured_output
+
+    options = AnalysisOptions(
+        out_dir=args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+        project_name=args.project_name or "",
+        component_db_path=args.component_db,
+        user_db_path=args.user_db,
+        knowledge_rules_path=args.knowledge_rules,
+        enable_understanding=True,
+    )
+    result, ctx, runner = run_pipeline(args.schematic, options)
+    out_dir = write_structured_output(ctx, result, runner, args.output)
+    understanding_dir = out_dir / "understanding"
+    _print({
+        "analysis_id": out_dir.name,
+        "output_dir": str(out_dir),
+        "understanding_dir": str(understanding_dir),
+        "pipeline_status": runner.status,
+        "topology_matches": len(ctx.extras.get("topology_matches", [])),
+        "confirmed_topologies": [
+            m.topology_id for m in ctx.extras.get("topology_matches", [])
+            if m.status == "CONFIRMED"
+        ],
+        "partial_topologies": [
+            m.topology_id for m in ctx.extras.get("topology_matches", [])
+            if m.status == "PARTIAL_MATCH"
+        ],
+        "operating_principles": len(ctx.extras.get("principles", [])),
+        "rule_evaluations": len(ctx.extras.get("rule_evaluations", [])),
+        "evidence_records": len(ctx.extras["evidence_store"].all()),
+        "ai_reasoning_status": (
+            ctx.extras["reasoning"].status if ctx.extras.get("reasoning") else "DISABLED"
+        ),
+    })
+    if runner.status == "FAILED":
+        return 2
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
 
@@ -219,6 +266,15 @@ def _add_common(p: argparse.ArgumentParser) -> None:
     p.add_argument("--waivers", type=Path)
 
 
+def _add_understanding(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--component-db", type=Path,
+                   help="Datasheet component database (YAML or JSON)")
+    p.add_argument("--user-db", type=Path,
+                   help="User-defined component database (YAML or JSON)")
+    p.add_argument("--knowledge-rules", type=Path,
+                   help="Knowledge rules file (default: <config-dir>/knowledge_rules.yaml)")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="phase1", description="KiCad Phase 1 Circuit Intelligence Engine"
@@ -231,10 +287,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_analyze)
 
+    p = sub.add_parser("understand",
+                       help="Circuit understanding and engineering knowledge base")
+    _add_common(p)
+    _add_understanding(p)
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_understand)
+
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)
     p.set_defaults(func=_cmd_validate)
-
     p = sub.add_parser("export", help="Export one analysis output file")
     _add_common(p)
     p.add_argument("--format", default="list",

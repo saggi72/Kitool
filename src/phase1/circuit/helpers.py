@@ -34,6 +34,15 @@ USB_PIN_NAMES = {"D+", "D-", "DP", "DM", "USB_DP", "USB_DM"}
 ADC_PIN_NAMES = {"AIN0", "AIN1", "AIN2", "AIN3", "ADC_IN", "ADC0", "ADC1"}
 GATE_DRIVER_PIN_NAMES = {"HO", "LO", "HIN", "LIN", "GH", "GL"}
 FET_PIN_NAMES = {"G", "D", "S", "GATE", "DRAIN", "SOURCE"}
+SPI_PIN_NAMES = {"SCK", "SCLK", "MOSI", "MISO", "CS", "NSS", "SS"}
+I2C_PIN_NAMES = {"SDA", "SCL"}
+LIN_PIN_NAMES = {"LIN", "LIN_BUS"}
+RS485_PIN_NAMES = {"A", "B", "DE", "RE", "DI", "RO"}
+ETH_PIN_NAMES = {"TX+", "TX-", "RX+", "RX-", "TXP", "TXN", "RXP", "RXN"}
+DAC_PIN_NAMES = {"DAC_OUT", "DAC0", "DAC1", "VOUT_DAC"}
+PWM_PIN_NAMES = {"PWM", "PWM_OUT", "TIM_CH", "OC_OUT"}
+RELAY_PIN_NAMES = {"COIL", "COIL+", "COIL-", "COM", "NO", "NC"}
+LED_PIN_NAMES = {"LED", "ANODE", "CATHODE", "K", "A"}
 
 _MCU_TEXT = ("STM32", "ESP32", "ATMEGA", "RP2040", "MICROCONTROLLER", "MCU")
 # FPGA/SoC families: programmable logic, not MCUs.
@@ -293,3 +302,120 @@ def is_sensor(ctx: CircuitContext, ref: str) -> bool:
     if any(key in value_text for key in _SENSOR_TEXT):
         return True
     return ref_prefix(ref) == "U" and any(key in comp.description.upper() for key in _SENSOR_TEXT)
+
+
+def is_comparator(ctx: CircuitContext, ref: str) -> bool:
+    """Comparator: op-amp structure without a feedback path to the inverting input."""
+    if not is_opamp(ctx, ref):
+        return False
+    names = ctx.pin_names(ref)
+    text = ctx.text(ref)
+    if "COMPARATOR" in text or "CMP" in text:
+        return True
+    # Structural hint: dedicated comparator parts usually lack a feedback pin name.
+    return "LM393" in text or "LM339" in text or "TLV3201" in text
+
+
+def is_relay(ctx: CircuitContext, ref: str) -> bool:
+    """Relay: K/RLY reference or explicit relay text with coil pins."""
+    comp = ctx.by_ref.get(ref)
+    if comp is None:
+        return False
+    if ref_prefix(ref) in {"K", "RLY"}:
+        return True
+    text = ctx.text(ref)
+    if "RELAY" not in text:
+        return False
+    return bool(ctx.pin_names(ref) & RELAY_PIN_NAMES)
+
+
+def is_led(ctx: CircuitContext, ref: str) -> bool:
+    comp = ctx.by_ref.get(ref)
+    if comp is None:
+        return False
+    if ref_prefix(ref) in {"D", "LED"} and "LED" in ctx.text(ref):
+        return True
+    return "LED" in ctx.text(ref)
+
+
+def is_current_sense(ctx: CircuitContext, ref: str) -> bool:
+    """Current-sense shunt: low-value resistor between a power net and a load net."""
+    if not is_resistor(ctx, ref):
+        return False
+    text = ctx.text(ref)
+    if "SHUNT" in text or "SENSE" in text or "CURRENT" in text:
+        return True
+    # Low-value resistor (mR range) in series on a power path.
+    value = ctx.by_ref[ref].value.upper().replace(" ", "")
+    return value.endswith(("MR", "MOHM")) or value in {"0R", "0", "0R0"}
+
+
+def is_half_bridge(ctx: CircuitContext, ref: str) -> bool:
+    """Half-bridge: gate driver with both HO and LO outputs."""
+    if not is_gate_driver(ctx, ref):
+        return False
+    names = ctx.pin_names(ref)
+    return bool(names & {"HO", "GH"}) and bool(names & {"LO", "GL"})
+
+
+def is_h_bridge(ctx: CircuitContext, ref: str) -> bool:
+    """H-bridge: driver IC with two half-bridge output pairs."""
+    if not is_gate_driver(ctx, ref):
+        return False
+    names = ctx.pin_names(ref)
+    high = names & {"HO", "GH", "HO1", "HO2", "OUT1", "OUT2"}
+    low = names & {"LO", "GL", "LO1", "LO2"}
+    return len(high) >= 2 and len(low) >= 2
+
+
+def is_spi_device(ctx: CircuitContext, ref: str) -> bool:
+    names = ctx.pin_names(ref)
+    return len(names & SPI_PIN_NAMES) >= 3
+
+
+def is_i2c_device(ctx: CircuitContext, ref: str) -> bool:
+    return {"SDA", "SCL"} <= ctx.pin_names(ref)
+
+
+def is_lin_device(ctx: CircuitContext, ref: str) -> bool:
+    """LIN transceiver: LIN bus pin or explicit LIN part text, never a CAN part."""
+    names = ctx.pin_names(ref)
+    if names & CAN_PIN_NAMES:
+        return False
+    text = ctx.text(ref)
+    if "CAN" in text:
+        return False
+    return bool(names & LIN_PIN_NAMES) or "LIN" in text
+
+
+def is_rs485_device(ctx: CircuitContext, ref: str) -> bool:
+    names = ctx.pin_names(ref)
+    return ("RS485" in ctx.text(ref)) or ({"A", "B"} <= names and bool(names & {"DE", "RE"}))
+
+
+def is_eth_phy(ctx: CircuitContext, ref: str) -> bool:
+    names = ctx.pin_names(ref)
+    return "ETHERNET" in ctx.text(ref) or "PHY" in ctx.text(ref) \
+        or len(names & ETH_PIN_NAMES) >= 2
+
+
+def is_dac(ctx: CircuitContext, ref: str) -> bool:
+    return bool(ctx.pin_names(ref) & DAC_PIN_NAMES) or "DAC" in ctx.text(ref)
+
+
+def is_voltage_divider(ctx: CircuitContext, ref_a: str, ref_b: str) -> bool:
+    """Two resistors in series between a power net and ground."""
+    if not (is_resistor(ctx, ref_a) and is_resistor(ctx, ref_b)):
+        return False
+    shared = ctx.shared_nets(ref_a, ref_b)
+    if not shared:
+        return False
+    power_nets = ctx.power_nets()
+    ground_nets = ctx.ground_nets()
+    nets_a = ctx.ref_nets.get(ref_a, set())
+    nets_b = ctx.ref_nets.get(ref_b, set())
+    a_power = bool(nets_a & power_nets)
+    b_ground = bool(nets_b & ground_nets)
+    b_power = bool(nets_b & power_nets)
+    a_ground = bool(nets_a & ground_nets)
+    return (a_power and b_ground) or (b_power and a_ground)

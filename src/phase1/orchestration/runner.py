@@ -18,14 +18,34 @@ from ..ai import load_ai_config, run_ai_analysis
 from ..analysis import classify_components, infer_circuit_summary, load_rules
 from ..blocks import build_hierarchy, classify_blocks, load_block_config
 from ..circuit import analyze_topology
+from ..circuit.helpers import CircuitContext
 from ..graph import build_connectivity_graph
 from ..graph_analyzer import analyze_graph
 from ..kicad import parse_netlist_xml
+from ..knowledge import (
+    EvidenceStore,
+    build_component_knowledge,
+    build_functions,
+    build_knowledge_graph,
+    build_relationships,
+    datasheet_provenance,
+    enrich_components,
+    evaluate_rules,
+    load_component_database,
+    load_knowledge_rules,
+)
 from ..model import build_conflict_records, build_unified_model, check_consistency
 from ..models import Finding
 from ..parser_validator import validate_netlist
 from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
 from ..reporting import build_manifest, write_html_report
+from ..understanding import (
+    analyze_topologies,
+    build_function_principles,
+    build_operating_principles,
+    build_reasoning_payload,
+    run_ai_reasoning,
+)
 from ..validation import load_rule_config, load_waivers, run_validation
 from .stages import PipelineContext, PipelineRunner
 
@@ -44,6 +64,10 @@ class AnalysisOptions:
     project_name: str = ""
     write_outputs: bool = True
     export_func: Any = None
+    component_db_path: Path | None = None
+    user_db_path: Path | None = None
+    knowledge_rules_path: Path | None = None
+    enable_understanding: bool = True
 
 
 @dataclass
@@ -57,6 +81,7 @@ class AnalysisResult:
     consistency: dict = field(default_factory=dict)
     conflicts: list = field(default_factory=list)
     outputs: list[str] = field(default_factory=list)
+    understanding: dict = field(default_factory=dict)
 
 
 def _sha256(path: Path) -> str:
@@ -278,6 +303,102 @@ def _stage_unified(ctx: PipelineContext):
     return build_unified_model(ctx)
 
 
+def _stage_knowledge(ctx: PipelineContext):
+    """Build component knowledge, functions, relationships and evidence."""
+    store = EvidenceStore()
+    ctx.extras["evidence_store"] = store
+    knowledge = build_component_knowledge(ctx.data.components, store)
+    database = load_component_database(ctx.options.component_db_path)
+    user_database = load_component_database(ctx.options.user_db_path)
+    conflicts = enrich_components(knowledge, database, user_database)
+    ctx.extras["datasheet_conflicts"] = conflicts
+    ctx.extras["datasheet_summary"] = datasheet_provenance(knowledge)
+    ctx.extras["component_knowledge"] = knowledge
+    ctx.extras["functions"] = build_functions(
+        ctx.topology, ctx.functional_blocks, store
+    )
+    ctx.extras["knowledge_relationships"] = build_relationships(
+        ctx.topology, CircuitContext(ctx.data.components, ctx.data.nets), store
+    )
+    return knowledge
+
+
+def _stage_knowledge_rules(ctx: PipelineContext):
+    """Evaluate engineering knowledge rules."""
+    rules_path = ctx.options.knowledge_rules_path
+    if rules_path is None:
+        rules_path = ctx.config_dir / "knowledge_rules.yaml"
+    rules = load_knowledge_rules(rules_path)
+    ctx.extras["knowledge_rules"] = rules
+    evaluations = evaluate_rules(
+        rules,
+        CircuitContext(ctx.data.components, ctx.data.nets),
+        ctx.extras.get("component_knowledge", []),
+        ctx.extras["evidence_store"],
+    )
+    ctx.extras["rule_evaluations"] = evaluations
+    return evaluations
+
+
+def _stage_topology_understanding(ctx: PipelineContext):
+    """Match supported topologies and build operating principles."""
+    circuit_ctx = CircuitContext(ctx.data.components, ctx.data.nets)
+    matches = analyze_topologies(circuit_ctx)
+    ctx.extras["topology_matches"] = matches
+    principles = build_operating_principles(
+        matches, circuit_ctx,
+        ctx.extras.get("component_knowledge", []),
+        ctx.extras.get("rule_evaluations", []),
+        ctx.extras["evidence_store"],
+    )
+    principles.extend(build_function_principles(
+        ctx.extras.get("functions", []), circuit_ctx,
+        ctx.extras.get("component_knowledge", []),
+        ctx.extras["evidence_store"],
+    ))
+    ctx.extras["principles"] = principles
+    return matches
+
+
+def _stage_knowledge_graph(ctx: PipelineContext):
+    """Build the two-layer circuit knowledge graph."""
+    graph = build_knowledge_graph(
+        ctx.graph or {},
+        ctx.extras.get("component_knowledge", []),
+        ctx.extras.get("functions", []),
+        ctx.extras.get("knowledge_relationships", []),
+        ctx.extras.get("rule_evaluations", []),
+        ctx.extras["evidence_store"],
+    )
+    graph["topology_matches"] = [
+        m.to_dict() for m in ctx.extras.get("topology_matches", [])
+    ]
+    ctx.extras["knowledge_graph"] = graph
+    return graph
+
+
+def _stage_ai_reasoning(ctx: PipelineContext):
+    """Run local AI circuit reasoning with evidence validation."""
+    store = ctx.extras["evidence_store"]
+    payload = build_reasoning_payload(
+        ctx.unified_model or {},
+        ctx.functional_blocks or {},
+        ctx.extras.get("knowledge_graph", {}),
+        ctx.extras.get("component_knowledge", []),
+        ctx.extras.get("rule_evaluations", []),
+        store,
+    )
+    reasoning = run_ai_reasoning(
+        ctx.ai_config,
+        payload,
+        component_refs={c.reference for c in ctx.data.components},
+        net_names={n.name for n in ctx.data.nets},
+        evidence_ids={r.evidence_id for r in store.all()},
+    )
+    ctx.extras["reasoning"] = reasoning
+    return reasoning
+
+
 def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisResult, PipelineContext, PipelineRunner]:
     """Run the unified analysis pipeline with stage tracking."""
     schematic = Path(schematic).resolve()
@@ -306,6 +427,17 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
     runner.run("graph", _stage_graph, ctx, output_key="graph_analysis")
     runner.run("consistency", _stage_consistency, ctx, output_key="consistency")
     runner.run("unified_model", _stage_unified, ctx, output_key="unified_model")
+
+    if options.enable_understanding:
+        runner.run("knowledge", _stage_knowledge, ctx)
+        runner.run("knowledge_rules", _stage_knowledge_rules, ctx)
+        runner.run("topology_understanding", _stage_topology_understanding, ctx)
+        runner.run("knowledge_graph", _stage_knowledge_graph, ctx)
+        runner.run("ai_reasoning", _stage_ai_reasoning, ctx)
+    else:
+        for name in ("knowledge", "knowledge_rules", "topology_understanding",
+                     "knowledge_graph", "ai_reasoning"):
+            runner.skip(name, "understanding disabled")
 
     ctx.summary = infer_circuit_summary(ctx.data.components, ctx.data.nets)
     ctx.summary["circuit_insight_count"] = (
