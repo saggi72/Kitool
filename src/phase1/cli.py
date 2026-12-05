@@ -219,6 +219,58 @@ def _cmd_layout(args) -> int:
     return 0
 
 
+def _cmd_pcb_review(args) -> int:
+    from .orchestration import AnalysisOptions, run_pipeline
+    from .reporting.output import write_structured_output
+
+    if args.pcb is None:
+        print("ERROR: --pcb is required for pcb-review", file=sys.stderr)
+        return 1
+    options = AnalysisOptions(
+        out_dir=args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+        project_name=args.project_name or "",
+        component_db_path=args.component_db,
+        user_db_path=args.user_db,
+        knowledge_rules_path=args.knowledge_rules,
+        enable_understanding=True,
+        enable_review=True,
+        enable_layout=True,
+        enable_pcb_review=True,
+        pcb_path=args.pcb,
+    )
+    result, ctx, runner = run_pipeline(args.schematic, options)
+    out_dir = write_structured_output(ctx, result, runner, args.output)
+    review = ctx.extras.get("pcb_review_result")
+    payload = {
+        "analysis_id": out_dir.name,
+        "output_dir": str(out_dir),
+        "pcb_review_dir": str(out_dir / "pcb_review"),
+        "pipeline_status": runner.status,
+        "overall_status": review.overall_status if review else "",
+        "finding_count": len(review.findings) if review else 0,
+        "severity_counts": review.severity_counts if review else {},
+        "status_counts": review.status_counts if review else {},
+        "module_findings": review.module_findings if review else {},
+        "drc_violations": (
+            len(review.drc_report.violations)
+            if review and review.drc_report else 0
+        ),
+        "ai_status": (
+            review.ai_result.status if review and review.ai_result else "DISABLED"
+        ),
+    }
+    _print(payload)
+    if runner.status == "FAILED":
+        return 2
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
 
@@ -422,6 +474,15 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--pcb", type=Path, help="Existing .kicad_pcb file")
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_layout)
+
+    p = sub.add_parser("pcb-review",
+                       help="PCB design rule and layout review engine")
+    _add_common(p)
+    _add_understanding(p)
+    p.add_argument("--pcb", type=Path, required=True,
+                   help="Existing .kicad_pcb file")
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_pcb_review)
 
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)

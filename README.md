@@ -62,6 +62,12 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   requirement preparation, placement priorities, a preparation validator, a
   unified layout specification and a controlled AI layout assistant. See
   `docs/M12_ARCHITECTURE.md`.
+- M13: PCB design rule and layout review engine: PCB data analysis (tracks,
+  vias, zones, net classes, design settings), connectivity and net integrity,
+  footprint and placement review, functional zone compliance, power and current
+  path review, thermal layout review, routing quality, DFM, signal integrity
+  risk, KiCad DRC integration, a unified review engine, a controlled AI review
+  and a fifteen-file report. See `docs/M13_ARCHITECTURE.md`.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 

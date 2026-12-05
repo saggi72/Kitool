@@ -29,6 +29,7 @@ class AnalysisRequest:
     knowledge_rules_path: Path | None = None
     enable_understanding: bool = True
     enable_review: bool = True
+    pcb_path: Path | None = None
 
 
 @dataclass
@@ -72,6 +73,7 @@ class AnalysisService:
             knowledge_rules_path=request.knowledge_rules_path,
             enable_understanding=request.enable_understanding,
             enable_review=request.enable_review,
+            pcb_path=request.pcb_path,
         )
 
     def run(self, request: AnalysisRequest, write_outputs: bool = True) -> AnalysisOutcome:

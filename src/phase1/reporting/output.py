@@ -213,6 +213,18 @@ def write_structured_output(
             layout_result.priorities,
             layout_result.validation,
         )
+
+    # M13 PCB design review output in a dedicated subdirectory.
+    pcb_review_result = ctx.extras.get("pcb_review_result")
+    if pcb_review_result is not None:
+        from ..pcb.review import write_pcb_review_output
+
+        write_pcb_review_output(
+            out_dir,
+            pcb_review_result,
+            pcb_path=ctx.options.pcb_path,
+            schematic_path=ctx.schematic,
+        )
     return out_dir
 
 

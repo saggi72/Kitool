@@ -40,6 +40,7 @@ from ..parser_validator import validate_netlist
 from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
 from ..reporting import build_manifest, write_html_report
 from ..pcb import run_layout_preparation
+from ..pcb.review import run_pcb_review
 from ..review import run_design_review
 from ..understanding import (
     analyze_topologies,
@@ -72,6 +73,7 @@ class AnalysisOptions:
     enable_understanding: bool = True
     enable_review: bool = True
     enable_layout: bool = True
+    enable_pcb_review: bool = True
     pcb_path: Path | None = None
 
 
@@ -429,6 +431,25 @@ def _stage_layout_preparation(ctx: PipelineContext):
     return layout_result
 
 
+def _stage_pcb_review(ctx: PipelineContext):
+    """Run the PCB design rule and layout review."""
+    layout_result = ctx.extras.get("layout_result")
+    pcb_path = ctx.options.pcb_path
+    if pcb_path is None:
+        return None
+    review_result = run_pcb_review(
+        pcb_path,
+        context=ctx,
+        zones=layout_result.zones if layout_result else None,
+        groups=layout_result.groups if layout_result else None,
+        board=layout_result.board if layout_result else None,
+        kicad_cli=ctx.options.kicad_cli,
+        ai_config=ctx.ai_config,
+    )
+    ctx.extras["pcb_review_result"] = review_result
+    return review_result
+
+
 def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisResult, PipelineContext, PipelineRunner]:
     """Run the unified analysis pipeline with stage tracking."""
     schematic = Path(schematic).resolve()
@@ -478,6 +499,12 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
         runner.run("layout_preparation", _stage_layout_preparation, ctx)
     else:
         runner.skip("layout_preparation", "layout disabled")
+
+    if (options.enable_pcb_review and options.enable_layout
+            and options.pcb_path is not None):
+        runner.run("pcb_review", _stage_pcb_review, ctx)
+    else:
+        runner.skip("pcb_review", "no PCB file or review disabled")
 
     ctx.summary = infer_circuit_summary(ctx.data.components, ctx.data.nets)
     ctx.summary["circuit_insight_count"] = (

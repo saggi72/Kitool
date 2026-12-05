@@ -5,6 +5,37 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M13 — PCB Design Rule & Layout Review Engine (complete)
+- New `pcb/review/` package: PCB findings, data analyzer, KiCad DRC
+  integration, connectivity, placement, functional zone, power, thermal,
+  routing, DFM and signal integrity review modules, a unified engine, a
+  controlled AI review and a fifteen-file report.
+- pcbnew bridge extended to extract tracks, vias, copper zones, net classes and
+  design settings (min track width, via size, drill, clearance, edge clearance).
+- KiCad DRC integration runs `kicad-cli pcb drc --format json` and keeps the
+  original KiCad type, severity and item descriptions; the PCB file is never
+  modified.
+- Connectivity review: pad-net assignment, schematic/PCB parity, routing
+  presence (track, via or zone counts as connectivity) and zone fill.
+- Placement review: board boundary, courtyard overlap, edge clearance and
+  locked footprints with separate copper/courtyard/fab/silkscreen clearances.
+- Functional zone review: zone assignment, critical group scatter, analog
+  separation from switching power and connector edge proximity.
+- Power review: track width vs net class, board minimum width, power net via
+  counts, power path continuity and IPC-2221 current capacity when a current is
+  provided.
+- Thermal review: power density, heat source spacing and copper spreading;
+  junction temperature is never claimed without a thermal model.
+- Routing review: net length, via counts, layer changes and differential pair
+  length matching; impedance is never claimed without a stackup.
+- DFM review: board outline, minimum track width, via size, drill, annular ring
+  and copper-to-edge clearance.
+- Signal integrity review: long high-speed nets, clock via counts and ground
+  return path; crosstalk is reported as NOT_VERIFIED.
+- New `pcb-review` CLI command and a PCB Review tab in the GUI workspace.
+- New tests: `test_m13_pcb_review.py` (37 tests).
+- Documentation: `docs/M13_ARCHITECTURE.md`.
+
 ### M12 — PCB Layout Preparation Engine (complete)
 - New `pcb/` package: pcbnew subprocess bridge, pure-Python S-expression
   parser, PCB project integration, component and footprint models, functional

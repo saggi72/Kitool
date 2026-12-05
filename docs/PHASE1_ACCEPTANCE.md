@@ -128,6 +128,26 @@
 - [x] Documentation: `docs/M12_ARCHITECTURE.md`.
 - [x] Backend M01–M11 unchanged.
 
+## M13 — PCB design rule and layout review
+- [x] PCB data analysis: tracks, vias, zones, net classes, design settings.
+- [x] Connectivity and net integrity review.
+- [x] Footprint and placement review with separate clearance types.
+- [x] Functional zone compliance review.
+- [x] Power and current path review with IPC-2221 estimate.
+- [x] Thermal layout review without claiming junction temperature.
+- [x] Routing quality review without claiming impedance.
+- [x] DFM review using configured limits only.
+- [x] Signal integrity risk review without claiming crosstalk.
+- [x] KiCad DRC integration keeping original results.
+- [x] Unified review engine with evidence and provenance.
+- [x] Controlled AI review with schema and reference validation.
+- [x] Fifteen output files plus HTML report.
+- [x] PCB Review tab in the GUI.
+- [x] `pcb-review` CLI command.
+- [x] Tests pass; regression M01–M12 clean.
+- [x] Documentation: `docs/M13_ARCHITECTURE.md`.
+- [x] PCB file is never modified.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.

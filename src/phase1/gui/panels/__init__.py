@@ -5,6 +5,7 @@ from .component_explorer import ComponentExplorer
 from .connectivity import ConnectivityExplorer
 from .datasheet_browser import DatasheetBrowser
 from .log_panel import LogPanel
+from .pcb_review import PCBReviewDashboard
 from .pcb_workspace import PCBWorkspace
 from .power_tree import PowerTreeViewer, SignalFlowViewer
 from .project_explorer import ProjectExplorer
@@ -19,6 +20,8 @@ __all__ = [
     "ConnectivityExplorer",
     "DatasheetBrowser",
     "LogPanel",
+    "PCBReviewDashboard",
+    "PCBWorkspace",
     "PowerTreeViewer",
     "ProjectExplorer",
     "PropertiesPanel",

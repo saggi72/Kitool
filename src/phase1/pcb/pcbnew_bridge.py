@@ -1,11 +1,12 @@
-"""pcbnew subprocess bridge (M12.1).
+"""pcbnew subprocess bridge (M12.1, extended for M13).
 
 KiCad's pcbnew Python module only runs inside KiCad's own Python 3.11
 interpreter, so it cannot be imported into the main venv. This bridge runs a
 small script through KiCad's Python and returns JSON.
 
-When KiCad is not installed the bridge reports unavailability and callers fall
-back to the pure-Python S-expression parser.
+The extraction covers footprints, pads, tracks, vias, copper zones, net
+classes and design settings. When KiCad is not installed the bridge reports
+unavailability and callers fall back to the pure-Python S-expression parser.
 """
 from __future__ import annotations
 
@@ -51,8 +52,25 @@ def extract(path):
         },
         "footprints": [],
         "net_classes": [],
+        "tracks": [],
+        "vias": [],
+        "zones": [],
+        "design_settings": {},
     }
 
+    # Design settings
+    for attr, key in (
+        ("m_TrackMinWidth", "min_track_width_mm"),
+        ("m_ViasMinSize", "min_via_size_mm"),
+        ("m_ViasMinDrill", "min_via_drill_mm"),
+        ("m_MinClearance", "min_clearance_mm"),
+        ("m_CopperEdgeClearance", "copper_edge_clearance_mm"),
+        ("m_SolderMaskExpansion", "solder_mask_expansion_mm"),
+    ):
+        if hasattr(settings, attr):
+            result["design_settings"][key] = mm(getattr(settings, attr))
+
+    # Net classes
     try:
         netclasses = board.GetAllNetClasses()
         for name, nc in netclasses.items():
@@ -66,6 +84,39 @@ def extract(path):
     except Exception:
         pass
 
+    # Tracks and vias
+    for item in board.GetTracks():
+        if isinstance(item, pcbnew.PCB_VIA):
+            result["vias"].append({
+                "x_mm": mm(item.GetPosition().x),
+                "y_mm": mm(item.GetPosition().y),
+                "diameter_mm": mm(item.GetFrontWidth()),
+                "drill_mm": mm(item.GetDrillValue()),
+                "net": str(item.GetNetname()),
+                "uuid": str(item.m_Uuid.AsString()) if hasattr(item, "m_Uuid") else "",
+            })
+        else:
+            result["tracks"].append({
+                "start_x_mm": mm(item.GetStart().x),
+                "start_y_mm": mm(item.GetStart().y),
+                "end_x_mm": mm(item.GetEnd().x),
+                "end_y_mm": mm(item.GetEnd().y),
+                "width_mm": mm(item.GetWidth()),
+                "layer": str(item.GetLayerName()),
+                "net": str(item.GetNetname()),
+                "uuid": str(item.m_Uuid.AsString()) if hasattr(item, "m_Uuid") else "",
+            })
+
+    # Copper zones
+    for zone in board.Zones():
+        result["zones"].append({
+            "net": str(zone.GetNetname()),
+            "layer": str(zone.GetLayerName()),
+            "filled": bool(zone.IsFilled()),
+            "priority": int(zone.GetAssignedPriority()) if hasattr(zone, "GetAssignedPriority") else 0,
+        })
+
+    # Footprints
     for fp in board.GetFootprints():
         courtyard = fp.GetCourtyard(pcbnew.F_CrtYd)
         cb = courtyard.BBox()
@@ -85,6 +136,8 @@ def extract(path):
             "path": str(fp.GetPath().AsString()),
             "courtyard_w_mm": mm(cb.GetWidth()),
             "courtyard_h_mm": mm(cb.GetHeight()),
+            "courtyard_x_mm": mm(cb.GetX()),
+            "courtyard_y_mm": mm(cb.GetY()),
             "fab_w_mm": mm(fb.GetWidth()),
             "fab_h_mm": mm(fb.GetHeight()),
             "pads": [
@@ -97,6 +150,7 @@ def extract(path):
                     "h_mm": mm(p.GetSize().y),
                     "shape": int(p.GetShape()),
                     "attribute": int(p.GetAttribute()),
+                    "drill_mm": mm(p.GetDrillSize().x) if p.GetDrillSize().x else 0.0,
                 }
                 for p in fp.Pads()
             ],
@@ -126,7 +180,6 @@ class PCBNewBridge:
         candidates = []
         if self.kicad_python:
             candidates.append(Path(self.kicad_python))
-        # Common install locations.
         for base in (
             Path(r"C:\Program Files\KiCad"),
             Path(r"C:\Program Files (x86)\KiCad"),
@@ -154,7 +207,7 @@ class PCBNewBridge:
         return True
 
     def extract(self, pcb_path: Path) -> dict:
-        """Extract board and footprint data from a .kicad_pcb file."""
+        """Extract board, footprint, track, via, zone and rule data."""
         pcb_path = Path(pcb_path).resolve()
         if not pcb_path.is_file():
             raise PCBNewError(f"PCB file does not exist: {pcb_path}")
