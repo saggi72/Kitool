@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<export version="E">
+  <design>
+    <source>sample.kicad_sch</source>
+    <date>2026-12-05</date>
+    <tool>eeschema</tool>
+  </design>
+  <components>
+    <comp ref="U1">
+      <value>STM32F103C8T6</value><footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <libsource lib="MCU_ST_STM32F1" part="STM32F103C8Tx"/>
+      <fields><field name="Description">Microcontroller</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="U2">
+      <value>MCP2551</value><footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <libsource lib="Interface_CAN_LIN" part="MCP2551"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x02</value><footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+  </components>
+  <nets>
+    <net code="1" name="CAN_TX">
+      <node ref="U1" pin="1" pinfunction="PA12" pintype="output"/>
+      <node ref="U2" pin="1" pinfunction="TXD" pintype="input"/>
+    </net>
+    <net code="2" name="CAN_H">
+      <node ref="U2" pin="7" pinfunction="CANH" pintype="bidirectional"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

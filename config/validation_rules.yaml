@@ -1,0 +1,17 @@
+schema_version: 1
+rules:
+  - id: INP-001
+    severity: ERROR
+    description: "Component reference is missing or duplicated."
+  - id: INP-002
+    severity: WARNING
+    description: "Component has no footprint assigned."
+  - id: INP-003
+    severity: WARNING
+    description: "Pin Logic references a component or pin absent from netlist."
+  - id: INP-004
+    severity: WARNING
+    description: "A component was not confidently assigned to a functional block."
+  - id: INP-005
+    severity: INFO
+    description: "Unconnected pin detected in exported netlist."

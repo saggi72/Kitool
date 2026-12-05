@@ -1,0 +1,92 @@
+# Phase 1 — Circuit Intelligence Engine
+
+A standalone Python implementation of the first stage of a KiCad intelligent PCB workflow.
+
+## Scope
+
+- M01: Export KiCad schematic netlist with `kicad-cli`; parse KiCad XML netlist.
+- M02: Load optional Pin Logic YAML and cross-check it against actual netlist pins.
+- M03: Infer basic circuit relationships from components, pins and nets.
+- M04: Build a bipartite connectivity graph (components/pins/nets).
+- M05: Suggest functional blocks using configurable, explainable rules.
+- M06: Validate input consistency and generate machine-readable reports.
+
+This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
+
+## Requirements
+
+- Python 3.10+
+- KiCad installed with `kicad-cli` available on PATH
+- PyYAML
+
+## Install
+
+```bash
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# Linux/macOS:
+source .venv/bin/activate
+
+pip install -e .
+```
+
+## Run
+
+```bash
+phase1 analyze path/to/project.kicad_sch --out build
+```
+
+If `kicad-cli` is not on PATH:
+
+```bash
+phase1 analyze project.kicad_sch --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe" --out build
+```
+
+Optional Pin Logic file:
+
+```bash
+phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
+```
+
+## Output
+
+- `circuit_model.json`: normalized components, pins, nets and analysis.
+- `connectivity_graph.json`: graph nodes and edges.
+- `functional_blocks.yaml`: inferred blocks and confidence/evidence.
+- `validation_report.json`: findings with severity and rule IDs.
+- `analysis_report.html`: human-readable summary.
+- `manifest.json`: input hashes, tool version, engine version and run metadata.
+
+## Pin Logic YAML format
+
+```yaml
+schema_version: 1
+components:
+  U1:
+    description: Main microcontroller
+    block_hint: MCU
+    pins:
+      "1":
+        role: POWER_IN
+        domain: 3V3
+      "2":
+        role: GPIO
+        signal: CAN_TX
+  J1:
+    block_hint: CONNECTOR
+    pins:
+      "1":
+        role: POWER_IN
+        domain: VIN
+```
+
+Pin numbers are matched against the exported KiCad netlist. A Pin Logic entry never changes the actual net assignment.
+
+## Important limitations
+
+- Netlist output depends on KiCad's own parser and project/library resolution.
+- This implementation uses deterministic heuristics, not an AI model.
+- Functional block assignments are suggestions. Ambiguous components remain `NEEDS_REVIEW`.
+- A net name such as `GND` is a naming hint, not proof of a valid ground plane or return path.
+- Electrical safety, current capacity, impedance, thermal limits and EMC require additional design data and dedicated analyses.

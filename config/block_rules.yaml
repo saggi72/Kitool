@@ -1,0 +1,37 @@
+schema_version: 1
+rules:
+  - id: FB-PWR-001
+    block: POWER
+    priority: 100
+    any_value_regex: ["(?i)(LDO|BUCK|BOOST|DC.?DC|REGULATOR|TPS[0-9A-Z]+|LM[0-9A-Z]+|AMS1117|7805)"]
+    any_ref_prefix: ["U"]
+    explanation: "Power-conversion or regulator naming pattern."
+  - id: FB-MCU-001
+    block: MCU
+    priority: 90
+    any_value_regex: ["(?i)(STM32|ESP32|ATMEGA|PIC[0-9A-Z]*|MICROCONTROLLER|RP2040)"]
+    any_ref_prefix: ["U"]
+    explanation: "Known microcontroller family/name pattern."
+  - id: FB-COMM-001
+    block: COMMUNICATION
+    priority: 80
+    any_value_regex: ["(?i)(CAN.?TRANSCEIVER|TJA[0-9A-Z]+|MCP2551|SN65HVD|MAX[0-9A-Z]+|USB.?UART|RS485)"]
+    any_ref_prefix: ["U"]
+    explanation: "Communication interface/transceiver naming pattern."
+  - id: FB-DRIVER-001
+    block: ACTUATOR_DRIVER
+    priority: 70
+    any_value_regex: ["(?i)(MOSFET|GATE.?DRIVER|DRV[0-9A-Z]+|ULN[0-9A-Z]+|H.?BRIDGE)"]
+    any_ref_prefix: ["U", "Q"]
+    explanation: "Driver or switching-device naming pattern."
+  - id: FB-SENSOR-001
+    block: SENSOR
+    priority: 60
+    any_value_regex: ["(?i)(SENSOR|ACCEL|GYRO|IMU|PRESSURE|TEMP|NTC|THERMISTOR)"]
+    any_ref_prefix: ["U", "R"]
+    explanation: "Sensor-related naming pattern."
+  - id: FB-CONN-001
+    block: CONNECTOR
+    priority: 50
+    any_ref_prefix: ["J", "P", "CN"]
+    explanation: "Reference designator indicates connector."

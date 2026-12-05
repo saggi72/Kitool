@@ -1,0 +1,22 @@
+schema_version: 1
+components:
+  U1:
+    description: Main MCU
+    block_hint: MCU
+    pins:
+      "1":
+        role: POWER_IN
+        domain: 3V3
+      "2":
+        role: GPIO
+        signal: CAN_TX
+  U2:
+    description: CAN transceiver
+    block_hint: COMMUNICATION
+    pins:
+      "1":
+        role: DIGITAL_INPUT
+        signal: MCU_TX
+      "4":
+        role: BUS_IO
+        signal: CAN_H
