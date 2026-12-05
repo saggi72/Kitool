@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<export version="E">
+  <design>
+    <source>kicad10_format.kicad_sch</source>
+    <date>2026-12-05</date>
+    <tool>eeschema</tool>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>Conn_01x02</value><footprint>Connector:PinHeader_1x02</footprint>
+      <libsource lib="Connector" part="Conn_01x02"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U1">
+      <value>DualOpAmp</value><footprint>Package_SO:SOIC-8</footprint>
+      <libsource lib="Amplifier" part="DualOpAmp"/>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value><footprint>Resistor_SMD:R_0603</footprint>
+      <libsource lib="Device" part="R"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_01x02">
+      <description>Generic connector</description>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Amplifier" part="DualOpAmp">
+      <description>Dual operational amplifier</description>
+      <pins>
+        <pin num="1" name="OUT_A" type="output"/>
+        <pin num="2" name="IN_A-" type="input"/>
+        <pin num="3" name="IN_B+" type="input"/>
+        <pin num="4" name="IN_B-" type="input"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <nets>
+    <net code="1" name="SIG_A">
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="2" name="VCC">
+      <node ref="U1" pin="8" pinfunction="V+" pintype="power_in"/>
+    </net>
+    <net code="3" name="unconnected-(J1-P1-Pad1)">
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

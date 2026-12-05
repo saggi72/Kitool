@@ -6,6 +6,7 @@ Severities come from config/validation_rules.yaml when provided.
 from __future__ import annotations
 
 from .enums import PinDefinitionStatus, PinStatus
+from .kicad import is_unconnected_net_name
 from .models import Finding, NetlistData
 
 DEFAULT_SEVERITIES: dict[str, str] = {
@@ -104,8 +105,10 @@ def validate_netlist(
             dict(orphan), sev,
         ))
 
-    # INP-009 net with fewer than two nodes.
+    # INP-009 net with fewer than two nodes (unconnected markers excluded).
     for net in nets:
+        if is_unconnected_net_name(net.name):
+            continue
         if len(net.nodes) < 2:
             findings.append(_finding(
                 "INP-009", "Net has fewer than two nodes.", net.name,
@@ -162,15 +165,29 @@ def validate_netlist(
 
     # INP-014 single-node net driven by an active electrical pin type.
     for net in nets:
+        if is_unconnected_net_name(net.name):
+            continue
         if len(net.nodes) != 1:
             continue
         node = net.nodes[0]
-        pin_type = node.get("pintype", "").lower()
+        pin_type = node.get("pintype", "").split("+")[0].lower()
         if pin_type in _DRIVEN_TYPES:
             findings.append(_finding(
                 "INP-014", "Single-node net driven by an active pin type.", net.name,
                 {"net": net.name, "reference": node["reference"],
                  "pin": node["pin"], "pintype": node.get("pintype", "")}, sev,
+            ))
+
+    # INP-005 unconnected pins, summarized per component (INFO).
+    for comp in components:
+        unconnected = [
+            p.number for p in comp.pins
+            if p.status == PinStatus.UNCONNECTED.value
+        ]
+        if unconnected:
+            findings.append(_finding(
+                "INP-005", "Component has unconnected pin(s).", comp.reference,
+                {"reference": comp.reference, "pins": unconnected}, sev,
             ))
 
     return findings

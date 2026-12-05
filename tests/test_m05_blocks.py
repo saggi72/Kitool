@@ -104,9 +104,8 @@ def test_block_nets_and_dependencies():
 def test_multi_role_component_has_secondary_blocks():
     _, assignments, hierarchy = _run("mixed_signal")
     blocks = _blocks(hierarchy)
-    # C1 is a power capacitor and a decoupling capacitor for the MCU.
+    # C1 is a power capacitor and a decoupling capacitor: both map to power.
     assert "C1" in blocks["POWER_DISTRIBUTION"]["components"]
-    assert "C1" in blocks["MCU"]["components"]
     # U1 is the MCU; the mixed board has no crystal, so no CLOCK_RESET block.
     assert "U1" in blocks["MCU"]["components"]
     assert "CLOCK_RESET" not in blocks

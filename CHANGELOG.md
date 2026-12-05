@@ -5,6 +5,25 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### KiCad 10 real-project validation (M01 extension)
+- Validated against KiCad 10.0.7 and eight official demo projects, including
+  industrial-scale boards (vme-wren: 1507 components / 1800 nets / 6811 pins
+  in ~16 s; jetson-agx-thor-baseboard: 1123 components in ~8 s).
+- Parse KiCad 10 `unconnected-(REF-PIN-PadN)` marker nets and separate them
+  from electrical nets; pins on them are `UNCONNECTED` with
+  `UNCONNECTED_NET_MARKER` basis instead of being reported `CONNECTED`.
+- Parse the `+no_connect` suffix in netlist pin electrical types.
+- Parse per-unit pin membership (`<comp><units><unit name=...>`) and report
+  pins of unplaced units as `UNKNOWN` (`UNIT_NOT_PLACED`).
+- New pin status bases: `UNCONNECTED_NET_MARKER`, `UNIT_NOT_PLACED`,
+  `PLACED_PIN_ABSENT_FROM_NETS`.
+- INP-005 now reports unconnected pins per component; INP-009/INP-014 ignore
+  unconnected marker nets.
+- Tightened circuit heuristics after real-board review: MCU detection excludes
+  FPGA, memory, logic and connector parts; power nets are recognised from
+  `power_in`/`power_out` pin types and `P\d+V` names; RC filters exclude power
+  nets; decoupling capacitors map to POWER_DISTRIBUTION instead of MCU.
+
 ### M07 — Validation, Conflict Resolution and Reporting (complete)
 - New `validation/` package: normalized findings, validation engine and
   conflict resolver.

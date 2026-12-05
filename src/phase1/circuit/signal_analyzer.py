@@ -237,7 +237,11 @@ def _driver_insights(ctx: CircuitContext, ref: str) -> list[CircuitInsight]:
 
 
 def _filter_insights(ctx: CircuitContext) -> list[CircuitInsight]:
-    """RC low-pass: resistor and capacitor sharing a signal net, capacitor to ground."""
+    """RC low-pass: resistor and capacitor sharing a signal net, capacitor to ground.
+
+    Power and ground nets are excluded: a resistor plus a decoupling capacitor
+    on a supply rail is not a signal filter.
+    """
     insights: list[CircuitInsight] = []
     ground_nets = ctx.ground_nets()
     power_nets = ctx.power_nets()

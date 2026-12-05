@@ -57,6 +57,8 @@ class Component:
     block_confidence: float = 0.0
     block_evidence: list[str] = field(default_factory=list)
     unit: str = ""
+    units: list[str] = field(default_factory=list)
+    pin_units: dict[str, list[str]] = field(default_factory=dict)
     uuid: str = ""
     sheet_path: str = ""
     sheet_path_tstamps: str = ""
@@ -125,6 +127,7 @@ class NetlistData:
 
     components: list[Component] = field(default_factory=list)
     nets: list[Net] = field(default_factory=list)
+    unconnected_nets: list[Net] = field(default_factory=list)
     libparts: dict[str, LibPart] = field(default_factory=dict)
     meta: dict[str, Any] = field(default_factory=dict)
     duplicate_references: list[str] = field(default_factory=list)

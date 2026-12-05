@@ -39,15 +39,28 @@ This version does **not** perform PCB placement, routing, electrical simulation,
 
 Each pin gets a status with a recorded basis:
 
-- `CONNECTED` — the pin appears in an exported net (`NET_MEMBERSHIP`).
-- `UNCONNECTED` — the pin is defined by a complete single-unit library part but
-  absent from all nets (`LIBPART_PIN_ABSENT_FROM_NETS`).
-- `UNKNOWN` — the source data cannot prove either state, for example a pin of a
-  multi-unit library part (`MULTI_UNIT_AMBIGUOUS`) or a component without a
-  library definition (`NO_LIBPART_DEFINITION`).
+- `CONNECTED` — the pin appears in an exported electrical net (`NET_MEMBERSHIP`).
+- `UNCONNECTED` — the pin is proven unconnected: KiCad 10 exports it on an
+  `unconnected-(REF-PIN-PadN)` marker net (`UNCONNECTED_NET_MARKER`), or a
+  complete single-unit library part omits it from all nets
+  (`LIBPART_PIN_ABSENT_FROM_NETS`), or it belongs to a placed unit but is
+  absent from all nets (`PLACED_PIN_ABSENT_FROM_NETS`).
+- `UNKNOWN` — the source data cannot prove either state: a pin of a unit that
+  is not placed (`UNIT_NOT_PLACED`), a multi-unit part without per-unit pin
+  data (`MULTI_UNIT_AMBIGUOUS`), or a component without a library definition
+  (`NO_LIBPART_DEFINITION`).
 
 A pin that does not appear in the net list is never assumed unconnected unless
-the library definition proves it.
+the library definition or KiCad's own unconnected markers prove it.
+
+KiCad 10 netlist features handled:
+
+- `unconnected-(REF-PIN-PadN)` marker nets are separated from electrical nets
+  and never counted as connections.
+- Pin electrical types with a `+no_connect` suffix are split into the base type
+  and a `no_connect` flag.
+- Per-unit pin membership (`<comp><units><unit name=...>`) is parsed, so pins
+  of unplaced units are reported `UNKNOWN` instead of `UNCONNECTED`.
 
 ## Requirements
 

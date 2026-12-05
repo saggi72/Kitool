@@ -15,8 +15,8 @@ _GROUND_RE = re.compile(
     r"(?i)^(GND|AGND|DGND|PGND|VSS|VSSA|VSSD|0V|EARTH)(_\d+)?$"
 )
 _POWER_RE = re.compile(
-    r"(?i)^(\+?\d+V\d*|VCC|VDD|VIN|VBAT|VBUS|V\+|VDDA|VDDIO|VDD_IO|VCC_IO|"
-    r"3V3|5V|12V|24V|48V|PWR|POWER)(_\d+)?$"
+    r"(?i)^(\+?\d+V\d*|P\d+V\d*|VCC|VDD|VIN|VBAT|VBUS|V\+|VDDA|VDDIO|VDD_IO|VCC_IO|"
+    r"3V3|5V|12V|24V|48V|PWR|POWER)(_[A-Z0-9]+)*$"
 )
 
 POWER_PIN_NAMES = {"VIN", "VCC", "VDD", "VBUS", "VBAT", "VDDA", "VDDIO", "V+"}
@@ -36,7 +36,15 @@ GATE_DRIVER_PIN_NAMES = {"HO", "LO", "HIN", "LIN", "GH", "GL"}
 FET_PIN_NAMES = {"G", "D", "S", "GATE", "DRAIN", "SOURCE"}
 
 _MCU_TEXT = ("STM32", "ESP32", "ATMEGA", "RP2040", "MICROCONTROLLER", "MCU")
+# FPGA/SoC families: programmable logic, not MCUs.
+_FPGA_TEXT = ("XCZU", "XC7", "XCKU", "XCVC", "XCVM", "FPGA", "SOC", "ZYNQ",
+              "EP4CE", "EP5CE", "5CE", "10M", "ICE40", "ECP5", "GOWIN")
 _SENSOR_TEXT = ("SENSOR", "ACCEL", "GYRO", "IMU", "PRESSURE", "TEMP", "NTC", "THERMISTOR")
+# Memory and logic IC families that are not MCUs.
+_MEMORY_TEXT = ("MT40A", "MT25Q", "MT41K", "MT48LC", "W25Q", "IS25", "SDRAM",
+                "DDR", "FLASH", "EEPROM", "SRAM")
+_LOGIC_TEXT = ("74LS", "74HC", "74LVC", "74LVT", "74LXCH", "SN74", "CD40",
+               "BUFFER", "TRANSCEIVER", "LEVEL SHIFT", "LATCH", "GATE")
 
 
 def ref_prefix(ref: str) -> str:
@@ -159,10 +167,11 @@ class CircuitContext:
             return False
         if _POWER_RE.match(name):
             return True
+        # A pin with electrical type power_in/power_out defines a power net,
+        # regardless of its name (e.g. PS_MGTRAVCC, VCC_PSPLL).
         for ref, pin_num in self.net_members.get(name, []):
             pin = self.pin(ref, pin_num)
-            if pin and pin.name.strip().upper() in POWER_PIN_NAMES \
-                    and pin.electrical_type.strip().lower() == "power_in":
+            if pin and pin.electrical_type.strip().lower() in {"power_in", "power_out"}:
                 return True
         return False
 
@@ -223,16 +232,26 @@ def is_opamp(ctx: CircuitContext, ref: str) -> bool:
 
 
 def is_mcu(ctx: CircuitContext, ref: str) -> bool:
+    """MCU detection: known MCU family text, or a dense bidirectional IC.
+
+    The structural fallback requires a U reference, at least 16 pins and at
+    least 8 bidirectional pins, and excludes FPGA, memory, logic and connector
+    parts that share the same pin-count profile.
+    """
     comp = ctx.by_ref.get(ref)
     if comp is None:
+        return False
+    if ref_prefix(ref) not in {"U", "IC"}:
         return False
     value_text = f"{comp.value} {comp.library_id}".upper()
     if any(key in value_text for key in _MCU_TEXT):
         return True
-    if ref_prefix(ref) == "U" and any(key in comp.description.upper() for key in _MCU_TEXT):
+    if any(key in value_text for key in _FPGA_TEXT + _MEMORY_TEXT + _LOGIC_TEXT):
+        return False
+    if any(key in comp.description.upper() for key in _MCU_TEXT):
         return True
     bidirectional = sum(1 for p in comp.pins if p.electrical_type.lower() == "bidirectional")
-    return len(comp.pins) >= 16 and bidirectional >= 4
+    return len(comp.pins) >= 16 and bidirectional >= 8
 
 
 def is_transceiver(ctx: CircuitContext, ref: str) -> bool:

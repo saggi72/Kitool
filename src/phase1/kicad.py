@@ -125,6 +125,21 @@ def _parse_components(root: ET.Element) -> tuple[dict[str, Component], list[str]
         for prop in node.findall("property"):
             properties[prop.get("name", "")] = prop.get("value", "")
         sheetpath = node.find("sheetpath")
+
+        # KiCad 10 exports per-unit pin membership in <units><unit name=...>.
+        units: list[str] = []
+        pin_units: dict[str, list[str]] = {}
+        units_root = node.find("units")
+        if units_root is not None:
+            for unit_node in units_root.findall("unit"):
+                unit_name = unit_node.get("name", "").strip()
+                if unit_name:
+                    units.append(unit_name)
+                for pin_node in unit_node.findall("./pins/pin"):
+                    pin_num = pin_node.get("num", "").strip()
+                    if pin_num and unit_name:
+                        pin_units.setdefault(pin_num, []).append(unit_name)
+
         comp = Component(
             reference=ref,
             value=_text(node.find("value")),
@@ -135,6 +150,8 @@ def _parse_components(root: ET.Element) -> tuple[dict[str, Component], list[str]
             properties=properties,
             description=fields.get("Description", ""),
             unit=_text(node.find("unit")),
+            units=units,
+            pin_units=pin_units,
             uuid=_text(node.find("tstamps")),
             sheet_path=sheetpath.get("names", "") if sheetpath is not None else "",
             sheet_path_tstamps=sheetpath.get("tstamps", "") if sheetpath is not None else "",
@@ -180,8 +197,7 @@ def _resolve_libpart(
 def _multi_unit_library_ids(components: dict[str, Component]) -> set[str]:
     """Library IDs used by more than one unit value in this design.
 
-    The netlist XML does not carry per-pin unit membership, so a library part
-    instantiated in several units makes absent pins ambiguous, not unconnected.
+    Only relevant for netlists without per-unit pin membership (<units>).
     """
     units_by_lib: dict[str, set[str]] = {}
     for comp in components.values():
@@ -193,14 +209,28 @@ def _multi_unit_library_ids(components: dict[str, Component]) -> set[str]:
     }
 
 
+def is_unconnected_net_name(name: str) -> bool:
+    """KiCad marks unconnected pins with nets named 'unconnected-(REF-PIN-PadN)'."""
+    return name.startswith("unconnected-(")
+
+
+def _split_pintype(pintype: str) -> tuple[str, bool]:
+    """Split a netlist pintype such as 'passive+no_connect' into type and flag."""
+    parts = [p.strip().lower() for p in (pintype or "").split("+") if p.strip()]
+    no_connect = "no_connect" in parts
+    base = next((p for p in parts if p != "no_connect"), "")
+    return base, no_connect
+
+
 def _resolve_pins(
     components: dict[str, Component],
     nets: list[Net],
     libparts: dict[str, LibPart],
-) -> list[dict[str, str]]:
+) -> tuple[list[dict[str, str]], list[Net]]:
     """Attach library pins and net membership to every component pin.
 
-    Returns orphan net nodes: netlist nodes whose component is not exported.
+    Returns orphan net nodes (netlist nodes whose component is not exported)
+    and the list of unconnected-marker nets separated from real nets.
     """
     part_index: dict[str, list[str]] = {}
     for key, libpart in libparts.items():
@@ -209,9 +239,17 @@ def _resolve_pins(
     multi_unit_libs = _multi_unit_library_ids(components)
 
     # Net membership: (reference, pin number) -> net name.
+    # Unconnected-marker nets are tracked separately: they are not electrical nets.
     membership: dict[tuple[str, str], str] = {}
+    unconnected_membership: dict[tuple[str, str], str] = {}
+    no_connect_pins: set[tuple[str, str]] = set()
     orphan_nodes: list[dict[str, str]] = []
+    unconnected_nets: list[Net] = []
+
     for net in nets:
+        is_unconnected = is_unconnected_net_name(net.name)
+        if is_unconnected:
+            unconnected_nets.append(net)
         for node in net.nodes:
             ref, pin_num = node["reference"], node["pin"]
             if ref not in components:
@@ -219,7 +257,13 @@ def _resolve_pins(
                     "reference": ref, "pin": pin_num, "net": net.name,
                 })
                 continue
-            membership[(ref, pin_num)] = net.name
+            _, node_no_connect = _split_pintype(node.get("pintype", ""))
+            if node_no_connect:
+                no_connect_pins.add((ref, pin_num))
+            if is_unconnected:
+                unconnected_membership[(ref, pin_num)] = net.name
+            else:
+                membership[(ref, pin_num)] = net.name
 
     for comp in components.values():
         libpart = _resolve_libpart(comp, libparts, part_index)
@@ -228,9 +272,14 @@ def _resolve_pins(
             comp.description = libpart.description
         pins: dict[str, Pin] = {}
 
+        # Units actually placed for this component (KiCad 10 <units> export).
+        placed_units = set(comp.units)
+
         if libpart is not None:
             for lib_pin in libpart.pins:
-                net_name = membership.get((comp.reference, lib_pin.number))
+                key = (comp.reference, lib_pin.number)
+                net_name = membership.get(key)
+                unconnected_net = unconnected_membership.get(key)
                 pin = Pin(
                     number=lib_pin.number,
                     name=lib_pin.name,
@@ -244,6 +293,20 @@ def _resolve_pins(
                 if net_name is not None:
                     pin.status = PinStatus.CONNECTED.value
                     pin.status_basis = PinStatusBasis.NET_MEMBERSHIP.value
+                elif key in no_connect_pins or unconnected_net is not None:
+                    pin.status = PinStatus.UNCONNECTED.value
+                    pin.status_basis = PinStatusBasis.UNCONNECTED_NET_MARKER.value
+                    pin.no_connect = key in no_connect_pins
+                elif placed_units and comp.pin_units:
+                    # Per-pin unit membership is known: decide precisely.
+                    # A pin absent from every placed unit is not placed.
+                    pin_units = set(comp.pin_units.get(lib_pin.number, []))
+                    if not pin_units or not (pin_units & placed_units):
+                        pin.status = PinStatus.UNKNOWN.value
+                        pin.status_basis = PinStatusBasis.UNIT_NOT_PLACED.value
+                    else:
+                        pin.status = PinStatus.UNCONNECTED.value
+                        pin.status_basis = PinStatusBasis.PLACED_PIN_ABSENT_FROM_NETS.value
                 elif comp.library_id in multi_unit_libs or comp.unit not in ("", "1"):
                     pin.status = PinStatus.UNKNOWN.value
                     pin.status_basis = PinStatusBasis.MULTI_UNIT_AMBIGUOUS.value
@@ -267,12 +330,13 @@ def _resolve_pins(
                  if nd["reference"] == ref and nd["pin"] == pin_num),
                 {},
             )
+            base_type, _ = _split_pintype(node_info.get("pintype", ""))
             pins[pin_num] = Pin(
                 number=pin_num,
                 name=node_info.get("pinfunction", ""),
-                electrical_type=node_info.get("pintype", ""),
+                electrical_type=base_type,
                 pin_function=node_info.get("pinfunction", ""),
-                pin_type=node_info.get("pintype", ""),
+                pin_type=base_type,
                 net=net_name,
                 status=PinStatus.CONNECTED.value,
                 status_basis=PinStatusBasis.NET_MEMBERSHIP.value,
@@ -281,7 +345,7 @@ def _resolve_pins(
 
         comp.pins = sorted(pins.values(), key=lambda p: _pin_sort_key(p.number))
 
-    return orphan_nodes
+    return orphan_nodes, unconnected_nets
 
 
 def _pin_sort_key(number: str) -> tuple[int, str]:
@@ -301,7 +365,7 @@ def parse_netlist_xml(path: Path) -> NetlistData:
     libparts = _parse_libparts(root)
     components, duplicates = _parse_components(root)
     nets = _parse_nets(root)
-    orphan_nodes = _resolve_pins(components, nets, libparts)
+    orphan_nodes, unconnected_nets = _resolve_pins(components, nets, libparts)
 
     meta = {
         "source": _text(root.find("./design/source")),
@@ -312,6 +376,7 @@ def parse_netlist_xml(path: Path) -> NetlistData:
     return NetlistData(
         components=list(components.values()),
         nets=nets,
+        unconnected_nets=unconnected_nets,
         libparts=libparts,
         meta=meta,
         duplicate_references=duplicates,
