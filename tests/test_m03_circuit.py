@@ -130,12 +130,18 @@ def test_every_insight_has_evidence_and_status():
 
 
 def test_component_analysis_marks_unknown_components_for_review():
+    _, result = _analyze("analog_sensor")
+    # R1 is a plain pull-up resistor with no detected circuit role.
+    analysis = _analysis(result, "R1")
+    assert analysis.status == "NEEDS_REVIEW"
+    assert analysis.evidence
+
+
+def test_component_analysis_assigns_roles_to_passives():
     _, result = _analyze("dcdc_converter")
-    # L1 and C1 have no self role; they must be NEEDS_REVIEW, not guessed.
-    for ref in ("L1", "C1"):
-        analysis = _analysis(result, ref)
-        assert analysis.status == "NEEDS_REVIEW"
-        assert analysis.evidence
+    # L1 is part of the buck converter, C1 is a power capacitor.
+    assert "POWER_CONVERSION" in _analysis(result, "L1").roles
+    assert "POWER_DISTRIBUTION" in _analysis(result, "C1").roles
 
 
 def test_relationships_only_use_existing_nets():

@@ -229,6 +229,21 @@ def analyze_power(ctx: CircuitContext) -> list[CircuitInsight]:
                 0.7,
             ))
 
+    # --- POWER_CAPACITOR: capacitor between a power net and ground --------
+    for comp in ctx.components:
+        ref = comp.reference
+        if not is_capacitor(ctx, ref):
+            continue
+        nets = ctx.ref_nets.get(ref, set())
+        power_side = nets & power_nets
+        if power_side and nets & ground_nets:
+            insights.append(_insight(
+                f"PWR-CAP-{ref}", "POWER_CAPACITOR", [ref], sorted(nets),
+                [f"{ref} is a capacitor between power and ground",
+                 f"Power net(s): {', '.join(sorted(power_side))}"],
+                0.7,
+            ))
+
     # --- GATE_NETWORK: FET gate driven through a resistor -----------------
     for comp in ctx.components:
         ref = comp.reference

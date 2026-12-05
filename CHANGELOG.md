@@ -5,6 +5,23 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M05 — Functional Block Analyzer (complete)
+- New `blocks/` package: rule loading, component classifier and hierarchy
+  builder.
+- Configurable block hierarchy (`config/block_hierarchy.yaml`) with POWER,
+  CONTROL, COMMUNICATION parents and sub-blocks (POWER_INPUT,
+  INPUT_PROTECTION, DC_DC_CONVERTER, POWER_DISTRIBUTION, OUTPUT_CONNECTOR,
+  MCU, CLOCK_RESET, DEBUG, CAN, LIN, UART, USB, RS485, ETHERNET, SENSOR,
+  SIGNAL_CONDITIONING, ACTUATOR_DRIVER, PROTECTION, GROUND_REFERENCE,
+  NEEDS_REVIEW).
+- Components can have a primary block plus secondary blocks from multiple
+  circuit roles; unclassifiable components go to NEEDS_REVIEW.
+- Block records include component references, input/output/internal nets,
+  cross-block dependencies, confidence, evidence and review status.
+- Nested hierarchy tree output.
+- New circuit roles: POWER_CAPACITOR, CONNECTOR, GATE_NETWORK.
+- Fixed component analysis status logic so conclusive roles are SUGGESTED.
+
 ### M04 — Connectivity Graph Engine (complete)
 - Graph now has component, pin, net and functional block nodes.
 - Edge types: HAS_PIN, CONNECTED_TO, BELONGS_TO, POWERED_BY, DEPENDS_ON and

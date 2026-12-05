@@ -14,6 +14,7 @@ from .analysis import (
     load_rules,
     load_validation_severities,
 )
+from .blocks import build_hierarchy, classify_blocks, load_block_config
 from .circuit import analyze_topology
 from .graph import build_connectivity_graph
 from .graph_analyzer import analyze_graph
@@ -44,6 +45,7 @@ def analyze(
     package_root = Path(__file__).resolve().parents[2]
     config_dir = config_dir or package_root / "config"
     block_rules = load_rules(config_dir / "block_rules.yaml")
+    block_config = load_block_config(config_dir / "block_hierarchy.yaml")
     severities = load_validation_severities(config_dir / "validation_rules.yaml")
 
     xml_path, kicad_version = export_netlist(schematic, kicad_cli)
@@ -87,17 +89,10 @@ def analyze(
         }
         graph = build_connectivity_graph(components, nets, topology)
         graph_analysis = analyze_graph(graph)
-        blocks = {}
-        for c in components:
-            blocks.setdefault(c.block, []).append(c.reference)
-        functional_blocks = {
-            "schema_version": 1,
-            "blocks": [
-                {"name": name, "components": refs,
-                 "status": "NEEDS_REVIEW" if name == "NEEDS_REVIEW" else "SUGGESTED"}
-                for name, refs in sorted(blocks.items())
-            ],
-        }
+        block_assignments = classify_blocks(components, topology, block_config)
+        functional_blocks = build_hierarchy(
+            components, nets, block_assignments, block_config
+        )
         validation = {
             "schema_version": 1,
             "status": "ERROR" if any(f.severity == "ERROR" for f in findings)

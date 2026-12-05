@@ -18,7 +18,11 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   nodes; HAS_PIN, CONNECTED_TO, BELONGS_TO, POWERED_BY, DEPENDS_ON and
   SIGNAL_TO edges) and analyze net fanout, isolated components, connected
   component groups, signal paths, power distribution paths and feedback loops.
-- M05: Suggest functional blocks using configurable, explainable rules.
+- M05: Suggest functional blocks using a configurable hierarchy
+  (`config/block_hierarchy.yaml`): POWER, CONTROL, COMMUNICATION and their
+  sub-blocks. Components can have a primary block and secondary roles; each
+  block record carries components, input/output/internal nets, dependencies,
+  confidence, evidence and review status.
 - M06: Validate input consistency and generate machine-readable reports.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
@@ -79,7 +83,7 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
 - `component_analysis.json`: per-component functional roles with evidence and review status.
 - `connectivity_graph.json`: multi-type graph nodes and edges.
 - `graph_analysis.json`: net fanout, isolated components, connected groups, signal paths, power paths and feedback loops.
-- `functional_blocks.yaml`: inferred blocks and confidence/evidence.
+- `functional_blocks.yaml`: block hierarchy with components, nets, dependencies, confidence, evidence and review status.
 - `validation_report.json`: findings with severity, rule IDs and status.
 - `analysis_report.html`: human-readable summary.
 - `manifest.json`: input hashes, tool version, engine version and run metadata.

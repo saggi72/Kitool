@@ -1,0 +1,102 @@
+schema_version: 1
+# Functional block hierarchy (M05).
+# Each block has an id, display name and optional parent block.
+# Components are assigned from circuit-analysis roles (M03); a component can
+# belong to several blocks (primary + secondary roles).
+blocks:
+  - id: POWER
+    name: Power
+    parent: null
+  - id: POWER_INPUT
+    name: Power Input
+    parent: POWER
+  - id: INPUT_PROTECTION
+    name: Input Protection
+    parent: POWER
+  - id: DC_DC_CONVERTER
+    name: DC/DC Converter
+    parent: POWER
+  - id: POWER_DISTRIBUTION
+    name: Power Distribution
+    parent: POWER
+  - id: OUTPUT_CONNECTOR
+    name: Output Connector
+    parent: POWER
+  - id: CONTROL
+    name: Control
+    parent: null
+  - id: MCU
+    name: MCU Control
+    parent: CONTROL
+  - id: CLOCK_RESET
+    name: Clock and Reset
+    parent: CONTROL
+  - id: DEBUG
+    name: Debug Interface
+    parent: CONTROL
+  - id: COMMUNICATION
+    name: Communication
+    parent: null
+  - id: CAN
+    name: CAN Bus
+    parent: COMMUNICATION
+  - id: LIN
+    name: LIN Bus
+    parent: COMMUNICATION
+  - id: UART
+    name: UART
+    parent: COMMUNICATION
+  - id: USB
+    name: USB
+    parent: COMMUNICATION
+  - id: RS485
+    name: RS485
+    parent: COMMUNICATION
+  - id: ETHERNET
+    name: Ethernet
+    parent: COMMUNICATION
+  - id: SENSOR
+    name: Sensor
+    parent: null
+  - id: SIGNAL_CONDITIONING
+    name: Signal Conditioning
+    parent: null
+  - id: ACTUATOR_DRIVER
+    name: Actuator Driver
+    parent: null
+  - id: PROTECTION
+    name: Protection
+    parent: null
+  - id: GROUND_REFERENCE
+    name: Ground Reference
+    parent: null
+  - id: NEEDS_REVIEW
+    name: Needs Review
+    parent: null
+
+# Circuit role (M03) -> block mapping.
+role_map:
+  POWER_INPUT: POWER_INPUT
+  PROTECTION_FUSE: INPUT_PROTECTION
+  PROTECTION_TVS: INPUT_PROTECTION
+  PROTECTION_REVERSE_POLARITY: INPUT_PROTECTION
+  POWER_CONVERSION: DC_DC_CONVERTER
+  FEEDBACK_NETWORK: DC_DC_CONVERTER
+  POWER_DISTRIBUTION: POWER_DISTRIBUTION
+  POWER_OUTPUT: OUTPUT_CONNECTOR
+  MCU: MCU
+  CLOCK: CLOCK_RESET
+  RESET: CLOCK_RESET
+  BOOT: CLOCK_RESET
+  DEBUG: DEBUG
+  DECOUPLING: MCU
+  COMMUNICATION_CAN: CAN
+  COMMUNICATION_UART: UART
+  COMMUNICATION_USB: USB
+  COMMUNICATION_RS485: RS485
+  COMMUNICATION_ETHERNET: ETHERNET
+  SENSOR: SENSOR
+  SIGNAL_CONDITIONING: SIGNAL_CONDITIONING
+  ACTUATOR_DRIVER: ACTUATOR_DRIVER
+  GATE_NETWORK: ACTUATOR_DRIVER
+  CONNECTOR: OUTPUT_CONNECTOR

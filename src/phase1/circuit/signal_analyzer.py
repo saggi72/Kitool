@@ -273,4 +273,25 @@ def analyze_signal(ctx: CircuitContext) -> list[CircuitInsight]:
         insights.extend(_sensor_insights(ctx, ref))
         insights.extend(_driver_insights(ctx, ref))
     insights.extend(_filter_insights(ctx))
+    insights.extend(_connector_insights(ctx))
+    return insights
+
+
+def _connector_insights(ctx: CircuitContext) -> list[CircuitInsight]:
+    """Connectors without a power role are generic signal/output connectors."""
+    insights: list[CircuitInsight] = []
+    power_or_ground = ctx.power_nets() | ctx.ground_nets()
+    for comp in ctx.components:
+        ref = comp.reference
+        if not is_connector(ctx, ref):
+            continue
+        nets = ctx.ref_nets.get(ref, set())
+        signal_nets = nets - power_or_ground
+        if signal_nets:
+            insights.append(_insight(
+                f"CONN-{ref}", "CONNECTOR", "CONNECTOR", [ref], sorted(signal_nets),
+                [f"{ref} is a passive connector",
+                 f"Signal net(s): {', '.join(sorted(signal_nets))}"],
+                0.7,
+            ))
     return insights

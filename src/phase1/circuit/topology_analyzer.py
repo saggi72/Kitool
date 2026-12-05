@@ -26,7 +26,7 @@ _ROLE_BY_KIND = {
     "POWER_CONVERSION_UNKNOWN": "POWER_CONVERSION",
     "FEEDBACK_DIVIDER": "FEEDBACK_NETWORK",
     "POWER_OUTPUT": "POWER_OUTPUT",
-    "POWER_DISTRIBUTION": "POWER_DISTRIBUTION",
+    "POWER_CAPACITOR": "POWER_DISTRIBUTION",
     "GATE_NETWORK": "GATE_NETWORK",
     "MCU": "MCU",
     "CLOCK": "CLOCK",
@@ -47,6 +47,7 @@ _ROLE_BY_KIND = {
     "BJT": "ACTUATOR_DRIVER",
     "GATE_DRIVER": "ACTUATOR_DRIVER",
     "FLYBACK_DIODE": "ACTUATOR_DRIVER",
+    "CONNECTOR": "CONNECTOR",
 }
 
 # Roles that describe a component itself rather than a circuit it belongs to.
@@ -56,7 +57,7 @@ _SELF_ROLES = {
     "MCU", "CLOCK", "RESET", "BOOT", "DEBUG", "DECOUPLING",
     "COMMUNICATION_CAN", "COMMUNICATION_UART", "COMMUNICATION_USB",
     "COMMUNICATION_RS485", "COMMUNICATION_ETHERNET", "SENSOR",
-    "SIGNAL_CONDITIONING", "ACTUATOR_DRIVER",
+    "SIGNAL_CONDITIONING", "ACTUATOR_DRIVER", "CONNECTOR",
 }
 
 
@@ -71,8 +72,10 @@ def _build_component_analysis(
     components: list[Component], insights: list[CircuitInsight]
 ) -> list[ComponentAnalysis]:
     by_ref: dict[str, ComponentAnalysis] = {}
+    needs_review: dict[str, bool] = {}
     for comp in components:
         by_ref[comp.reference] = ComponentAnalysis(reference=comp.reference)
+        needs_review[comp.reference] = False
 
     for insight in insights:
         role = _ROLE_BY_KIND.get(insight.kind)
@@ -89,7 +92,7 @@ def _build_component_analysis(
             )
             analysis.confidence = max(analysis.confidence, insight.confidence)
             if insight.status == "NEEDS_REVIEW":
-                analysis.status = "NEEDS_REVIEW"
+                needs_review[ref] = True
 
     for analysis in by_ref.values():
         if not analysis.roles:
@@ -98,8 +101,7 @@ def _build_component_analysis(
             continue
         self_roles = [r for r in analysis.roles if r in _SELF_ROLES]
         analysis.primary_role = self_roles[0] if self_roles else analysis.roles[0]
-        if analysis.status != "NEEDS_REVIEW":
-            analysis.status = "SUGGESTED"
+        analysis.status = "NEEDS_REVIEW" if needs_review[analysis.reference] else "SUGGESTED"
     return list(by_ref.values())
 
 
