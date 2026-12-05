@@ -76,6 +76,23 @@
 - [x] End-to-end tests on five boards plus failure scenarios.
 - [x] Documentation: `docs/M09_ARCHITECTURE.md`.
 
+## M10 — Design review assistant
+- [x] Electrical Design Review with NOT_VERIFIED when data is missing.
+- [x] Power Design Review including power tree.
+- [x] Signal & Interface Review.
+- [x] Protection Review with ten groups.
+- [x] Thermal Review with recorded assumptions.
+- [x] DFM and DFT schematic review.
+- [x] Finding & Risk Engine with transparent risk levels.
+- [x] Engineering Recommendation Engine with human approval.
+- [x] Local AI Review with evidence validation.
+- [x] Human Review Workflow with append-only history.
+- [x] Fifteen output files plus HTML report.
+- [x] `review` CLI command.
+- [x] End-to-end tests on five boards plus failure scenarios.
+- [x] Documentation: `docs/M10_ARCHITECTURE.md`.
+- [x] No automatic schematic modification.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.

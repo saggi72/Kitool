@@ -44,6 +44,11 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   engine that returns NOT_VERIFIED when inputs are missing, a two-layer
   knowledge graph, SQLite knowledge storage and controlled AI reasoning with
   FACT/INFERENCE/HYPOTHESIS classification. See `docs/M09_ARCHITECTURE.md`.
+- M10: AI circuit design review assistant: electrical, power, signal,
+  protection, thermal, DFM and DFT review modules; a finding and risk engine
+  with transparent risk levels; an engineering recommendation engine; a
+  controlled AI review; and a human review workflow with an append-only
+  decision history. See `docs/M10_ARCHITECTURE.md`.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 
@@ -114,6 +119,7 @@ Other commands:
 
 ```bash
 phase1 understand project.kicad_sch        # circuit understanding (M09)
+phase1 review project.kicad_sch            # design review (M10)
 phase1 validate project.kicad_sch          # validation only
 phase1 export project.kicad_sch --format manifest.json
 phase1 inspect project.kicad_sch           # parser-level summary

@@ -39,6 +39,7 @@ from ..models import Finding
 from ..parser_validator import validate_netlist
 from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
 from ..reporting import build_manifest, write_html_report
+from ..review import run_design_review
 from ..understanding import (
     analyze_topologies,
     build_function_principles,
@@ -68,6 +69,7 @@ class AnalysisOptions:
     user_db_path: Path | None = None
     knowledge_rules_path: Path | None = None
     enable_understanding: bool = True
+    enable_review: bool = True
 
 
 @dataclass
@@ -399,6 +401,20 @@ def _stage_ai_reasoning(ctx: PipelineContext):
     return reasoning
 
 
+def _stage_design_review(ctx: PipelineContext):
+    """Run the design review modules and collect findings."""
+    review_result = run_design_review(
+        ctx.data.components,
+        ctx.data.nets,
+        ctx.extras.get("component_knowledge", []),
+        ctx.extras["evidence_store"],
+        unified_model=ctx.unified_model or {},
+        ai_config=ctx.ai_config,
+    )
+    ctx.extras["review_result"] = review_result
+    return review_result
+
+
 def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisResult, PipelineContext, PipelineRunner]:
     """Run the unified analysis pipeline with stage tracking."""
     schematic = Path(schematic).resolve()
@@ -438,6 +454,11 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
         for name in ("knowledge", "knowledge_rules", "topology_understanding",
                      "knowledge_graph", "ai_reasoning"):
             runner.skip(name, "understanding disabled")
+
+    if options.enable_review and options.enable_understanding:
+        runner.run("design_review", _stage_design_review, ctx)
+    else:
+        runner.skip("design_review", "review disabled")
 
     ctx.summary = infer_circuit_summary(ctx.data.components, ctx.data.nets)
     ctx.summary["circuit_insight_count"] = (

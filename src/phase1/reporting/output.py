@@ -180,6 +180,21 @@ def write_structured_output(
             functions=ctx.extras.get("functions", []),
             relationships=ctx.extras.get("knowledge_relationships", []),
         )
+
+    # M10 design review output in a dedicated subdirectory.
+    if ctx.extras.get("review_result") is not None:
+        from .review_report import write_review_output
+
+        write_review_output(
+            out_dir,
+            review_result=ctx.extras["review_result"],
+            unified_model=unified,
+            workflow=ctx.extras.get("review_workflow"),
+            manifest_extra={
+                "analysis_id": out_dir.name,
+                "pipeline_status": runner.status,
+            },
+        )
     return out_dir
 
 

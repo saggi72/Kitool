@@ -5,6 +5,41 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M10 — AI Circuit Design Review Assistant (complete)
+- New `review/` package: finding model with seventeen fields, transparent risk
+  engine, passive value parser, and seven review modules (electrical, power,
+  signal, protection, thermal, DFM, DFT).
+- Electrical review: logic-level compatibility, ADC range, capacitor voltage
+  rating, resistor/inductor/diode ratings. Missing datasheet data returns
+  NEEDS_REVIEW.
+- Power review: input fuse and TVS, DC-DC inductor/feedback/output capacitor,
+  LDO dropout and output capacitor, power tree domains without a source.
+- Signal review: MCU reset/clock/decoupling, CAN termination (resistor only),
+  I2C pull-ups, SPI chip select, op-amp supply, signal nets without a driver.
+- Protection review: ten groups including reverse polarity, overvoltage,
+  overcurrent, ESD, inductive flyback, thermal, short circuit, surge,
+  undervoltage and output protection.
+- Thermal review: P = I^2*R, P = V*I, P = I^2*RDS(on),
+  P = (VIN-VOUT)*IOUT and TJ = TA + P*RthJA with recorded assumptions.
+- DFM review: connector footprints and roles, component footprints, library
+  definitions, passive value parseability, BOM descriptions.
+- DFT review: debug interface, reset accessibility, programming interface,
+  measurement access and communication bus access.
+- Finding and risk engine: CRITICAL/HIGH/MEDIUM/LOW/INFO severity,
+  OPEN/CONFIRMED/REJECTED/WAIVED/FIXED/NEEDS_REVIEW status, risk escalation
+  when no evidence is cited.
+- Recommendation engine: REQUIRED_REVIEW/RECOMMENDED/OPTIONAL/INFORMATIONAL
+  classes, human approval always required.
+- AI design review with schema, reference, evidence and rule-conflict
+  validation; AI cannot mark findings FIXED or WAIVED.
+- Human review workflow with an append-only decision history; waivers require
+  a reason; user-declared FIXED is distinct from a verified fix.
+- New `review` CLI command and fifteen M10 output files in
+  `<analysis>/review/` plus a fifteen-section HTML report.
+- New tests: `test_m10_findings.py`, `test_m10_thermal.py`,
+  `test_m10_review_modules.py`, `test_m10_ai_workflow.py`, `test_m10_e2e.py`.
+- Documentation: `docs/M10_ARCHITECTURE.md`.
+
 ### M09 — Circuit Understanding & Engineering Knowledge Base (complete)
 - New `knowledge/` package: evidence records with provenance, component
   knowledge with six provenance levels, circuit functions, twelve relationship
