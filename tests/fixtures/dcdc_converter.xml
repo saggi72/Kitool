@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<export version="E">
+  <design>
+    <source>dcdc_converter.kicad_sch</source>
+    <date>2026-12-05</date>
+    <tool>eeschema</tool>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>Conn_01x02</value><footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02"/>
+      <fields><field name="Description">Power input connector</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="F1">
+      <value>Fuse_1A</value><footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <libsource lib="Device" part="Fuse"/>
+      <fields><field name="Description">Input fuse</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="D1">
+      <value>D_TVS</value><footprint>Diode_SMD:D_SMB</footprint>
+      <libsource lib="Device" part="D_TVS"/>
+      <fields><field name="Description">TVS protection diode</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="U1">
+      <value>TPS54331</value><footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <libsource lib="Regulator_Switching" part="TPS54331"/>
+      <fields><field name="Description">3A step-down DC/DC converter</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="L1">
+      <value>10uH</value><footprint>Inductor_SMD:L_1210_3225Metric</footprint>
+      <libsource lib="Device" part="L"/>
+      <fields><field name="Description">Buck inductor</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="C1">
+      <value>100uF</value><footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <libsource lib="Device" part="C"/>
+      <fields><field name="Description">Output capacitor</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value><footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R"/>
+      <fields><field name="Description">Feedback divider top</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="R2">
+      <value>3.3k</value><footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R"/>
+      <fields><field name="Description">Feedback divider bottom</field></fields>
+      <datasheet></datasheet>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02</description>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Fuse">
+      <description>Fuse</description>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_TVS">
+      <description>Transient voltage suppressor diode</description>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Switching" part="TPS54331">
+      <description>3A, 28V step-down converter</description>
+      <pins>
+        <pin num="1" name="BOOT" type="input"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="SS" type="passive"/>
+        <pin num="5" name="VSENSE" type="input"/>
+        <pin num="6" name="COMP" type="passive"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="PH" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <nets>
+    <net code="1" name="VIN">
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="F1" pin="1" pinfunction="~" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="A1" pintype="passive"/>
+    </net>
+    <net code="2" name="VIN_PROT">
+      <node ref="F1" pin="2" pinfunction="~" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="3" name="SW">
+      <node ref="U1" pin="8" pinfunction="PH" pintype="output"/>
+      <node ref="L1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="BOOT" pintype="input"/>
+    </net>
+    <net code="4" name="3V3">
+      <node ref="L1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="5" name="FB">
+      <node ref="R1" pin="2" pinfunction="1" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VSENSE" pintype="input"/>
+    </net>
+    <net code="6" name="GND">
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="C1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GND" pintype="power_in"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<export version="E">
+  <design>
+    <source>edge_cases.kicad_sch</source>
+    <date>2026-12-05</date>
+    <tool>eeschema</tool>
+  </design>
+  <components>
+    <comp ref="U1">
+      <value>MultiUnitPart</value><footprint>Package_SO:SOIC-8</footprint>
+      <libsource lib="Test" part="MultiUnit"/>
+      <property name="MPN" value="ABC123"/>
+      <sheetpath names="/Main/" tstamps="/0001/"/>
+      <tstamps>uuid-u1</tstamps>
+      <unit>1</unit>
+      <fields><field name="Description">Multi unit part</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="U1B">
+      <value>MultiUnitPart</value><footprint>Package_SO:SOIC-8</footprint>
+      <libsource lib="Test" part="MultiUnit"/>
+      <unit>2</unit>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U2">
+      <value>First</value><footprint>R_0603</footprint>
+      <libsource lib="Test" part="R"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U2">
+      <value>Second</value><footprint>R_0603</footprint>
+      <libsource lib="Test" part="R"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U3">
+      <value>DupPins</value><footprint>R_0603</footprint>
+      <libsource lib="Test" part="Dup"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U4">
+      <value>NoFootprint</value>
+      <libsource lib="Test" part="Partial"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U5">
+      <value>EmptyLibPart</value><footprint>R_0603</footprint>
+      <libsource lib="Test" part="Empty"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+    <comp ref="U6">
+      <value>UnknownLibPart</value><footprint>R_0603</footprint>
+      <libsource lib="Unknown" part="Part"/>
+      <fields></fields><datasheet></datasheet>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Test" part="MultiUnit">
+      <description>Multi unit</description>
+      <pins>
+        <pin num="1" name="A" type="output"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Test" part="R">
+      <description>Resistor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Test" part="Dup">
+      <description>Duplicate pin numbers</description>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="1" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Test" part="Partial">
+      <description>Partial definition</description>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Test" part="Empty">
+      <description>No pin definitions</description>
+      <pins></pins>
+    </libpart>
+  </libparts>
+  <nets>
+    <net code="1" name="SOLO">
+      <node ref="U1" pin="1" pinfunction="A" pintype="output"/>
+    </net>
+    <net code="2" name="NET_A">
+      <node ref="U1" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="3" name="NET_B">
+      <node ref="U1" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="A" pintype="passive"/>
+    </net>
+    <net code="4" name="ORPHAN_NET">
+      <node ref="U9" pin="1" pinfunction="X" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="5" name="PARTIAL_NET">
+      <node ref="U4" pin="5" pinfunction="EXTRA" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="A" pintype="passive"/>
+    </net>
+  </nets>
+</export>

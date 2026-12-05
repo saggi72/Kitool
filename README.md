@@ -4,7 +4,9 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
 
 ## Scope
 
-- M01: Export KiCad schematic netlist with `kicad-cli`; parse KiCad XML netlist.
+- M01: Export KiCad schematic netlist with `kicad-cli`; parse KiCad XML netlist
+  including library pin definitions, pin connection status
+  (CONNECTED/UNCONNECTED/UNKNOWN), properties, sheet paths and component UUIDs.
 - M02: Load optional Pin Logic YAML and cross-check it against actual netlist pins.
 - M03: Infer basic circuit relationships from components, pins and nets.
 - M04: Build a bipartite connectivity graph (components/pins/nets).
@@ -12,6 +14,20 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
 - M06: Validate input consistency and generate machine-readable reports.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
+
+## Pin connection status
+
+Each pin gets a status with a recorded basis:
+
+- `CONNECTED` — the pin appears in an exported net (`NET_MEMBERSHIP`).
+- `UNCONNECTED` — the pin is defined by a complete single-unit library part but
+  absent from all nets (`LIBPART_PIN_ABSENT_FROM_NETS`).
+- `UNKNOWN` — the source data cannot prove either state, for example a pin of a
+  multi-unit library part (`MULTI_UNIT_AMBIGUOUS`) or a component without a
+  library definition (`NO_LIBPART_DEFINITION`).
+
+A pin that does not appear in the net list is never assumed unconnected unless
+the library definition proves it.
 
 ## Requirements
 
@@ -51,10 +67,10 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
 
 ## Output
 
-- `circuit_model.json`: normalized components, pins, nets and analysis.
+- `circuit_model.json`: normalized components, pins, nets, library parts and analysis.
 - `connectivity_graph.json`: graph nodes and edges.
 - `functional_blocks.yaml`: inferred blocks and confidence/evidence.
-- `validation_report.json`: findings with severity and rule IDs.
+- `validation_report.json`: findings with severity, rule IDs and status.
 - `analysis_report.html`: human-readable summary.
 - `manifest.json`: input hashes, tool version, engine version and run metadata.
 

@@ -15,3 +15,30 @@ rules:
   - id: INP-005
     severity: INFO
     description: "Unconnected pin detected in exported netlist."
+  - id: INP-006
+    severity: WARNING
+    description: "Component has no library part definition in the netlist."
+  - id: INP-007
+    severity: WARNING
+    description: "Pin connected in nets but absent from library definition."
+  - id: INP-008
+    severity: WARNING
+    description: "Net node references a component absent from the netlist."
+  - id: INP-009
+    severity: WARNING
+    description: "Net has fewer than two nodes."
+  - id: INP-010
+    severity: WARNING
+    description: "Pin is assigned to more than one net."
+  - id: INP-011
+    severity: WARNING
+    description: "Library part defines the same pin number twice."
+  - id: INP-012
+    severity: INFO
+    description: "Pin connection status is UNKNOWN due to insufficient source data."
+  - id: INP-013
+    severity: INFO
+    description: "Pin definition is not complete for this component."
+  - id: INP-014
+    severity: WARNING
+    description: "Single-node net driven by an active pin type."

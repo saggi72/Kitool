@@ -1,16 +1,25 @@
 from __future__ import annotations
+
 import hashlib
 import json
 import shutil
 from dataclasses import asdict
 from datetime import datetime, timezone
 from pathlib import Path
+
 from . import __version__
-from .kicad import export_netlist, parse_netlist_xml
-from .pin_logic import load_pin_logic, apply_pin_logic
-from .analysis import load_rules, classify_components, build_findings, infer_circuit_summary
+from .analysis import (
+    classify_components,
+    infer_circuit_summary,
+    load_rules,
+    load_validation_severities,
+)
 from .graph import build_connectivity_graph
-from .report import write_json, write_yaml, write_html
+from .kicad import export_netlist, parse_netlist_xml
+from .parser_validator import validate_netlist
+from .pin_logic import apply_pin_logic, load_pin_logic
+from .report import write_html, write_json, write_yaml
+
 
 def sha256(path: Path) -> str:
     h = hashlib.sha256()
@@ -19,31 +28,41 @@ def sha256(path: Path) -> str:
             h.update(chunk)
     return h.hexdigest()
 
-def analyze(schematic: Path, out_dir: Path, pin_logic_path: Path | None = None,
-            kicad_cli: str | None = None, config_dir: Path | None = None) -> dict:
+
+def analyze(
+    schematic: Path,
+    out_dir: Path,
+    pin_logic_path: Path | None = None,
+    kicad_cli: str | None = None,
+    config_dir: Path | None = None,
+) -> dict:
     schematic = schematic.resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     package_root = Path(__file__).resolve().parents[2]
     config_dir = config_dir or package_root / "config"
     block_rules = load_rules(config_dir / "block_rules.yaml")
+    severities = load_validation_severities(config_dir / "validation_rules.yaml")
 
     xml_path, kicad_version = export_netlist(schematic, kicad_cli)
     try:
-        components, nets, netlist_meta = parse_netlist_xml(xml_path)
+        data = parse_netlist_xml(xml_path)
+        components, nets = data.components, data.nets
         pin_logic = load_pin_logic(pin_logic_path)
         mismatches = apply_pin_logic(components, pin_logic)
         classify_components(components, block_rules)
-        findings = build_findings(components, nets, mismatches)
+        findings = validate_netlist(data, severities)
+        findings.extend(_pin_logic_findings(mismatches, severities))
         summary = infer_circuit_summary(components, nets)
 
         circuit_model = {
             "schema_version": 1,
             "engine_version": __version__,
             "source": {"schematic": str(schematic), "sha256": sha256(schematic)},
-            "netlist_metadata": netlist_meta,
+            "netlist_metadata": data.meta,
             "summary": summary,
             "components": [asdict(c) for c in components],
             "nets": [asdict(n) for n in nets],
+            "libparts": {key: asdict(lp) for key, lp in data.libparts.items()},
         }
         graph = build_connectivity_graph(components, nets)
         blocks = {}
@@ -90,3 +109,19 @@ def analyze(schematic: Path, out_dir: Path, pin_logic_path: Path | None = None,
         return {"summary": summary, "validation": validation, "out_dir": str(out_dir)}
     finally:
         shutil.rmtree(xml_path.parent, ignore_errors=True)
+
+
+def _pin_logic_findings(mismatches: list[dict], severities: dict[str, str]) -> list:
+    from .models import Finding
+
+    findings = []
+    for mismatch in mismatches:
+        findings.append(Finding(
+            rule_id="INP-003",
+            severity=severities.get("INP-003", "WARNING"),
+            message="Pin Logic entry does not match exported netlist.",
+            subject=mismatch.get("reference", ""),
+            evidence=mismatch,
+            status="NOT_VERIFIED",
+        ))
+    return findings

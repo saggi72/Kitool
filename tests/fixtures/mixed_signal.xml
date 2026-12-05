@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<export version="E">
+  <design>
+    <source>mixed_signal.kicad_sch</source>
+    <date>2026-12-05</date>
+    <tool>eeschema</tool>
+  </design>
+  <components>
+    <comp ref="U1">
+      <value>STM32F103C8T6</value><footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <libsource lib="MCU_ST_STM32F1" part="STM32F103C8Tx"/>
+      <fields><field name="Description">ARM Cortex-M3 microcontroller</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="U2">
+      <value>TPS54331</value><footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <libsource lib="Regulator_Switching" part="TPS54331"/>
+      <fields><field name="Description">3A step-down DC/DC converter</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="U3">
+      <value>MCP2551</value><footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <libsource lib="Interface_CAN_LIN" part="MCP2551"/>
+      <fields><field name="Description">High-speed CAN transceiver</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="U4">
+      <value>ADS1115</value><footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <libsource lib="Analog_ADC" part="ADS1115"/>
+      <fields><field name="Description">16-bit I2C ADC</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="Q1">
+      <value>IRF540N</value><footprint>Package_TO_SOT_SMD:TO-252-2</footprint>
+      <libsource lib="Transistor_FET" part="IRF540N"/>
+      <fields><field name="Description">N-channel power MOSFET</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="L1">
+      <value>10uH</value><footprint>Inductor_SMD:L_1210_3225Metric</footprint>
+      <libsource lib="Device" part="L"/>
+      <fields><field name="Description">Buck inductor</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="C1">
+      <value>100uF</value><footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <libsource lib="Device" part="C"/>
+      <fields><field name="Description">Output capacitor</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value><footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R"/>
+      <fields><field name="Description">Feedback divider top</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="R2">
+      <value>3.3k</value><footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R"/>
+      <fields><field name="Description">Feedback divider bottom</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x02</value><footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02"/>
+      <fields><field name="Description">Power input connector</field></fields>
+      <datasheet></datasheet>
+    </comp>
+    <comp ref="J2">
+      <value>Conn_01x02</value><footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02"/>
+      <fields><field name="Description">CAN bus connector</field></fields>
+      <datasheet></datasheet>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="MCU_ST_STM32F1" part="STM32F103C8Tx">
+      <description>ARM Cortex-M3 MCU, 64KB flash, 48-pin</description>
+      <pins>
+        <pin num="1" name="VBAT" type="power_in"/>
+        <pin num="7" name="NRST" type="input"/>
+        <pin num="8" name="VSSA" type="power_in"/>
+        <pin num="9" name="VDDA" type="power_in"/>
+        <pin num="23" name="VSS_1" type="power_in"/>
+        <pin num="24" name="VDD_1" type="power_in"/>
+        <pin num="30" name="PA9" type="bidirectional"/>
+        <pin num="31" name="PA10" type="bidirectional"/>
+        <pin num="34" name="PA13" type="bidirectional"/>
+        <pin num="37" name="PA14" type="bidirectional"/>
+        <pin num="5" name="PD0" type="bidirectional"/>
+        <pin num="6" name="PD1" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Switching" part="TPS54331">
+      <description>3A, 28V step-down converter</description>
+      <pins>
+        <pin num="1" name="BOOT" type="input"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="SS" type="passive"/>
+        <pin num="5" name="VSENSE" type="input"/>
+        <pin num="6" name="COMP" type="passive"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="PH" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="Interface_CAN_LIN" part="MCP2551">
+      <description>High-speed CAN transceiver, 1 Mbps</description>
+      <pins>
+        <pin num="1" name="TXD" type="input"/>
+        <pin num="2" name="VSS" type="power_in"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="RXD" type="output"/>
+        <pin num="5" name="VREF" type="output"/>
+        <pin num="6" name="CANL" type="bidirectional"/>
+        <pin num="7" name="CANH" type="bidirectional"/>
+        <pin num="8" name="RS" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Analog_ADC" part="ADS1115">
+      <description>16-bit 860SPS I2C ADC</description>
+      <pins>
+        <pin num="1" name="ADDR" type="input"/>
+        <pin num="2" name="ALERT" type="output"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="AIN0" type="input"/>
+        <pin num="5" name="AIN1" type="input"/>
+        <pin num="6" name="AIN2" type="input"/>
+        <pin num="7" name="AIN3" type="input"/>
+        <pin num="8" name="VDD" type="power_in"/>
+        <pin num="9" name="SDA" type="bidirectional"/>
+        <pin num="10" name="SCL" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="IRF540N">
+      <description>100V 33A N-channel MOSFET</description>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02</description>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <nets>
+    <net code="1" name="VIN">
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="2" name="SW">
+      <node ref="U2" pin="8" pinfunction="PH" pintype="output"/>
+      <node ref="L1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="BOOT" pintype="input"/>
+    </net>
+    <net code="3" name="3V3">
+      <node ref="L1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="U1" pin="9" pinfunction="VDDA" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="4" name="FB">
+      <node ref="R1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VSENSE" pintype="input"/>
+    </net>
+    <net code="5" name="GND">
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="C1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="23" pinfunction="VSS_1" pintype="power_in"/>
+      <node ref="U1" pin="8" pinfunction="VSSA" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="VSS" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="Q1" pin="3" pinfunction="S" pintype="passive"/>
+    </net>
+    <net code="6" name="CAN_TX">
+      <node ref="U1" pin="30" pinfunction="PA9" pintype="bidirectional"/>
+      <node ref="U3" pin="1" pinfunction="TXD" pintype="input"/>
+    </net>
+    <net code="7" name="CAN_RX">
+      <node ref="U1" pin="31" pinfunction="PA10" pintype="bidirectional"/>
+      <node ref="U3" pin="4" pinfunction="RXD" pintype="output"/>
+    </net>
+    <net code="8" name="CAN_H">
+      <node ref="U3" pin="7" pinfunction="CANH" pintype="bidirectional"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="9" name="CAN_L">
+      <node ref="U3" pin="6" pinfunction="CANL" pintype="bidirectional"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="10" name="I2C_SDA">
+      <node ref="U1" pin="34" pinfunction="PA13" pintype="bidirectional"/>
+      <node ref="U4" pin="9" pinfunction="SDA" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="I2C_SCL">
+      <node ref="U1" pin="37" pinfunction="PA14" pintype="bidirectional"/>
+      <node ref="U4" pin="10" pinfunction="SCL" pintype="input"/>
+    </net>
+    <net code="12" name="ADC_IN">
+      <node ref="U4" pin="4" pinfunction="AIN0" pintype="input"/>
+    </net>
+    <net code="13" name="GATE_DRV">
+      <node ref="U1" pin="5" pinfunction="PD0" pintype="bidirectional"/>
+      <node ref="Q1" pin="1" pinfunction="G" pintype="input"/>
+    </net>
+    <net code="14" name="MOTOR_OUT">
+      <node ref="Q1" pin="2" pinfunction="D" pintype="passive"/>
+    </net>
+  </nets>
+</export>

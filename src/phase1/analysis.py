@@ -1,12 +1,29 @@
 from __future__ import annotations
+
 import re
 from pathlib import Path
+
 import yaml
-from .models import Finding
+
 
 def load_rules(path: Path) -> list[dict]:
     data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     return data.get("rules", [])
+
+
+def load_validation_severities(path: Path | None) -> dict[str, str]:
+    """Load rule_id -> severity from validation_rules.yaml."""
+    if path is None or not path.is_file():
+        return {}
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    severities: dict[str, str] = {}
+    for rule in data.get("rules", []):
+        rule_id = str(rule.get("id", "")).strip()
+        severity = str(rule.get("severity", "")).strip().upper()
+        if rule_id and severity:
+            severities[rule_id] = severity
+    return severities
+
 
 def classify_components(components, rules: list[dict]) -> None:
     ordered = sorted(rules, key=lambda r: int(r.get("priority", 0)), reverse=True)
@@ -36,36 +53,21 @@ def classify_components(components, rules: list[dict]) -> None:
             comp.block_confidence = 0.0
             comp.block_evidence = ["No configured classification rule matched"]
 
-def build_findings(components, nets, pin_logic_mismatches) -> list[Finding]:
-    findings = []
-    seen = set()
-    for c in components:
-        if c.reference in seen:
-            findings.append(Finding("INP-001", "ERROR", "Duplicate component reference.", c.reference))
-        seen.add(c.reference)
-        if not c.footprint:
-            findings.append(Finding("INP-002", "WARNING", "No footprint assigned.", c.reference))
-        if c.block == "NEEDS_REVIEW":
-            findings.append(Finding("INP-004", "WARNING", "Functional block needs review.", c.reference))
-        for p in c.pins:
-            if not p.net:
-                findings.append(Finding("INP-005", "INFO", "Unconnected pin.", f"{c.reference}.{p.number}"))
-    for mismatch in pin_logic_mismatches:
-        findings.append(Finding(
-            "INP-003", "WARNING", "Pin Logic entry does not match exported netlist.",
-            mismatch.get("reference", ""), mismatch
-        ))
-    return findings
 
 def infer_circuit_summary(components, nets) -> dict:
     block_counts = {}
     for c in components:
         block_counts[c.block] = block_counts.get(c.block, 0) + 1
     multi_node_nets = sum(1 for n in nets if len(n.nodes) > 1)
+    pin_status_counts: dict[str, int] = {}
+    for c in components:
+        for p in c.pins:
+            pin_status_counts[p.status] = pin_status_counts.get(p.status, 0) + 1
     return {
         "component_count": len(components),
         "net_count": len(nets),
         "multi_node_net_count": multi_node_nets,
+        "pin_status_counts": pin_status_counts,
         "functional_block_component_counts": block_counts,
         "analysis_note": "Topology summary is structural; it does not prove circuit function or electrical correctness."
     }
