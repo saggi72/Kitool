@@ -16,6 +16,7 @@ from .analysis import (
 )
 from .circuit import analyze_topology
 from .graph import build_connectivity_graph
+from .graph_analyzer import analyze_graph
 from .kicad import export_netlist, parse_netlist_xml
 from .models import Finding
 from .parser_validator import validate_netlist
@@ -84,7 +85,8 @@ def analyze(
             "schema_version": 1,
             "components": [asdict(a) for a in topology.component_analysis],
         }
-        graph = build_connectivity_graph(components, nets)
+        graph = build_connectivity_graph(components, nets, topology)
+        graph_analysis = analyze_graph(graph)
         blocks = {}
         for c in components:
             blocks.setdefault(c.block, []).append(c.reference)
@@ -107,6 +109,7 @@ def analyze(
         write_json(out_dir / "circuit_model.json", circuit_model)
         write_json(out_dir / "component_analysis.json", component_analysis)
         write_json(out_dir / "connectivity_graph.json", graph)
+        write_json(out_dir / "graph_analysis.json", graph_analysis)
         write_yaml(out_dir / "functional_blocks.yaml", functional_blocks)
         write_json(out_dir / "validation_report.json", validation)
         write_html(out_dir / "analysis_report.html", summary, findings)
@@ -119,8 +122,9 @@ def analyze(
             "kicad_version": kicad_version,
             "outputs": [
                 "circuit_model.json", "component_analysis.json",
-                "connectivity_graph.json", "functional_blocks.yaml",
-                "validation_report.json", "analysis_report.html"
+                "connectivity_graph.json", "graph_analysis.json",
+                "functional_blocks.yaml", "validation_report.json",
+                "analysis_report.html"
             ],
         }
         write_json(out_dir / "manifest.json", manifest)

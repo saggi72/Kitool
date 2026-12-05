@@ -5,6 +5,16 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M04 — Connectivity Graph Engine (complete)
+- Graph now has component, pin, net and functional block nodes.
+- Edge types: HAS_PIN, CONNECTED_TO, BELONGS_TO, POWERED_BY, DEPENDS_ON and
+  SIGNAL_TO. Electrical edges come only from netlist evidence; functional
+  edges come only from circuit analysis evidence and carry confidence and
+  evidence.
+- New `graph_analyzer.py`: net fanout, isolated components, connected component
+  groups, signal path search, power distribution paths and feedback loops.
+- New `graph_analysis.json` output.
+
 ### M03 — Circuit Analysis Engine (complete)
 - New `circuit/` package: structural helpers, power analyzer, signal analyzer,
   relationship analyzer and topology orchestrator.

@@ -14,7 +14,10 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   Ethernet), sensor conditioning (op-amp/ADC/RC filter) and actuator drivers
   (MOSFET/BJT/gate driver). Every conclusion carries evidence and an explicit
   SUGGESTED or NEEDS_REVIEW status.
-- M04: Build a bipartite connectivity graph (components/pins/nets).
+- M04: Build a multi-type connectivity graph (component, pin, net and block
+  nodes; HAS_PIN, CONNECTED_TO, BELONGS_TO, POWERED_BY, DEPENDS_ON and
+  SIGNAL_TO edges) and analyze net fanout, isolated components, connected
+  component groups, signal paths, power distribution paths and feedback loops.
 - M05: Suggest functional blocks using configurable, explainable rules.
 - M06: Validate input consistency and generate machine-readable reports.
 
@@ -74,7 +77,8 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --out build
 
 - `circuit_model.json`: normalized components, pins, nets, library parts, circuit insights and relationships.
 - `component_analysis.json`: per-component functional roles with evidence and review status.
-- `connectivity_graph.json`: graph nodes and edges.
+- `connectivity_graph.json`: multi-type graph nodes and edges.
+- `graph_analysis.json`: net fanout, isolated components, connected groups, signal paths, power paths and feedback loops.
 - `functional_blocks.yaml`: inferred blocks and confidence/evidence.
 - `validation_report.json`: findings with severity, rule IDs and status.
 - `analysis_report.html`: human-readable summary.
