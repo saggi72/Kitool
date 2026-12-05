@@ -1,0 +1,27 @@
+"""GUI panels package (M11.2-M11.9)."""
+from .ai_assistant import AIAssistant
+from .block_explorer import BlockExplorer
+from .component_explorer import ComponentExplorer
+from .connectivity import ConnectivityExplorer
+from .datasheet_browser import DatasheetBrowser
+from .log_panel import LogPanel
+from .power_tree import PowerTreeViewer, SignalFlowViewer
+from .project_explorer import ProjectExplorer
+from .properties import PropertiesPanel
+from .review_dashboard import ReviewDashboard
+from .schematic_viewer import SchematicViewer
+
+__all__ = [
+    "AIAssistant",
+    "BlockExplorer",
+    "ComponentExplorer",
+    "ConnectivityExplorer",
+    "DatasheetBrowser",
+    "LogPanel",
+    "PowerTreeViewer",
+    "ProjectExplorer",
+    "PropertiesPanel",
+    "ReviewDashboard",
+    "SchematicViewer",
+    "SignalFlowViewer",
+]

@@ -49,6 +49,12 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   with transparent risk levels; an engineering recommendation engine; a
   controlled AI review; and a human review workflow with an append-only
   decision history. See `docs/M10_ARCHITECTURE.md`.
+- M11: KiCad GUI integration and engineering workspace: a PyQt6 desktop
+  application with a project explorer, component/block/connectivity explorers,
+  power tree and signal flow viewers, a review dashboard with review actions,
+  an AI assistant panel, a datasheet browser, an SVG schematic viewer, a
+  background worker model, validated settings and structured logging. See
+  `docs/M11_ARCHITECTURE.md`.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 
@@ -118,6 +124,7 @@ phase1 analyze project.kicad_sch --pin-logic pin_logic.yaml --output analysis_ou
 Other commands:
 
 ```bash
+phase1 gui                                 # desktop engineering workspace (M11)
 phase1 understand project.kicad_sch        # circuit understanding (M09)
 phase1 review project.kicad_sch            # design review (M10)
 phase1 validate project.kicad_sch          # validation only

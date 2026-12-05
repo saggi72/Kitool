@@ -166,6 +166,12 @@ def _severity_counts(review_result) -> dict:
     return counts
 
 
+def _cmd_gui(args) -> int:
+    from .gui.app import run
+
+    return run([])
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
 
@@ -384,6 +390,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--kicad-cli")
     p.add_argument("--config-dir", type=Path)
     p.set_defaults(func=_cmd_doctor)
+
+    p = sub.add_parser("gui", help="Open the desktop engineering workspace")
+    p.set_defaults(func=_cmd_gui)
 
     args = parser.parse_args(argv)
     try:

@@ -5,6 +5,28 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M11 — KiCad GUI Integration & Engineering Workspace (complete)
+- New `gui/` package: PyQt6 desktop application with a service layer that is
+  plain Python and testable headless.
+- Services: AnalysisService, ReviewService, KnowledgeService, ReportService,
+  SettingsService and LogService.
+- Main window with menu bar, toolbar, project explorer dock, nine central
+  tabs, properties dock, log dock and status bar.
+- Panels: project explorer with search and context menu, component explorer,
+  functional block explorer, connectivity explorer with power/signal
+  classification, power tree and signal flow viewers, review dashboard with
+  filters and review actions, AI assistant with context selector, datasheet
+  browser with provenance, SVG schematic viewer with zoom and pan, properties
+  panel and log panel.
+- Background worker model with QThread, signals and cancellation; closing the
+  window cancels and waits for a running worker.
+- Validated JSON settings; the AI API key is never persisted.
+- Structured logging with secret stripping and a log viewer.
+- New `gui` CLI command.
+- New tests: `test_m11_services.py`, `test_m11_gui.py`, `test_m11_window.py`
+  (headless with pytest-qt).
+- Documentation: `docs/M11_ARCHITECTURE.md`.
+
 ### M10 — AI Circuit Design Review Assistant (complete)
 - New `review/` package: finding model with seventeen fields, transparent risk
   engine, passive value parser, and seven review modules (electrical, power,

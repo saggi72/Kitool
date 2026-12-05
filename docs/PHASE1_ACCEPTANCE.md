@@ -93,6 +93,24 @@
 - [x] Documentation: `docs/M10_ARCHITECTURE.md`.
 - [x] No automatic schematic modification.
 
+## M11 — GUI workspace
+- [x] Desktop application starts and shuts down cleanly.
+- [x] Main window with menu bar, toolbar, docks and status bar.
+- [x] Project Explorer with search and context menu.
+- [x] Schematic Viewer (SVG, zoom/pan; highlighting limitation documented).
+- [x] Component Explorer.
+- [x] Functional Block Explorer.
+- [x] Power Tree and Signal Flow viewers.
+- [x] Engineering Review Dashboard with filters and review actions.
+- [x] AI Assistant panel.
+- [x] Datasheet Browser with provenance.
+- [x] Background worker model with cancellation.
+- [x] Validated settings; API key never persisted.
+- [x] Structured logging with secret stripping.
+- [x] Headless GUI tests with pytest-qt.
+- [x] Documentation: `docs/M11_ARCHITECTURE.md`.
+- [x] Backend M01–M10 unchanged.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.
