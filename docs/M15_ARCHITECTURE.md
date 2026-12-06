@@ -43,9 +43,20 @@ pcb/autorouting/
 
 ## Connectivity
 
-Two pads are never treated as connected because they are close. A net is
-routed when existing tracks, vias or a filled copper zone cover it. Otherwise
-the pads are chained by proximity and each pair becomes an unconnected item.
+Two pads are never treated as connected because they are close. The analysis is
+geometric: pads, track ends, vias and filled zones of one net are grouped with a
+union-find, and two items join only when they touch. A net is routed when all
+its pads fall in one group; otherwise each group boundary is an unconnected
+item, so a net that is only partly routed still needs routing.
+
+## Layer names
+
+KiCad lets a user rename a copper layer (`top_copper`, `top_layer`, ...).
+`GetLayerName` returns that user name, so the router would not recognise the
+layer. The pcbnew bridge reports the canonical name from
+`GetStandardLayerName` (`F.Cu`, `B.Cu`, ...) for tracks, zones, drawings and
+pads, and the routing layer list comes from the board's own copper layers
+instead of a hardcoded pair.
 
 ## Constraints
 
@@ -55,8 +66,18 @@ pads, tracks, vias, text and graphics on copper layers. Obstacle kinds stay
 separate; own-net copper is not an obstacle.
 
 Text and graphics on a copper layer are real copper, so a track must not run
-over them. The pcbnew bridge reports their bounding boxes and the grid blocks
-them like any other copper.
+over them. The bridge reports their bounding boxes, including text and graphics
+inside footprints, and the grid blocks them like any other copper.
+
+Every obstacle carries the clearance of its own net class and, for pads and
+vias, the drill diameter. KiCad uses the larger of the two net class clearances,
+so the grid inflation is `max(clearance_net, clearance_obstacle) + track_width/2
++ step/2*sqrt(2)`. The half diagonal covers a diagonal move, which reaches the
+cell corner. Edge keepouts use `edge_clearance + track_width/2` the same way.
+
+A pad sits on the layers the board reports for it: a through-hole pad on every
+copper layer, an SMD pad only on its own layer. The obstacle is created per
+layer, so an SMD pad does not block the other side.
 
 ## Priority
 
@@ -67,26 +88,35 @@ nets.
 
 ## Pathfinding
 
-A* on a uniform grid with eight directions, Manhattan heuristic, straight and
-diagonal move costs, a via cost for layer changes and a bend cost. The search
-is deterministic and bounded by an iteration limit that scales with the grid
-size (at least four times the number of cells), so a dense board does not
-report a false failure. A diagonal move never cuts a corner through a blocked
-cell.
+A* on a uniform grid with eight directions, octile heuristic, straight and
+diagonal move costs and a via cost for layer changes. The octile distance is
+admissible for eight-direction movement, so the search expands fewer cells than
+with the Manhattan distance. The search is deterministic and bounded by an
+iteration limit that scales with the grid size (at least four times the number
+of cells), so a dense board does not report a false failure. A diagonal move
+never cuts a corner through a blocked cell. A stale heap entry is skipped, and
+a deadline stops the search between expansions, not only between nets.
 
 A via needs a drilled hole, so a layer change is only allowed at a point that
-is not on a pad of another net. The search takes a `via_allowed` check and
-skips a layer change where it fails; without it a via could be placed on top of
-a through-hole pad.
+keeps hole-to-hole distance from every other hole: pads of every net, existing
+vias and vias placed earlier in the run. The search takes a `via_allowed` check
+and skips a layer change where it fails.
+
+A through-hole pad sits on every copper layer, so the path may start and end on
+any of them. Without this the search forces a needless via next to the pad,
+which is what produced the hole-to-hole errors.
 
 ## Rip-up and retry
 
 Nets that fail in the first pass are retried after every other net is routed.
-The grid is rebuilt from the copper that is actually routed and the clearance
-is relaxed in steps (1.0, then 0.75 of the net class clearance). The scale never
-goes below 0.75: a smaller clearance would let a track violate the net class
-clearance, which is a hard rule, not a cost. A retry only counts when it
-succeeds; the original failure stays in the report.
+The grid is rebuilt from the copper that is actually routed. The clearance is
+never relaxed: it is a hard rule, not a cost, so a retry only changes the order
+and the copper that is already there. A retry only counts when it succeeds; the
+original failure stays in the report.
+
+Copper of a failed net is not added to the obstacles: the export only writes
+routed candidates, so that copper would not exist on the board while still
+blocking later nets.
 
 ## Multi-pad nets
 
@@ -94,7 +124,8 @@ A net with more than two pads is connected as a spanning tree: starting from
 one pad, the nearest unconnected pad is always connected to the set that is
 already connected. A chain through the pads in list order can fail on a long
 jump even when every pad has a short neighbour, which matters for power nets
-with a dozen pads spread across the board.
+with a dozen pads spread across the board. When the nearest pair fails, the
+next nearest source for that target is tried before the target is dropped.
 
 The grid is rebuilt for every net: copper of the net being routed is not an
 obstacle for itself, while copper of every other net (including nets routed
@@ -112,6 +143,11 @@ the track still lands on its pad. An elbow that would land on the start point
 is skipped, so a repeated path point never becomes a zero-length track. Track
 width always comes from the net class and is never reduced. Layer changes
 produce vias with the net class via size and drill.
+
+The path runs on grid points, so the first and last points can sit a fraction
+of a step away from the pad centre. Extra segments connect the real pad centre
+to the first and last grid points, so the track really lands on the pad and the
+net is not reported dangling.
 
 ## Net classes
 
@@ -138,6 +174,10 @@ custom and rotated pads are larger than their nominal size.
 `validate_routing` runs `kicad-cli pcb drc` on the routed candidate. PASS is
 only reported when DRC actually ran. Unconnected items or error-level
 violations make the result FAIL.
+
+A clean DRC does not mean the board is routed. When the router could not finish
+every net, the status is INCOMPLETE instead of PASS, so a clean DRC with
+unrouted nets is never reported as a pass.
 
 When a baseline PCB is given, DRC also runs on a pcbnew round-trip copy of the
 source board written next to the routed board. The status then reflects only

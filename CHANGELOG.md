@@ -11,29 +11,41 @@ Format follows Keep a Changelog; versions use semantic versioning.
   grid, A* pathfinding with layer transitions, track and via generation, KiCad
   track/via creation through pcbnew, KiCad DRC validation and a seven-file
   report.
-- Connectivity never treats two pads as connected because they are close; a net
-  is routed only when existing tracks, vias or a filled copper zone cover it.
+- Connectivity never treats two pads as connected because they are close. The
+  analysis is geometric: pads, track ends, vias and filled zones of one net are
+  grouped with a union-find, and two items join only when they touch. A net is
+  routed when all its pads fall in one group; a partly routed net still needs
+  routing.
 - Hard constraints are validity conditions: own-net copper is not an obstacle,
   keepouts always are, and track width always comes from the net class and is
   never reduced. Text and graphics on copper layers are obstacles too, because
-  they are real copper.
+  they are real copper, including text and graphics inside footprints.
+- Layer names are canonical: the pcbnew bridge reports `F.Cu`/`B.Cu` from
+  `GetStandardLayerName`, not the user name a board may set (`top_copper`,
+  `top_layer`). Without this a user-renamed copper layer was skipped and every
+  copper text obstacle was lost.
+- A pad sits on the layers the board reports: a through-hole pad on every
+  copper layer, an SMD pad only on its own layer.
 - Priority combines the net classification base, pad count and track width;
   power nets are not automatically above signal nets.
-- A* runs on a uniform grid with eight directions, a via cost for layer changes
-  and a bend cost; the search is deterministic and iteration-bounded. Diagonal
-  moves never cut a corner through a blocked cell. The iteration limit scales
-  with the grid size, so a dense board does not report a false failure.
+- A* runs on a uniform grid with eight directions, the octile heuristic, a via
+  cost for layer changes; the search is deterministic and iteration-bounded.
+  Diagonal moves never cut a corner through a blocked cell. The iteration limit
+  scales with the grid size, and a deadline stops the search between
+  expansions.
+- A through-hole pad accepts a path on any copper layer, so the search does not
+  force a needless via next to the pad.
 - Nets that fail in the first pass are retried after every other net is routed,
-  with the grid rebuilt from the routed copper and the clearance relaxed in
-  steps down to 0.75 of the net class clearance. The clearance is never relaxed
-  below that, because it is a hard rule.
+  with the grid rebuilt from the routed copper. The clearance is never relaxed:
+  it is a hard rule, not a cost.
 - A net with more than two pads is connected as a spanning tree: the nearest
-  unconnected pad is always connected to the set that is already connected. A
-  chain through the pads in list order can fail on a long jump even when every
-  pad has a short neighbour.
-- Grid cells are inflated by the clearance plus half the cell diagonal, so a
-  track that passes anywhere inside a cell, including a diagonal corner, cannot
-  violate the clearance. This trades some completion for zero clearance errors.
+  unconnected pad is always connected to the set that is already connected.
+  When the nearest pair fails, the next nearest source for that target is tried
+  before the target is dropped.
+- Grid cells are inflated by `max(clearance_net, clearance_obstacle) +
+  track_width/2 + step/2*sqrt(2)`, so a track that passes anywhere inside a
+  cell, including a diagonal corner, cannot violate the clearance. Edge
+  keepouts use `edge_clearance + track_width/2` the same way.
 - The grid is rebuilt per net: own-net copper is not an obstacle, every other
   net's copper is, including nets routed earlier in the same run. Cells are
   blocked when their square overlaps an obstacle, not only their centre. The
@@ -42,7 +54,10 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - Track generation keeps the final point exactly on the pad and inserts a
   45-degree elbow instead of moving the endpoint. An elbow that would land on
   the start point is skipped, so a repeated path point never becomes a
-  zero-length track.
+  zero-length track. Extra segments connect the real pad centre to the first
+  and last grid points, so the track lands on the pad.
+- A via keeps hole-to-hole distance from every other hole: pads of every net,
+  existing vias and vias placed earlier in the run.
 - Every net is routed with its own net class: a power net uses the power width
   and clearance, not the default signal values. The pcbnew bridge reports the
   net to net class mapping next to the class definitions.
@@ -53,7 +68,8 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - Pad obstacles use the real copper bounding box from pcbnew, so custom and
   rotated pads are not underestimated.
 - DRC PASS is only reported when `kicad-cli pcb drc` actually ran; unconnected
-  items or error-level violations make the result FAIL. With a baseline, DRC
+  items or error-level violations make the result FAIL. A clean DRC with
+  unrouted nets is reported as INCOMPLETE, never PASS. With a baseline, DRC
   runs on a pcbnew round-trip copy of the source board next to the routed
   board, so only violations introduced by the routing affect the status;
   pre-existing violations are reported separately. Violations are matched by
@@ -63,7 +79,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - New `route` CLI command and a Routing tab in the GUI workspace. The command
   takes `--step` for the grid step and `--time-limit` for the routing time
   budget.
-- New tests: `test_m15_autorouting.py` (46 tests).
+- New tests: `test_m15_autorouting.py`, `test_m15_bugfixes.py`.
 - Documentation: `docs/M15_ARCHITECTURE.md`.
 - Real-board validation: six KiCad demo boards pass DRC with no new violations;
   the unrouted multichannel board routes 9 nets with no short, clearance or
