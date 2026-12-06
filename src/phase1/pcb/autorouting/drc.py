@@ -26,6 +26,8 @@ WARNING = "WARNING"
 INFO = "INFO"
 NOT_VERIFIED = "NOT_VERIFIED"
 NOT_APPLICABLE = "NOT_APPLICABLE"
+# DRC is clean but the routing did not finish every net.
+INCOMPLETE = "INCOMPLETE"
 
 _ROUNDTRIP_SCRIPT = r'''
 import sys
@@ -123,11 +125,16 @@ def validate_routing(
     pcb_path: Path,
     kicad_cli: str | None = None,
     baseline_pcb: Path | None = None,
+    unrouted_nets: list[str] | None = None,
 ) -> RoutingValidation:
     """Run KiCad DRC on the routed PCB.
 
     With a baseline PCB the status reflects only new violations; without one
     the status reflects every violation on the routed board.
+
+    ``unrouted_nets`` lists the nets the router could not finish. DRC can be
+    clean while nets are still unrouted, so that case is reported as
+    INCOMPLETE instead of PASS: a clean DRC does not mean the board is routed.
     """
     try:
         report = run_kicad_drc(pcb_path, kicad_cli, schematic_parity=False)
@@ -139,11 +146,14 @@ def validate_routing(
         violation_count=len(report.violations),
         unconnected_count=len(report.unconnected_items),
     )
+    has_unrouted = bool(unrouted_nets)
 
     if baseline_pcb is None:
         validation.status = _status_for(
             report.violations, report.unconnected_items
         )
+        if validation.status == PASS and has_unrouted:
+            validation.status = INCOMPLETE
         validation.new_violations = list(report.violations)
         validation.new_violation_count = len(report.violations)
         return validation
@@ -219,4 +229,6 @@ def validate_routing(
     validation.new_violations = new_violations
     validation.new_violation_count = len(new_violations)
     validation.status = _status_for(new_violations, new_unconnected)
+    if validation.status == PASS and has_unrouted:
+        validation.status = INCOMPLETE
     return validation
