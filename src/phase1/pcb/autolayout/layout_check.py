@@ -68,12 +68,16 @@ def check_layout(
     components,
     board,
     nets=None,
+    fixed_rects: dict[str, Rect] | None = None,
 ) -> LayoutCheck:
     """Measure a placement and decide whether it may be routed.
 
     ``placements`` are ComponentPlacement records, ``components`` the
-    PlacementComponent records, ``board`` the board rectangle and ``nets`` an
-    optional list of (net name, [pad positions]) for a routing estimate.
+    PlacementComponent records, ``board`` the board rectangle, ``nets`` an
+    optional list of (net name, [pad positions]) for a routing estimate and
+    ``fixed_rects`` the courtyards of footprints that are not being placed
+    (PCB-only parts). Fixed parts are checked for overlap against the placed
+    parts, because a placed part must never land on a part that stays put.
     """
     check = LayoutCheck()
     by_ref = {c.reference: c for c in components}
@@ -111,6 +115,8 @@ def check_layout(
         rects[placement.reference] = footprint_rect(
             placement.x_mm, placement.y_mm, width, height,
             placement.rotation,
+            offset_x_mm=component.courtyard_offset_x_mm,
+            offset_y_mm=component.courtyard_offset_y_mm,
         )
 
     check.component_count = len(rects)
@@ -154,6 +160,21 @@ def check_layout(
                     "subject": f"{ref_a}/{ref_b}",
                     "message": "Courtyards overlap.",
                 })
+
+    # Fixed parts (PCB-only footprints) must not be covered by a placed part.
+    if fixed_rects:
+        for ref_a, rect_a in items:
+            for ref_fixed, rect_fixed in fixed_rects.items():
+                if _rects_overlap(rect_a, rect_fixed):
+                    check.overlap_count += 1
+                    check.findings.append({
+                        "kind": "OVERLAP_FIXED",
+                        "subject": f"{ref_a}/{ref_fixed}",
+                        "message": (
+                            "Placed courtyard overlaps a footprint that is "
+                            "not being placed."
+                        ),
+                    })
 
     # Routing estimate: Manhattan distance between consecutive pads of a net.
     if nets:

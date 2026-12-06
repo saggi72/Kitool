@@ -103,10 +103,24 @@ def rotated_bounds(width_mm: float, height_mm: float,
 
 
 def footprint_rect(x_mm: float, y_mm: float, width_mm: float,
-                   height_mm: float, rotation_deg: float = 0.0) -> Rect:
-    """Rectangle for a footprint centred at (x, y) with a rotation."""
+                   height_mm: float, rotation_deg: float = 0.0,
+                   offset_x_mm: float = 0.0,
+                   offset_y_mm: float = 0.0) -> Rect:
+    """Rectangle for a footprint centred at (x, y) with a rotation.
+
+    ``offset_x_mm`` and ``offset_y_mm`` move the courtyard centre away from the
+    footprint origin in the footprint's local frame; some courtyards are not
+    centred on the origin (a potentiometer courtyard includes the shaft).
+    """
     w, h = rotated_bounds(width_mm, height_mm, rotation_deg)
-    return Rect(x_mm - w / 2.0, y_mm - h / 2.0, w, h)
+    radians = math.radians(rotation_deg % 360.0)
+    cos_a = math.cos(radians)
+    sin_a = math.sin(radians)
+    # Local offset rotated into the board frame (same direction as the
+    # footprint rotation).
+    centre_x = x_mm + offset_x_mm * cos_a + offset_y_mm * sin_a
+    centre_y = y_mm - offset_x_mm * sin_a + offset_y_mm * cos_a
+    return Rect(centre_x - w / 2.0, centre_y - h / 2.0, w, h)
 
 
 @dataclass

@@ -1,4 +1,10 @@
 """PCB intelligent auto-layout package (M14)."""
+from .board_growth import (
+    BoardGrowthResult,
+    BoardGrowthStep,
+    board_as_dict,
+    grown_board_rect,
+)
 from .connectors import (
     ConnectorPlacement,
     ConnectorSpec,
@@ -206,6 +212,10 @@ __all__ = [
     "feedback_penalty",
     "footprint_rect",
     "forbidden_adjacency",
+    "BoardGrowthResult",
+    "BoardGrowthStep",
+    "board_as_dict",
+    "grown_board_rect",
     "LAYOUT_FAIL",
     "LAYOUT_PASS",
     "LAYOUT_WARNING",

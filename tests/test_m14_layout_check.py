@@ -157,3 +157,30 @@ def test_check_layout_routing_estimate():
     nets = [("N1", [(0.0, 0.0), (10.0, 5.0)])]
     check = check_layout(placements, components, BOARD, nets=nets)
     assert check.estimated_routing_mm == pytest.approx(15.0)
+
+
+def test_check_layout_detects_overlap_with_fixed_part():
+    # A placed part must not land on a PCB-only footprint that stays put.
+    from phase1.pcb.autolayout.geometry import footprint_rect
+
+    components = [_component("U1", 10.0, 10.0)]
+    placements = [_placement("U1", 50.0, 50.0)]
+    fixed = {"RV1": footprint_rect(52.0, 50.0, 10.0, 10.0)}
+    check = check_layout(
+        placements, components, BOARD, fixed_rects=fixed
+    )
+    assert check.status == LAYOUT_FAIL
+    assert check.overlap_count == 1
+    assert any(f["kind"] == "OVERLAP_FIXED" for f in check.findings)
+
+
+def test_check_layout_fixed_part_far_away_passes():
+    from phase1.pcb.autolayout.geometry import footprint_rect
+
+    components = [_component("U1", 10.0, 10.0)]
+    placements = [_placement("U1", 20.0, 20.0)]
+    fixed = {"RV1": footprint_rect(80.0, 80.0, 10.0, 10.0)}
+    check = check_layout(
+        placements, components, BOARD, fixed_rects=fixed
+    )
+    assert check.status == LAYOUT_PASS

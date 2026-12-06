@@ -24,6 +24,7 @@ class PCBNewError(RuntimeError):
 # Script run inside KiCad's Python. It prints one JSON object.
 _EXTRACT_SCRIPT = r'''
 import json
+import math
 import sys
 
 import pcbnew
@@ -122,6 +123,30 @@ def extract(path):
         cb = courtyard.BBox()
         fab = fp.GetCourtyard(pcbnew.F_Fab)
         fb = fab.BBox()
+        rotation = float(fp.GetOrientationDegrees())
+        # The courtyard bbox is in board coordinates, so it is already rotated.
+        # The local (unrotated) size is needed to rebuild the rectangle at a
+        # new rotation; swap the axes back for 90 and 270 degrees.
+        cw = mm(cb.GetWidth())
+        ch = mm(cb.GetHeight())
+        if round(rotation) % 180 == 90:
+            local_w, local_h = ch, cw
+        else:
+            local_w, local_h = cw, ch
+        # The courtyard is not always centred on the footprint origin (a
+        # potentiometer courtyard includes the shaft). Store the centre offset
+        # so the rectangle can be rebuilt at any rotation.
+        pos_x = mm(fp.GetPosition().x)
+        pos_y = mm(fp.GetPosition().y)
+        centre_dx = mm(cb.GetX()) + cw / 2.0 - pos_x
+        centre_dy = mm(cb.GetY()) + ch / 2.0 - pos_y
+        radians = math.radians(rotation)
+        cos_a = math.cos(radians)
+        sin_a = math.sin(radians)
+        # Rotate the board-frame offset back into the local frame: inverse of
+        # the rotation used by footprint_rect (rotate by -rotation).
+        local_dx = centre_dx * cos_a - centre_dy * sin_a
+        local_dy = centre_dx * sin_a + centre_dy * cos_a
         entry = {
             "reference": str(fp.GetReference()),
             "value": str(fp.GetValue()),
@@ -129,13 +154,17 @@ def extract(path):
             "library": str(fp.GetFPID().GetLibNickname()),
             "x_mm": mm(fp.GetPosition().x),
             "y_mm": mm(fp.GetPosition().y),
-            "rotation": float(fp.GetOrientationDegrees()),
+            "rotation": rotation,
             "layer": str(fp.GetLayerName()),
             "locked": bool(fp.IsLocked()),
             "dnp": bool(fp.IsDNP()),
             "path": str(fp.GetPath().AsString()),
-            "courtyard_w_mm": mm(cb.GetWidth()),
-            "courtyard_h_mm": mm(cb.GetHeight()),
+            "courtyard_w_mm": cw,
+            "courtyard_h_mm": ch,
+            "courtyard_local_w_mm": local_w,
+            "courtyard_local_h_mm": local_h,
+            "courtyard_local_dx_mm": local_dx,
+            "courtyard_local_dy_mm": local_dy,
             "courtyard_x_mm": mm(cb.GetX()),
             "courtyard_y_mm": mm(cb.GetY()),
             "fab_w_mm": mm(fb.GetWidth()),

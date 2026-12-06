@@ -73,7 +73,30 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - New `layout_check` module: a deterministic quality gate that measures fill
   ratio, spread, overlaps, parts outside the board and estimated routing
   length. A layout with overlaps or parts outside the board is FAIL and is not
-  exported.
+  exported. Footprints that exist on the PCB but not in the schematic are
+  passed as fixed rectangles, so a placed part that lands on one fails the
+  check.
+- New `board_growth` module: when a layout cannot be made valid on the given
+  outline, the board is grown step by step (10 mm, up to 5 steps). Growth only
+  extends the right and bottom edges, so the origin stays fixed. A step is
+  accepted only when the layout check passes and the solution has no hard
+  violations; when no step passes, nothing is exported. The new outline is
+  written to the exported PCB copy only.
+- Connector placement tries every position along its preferred edge in small
+  steps and falls back to the other edges when the edge is blocked, so a
+  connector never lands on a footprint that is not being placed.
+- Initial placement checks every position against the PCB-only footprints and
+  the parts already placed in the same run, so two placed parts never share a
+  position.
+- Courtyard sizes are stored unrotated: the pcbnew bridge reports the local
+  size next to the rotated bounding box, and the placement code applies the
+  rotation itself. Using the rotated box rotated it twice and swapped the axes,
+  which hid real overlaps.
+- Courtyard centre offsets are stored too: a potentiometer courtyard includes
+  the shaft, so its centre sits several millimetres from the footprint origin.
+  The offset is rotated with the footprint. Without it the layout check
+  measured the wrong rectangle and reported PASS while the exported board had
+  overlapping courtyards.
 - The best solution is exported to a PCB copy whenever an export path is given;
   M13 feedback runs on that copy only when requested.
 - Roles come from circuit roles, functional blocks and structural predicates;

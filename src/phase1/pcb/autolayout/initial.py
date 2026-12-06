@@ -38,7 +38,11 @@ def _component_rect(component: PlacementComponent,
                     rotation: float) -> Rect:
     width = component.courtyard_w_mm or 2.0
     height = component.courtyard_h_mm or 2.0
-    return footprint_rect(x_mm, y_mm, width, height, rotation)
+    return footprint_rect(
+        x_mm, y_mm, width, height, rotation,
+        offset_x_mm=component.courtyard_offset_x_mm,
+        offset_y_mm=component.courtyard_offset_y_mm,
+    )
 
 
 def _spiral_offsets(step_mm: float, count: int) -> list[tuple[float, float]]:
@@ -125,6 +129,54 @@ def _grid_offsets(members: list[str], by_ref, step_mm: float) -> list[tuple[floa
     return [offset_by_ref[ref] for ref in members if ref in offset_by_ref]
 
 
+def _find_free_position(
+    x_mm: float,
+    y_mm: float,
+    component: PlacementComponent,
+    keepouts: list[Rect],
+    board_rect: Rect,
+    step_mm: float,
+    placed_rects: list[Rect] | None = None,
+) -> tuple[float, float]:
+    """Move a position off any keepout or already placed part.
+
+    The first free position wins; when nothing is free the original position is
+    returned and the layout check reports the overlap.
+    """
+    blockers = list(keepouts) + list(placed_rects or [])
+    if not blockers:
+        return x_mm, y_mm
+    width = component.courtyard_w_mm or 2.0
+    height = component.courtyard_h_mm or 2.0
+
+    def _free(px: float, py: float) -> bool:
+        rect = footprint_rect(
+            px, py, width, height, component.rotation,
+            offset_x_mm=component.courtyard_offset_x_mm,
+            offset_y_mm=component.courtyard_offset_y_mm,
+        )
+        if not board_rect.contains_rect(rect):
+            return False
+        return not any(rect.intersects(blocker) for blocker in blockers)
+
+    if _free(x_mm, y_mm):
+        return x_mm, y_mm
+    for ring in range(1, 40):
+        radius = ring * step_mm
+        for dx, dy in (
+            (radius, 0.0), (-radius, 0.0), (0.0, radius), (0.0, -radius),
+            (radius, radius), (radius, -radius),
+            (-radius, radius), (-radius, -radius),
+        ):
+            px = min(max(x_mm + dx, board_rect.x_mm + 1.0),
+                     board_rect.right - 1.0)
+            py = min(max(y_mm + dy, board_rect.y_mm + 1.0),
+                     board_rect.bottom - 1.0)
+            if _free(px, py):
+                return px, py
+    return x_mm, y_mm
+
+
 def generate_initial_placement(
     components: list[PlacementComponent],
     groups,
@@ -133,10 +185,16 @@ def generate_initial_placement(
     connector_specs=None,
     seed: int = 42,
     step_mm: float = 2.0,
+    keepouts: list[Rect] | None = None,
 ) -> InitialPlacement:
-    """Generate a first placement for every component."""
+    """Generate a first placement for every component.
+
+    ``keepouts`` are courtyards of footprints that are not being placed; a
+    placed part must not land on them.
+    """
     random.seed(seed)
     by_ref = {c.reference: c for c in components}
+    keepouts = keepouts or []
 
     # Board rectangle.
     if isinstance(board, dict):
@@ -182,7 +240,9 @@ def generate_initial_placement(
         placed.add(component.reference)
 
     # 2. Connectors on their edges.
-    connector_placements = place_connectors(board, connector_specs or [])
+    connector_placements = place_connectors(
+        board, connector_specs or [], keepouts=keepouts
+    )
     for connector in connector_placements:
         if connector.reference in placed:
             continue
@@ -226,6 +286,14 @@ def generate_initial_placement(
                     board_rect.right - 1.0)
             y = min(max(y, board_rect.y_mm + 1.0),
                     board_rect.bottom - 1.0)
+            # Move off footprints that are not being placed and off parts that
+            # were already placed in this run.
+            x, y = _find_free_position(
+                x, y, component, keepouts, board_rect, step_mm,
+                placed_rects=placements_to_rects(
+                    placements, components
+                ).values(),
+            )
             placements.append(ComponentPlacement(
                 reference=ref,
                 x_mm=x,
@@ -254,6 +322,10 @@ def generate_initial_placement(
                     board_rect.right - 1.0)
             y = min(max(cy + dy, board_rect.y_mm + 1.0),
                     board_rect.bottom - 1.0)
+            x, y = _find_free_position(
+                x, y, component, keepouts, board_rect, step_mm,
+                placed_rects=placements_to_rects(placements, components).values(),
+            )
             placements.append(ComponentPlacement(
                 reference=component.reference,
                 x_mm=x,

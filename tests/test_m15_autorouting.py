@@ -246,6 +246,21 @@ def test_build_edge_obstacles_ring():
     assert all(o.kind == "BOARD_EDGE" for o in obstacles)
 
 
+def test_build_edge_obstacles_blocks_outside_grid_area():
+    # With grid bounds larger than the board, everything outside the outline
+    # must be blocked, not only the thin edge ring.
+    from phase1.pcb.autorouting import build_edge_obstacles
+
+    board = {"x_mm": 10.0, "y_mm": 10.0, "width_mm": 10.0, "height_mm": 10.0}
+    grid_bounds = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 30.0,
+                   "height_mm": 30.0}
+    obstacles = build_edge_obstacles(board, 0.5, grid_bounds=grid_bounds)
+    assert len(obstacles) == 8
+    # A point far outside the board but inside the grid area is covered.
+    far = [o for o in obstacles if o.contains_point(2.0, 2.0)]
+    assert far
+
+
 def test_routing_board_bounds_covers_pads():
     from phase1.pcb.autorouting.engine import _routing_board_bounds
 

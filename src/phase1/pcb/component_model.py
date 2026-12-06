@@ -78,6 +78,8 @@ class FootprintModel:
     height_mm: float | None = None
     courtyard_w_mm: float | None = None
     courtyard_h_mm: float | None = None
+    courtyard_offset_x_mm: float = 0.0
+    courtyard_offset_y_mm: float = 0.0
     fab_w_mm: float | None = None
     fab_h_mm: float | None = None
     pads: list[PadModel] = field(default_factory=list)
@@ -96,6 +98,8 @@ class FootprintModel:
             "height_mm": self.height_mm,
             "courtyard_w_mm": self.courtyard_w_mm,
             "courtyard_h_mm": self.courtyard_h_mm,
+            "courtyard_offset_x_mm": self.courtyard_offset_x_mm,
+            "courtyard_offset_y_mm": self.courtyard_offset_y_mm,
             "fab_w_mm": self.fab_w_mm,
             "fab_h_mm": self.fab_h_mm,
             "pads": [p.to_dict() for p in self.pads],
@@ -208,8 +212,14 @@ def build_footprint_model(footprint_data: dict | None, source: str = "pcbnew") -
         )
         for pad in footprint_data.get("pads", [])
     ]
-    courtyard_w = footprint_data.get("courtyard_w_mm")
-    courtyard_h = footprint_data.get("courtyard_h_mm")
+    # Use the local (unrotated) courtyard size: the placement code applies the
+    # rotation itself, so a rotated bbox would be rotated twice.
+    courtyard_w = footprint_data.get(
+        "courtyard_local_w_mm", footprint_data.get("courtyard_w_mm")
+    )
+    courtyard_h = footprint_data.get(
+        "courtyard_local_h_mm", footprint_data.get("courtyard_h_mm")
+    )
     status = VERIFIED if courtyard_w is not None and courtyard_h is not None else NEEDS_REVIEW
     return FootprintModel(
         fpid=str(footprint_data.get("fpid", "")),
@@ -218,6 +228,12 @@ def build_footprint_model(footprint_data: dict | None, source: str = "pcbnew") -
         height_mm=courtyard_h,
         courtyard_w_mm=courtyard_w,
         courtyard_h_mm=courtyard_h,
+        courtyard_offset_x_mm=float(
+            footprint_data.get("courtyard_local_dx_mm", 0.0)
+        ),
+        courtyard_offset_y_mm=float(
+            footprint_data.get("courtyard_local_dy_mm", 0.0)
+        ),
         fab_w_mm=footprint_data.get("fab_w_mm"),
         fab_h_mm=footprint_data.get("fab_h_mm"),
         pads=pads,

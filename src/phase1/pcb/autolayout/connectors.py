@@ -142,15 +142,66 @@ def _mating_region(x_mm: float, y_mm: float, edge: str,
     return {}
 
 
-def place_connectors(board, specs: list[ConnectorSpec]) -> list[ConnectorPlacement]:
-    """Place connectors along their preferred edges."""
+def place_connectors(
+    board,
+    specs: list[ConnectorSpec],
+    keepouts=None,
+) -> list[ConnectorPlacement]:
+    """Place connectors along their preferred edges.
+
+    ``keepouts`` are courtyards of footprints that are not being placed. A
+    connector is tried at every position along its preferred edge in small
+    steps; when the whole edge is blocked it falls back to the other edges.
+    """
+    from .geometry import footprint_rect
+
     x0, y0, width, height = _board_rect(board)
     if width <= 0 or height <= 0:
         return []
 
+    keepouts = list(keepouts or [])
+    slide_step_mm = 2.0
+
+    def _blocked(x_mm: float, y_mm: float, w_mm: float, h_mm: float,
+                 rotation: float) -> bool:
+        if not keepouts:
+            return False
+        rect = footprint_rect(x_mm, y_mm, w_mm, h_mm, rotation)
+        return any(rect.intersects(keepout) for keepout in keepouts)
+
+    def _edge_positions(edge: str, span_w: float, span_h: float,
+                        offset: float):
+        """Candidate centres along one edge, from the start of the edge."""
+        if edge == LEFT:
+            limit = height - offset - span_h
+            pos = offset
+            while pos <= limit:
+                yield (x0 + offset + span_w / 2.0,
+                       y0 + pos + span_h / 2.0, 0.0)
+                pos += slide_step_mm
+        elif edge == RIGHT:
+            limit = height - offset - span_h
+            pos = offset
+            while pos <= limit:
+                yield (x0 + width - offset - span_w / 2.0,
+                       y0 + pos + span_h / 2.0, 0.0)
+                pos += slide_step_mm
+        elif edge == TOP:
+            limit = width - offset - span_w
+            pos = offset
+            while pos <= limit:
+                yield (x0 + pos + span_w / 2.0,
+                       y0 + offset + span_h / 2.0, 90.0)
+                pos += slide_step_mm
+        else:  # BOTTOM
+            limit = width - offset - span_w
+            pos = offset
+            while pos <= limit:
+                yield (x0 + pos + span_w / 2.0,
+                       y0 + height - offset - span_h / 2.0, 90.0)
+                pos += slide_step_mm
+
     placements: list[ConnectorPlacement] = []
-    # Track how much of each edge is used.
-    used = {LEFT: 0.0, RIGHT: 0.0, TOP: 0.0, BOTTOM: 0.0}
 
     for spec in specs:
         w = spec.width_mm or 5.0
@@ -178,47 +229,56 @@ def place_connectors(board, specs: list[ConnectorSpec]) -> list[ConnectorPlaceme
                 edge = BOTTOM
 
         offset = spec.edge_offset_mm
-        final_rotation = (
-            spec.orientation if spec.orientation is not None else None
-        )
-        # A 90-degree rotation swaps the courtyard width and height.
-        rotated = (final_rotation if final_rotation is not None else 0.0)
-        if edge in (TOP, BOTTOM):
-            rotated = 90.0 if final_rotation is None else final_rotation
-        span_w = h if rotated % 180.0 == 90.0 else w
-        span_h = w if rotated % 180.0 == 90.0 else h
+        # Try the preferred edge first, then the others.
+        edge_order = [edge] + [
+            e for e in (BOTTOM, LEFT, RIGHT, TOP) if e != edge
+        ]
 
-        if edge == LEFT:
-            x = x0 + offset + span_w / 2.0
-            y = y0 + offset + used[LEFT] + span_h / 2.0
-            used[LEFT] += span_h + offset
-            rotation = 0.0
-        elif edge == RIGHT:
-            x = x0 + width - offset - span_w / 2.0
-            y = y0 + offset + used[RIGHT] + span_h / 2.0
-            used[RIGHT] += span_h + offset
-            rotation = 0.0
-        elif edge == TOP:
-            x = x0 + offset + used[TOP] + span_w / 2.0
-            y = y0 + offset + span_h / 2.0
-            used[TOP] += span_w + offset
-            rotation = 90.0
-        else:  # BOTTOM
-            x = x0 + offset + used[BOTTOM] + span_w / 2.0
-            y = y0 + height - offset - span_h / 2.0
-            used[BOTTOM] += span_w + offset
-            rotation = 90.0
+        chosen = None
+        for candidate_edge in edge_order:
+            if spec.orientation is not None:
+                rotation = spec.orientation
+            elif candidate_edge in (TOP, BOTTOM):
+                rotation = 90.0
+            else:
+                rotation = 0.0
+            span_w = h if rotation % 180.0 == 90.0 else w
+            span_h = w if rotation % 180.0 == 90.0 else h
+            for x, y, _ in _edge_positions(
+                candidate_edge, span_w, span_h, offset
+            ):
+                if not _blocked(x, y, w, h, rotation):
+                    chosen = (x, y, rotation, candidate_edge)
+                    break
+            if chosen is not None:
+                break
 
+        if chosen is None:
+            # Nothing free: keep the preferred edge start and let the layout
+            # check report the overlap.
+            rotation = (
+                spec.orientation if spec.orientation is not None
+                else (90.0 if edge in (TOP, BOTTOM) else 0.0)
+            )
+            span_w = h if rotation % 180.0 == 90.0 else w
+            span_h = w if rotation % 180.0 == 90.0 else h
+            first = next(_edge_positions(edge, span_w, span_h, offset))
+            chosen = (first[0], first[1], rotation, edge)
+
+        x, y, rotation, chosen_edge = chosen
         placements.append(ConnectorPlacement(
             reference=spec.reference,
             x_mm=x,
             y_mm=y,
-            rotation=spec.orientation if spec.orientation is not None else rotation,
-            edge=edge,
+            rotation=rotation,
+            edge=chosen_edge,
             mating_region=_mating_region(
-                x, y, edge, spec.mating_clearance_mm, w, h
+                x, y, chosen_edge, spec.mating_clearance_mm, w, h
             ),
-            reason=f"Placed on the {edge} edge for {spec.connector_class}.",
+            reason=(
+                f"Placed on the {chosen_edge} edge for "
+                f"{spec.connector_class}."
+            ),
         ))
 
     return placements

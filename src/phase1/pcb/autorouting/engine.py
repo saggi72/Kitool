@@ -152,21 +152,23 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
 def build_edge_obstacles(
     board: dict,
     edge_clearance_mm: float,
+    grid_bounds: dict | None = None,
 ) -> list[RoutingObstacle]:
-    """Build a keepout ring along the board edge.
+    """Build keepouts along the board edge.
 
     Tracks must stay at least ``edge_clearance_mm`` inside the board outline.
+    When ``grid_bounds`` is given (the extended routing area), four large
+    keepouts cover everything outside the outline, so a track cannot leave the
+    board through the extended area around the edge ring.
     """
-    if edge_clearance_mm <= 0:
-        return []
     x = float(board.get("x_mm", 0.0))
     y = float(board.get("y_mm", 0.0))
     w = float(board.get("width_mm", 0.0))
     h = float(board.get("height_mm", 0.0))
     if w <= 0 or h <= 0:
         return []
-    margin = edge_clearance_mm
-    return [
+    margin = max(edge_clearance_mm, 0.0)
+    obstacles = [
         RoutingObstacle("BOARD_EDGE", x - margin, y - margin,
                         w + 2 * margin, margin),
         RoutingObstacle("BOARD_EDGE", x - margin, y + h,
@@ -174,6 +176,22 @@ def build_edge_obstacles(
         RoutingObstacle("BOARD_EDGE", x - margin, y, margin, h),
         RoutingObstacle("BOARD_EDGE", x + w, y, margin, h),
     ]
+    if grid_bounds is not None:
+        gx = float(grid_bounds.get("x_mm", x))
+        gy = float(grid_bounds.get("y_mm", y))
+        gw = float(grid_bounds.get("width_mm", w))
+        gh = float(grid_bounds.get("height_mm", h))
+        # Everything outside the outline (plus margin) is blocked.
+        obstacles.extend([
+            RoutingObstacle("BOARD_EDGE", gx, gy, gw, y - margin - gy),
+            RoutingObstacle("BOARD_EDGE", gx, y + h + margin,
+                            gw, gy + gh - (y + h + margin)),
+            RoutingObstacle("BOARD_EDGE", gx, y - margin,
+                            x - margin - gx, h + 2 * margin),
+            RoutingObstacle("BOARD_EDGE", x + w + margin, y - margin,
+                            gx + gw - (x + w + margin), h + 2 * margin),
+        ])
+    return obstacles
 
 
 def _geometry_obstacles(
@@ -275,7 +293,11 @@ def route_nets(
         model.design_settings.copper_edge_clearance_mm or 0.0
     )
     # Edge keepouts follow the real board outline, not the extended grid area.
-    obstacles.extend(build_edge_obstacles(model.board, edge_clearance))
+    # The extended area outside the outline is blocked as well, so a track
+    # cannot leave the board through the margin around the edge ring.
+    obstacles.extend(
+        build_edge_obstacles(model.board, edge_clearance, grid_bounds=board)
+    )
 
     ranked = rank_nets([n for n in nets if n.name in needs_routing])
     if max_nets is not None:

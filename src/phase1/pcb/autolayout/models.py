@@ -130,6 +130,9 @@ class PlacementComponent:
     courtyard_h_mm: float | None = None
     courtyard_x_mm: float | None = None
     courtyard_y_mm: float | None = None
+    # Courtyard centre offset from the footprint origin, in the local frame.
+    courtyard_offset_x_mm: float = 0.0
+    courtyard_offset_y_mm: float = 0.0
     pad_count: int = 0
     pad_nets: list[str] = field(default_factory=list)
 
@@ -171,6 +174,8 @@ class PlacementComponent:
             "electrical_criticality": self.electrical_criticality,
             "courtyard_w_mm": self.courtyard_w_mm,
             "courtyard_h_mm": self.courtyard_h_mm,
+            "courtyard_offset_x_mm": self.courtyard_offset_x_mm,
+            "courtyard_offset_y_mm": self.courtyard_offset_y_mm,
             "courtyard_x_mm": self.courtyard_x_mm,
             "courtyard_y_mm": self.courtyard_y_mm,
             "pad_count": self.pad_count,
@@ -333,6 +338,11 @@ class OptimizationConfig:
     candidates: int = 3
     rotation_step_deg: float = 90.0
     move_step_mm: float = 2.0
+    # Board growth: when a layout cannot be made valid on the given outline,
+    # the board is grown step by step until it fits or the limit is reached.
+    grow_board: bool = True
+    grow_step_mm: float = 10.0
+    grow_max_steps: int = 5
 
     def to_dict(self) -> dict:
         return {
@@ -345,6 +355,9 @@ class OptimizationConfig:
             "candidates": self.candidates,
             "rotation_step_deg": self.rotation_step_deg,
             "move_step_mm": self.move_step_mm,
+            "grow_board": self.grow_board,
+            "grow_step_mm": self.grow_step_mm,
+            "grow_max_steps": self.grow_max_steps,
         }
 
 

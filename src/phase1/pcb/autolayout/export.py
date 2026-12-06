@@ -27,6 +27,7 @@ import pcbnew
 source = sys.argv[1]
 output = sys.argv[2]
 placements = json.loads(sys.argv[3])
+outline = json.loads(sys.argv[4]) if len(sys.argv) > 4 else None
 
 board = pcbnew.LoadBoard(source)
 by_ref = {str(fp.GetReference()): fp for fp in board.GetFootprints()}
@@ -50,6 +51,31 @@ for entry in placements:
     if entry.get("layer"):
         fp.SetLayer(board.GetLayerID(entry["layer"]))
     applied.append(reference)
+
+# Replace the board outline when the board was grown.
+if outline:
+    to_remove = []
+    for drawing in board.GetDrawings():
+        if drawing.GetLayerName() == "Edge.Cuts":
+            to_remove.append(drawing)
+    for drawing in to_remove:
+        board.Remove(drawing)
+    x = outline["x_mm"]
+    y = outline["y_mm"]
+    w = outline["width_mm"]
+    h = outline["height_mm"]
+    corners = [(x, y), (x + w, y), (x + w, y + h), (x, y + h)]
+    for i in range(4):
+        segment = pcbnew.PCB_SHAPE(board)
+        segment.SetShape(pcbnew.SHAPE_T_SEGMENT)
+        segment.SetLayer(pcbnew.Edge_Cuts)
+        segment.SetStart(pcbnew.VECTOR2I(
+            pcbnew.FromMM(corners[i][0]), pcbnew.FromMM(corners[i][1])))
+        segment.SetEnd(pcbnew.VECTOR2I(
+            pcbnew.FromMM(corners[(i + 1) % 4][0]),
+            pcbnew.FromMM(corners[(i + 1) % 4][1])))
+        segment.SetWidth(pcbnew.FromMM(0.1))
+        board.Add(segment)
 
 pcbnew.SaveBoard(output, board)
 
@@ -113,8 +139,13 @@ def export_solution(
     output_pcb: Path,
     bridge: PCBNewBridge | None = None,
     allow_locked: bool = False,
+    board_outline: dict | None = None,
 ) -> ExportResult:
-    """Apply a solution to a copy of the source PCB."""
+    """Apply a solution to a copy of the source PCB.
+
+    ``board_outline`` replaces the board outline in the copy; it is used when
+    the board was grown to fit the layout. The source PCB is never modified.
+    """
     source_pcb = Path(source_pcb).resolve()
     output_pcb = Path(output_pcb).resolve()
     if not source_pcb.is_file():
@@ -141,7 +172,7 @@ def export_solution(
     python = bridge.resolve_python()
     proc = subprocess.run(
         [python, "-c", _APPLY_SCRIPT, str(source_pcb), str(output_pcb),
-         json.dumps(payload)],
+         json.dumps(payload), json.dumps(board_outline)],
         capture_output=True, text=True, timeout=bridge.timeout,
     )
     if proc.returncode != 0:

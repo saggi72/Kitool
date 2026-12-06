@@ -11,11 +11,17 @@ from pathlib import Path
 
 from ... import __version__
 from ..project import load_pcb_project
+from .board_growth import (
+    BoardGrowthResult,
+    BoardGrowthStep,
+    board_as_dict,
+    grown_board_rect,
+)
 from .connectors import connector_specs_from_components
 from .constraints import evaluate_hard_constraints, evaluate_soft_constraints
 from .export import ExportResult, export_solution
 from .feedback import FeedbackResult, feedback_penalty, review_candidate
-from .geometry import Rect
+from .geometry import Rect, footprint_rect
 from .groups import build_placement_groups, group_membership
 from .initial import generate_initial_placement, placements_to_rects
 from .layout_check import LAYOUT_FAIL, LayoutCheck, check_layout
@@ -51,6 +57,7 @@ class AutoLayoutResult:
     solutions: list[PlacementSolution] = field(default_factory=list)
     ranking: RankingResult | None = None
     layout_check: LayoutCheck | None = None
+    growth: BoardGrowthResult | None = None
     feedback: FeedbackResult | None = None
     export: ExportResult | None = None
     reason: str = ""
@@ -75,6 +82,7 @@ class AutoLayoutResult:
             "layout_check": (
                 self.layout_check.to_dict() if self.layout_check else None
             ),
+            "growth": self.growth.to_dict() if self.growth else None,
             "feedback": self.feedback.to_dict() if self.feedback else None,
             "export": self.export.to_dict() if self.export else None,
         }
@@ -94,6 +102,55 @@ def _board_rect(board) -> Rect:
         float(getattr(board, "width_mm", 0.0)),
         float(getattr(board, "height_mm", 0.0)),
     )
+
+
+def _fixed_footprint_rects(context, components) -> dict[str, Rect]:
+    """Courtyards of PCB footprints that are not in the placement set.
+
+    These parts keep their original position, so a placed part must not land on
+    them. The data comes from the PCB file itself: the M12 project only holds
+    the schematic components, and a board can carry footprints that are not in
+    the schematic (for example the other channels of a multi-channel board).
+    """
+    from ..pcbnew_bridge import PCBNewBridge, PCBNewError
+
+    pcb_path = context.options.pcb_path
+    if pcb_path is None:
+        return {}
+    bridge = PCBNewBridge()
+    if not bridge.available():
+        return {}
+    try:
+        data = bridge.extract(pcb_path)
+    except PCBNewError:
+        return {}
+
+    placed_refs = {c.reference for c in components}
+    rects: dict[str, Rect] = {}
+    for fp in data.get("footprints", []):
+        reference = str(fp.get("reference", ""))
+        if not reference or reference in placed_refs:
+            continue
+        # Use the local (unrotated) courtyard size: footprint_rect applies the
+        # rotation itself.
+        width = float(fp.get(
+            "courtyard_local_w_mm", fp.get("courtyard_w_mm", 0.0)
+        ))
+        height = float(fp.get(
+            "courtyard_local_h_mm", fp.get("courtyard_h_mm", 0.0)
+        ))
+        if width <= 0 or height <= 0:
+            continue
+        rects[reference] = footprint_rect(
+            float(fp.get("x_mm", 0.0)),
+            float(fp.get("y_mm", 0.0)),
+            width,
+            height,
+            float(fp.get("rotation", 0.0)),
+            offset_x_mm=float(fp.get("courtyard_local_dx_mm", 0.0)),
+            offset_y_mm=float(fp.get("courtyard_local_dy_mm", 0.0)),
+        )
+    return rects
 
 
 def build_placement_components(context, roles, membership) -> list[PlacementComponent]:
@@ -120,6 +177,8 @@ def build_placement_components(context, roles, membership) -> list[PlacementComp
             priority_category=comp.priority_category,
             courtyard_w_mm=comp.footprint.courtyard_w_mm,
             courtyard_h_mm=comp.footprint.courtyard_h_mm,
+            courtyard_offset_x_mm=comp.footprint.courtyard_offset_x_mm,
+            courtyard_offset_y_mm=comp.footprint.courtyard_offset_y_mm,
             courtyard_x_mm=comp.footprint.courtyard_w_mm,
             courtyard_y_mm=comp.footprint.courtyard_h_mm,
             pad_count=len(comp.footprint.pads),
@@ -176,51 +235,128 @@ def run_auto_layout(
     components = build_placement_components(context, roles, membership)
     result.components = components
 
-    # 4. Initial placement.
+    # 4. Initial placement, optimization and layout check, growing the board
+    # when the layout cannot be made valid on the given outline. Footprints
+    # that are not being placed keep their position, so their courtyards are
+    # keepouts from the first placement on.
+    fixed_rects = _fixed_footprint_rects(context, components)
     specs = connector_specs_from_components(
         context.extras["layout_result"].pcb_project.components
     )
-    initial = generate_initial_placement(
-        components, groups, zones, board, specs, seed=config.seed
+    board_rect = _board_rect(board)
+    growth = BoardGrowthResult(
+        original_width_mm=board_rect.width_mm,
+        original_height_mm=board_rect.height_mm,
+        final_width_mm=board_rect.width_mm,
+        final_height_mm=board_rect.height_mm,
     )
-    result.initial = initial
-    if initial.status != "PLACED":
+    result.growth = growth
+
+    max_steps = config.grow_max_steps if config.grow_board else 0
+    attempt = None
+    best_attempt = None
+    for step in range(0, max_steps + 1):
+        candidate_rect = grown_board_rect(
+            board_rect, step, config.grow_step_mm
+        )
+        candidate_board = board_as_dict(candidate_rect)
+        attempt = _attempt_layout(
+            context, components, groups, candidate_board, specs,
+            fixed_rects, config,
+        )
+        if attempt is None:
+            growth.steps.append(BoardGrowthStep(
+                step=step,
+                width_mm=candidate_rect.width_mm,
+                height_mm=candidate_rect.height_mm,
+                hard_violations=-1,
+                layout_status="INFEASIBLE",
+                accepted=False,
+            ))
+            continue
+        zones, initial, optimization, solution, layout_check = attempt
+        valid = (
+            layout_check.status != LAYOUT_FAIL
+            and solution.status == SOLUTION_VALID
+        )
+        growth.steps.append(BoardGrowthStep(
+            step=step,
+            width_mm=candidate_rect.width_mm,
+            height_mm=candidate_rect.height_mm,
+            hard_violations=optimization.best_evaluation.hard_violations,
+            layout_status=layout_check.status,
+            accepted=valid,
+        ))
+        if best_attempt is None or (
+            optimization.best_evaluation.hard_violations
+            < best_attempt[2].best_evaluation.hard_violations
+        ):
+            best_attempt = attempt
+        if valid:
+            break
+
+    if attempt is None:
         result.status = SOLUTION_INFEASIBLE
-        result.reason = initial.reason
+        result.reason = "No placement could be generated on any board size."
         return result
 
-    # 5. Optimization.
-    board_rect = _board_rect(board)
-    optimization = optimize_placement(
-        initial.placements, components, groups, zones, board_rect, config
-    )
+    zones, initial, optimization, solution, layout_check = attempt
+    result.zones = zones
+    result.initial = initial
     result.optimization = optimization
-
-    # 6. Build a solution from the best placement.
-    solution = _build_solution(
-        optimization, components, groups, zones, context, config
-    )
     result.solutions = [solution]
-
-    # 7. Ranking.
-    result.ranking = rank_candidates(result.solutions)
-
-    # 8. Layout quality check: a layout that fails must not be routed.
-    layout_check = check_layout(
-        solution.component_placements, components, board
-    )
     result.layout_check = layout_check
-    if layout_check.status == LAYOUT_FAIL:
+    growth.final_width_mm = growth.steps[-1].width_mm
+    growth.final_height_mm = growth.steps[-1].height_mm
+
+    if layout_check.status == LAYOUT_FAIL or solution.status != SOLUTION_VALID:
+        # Nothing passed: report the least-bad attempt and do not export.
+        if best_attempt is not None and best_attempt is not attempt:
+            zones, initial, optimization, solution, layout_check = best_attempt
+            result.zones = zones
+            result.initial = initial
+            result.optimization = optimization
+            result.solutions = [solution]
+            result.layout_check = layout_check
+        growth.status = "FAILED"
+        growth.reason = (
+            "Layout still has hard violations after "
+            f"{len(growth.steps)} board sizes."
+        )
         solution.status = SOLUTION_INVALID
         result.status = SOLUTION_INVALID
         result.reason = "Layout quality check failed; not exported."
         return result
 
-    # 9. Export the best solution to a PCB copy.
+    if len(growth.steps) > 1:
+        growth.status = "GROWN"
+        growth.reason = (
+            f"Board grown from {growth.original_width_mm:.0f}x"
+            f"{growth.original_height_mm:.0f} mm to "
+            f"{growth.final_width_mm:.0f}x{growth.final_height_mm:.0f} mm."
+        )
+    else:
+        growth.status = "NOT_NEEDED"
+
+    # 5. Ranking.
+    result.ranking = rank_candidates(result.solutions)
+
+    # 6. Export the best solution to a PCB copy. When the board was grown, the
+    # new outline is written to the copy; the source PCB is never modified.
     if export_path is not None and pcb_path is not None:
-        export = export_solution(pcb_path, solution, export_path)
+        outline = None
+        if growth.grown:
+            outline = {
+                "x_mm": board_rect.x_mm,
+                "y_mm": board_rect.y_mm,
+                "width_mm": growth.final_width_mm,
+                "height_mm": growth.final_height_mm,
+            }
+        export = export_solution(
+            pcb_path, solution, export_path, board_outline=outline
+        )
         result.export = export
-        # 10. M13 feedback on the exported candidate.
+        # 7. M13 feedback on the exported candidate.
         if run_feedback and export.ok:
             feedback = review_candidate(
                 export_path,
@@ -244,6 +380,44 @@ def run_auto_layout(
         result.status = solution.status
 
     return result
+
+
+def _attempt_layout(
+    context,
+    components,
+    groups,
+    board,
+    specs,
+    fixed_rects,
+    config: OptimizationConfig,
+):
+    """Run zones, initial placement, optimization and the layout check.
+
+    Returns (zones, initial, optimization, solution, layout_check) or None when
+    the board cannot hold a placement at all.
+    """
+    zones = allocate_zones(board, groups)
+    if zones.status == "INFEASIBLE":
+        return None
+    initial = generate_initial_placement(
+        components, groups, zones, board, specs, seed=config.seed,
+        keepouts=list(fixed_rects.values()),
+    )
+    if initial.status != "PLACED":
+        return None
+    board_rect = _board_rect(board)
+    optimization = optimize_placement(
+        initial.placements, components, groups, zones, board_rect, config,
+        keepouts=list(fixed_rects.values()),
+    )
+    solution = _build_solution(
+        optimization, components, groups, zones, context, config
+    )
+    layout_check = check_layout(
+        solution.component_placements, components, board,
+        fixed_rects=fixed_rects,
+    )
+    return zones, initial, optimization, solution, layout_check
 
 
 def _build_solution(

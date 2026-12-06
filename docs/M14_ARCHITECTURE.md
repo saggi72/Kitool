@@ -15,6 +15,7 @@ pcb/autolayout/
 ├── initial.py      initial placement (connectors, groups, shelf-packed members)
 ├── optimizer.py    simulated annealing over position and rotation
 ├── layout_check.py layout quality gate before routing
+├── board_growth.py board growth until the layout fits
 ├── routing.py      routing-aware estimation (Manhattan, congestion)
 ├── power.py        power path and thermal estimation
 ├── feedback.py     M13 review feedback
@@ -140,6 +141,23 @@ reserves a large part's footprint, so a group stays compact instead of being
 spread over a uniform large grid. Offsets are returned in the caller's member
 order.
 
+Every placement is checked against two sets of blockers: the courtyards of
+footprints that are not being placed (PCB-only parts) and the parts already
+placed in the same run. A blocked position is moved outward in rings until it
+is free, so two placed parts never share a position.
+
+Courtyard sizes are stored unrotated. The pcbnew bridge reports the local
+courtyard size next to the rotated bounding box, and the placement code applies
+the rotation itself; using the rotated box would rotate it twice and swap the
+axes.
+
+A courtyard is not always centred on the footprint origin: a potentiometer
+courtyard includes the shaft, so its centre sits several millimetres away from
+the origin. The bridge reports that offset in the local frame and the placement
+code rotates it with the footprint. Without the offset, the layout check
+measured the wrong rectangle and reported PASS while the exported board had
+overlapping courtyards.
+
 ## Layout quality check
 
 `check_layout` runs after optimization and before export. It measures the
@@ -156,6 +174,23 @@ placement and decides whether it may be routed:
 A layout with any overlap or any part outside the board is FAIL and is not
 exported. A dense or spread layout is WARNING and is reported. The check never
 claims electrical quality; it only measures geometry.
+
+Footprints that exist on the PCB but not in the schematic keep their position.
+Their courtyards are passed to the check as fixed rectangles, so a placed part
+that lands on one is reported as `OVERLAP_FIXED` and fails the check.
+
+## Board growth
+
+When a layout cannot be made valid on the given outline, the board is grown
+step by step (`grow_step_mm`, default 10 mm, up to `grow_max_steps`, default 5).
+Growth only extends the right and bottom edges, so the origin stays fixed and
+every existing coordinate remains valid. Each step runs the full placement and
+optimization again; a step is accepted only when the layout check passes and
+the solution has no hard violations. When no step passes, the least-bad attempt
+is reported and nothing is exported.
+
+The original outline is never modified. When the board was grown, the new
+outline is written to the exported PCB copy only.
 
 ## Limitations
 
