@@ -92,6 +92,8 @@ class DesignSettings:
     min_clearance_mm: float | None = None
     copper_edge_clearance_mm: float | None = None
     solder_mask_expansion_mm: float | None = None
+    hole_to_hole_min_mm: float | None = None
+    hole_clearance_mm: float | None = None
 
     def to_dict(self) -> dict:
         return {
@@ -101,6 +103,8 @@ class DesignSettings:
             "min_clearance_mm": self.min_clearance_mm,
             "copper_edge_clearance_mm": self.copper_edge_clearance_mm,
             "solder_mask_expansion_mm": self.solder_mask_expansion_mm,
+            "hole_to_hole_min_mm": self.hole_to_hole_min_mm,
+            "hole_clearance_mm": self.hole_clearance_mm,
         }
 
 
@@ -182,6 +186,10 @@ def analyze_pcb(
 ) -> PCBAnalysisModel:
     """Extract and normalize PCB data for review."""
     pcb_path = Path(pcb_path).resolve()
+    # Check the file before the interpreter: a missing file is a missing file
+    # whether or not KiCad is installed, and the error must say so.
+    if not pcb_path.is_file():
+        raise PCBNewError(f"PCB file does not exist: {pcb_path}")
     bridge = bridge or PCBNewBridge()
     if not bridge.available():
         raise PCBNewError(
@@ -208,6 +216,8 @@ def analyze_pcb(
         min_clearance_mm=settings.get("min_clearance_mm"),
         copper_edge_clearance_mm=settings.get("copper_edge_clearance_mm"),
         solder_mask_expansion_mm=settings.get("solder_mask_expansion_mm"),
+        hole_to_hole_min_mm=settings.get("hole_to_hole_min_mm"),
+        hole_clearance_mm=settings.get("hole_clearance_mm"),
     )
 
     for track in data.get("tracks", []):

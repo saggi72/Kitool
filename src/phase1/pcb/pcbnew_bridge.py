@@ -34,10 +34,59 @@ def mm(value):
     return float(pcbnew.ToMM(value))
 
 
+def standard_layer(board, layer_id):
+    """Canonical layer name (F.Cu, B.Cu, ...), not the user name.
+
+    KiCad lets a user rename a copper layer (top_copper, top_layer, ...).
+    GetLayerName returns that user name, so the router would not recognise the
+    layer. GetStandardLayerName always returns the canonical name.
+    """
+    try:
+        return str(board.GetStandardLayerName(layer_id))
+    except Exception:
+        return str(board.GetLayerName(layer_id))
+
+
+def copper_layer_ids(board):
+    """Enabled copper layer ids in board order."""
+    ids = []
+    for layer_id in range(pcbnew.PCB_LAYER_ID_COUNT):
+        try:
+            if board.IsLayerEnabled(layer_id) and pcbnew.IsCopperLayer(layer_id):
+                ids.append(layer_id)
+        except Exception:
+            continue
+    return ids
+
+
+def pad_layers(board, pad):
+    """Canonical copper layer names a pad sits on."""
+    names = []
+    try:
+        layer_set = pad.GetLayerSet()
+    except Exception:
+        layer_set = None
+    for layer_id in copper_layer_ids(board):
+        try:
+            if layer_set is not None and layer_set.Contains(layer_id):
+                names.append(standard_layer(board, layer_id))
+        except Exception:
+            continue
+    if not names:
+        # Fall back to the single layer the pad reports.
+        try:
+            names.append(standard_layer(board, pad.GetLayer()))
+        except Exception:
+            pass
+    return names
+
+
 def extract(path):
     board = pcbnew.LoadBoard(path)
     settings = board.GetDesignSettings()
     bbox = board.GetBoardEdgesBoundingBox()
+    copper_ids = copper_layer_ids(board)
+    copper_names = [standard_layer(board, layer_id) for layer_id in copper_ids]
 
     result = {
         "kicad_version": pcbnew.GetBuildVersion(),
@@ -48,6 +97,7 @@ def extract(path):
             "height_mm": mm(bbox.GetHeight()),
             "thickness_mm": mm(settings.GetBoardThickness()),
             "copper_layers": int(board.GetCopperLayerCount()),
+            "copper_layer_names": copper_names,
             "track_count": len(board.GetTracks()),
             "zone_count": len(board.Zones()),
         },
@@ -69,6 +119,8 @@ def extract(path):
         ("m_MinClearance", "min_clearance_mm"),
         ("m_CopperEdgeClearance", "copper_edge_clearance_mm"),
         ("m_SolderMaskExpansion", "solder_mask_expansion_mm"),
+        ("m_HoleToHoleMin", "hole_to_hole_min_mm"),
+        ("m_HoleClearance", "hole_clearance_mm"),
     ):
         if hasattr(settings, attr):
             result["design_settings"][key] = mm(getattr(settings, attr))
@@ -120,7 +172,7 @@ def extract(path):
                 "end_x_mm": mm(item.GetEnd().x),
                 "end_y_mm": mm(item.GetEnd().y),
                 "width_mm": mm(item.GetWidth()),
-                "layer": str(item.GetLayerName()),
+                "layer": standard_layer(board, item.GetLayer()),
                 "net": str(item.GetNetname()),
                 "uuid": str(item.m_Uuid.AsString()) if hasattr(item, "m_Uuid") else "",
             })
@@ -129,36 +181,37 @@ def extract(path):
     for zone in board.Zones():
         result["zones"].append({
             "net": str(zone.GetNetname()),
-            "layer": str(zone.GetLayerName()),
+            "layer": standard_layer(board, zone.GetLayer()),
             "filled": bool(zone.IsFilled()),
             "priority": int(zone.GetAssignedPriority()) if hasattr(zone, "GetAssignedPriority") else 0,
         })
 
     # Drawings on copper layers: text and graphics are real copper, so a
-    # track must not run over them.
-    copper_layer_names = {
-        str(board.GetLayerName(i)) for i in range(pcbnew.PCB_LAYER_ID_COUNT)
-        if board.IsLayerEnabled(i) and pcbnew.IsCopperLayer(i)
-    }
-    for drawing in board.GetDrawings():
+    # track must not run over them. Layer names are canonical, otherwise a
+    # user-renamed copper layer would be skipped and the obstacle lost.
+    def add_drawing(drawing, owner=""):
         try:
-            layer_name = str(drawing.GetLayerName())
+            layer_id = drawing.GetLayer()
         except Exception:
-            continue
-        if layer_name not in copper_layer_names:
-            continue
+            return
+        if layer_id not in copper_ids:
+            return
         try:
-            bbox = drawing.GetBoundingBox()
+            dbbox = drawing.GetBoundingBox()
         except Exception:
-            continue
+            return
         result["copper_drawings"].append({
             "kind": str(drawing.GetClass()),
-            "layer": layer_name,
-            "x_mm": mm(bbox.GetX()),
-            "y_mm": mm(bbox.GetY()),
-            "width_mm": mm(bbox.GetWidth()),
-            "height_mm": mm(bbox.GetHeight()),
+            "layer": standard_layer(board, layer_id),
+            "x_mm": mm(dbbox.GetX()),
+            "y_mm": mm(dbbox.GetY()),
+            "width_mm": mm(dbbox.GetWidth()),
+            "height_mm": mm(dbbox.GetHeight()),
+            "owner": owner,
         })
+
+    for drawing in board.GetDrawings():
+        add_drawing(drawing)
 
     # Footprints
     for fp in board.GetFootprints():
@@ -190,6 +243,17 @@ def extract(path):
         # the rotation used by footprint_rect (rotate by -rotation).
         local_dx = centre_dx * cos_a - centre_dy * sin_a
         local_dy = centre_dx * sin_a + centre_dy * cos_a
+
+        # Text and graphics inside the footprint can sit on a copper layer
+        # too (for example a copper logo or a reference on copper).
+        for item in fp.GraphicalItems():
+            add_drawing(item, owner=str(fp.GetReference()))
+        for text_item in (fp.Reference(), fp.Value()):
+            try:
+                add_drawing(text_item, owner=str(fp.GetReference()))
+            except Exception:
+                pass
+
         entry = {
             "reference": str(fp.GetReference()),
             "value": str(fp.GetValue()),
@@ -198,7 +262,7 @@ def extract(path):
             "x_mm": mm(fp.GetPosition().x),
             "y_mm": mm(fp.GetPosition().y),
             "rotation": rotation,
-            "layer": str(fp.GetLayerName()),
+            "layer": standard_layer(board, fp.GetLayer()),
             "locked": bool(fp.IsLocked()),
             "dnp": bool(fp.IsDNP()),
             "path": str(fp.GetPath().AsString()),
@@ -227,6 +291,7 @@ def extract(path):
                     "shape": int(p.GetShape()),
                     "attribute": int(p.GetAttribute()),
                     "drill_mm": mm(p.GetDrillSize().x) if p.GetDrillSize().x else 0.0,
+                    "layers": pad_layers(board, p),
                 }
                 for p in fp.Pads()
             ],

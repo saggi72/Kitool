@@ -48,10 +48,30 @@ class RoutingPad:
     height_mm: float = 0.0
     layer: str = ""
     shape: int = 0
+    layers: list[str] = field(default_factory=list)
+    drill_mm: float = 0.0
 
     @property
     def center(self) -> tuple[float, float]:
         return (self.x_mm, self.y_mm)
+
+    @property
+    def is_through_hole(self) -> bool:
+        """A pad with a drill goes through every copper layer."""
+        return self.drill_mm > 0.0
+
+    @property
+    def copper_layers(self) -> list[str]:
+        """Copper layers the pad sits on.
+
+        A through-hole pad sits on every layer; an SMD pad only on the layers
+        the board reports for it.
+        """
+        if self.is_through_hole:
+            return list(self.layers) if self.layers else [self.layer]
+        if self.layers:
+            return list(self.layers)
+        return [self.layer] if self.layer else []
 
     def to_dict(self) -> dict:
         return {
@@ -63,6 +83,8 @@ class RoutingPad:
             "width_mm": round(self.width_mm, 4),
             "height_mm": round(self.height_mm, 4),
             "layer": self.layer,
+            "layers": list(self.layers),
+            "drill_mm": round(self.drill_mm, 4),
             "shape": self.shape,
         }
 
@@ -110,6 +132,11 @@ class RoutingObstacle:
     layer: str = ""
     net: str = ""
     reference: str = ""
+    # Clearance of the obstacle's own net class. KiCad uses the larger of the
+    # two clearances, so the router must know this value.
+    clearance_mm: float = 0.0
+    # Drill diameter for pads and vias, 0 for copper without a hole.
+    drill_mm: float = 0.0
 
     @property
     def right(self) -> float:
@@ -129,6 +156,8 @@ class RoutingObstacle:
             layer=self.layer,
             net=self.net,
             reference=self.reference,
+            clearance_mm=self.clearance_mm,
+            drill_mm=self.drill_mm,
         )
 
     def contains_point(self, x_mm: float, y_mm: float) -> bool:
@@ -145,6 +174,8 @@ class RoutingObstacle:
             "layer": self.layer,
             "net": self.net,
             "reference": self.reference,
+            "clearance_mm": round(self.clearance_mm, 4),
+            "drill_mm": round(self.drill_mm, 4),
         }
 
 
