@@ -60,7 +60,7 @@ def window(qtbot):
 
 
 def test_main_window_builds(window):
-    assert window.tabs.count() == 12
+    assert window.tabs.count() == 13
     assert window.project_dock is not None
     assert window.properties_dock is not None
     assert window.log_dock is not None
@@ -73,6 +73,8 @@ def test_main_window_tabs(window):
     assert "AI Assistant" in titles
     assert "Datasheets" in titles
     assert "Schematic" in titles
+    assert "Auto-Layout" in titles
+    assert "Routing" in titles
 
 
 def test_main_window_theme_toggle(window):

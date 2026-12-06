@@ -237,6 +237,18 @@ def write_structured_output(
             pcb_path=ctx.options.pcb_path,
             schematic_path=ctx.schematic,
         )
+
+    # M15 auto-routing output in a dedicated subdirectory.
+    autorouting_result = ctx.extras.get("autorouting_result")
+    if autorouting_result is not None:
+        from ..pcb.autorouting.report import write_routing_output
+
+        write_routing_output(
+            out_dir,
+            autorouting_result,
+            pcb_path=ctx.options.pcb_path,
+            schematic_path=ctx.schematic,
+        )
     return out_dir
 
 

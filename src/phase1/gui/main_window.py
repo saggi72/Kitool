@@ -37,6 +37,7 @@ from .panels import (
     ProjectExplorer,
     PropertiesPanel,
     ReviewDashboard,
+    RoutingWorkspace,
     SchematicViewer,
     SignalFlowViewer,
 )
@@ -106,6 +107,7 @@ class MainWindow(QMainWindow):
         self.pcb_workspace = PCBWorkspace()
         self.pcb_review_dashboard = PCBReviewDashboard()
         self.autolayout_workspace = AutoLayoutWorkspace()
+        self.routing_workspace = RoutingWorkspace()
 
         self.tabs.addTab(self.component_explorer, "Components")
         self.tabs.addTab(self.block_explorer, "Functional Blocks")
@@ -119,6 +121,7 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self.pcb_workspace, "PCB")
         self.tabs.addTab(self.pcb_review_dashboard, "PCB Review")
         self.tabs.addTab(self.autolayout_workspace, "Auto-Layout")
+        self.tabs.addTab(self.routing_workspace, "Routing")
         self.setCentralWidget(self.tabs)
 
     def _build_docks(self) -> None:
@@ -427,6 +430,9 @@ class MainWindow(QMainWindow):
         autolayout_result = outcome.context.extras.get("autolayout_result")
         if autolayout_result is not None:
             self.autolayout_workspace.load(autolayout_result)
+        autorouting_result = outcome.context.extras.get("autorouting_result")
+        if autorouting_result is not None:
+            self.routing_workspace.load(autorouting_result)
         self.ai_assistant.set_status(
             self.settings.ai_enabled, self.settings.ai_provider,
             self.settings.ai_model,

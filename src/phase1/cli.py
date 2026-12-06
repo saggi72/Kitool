@@ -331,6 +331,71 @@ def _cmd_autolayout(args) -> int:
     return 0
 
 
+def _cmd_route(args) -> int:
+    from .orchestration import AnalysisOptions, run_pipeline
+    from .reporting.output import write_structured_output
+
+    if args.pcb is None:
+        print("ERROR: --pcb is required for route", file=sys.stderr)
+        return 1
+    options = AnalysisOptions(
+        out_dir=args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+        project_name=args.project_name or "",
+        component_db_path=args.component_db,
+        user_db_path=args.user_db,
+        knowledge_rules_path=args.knowledge_rules,
+        enable_understanding=True,
+        enable_review=True,
+        enable_layout=True,
+        enable_pcb_review=True,
+        enable_autorouting=True,
+        routing_step_mm=args.step,
+        routing_max_nets=args.max_nets,
+        pcb_path=args.pcb,
+    )
+    result, ctx, runner = run_pipeline(args.schematic, options)
+    out_dir = write_structured_output(ctx, result, runner, args.output)
+    routing = ctx.extras.get("autorouting_result")
+    payload = {
+        "analysis_id": out_dir.name,
+        "output_dir": str(out_dir),
+        "autorouting_dir": str(out_dir / "autorouting"),
+        "pipeline_status": runner.status,
+        "status": routing.status if routing else "",
+        "routed_count": len(routing.result.routed_nets) if routing else 0,
+        "unrouted_count": len(routing.result.unrouted_nets) if routing else 0,
+        "completion_pct": (
+            round(routing.result.completion_pct, 2) if routing else 0.0
+        ),
+        "total_length_mm": (
+            round(routing.result.total_length_mm, 1) if routing else 0.0
+        ),
+        "total_vias": routing.result.total_vias if routing else 0,
+        "drc_status": (
+            routing.validation.status
+            if routing and routing.validation else "NOT_RUN"
+        ),
+        "drc_new_violations": (
+            routing.validation.new_violation_count
+            if routing and routing.validation else 0
+        ),
+        "drc_baseline_violations": (
+            routing.validation.baseline_violation_count
+            if routing and routing.validation else 0
+        ),
+    }
+    _print(payload)
+    if runner.status == "FAILED":
+        return 2
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
 
@@ -556,6 +621,19 @@ def main(argv: list[str] | None = None) -> int:
                    help="Random seed (default 42)")
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_autolayout)
+
+    p = sub.add_parser("route",
+                       help="PCB intelligent auto-routing engine")
+    _add_common(p)
+    _add_understanding(p)
+    p.add_argument("--pcb", type=Path, required=True,
+                   help="Existing .kicad_pcb file")
+    p.add_argument("--step", type=float, default=1.0,
+                   help="Routing grid step in mm (default 1.0)")
+    p.add_argument("--max-nets", type=int, default=None,
+                   help="Maximum nets to route (default all)")
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_route)
 
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)

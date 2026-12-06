@@ -1,0 +1,185 @@
+"""Routing DRC validation (M15.16).
+
+Runs KiCad DRC on the routed candidate through kicad-cli and normalizes the
+result. Internal geometry validation stays separate from KiCad DRC.
+
+When a baseline PCB is given, DRC also runs on a round-trip copy of the source
+board written next to the routed board, and the validation status reflects only
+violations introduced by the routing. The round-trip copy is needed because
+pcbnew re-saves the board (zone fill, UUIDs) and because footprint library
+resolution depends on the directory; comparing against the untouched source
+file would report environment differences as routing errors.
+"""
+from __future__ import annotations
+
+import subprocess
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from ..pcbnew_bridge import PCBNewBridge
+from ..review.drc import DRCError, DRCReport, DRCViolation, run_kicad_drc
+
+# Validation statuses.
+PASS = "PASS"
+FAIL = "FAIL"
+WARNING = "WARNING"
+INFO = "INFO"
+NOT_VERIFIED = "NOT_VERIFIED"
+NOT_APPLICABLE = "NOT_APPLICABLE"
+
+_ROUNDTRIP_SCRIPT = r'''
+import sys
+
+import pcbnew
+
+board = pcbnew.LoadBoard(sys.argv[1])
+pcbnew.SaveBoard(sys.argv[2], board)
+'''
+
+
+@dataclass
+class RoutingValidation:
+    status: str = NOT_VERIFIED
+    drc_report: DRCReport | None = None
+    baseline_report: DRCReport | None = None
+    error: str = ""
+    violation_count: int = 0
+    unconnected_count: int = 0
+    baseline_violation_count: int = 0
+    new_violation_count: int = 0
+    new_violations: list[DRCViolation] = field(default_factory=list)
+
+    def to_dict(self) -> dict:
+        return {
+            "schema_version": 1,
+            "status": self.status,
+            "violation_count": self.violation_count,
+            "unconnected_count": self.unconnected_count,
+            "baseline_violation_count": self.baseline_violation_count,
+            "new_violation_count": self.new_violation_count,
+            "new_violations": [v.to_dict() for v in self.new_violations],
+            "error": self.error,
+            "drc": self.drc_report.to_dict() if self.drc_report else None,
+            "baseline_drc": (
+                self.baseline_report.to_dict() if self.baseline_report else None
+            ),
+        }
+
+
+def _signature(violation: DRCViolation) -> tuple:
+    """Stable identity of a violation across a board copy.
+
+    Existing objects keep their UUIDs when the board is copied, so a violation
+    that already existed on the source board has the same signature.
+    """
+    return (
+        violation.type,
+        violation.severity,
+        tuple(sorted(
+            (item.description, item.uuid) for item in violation.items
+        )),
+    )
+
+
+def _status_for(violations: list[DRCViolation],
+                unconnected: list[DRCViolation]) -> str:
+    if unconnected:
+        return FAIL
+    if any(v.severity == "error" for v in violations):
+        return FAIL
+    if violations:
+        return WARNING
+    return PASS
+
+
+def _roundtrip_baseline(
+    source_pcb: Path,
+    routed_pcb: Path,
+    bridge: PCBNewBridge | None = None,
+) -> Path | None:
+    """Write a pcbnew round-trip copy of the source board next to the routed one.
+
+    Returns the copy path, or None when pcbnew is unavailable.
+    """
+    bridge = bridge or PCBNewBridge()
+    if not bridge.available():
+        return None
+    target = Path(routed_pcb).parent / "routing_baseline.kicad_pcb"
+    try:
+        proc = subprocess.run(
+            [bridge.resolve_python(), "-c", _ROUNDTRIP_SCRIPT,
+             str(source_pcb), str(target)],
+            capture_output=True, text=True, timeout=bridge.timeout,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if proc.returncode != 0 or not target.is_file():
+        return None
+    return target
+
+
+def validate_routing(
+    pcb_path: Path,
+    kicad_cli: str | None = None,
+    baseline_pcb: Path | None = None,
+) -> RoutingValidation:
+    """Run KiCad DRC on the routed PCB.
+
+    With a baseline PCB the status reflects only new violations; without one
+    the status reflects every violation on the routed board.
+    """
+    try:
+        report = run_kicad_drc(pcb_path, kicad_cli, schematic_parity=False)
+    except DRCError as exc:
+        return RoutingValidation(status=NOT_VERIFIED, error=str(exc))
+
+    validation = RoutingValidation(
+        drc_report=report,
+        violation_count=len(report.violations),
+        unconnected_count=len(report.unconnected_items),
+    )
+
+    if baseline_pcb is None:
+        validation.status = _status_for(
+            report.violations, report.unconnected_items
+        )
+        validation.new_violations = list(report.violations)
+        validation.new_violation_count = len(report.violations)
+        return validation
+
+    # Compare against a round-trip copy in the same directory as the routed
+    # board, so zone re-fill and footprint library resolution match.
+    baseline_path = _roundtrip_baseline(Path(baseline_pcb), Path(pcb_path))
+    if baseline_path is None:
+        baseline_path = Path(baseline_pcb)
+
+    try:
+        baseline = run_kicad_drc(
+            baseline_path, kicad_cli, schematic_parity=False
+        )
+    except DRCError as exc:
+        # Baseline unavailable: fall back to the absolute status.
+        validation.error = f"baseline DRC failed: {exc}"
+        validation.status = _status_for(
+            report.violations, report.unconnected_items
+        )
+        validation.new_violations = list(report.violations)
+        validation.new_violation_count = len(report.violations)
+        return validation
+
+    validation.baseline_report = baseline
+    validation.baseline_violation_count = len(baseline.violations)
+    known = {_signature(v) for v in baseline.violations}
+    known_unconnected = {_signature(v) for v in baseline.unconnected_items}
+
+    new_violations = [
+        v for v in report.violations if _signature(v) not in known
+    ]
+    new_unconnected = [
+        v for v in report.unconnected_items
+        if _signature(v) not in known_unconnected
+    ]
+    validation.new_violations = new_violations
+    validation.new_violation_count = len(new_violations)
+    validation.status = _status_for(new_violations, new_unconnected)
+    return validation

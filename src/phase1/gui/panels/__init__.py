@@ -12,6 +12,7 @@ from .power_tree import PowerTreeViewer, SignalFlowViewer
 from .project_explorer import ProjectExplorer
 from .properties import PropertiesPanel
 from .review_dashboard import ReviewDashboard
+from .routing import RoutingWorkspace
 from .schematic_viewer import SchematicViewer
 
 __all__ = [
@@ -28,6 +29,7 @@ __all__ = [
     "ProjectExplorer",
     "PropertiesPanel",
     "ReviewDashboard",
+    "RoutingWorkspace",
     "SchematicViewer",
     "SignalFlowViewer",
 ]

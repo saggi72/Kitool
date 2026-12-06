@@ -5,6 +5,32 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M15 — PCB Intelligent Auto-Routing Engine (complete)
+- New `pcb/autorouting/` package: routing data model, connectivity analysis,
+  electrical/geometrical/layer constraints, priority scoring, uniform routing
+  grid, A* pathfinding with layer transitions, track and via generation, KiCad
+  track/via creation through pcbnew, KiCad DRC validation and a seven-file
+  report.
+- Connectivity never treats two pads as connected because they are close; a net
+  is routed only when existing tracks, vias or a filled copper zone cover it.
+- Hard constraints are validity conditions: own-net copper is not an obstacle,
+  keepouts always are, and track width always comes from the net class and is
+  never reduced.
+- Priority combines the net classification base, pad count and track width;
+  power nets are not automatically above signal nets.
+- A* runs on a uniform grid with eight directions, a via cost for layer changes
+  and a bend cost; the search is deterministic and iteration-bounded.
+- KiCad export applies the routing to a copy of the source PCB through pcbnew;
+  the source file is never modified and existing objects are preserved.
+- DRC PASS is only reported when `kicad-cli pcb drc` actually ran; unconnected
+  items or error-level violations make the result FAIL. With a baseline, DRC
+  runs on a pcbnew round-trip copy of the source board next to the routed
+  board, so only violations introduced by the routing affect the status;
+  pre-existing violations are reported separately.
+- New `route` CLI command and a Routing tab in the GUI workspace.
+- New tests: `test_m15_autorouting.py` (39 tests).
+- Documentation: `docs/M15_ARCHITECTURE.md`.
+
 ### M14 — PCB Intelligent Auto-Layout Engine (complete)
 - New `pcb/autolayout/` package: placement data model with a coordinate
   adapter, component role classification (18 roles), topology recognition,

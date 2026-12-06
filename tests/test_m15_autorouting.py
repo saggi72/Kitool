@@ -1,0 +1,436 @@
+"""M15 auto-routing tests: models, connectivity, constraints, priority, grid,
+pathfinding, track generation, DRC, engine."""
+import shutil
+import tempfile
+from pathlib import Path
+
+import pytest
+
+from phase1.pcb.autorouting import (
+    FAIL,
+    NOT_VERIFIED,
+    OB_PAD,
+    PASS,
+    ROUTED,
+    UNROUTED,
+    ConnectivityReport,
+    ConstraintSet,
+    PathResult,
+    PriorityScore,
+    RoutingCandidate,
+    RoutingConstraint,
+    RoutingGrid,
+    RoutingNet,
+    RoutingObstacle,
+    RoutingPad,
+    RoutingResult,
+    RoutingSegment,
+    RoutingVia,
+    TrackGeometry,
+    analyze_connectivity,
+    build_constraints,
+    build_grid,
+    compute_priority,
+    find_path,
+    generate_tracks,
+    point_blocked,
+    rank_nets,
+)
+
+ROOT = Path(__file__).resolve().parents[1]
+DEMOS = Path(r"C:\Program Files\KiCad\10.0\share\kicad\demos")
+KICAD_CLI = Path(r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe")
+DEMO_PCB = DEMOS / "interf_u" / "interf_u.kicad_pcb"
+
+needs_kicad = pytest.mark.skipif(
+    not KICAD_CLI.is_file() or not DEMO_PCB.is_file(),
+    reason="KiCad CLI or demo PCB not available",
+)
+
+
+# --- models ---------------------------------------------------------------
+
+def test_routing_pad_center():
+    pad = RoutingPad("U1", "1", "SIG", 10.0, 20.0)
+    assert pad.center == (10.0, 20.0)
+
+
+def test_routing_net_pad_count():
+    net = RoutingNet("SIG", pads=[
+        RoutingPad("U1", "1", "SIG", 0.0, 0.0),
+        RoutingPad("U2", "1", "SIG", 10.0, 0.0),
+    ])
+    assert net.pad_count == 2
+
+
+def test_routing_segment_length():
+    segment = RoutingSegment("SIG", "F.Cu", 0.0, 0.0, 3.0, 4.0)
+    assert segment.length_mm == pytest.approx(5.0)
+
+
+def test_routing_result_completion():
+    result = RoutingResult(
+        routed_nets=["A", "B"], unrouted_nets=["C"],
+    )
+    assert result.completion_pct == pytest.approx(66.67, abs=0.01)
+
+
+def test_routing_result_all_routed():
+    result = RoutingResult(routed_nets=["A", "B"], unrouted_nets=[])
+    assert result.completion_pct == 100.0
+
+
+def test_routing_obstacle_contains():
+    obstacle = RoutingObstacle(OB_PAD, 0.0, 0.0, 10.0, 10.0)
+    assert obstacle.contains_point(5.0, 5.0)
+    assert not obstacle.contains_point(15.0, 5.0)
+
+
+def test_routing_obstacle_expanded():
+    obstacle = RoutingObstacle(OB_PAD, 10.0, 10.0, 5.0, 5.0)
+    expanded = obstacle.expanded(1.0)
+    assert expanded.x_mm == 9.0
+    assert expanded.width_mm == 7.0
+
+
+# --- connectivity ---------------------------------------------------------
+
+def test_connectivity_detects_unconnected():
+    net = RoutingNet("SIG", pads=[
+        RoutingPad("U1", "1", "SIG", 0.0, 0.0),
+        RoutingPad("U2", "1", "SIG", 10.0, 0.0),
+    ])
+    report = analyze_connectivity([net])
+    assert report.unconnected
+    assert report.needs_routing == ["SIG"]
+
+
+def test_connectivity_routed_net_skipped():
+    net = RoutingNet("SIG", pads=[
+        RoutingPad("U1", "1", "SIG", 0.0, 0.0),
+        RoutingPad("U2", "1", "SIG", 10.0, 0.0),
+    ])
+    track = RoutingSegment("SIG", "F.Cu", 0.0, 0.0, 10.0, 0.0)
+    report = analyze_connectivity([net], existing_tracks=[track])
+    assert not report.unconnected
+
+
+def test_connectivity_zone_counts_as_routed():
+    net = RoutingNet("GND", pads=[
+        RoutingPad("U1", "1", "GND", 0.0, 0.0),
+        RoutingPad("U2", "1", "GND", 10.0, 0.0),
+    ])
+    report = analyze_connectivity([net], zone_nets={"GND"})
+    assert not report.unconnected
+
+
+def test_connectivity_single_pad_skipped():
+    net = RoutingNet("SIG", pads=[RoutingPad("U1", "1", "SIG", 0.0, 0.0)])
+    report = analyze_connectivity([net])
+    assert not report.unconnected
+
+
+# --- constraints ----------------------------------------------------------
+
+def test_build_constraints_from_nets():
+    net = RoutingNet("SIG", track_width_mm=0.3, clearance_mm=0.2)
+    constraint_set = build_constraints([net])
+    kinds = {c.kind for c in constraint_set.constraints}
+    assert "TRACK_WIDTH" in kinds
+    assert "CLEARANCE" in kinds
+
+
+def test_point_blocked_by_pad():
+    obstacle = RoutingObstacle(OB_PAD, 0.0, 0.0, 10.0, 10.0, net="OTHER")
+    assert point_blocked(5.0, 5.0, "F.Cu", [obstacle], "SIG", 0.2)
+
+
+def test_point_not_blocked_by_own_net():
+    obstacle = RoutingObstacle(OB_PAD, 0.0, 0.0, 10.0, 10.0, net="SIG")
+    assert not point_blocked(5.0, 5.0, "F.Cu", [obstacle], "SIG", 0.2)
+
+
+def test_point_blocked_by_keepout():
+    obstacle = RoutingObstacle("COPPER_KEEPOUT", 0.0, 0.0, 10.0, 10.0)
+    assert point_blocked(5.0, 5.0, "F.Cu", [obstacle], "SIG", 0.2)
+
+
+# --- priority -------------------------------------------------------------
+
+def test_priority_differential_highest():
+    diff = RoutingNet("D+", classification="DIFFERENTIAL_PAIR", pads=[
+        RoutingPad("U1", "1", "D+", 0.0, 0.0),
+    ])
+    digital = RoutingNet("GPIO", classification="GENERAL_DIGITAL", pads=[
+        RoutingPad("U1", "1", "GPIO", 0.0, 0.0),
+    ])
+    assert compute_priority(diff).score > compute_priority(digital).score
+
+
+def test_priority_breakdown_present():
+    net = RoutingNet("SIG", pads=[RoutingPad("U1", "1", "SIG", 0.0, 0.0)])
+    score = compute_priority(net)
+    assert "class_base" in score.breakdown
+    assert "pad_bonus" in score.breakdown
+
+
+def test_rank_nets_order():
+    diff = RoutingNet("D+", classification="DIFFERENTIAL_PAIR", pads=[
+        RoutingPad("U1", "1", "D+", 0.0, 0.0),
+    ])
+    digital = RoutingNet("GPIO", classification="GENERAL_DIGITAL", pads=[
+        RoutingPad("U1", "1", "GPIO", 0.0, 0.0),
+    ])
+    ranked = rank_nets([digital, diff])
+    assert ranked[0].name == "D+"
+
+
+# --- grid -----------------------------------------------------------------
+
+def test_grid_cell_conversion():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    assert grid.to_cell(5.0, 5.0) == (5, 5)
+    assert grid.to_point(5, 5) == (5.0, 5.0)
+
+
+def test_grid_bounds():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    assert grid.in_bounds(0, 0)
+    assert grid.in_bounds(10, 10)
+    assert not grid.in_bounds(11, 5)
+
+
+def test_grid_mark_blocked():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    grid.mark_blocked(5, 5, "F.Cu")
+    assert grid.is_blocked(5, 5, "F.Cu")
+    assert not grid.is_blocked(5, 5, "B.Cu")
+
+
+def test_build_grid_marks_obstacles():
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 10.0, "height_mm": 10.0}
+    obstacle = RoutingObstacle(OB_PAD, 4.0, 4.0, 2.0, 2.0, net="OTHER")
+    grid = build_grid(board, ["F.Cu"], [obstacle], step_mm=1.0)
+    assert grid.is_blocked(5, 5, "F.Cu")
+
+
+# --- pathfinding ----------------------------------------------------------
+
+def test_find_path_straight():
+    grid = RoutingGrid(0.0, 0.0, 20.0, 20.0, step_mm=1.0)
+    path = find_path(grid, (0.0, 0.0), (10.0, 0.0))
+    assert path.status == "FOUND"
+    assert path.points[0][:2] == (0.0, 0.0)
+    assert path.points[-1][:2] == (10.0, 0.0)
+
+
+def test_find_path_around_obstacle():
+    grid = RoutingGrid(0.0, 0.0, 20.0, 20.0, step_mm=1.0)
+    # Wall of blocked cells with a gap.
+    for row in range(0, 15):
+        if row == 10:
+            continue
+        grid.mark_blocked(10, row, "F.Cu")
+    path = find_path(grid, (0.0, 0.0), (20.0, 0.0))
+    assert path.status == "FOUND"
+
+
+def test_find_path_no_route():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    # Complete wall on every layer.
+    for row in range(0, 11):
+        grid.mark_blocked(5, row, "F.Cu")
+        grid.mark_blocked(5, row, "B.Cu")
+    path = find_path(grid, (0.0, 0.0), (10.0, 0.0))
+    assert path.status == "FAILED"
+
+
+def test_find_path_uses_via():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    # Block F.Cu completely, leave B.Cu open.
+    for row in range(0, 11):
+        grid.mark_blocked(5, row, "F.Cu")
+    path = find_path(grid, (0.0, 0.0), (10.0, 0.0))
+    assert path.status == "FOUND"
+    assert path.via_count >= 2
+
+
+# --- track generation -----------------------------------------------------
+
+def test_generate_tracks_straight():
+    net = RoutingNet("SIG", track_width_mm=0.25)
+    points = [(0.0, 0.0, "F.Cu"), (10.0, 0.0, "F.Cu")]
+    geometry = generate_tracks(net, points)
+    assert geometry.status == "GENERATED"
+    assert len(geometry.segments) == 1
+    assert geometry.segments[0].width_mm == 0.25
+
+
+def test_generate_tracks_with_via():
+    net = RoutingNet("SIG", via_diameter_mm=0.8, via_drill_mm=0.4)
+    points = [
+        (0.0, 0.0, "F.Cu"),
+        (5.0, 0.0, "F.Cu"),
+        (5.0, 0.0, "B.Cu"),
+        (10.0, 0.0, "B.Cu"),
+    ]
+    geometry = generate_tracks(net, points)
+    assert len(geometry.vias) == 1
+    assert geometry.vias[0].from_layer == "F.Cu"
+    assert geometry.vias[0].to_layer == "B.Cu"
+
+
+def test_generate_tracks_never_reduces_width():
+    net = RoutingNet("PWR", track_width_mm=0.5)
+    points = [(0.0, 0.0, "F.Cu"), (10.0, 0.0, "F.Cu")]
+    geometry = generate_tracks(net, points)
+    assert all(s.width_mm == 0.5 for s in geometry.segments)
+
+
+def test_generate_tracks_simplifies_collinear():
+    net = RoutingNet("SIG")
+    points = [
+        (0.0, 0.0, "F.Cu"), (2.0, 0.0, "F.Cu"),
+        (4.0, 0.0, "F.Cu"), (6.0, 0.0, "F.Cu"),
+    ]
+    geometry = generate_tracks(net, points)
+    assert len(geometry.segments) == 1
+
+
+def test_generate_tracks_empty_path():
+    net = RoutingNet("SIG")
+    geometry = generate_tracks(net, [])
+    assert geometry.status == "FAILED"
+
+
+# --- DRC ------------------------------------------------------------------
+
+@needs_kicad
+def test_validate_routing_runs_drc():
+    from phase1.pcb.autorouting import validate_routing
+
+    validation = validate_routing(DEMO_PCB, str(KICAD_CLI))
+    assert validation.status in {PASS, FAIL, "WARNING", NOT_VERIFIED}
+
+
+# --- engine ---------------------------------------------------------------
+
+@needs_kicad
+def test_build_nets_from_real_pcb():
+    from phase1.pcb.autorouting import build_nets
+    from phase1.pcb.review import analyze_pcb
+
+    model = analyze_pcb(DEMO_PCB)
+    nets = build_nets(model)
+    assert nets
+    # Unconnected marker nets are excluded.
+    assert all(not n.name.startswith("unconnected-(") for n in nets)
+
+
+@needs_kicad
+def test_route_nets_on_routed_board():
+    from phase1.pcb.autorouting import route_nets
+    from phase1.pcb.review import analyze_pcb
+
+    model = analyze_pcb(DEMO_PCB)
+    run = route_nets(model, step_mm=1.0, max_nets=2, time_limit_s=30.0)
+    # The demo board is already fully routed.
+    assert run.connectivity is not None
+    assert run.result.status in {"COMPLETED", "TIME_LIMIT"}
+
+
+@needs_kicad
+def test_routing_never_modifies_source():
+    from phase1.pcb.autorouting import run_routing
+
+    before = DEMO_PCB.stat().st_mtime_ns
+    tmp = Path(tempfile.mkdtemp(prefix="m15_test_"))
+    try:
+        run_routing(
+            DEMO_PCB,
+            output_pcb=tmp / "routed.kicad_pcb",
+            kicad_cli=str(KICAD_CLI),
+            step_mm=1.0,
+            max_nets=1,
+            time_limit_s=30.0,
+            validate=False,
+        )
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    assert DEMO_PCB.stat().st_mtime_ns == before
+
+
+@needs_kicad
+def test_validate_routing_baseline_ignores_existing_violations():
+    from phase1.pcb.autorouting import run_routing
+
+    tmp = Path(tempfile.mkdtemp(prefix="m15_baseline_"))
+    try:
+        run = run_routing(
+            DEMO_PCB,
+            output_pcb=tmp / "routed.kicad_pcb",
+            kicad_cli=str(KICAD_CLI),
+            step_mm=1.0,
+            max_nets=1,
+            time_limit_s=30.0,
+            validate=True,
+        )
+        validation = run.validation
+        assert validation is not None
+        # The demo board has pre-existing DRC errors; the routed board must not
+        # add new ones. The baseline count is reported separately.
+        assert validation.baseline_violation_count > 0
+        assert validation.new_violation_count == 0
+        assert validation.status == PASS
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_validate_routing_status_for():
+    from phase1.pcb.autorouting.drc import _status_for
+    from phase1.pcb.review.drc import DRCViolation
+
+    error = DRCViolation(type="x", severity="error", description="e")
+    warning = DRCViolation(type="y", severity="warning", description="w")
+    assert _status_for([], []) == PASS
+    assert _status_for([warning], []) == "WARNING"
+    assert _status_for([error], []) == FAIL
+    assert _status_for([], [error]) == FAIL
+
+
+def test_validate_routing_signature_stable():
+    from phase1.pcb.autorouting.drc import _signature
+    from phase1.pcb.review.drc import DRCItem, DRCViolation
+
+    a = DRCViolation(type="t", severity="error", description="d", items=[
+        DRCItem(description="pad", uuid="u1"),
+        DRCItem(description="track", uuid="u2"),
+    ])
+    b = DRCViolation(type="t", severity="error", description="d", items=[
+        DRCItem(description="track", uuid="u2"),
+        DRCItem(description="pad", uuid="u1"),
+    ])
+    assert _signature(a) == _signature(b)
+
+
+# --- GUI panel ------------------------------------------------------------
+
+def test_routing_workspace_loads_result(qtbot):
+    from phase1.gui.panels.routing import RoutingWorkspace
+    from phase1.pcb.autorouting import RoutingRunResult
+
+    run = RoutingRunResult(status="COMPLETED")
+    run.result = RoutingResult(
+        routed_nets=["A"], unrouted_nets=["B"],
+        candidates=[
+            RoutingCandidate(net="A", status=ROUTED),
+            RoutingCandidate(net="B", status=UNROUTED, reason="no path"),
+        ],
+    )
+    panel = RoutingWorkspace()
+    qtbot.addWidget(panel)
+    panel.load(run)
+    assert "Routed: 1" in panel.summary.text()
+    assert panel.candidates.rowCount() == 2
+    assert panel.failures.rowCount() == 1
+    assert "DRC not run" in panel.validation.toPlainText()

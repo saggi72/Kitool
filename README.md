@@ -75,8 +75,13 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   placement, simulated annealing optimization, routing and thermal estimation,
   M13 feedback, candidate ranking and KiCad PCB export through pcbnew. See
   `docs/M14_ARCHITECTURE.md`.
+- M15: PCB intelligent auto-routing engine: routing data model, connectivity
+  analysis, electrical/geometrical/layer constraints, priority scoring, uniform
+  routing grid, A* pathfinding with layer transitions, track and via
+  generation, KiCad track/via creation through pcbnew, KiCad DRC validation and
+  a seven-file report. See `docs/M15_ARCHITECTURE.md`.
 
-This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
+This version does **not** perform electrical simulation, ERC/DRC certification, EMI/EMC certification, or datasheet-based electrical verification. PCB placement and routing are produced as separate candidate files and validated with KiCad DRC; the source files are never modified.
 
 ## Pin connection status
 
@@ -146,6 +151,9 @@ Other commands:
 ```bash
 phase1 gui                                 # desktop engineering workspace (M11)
 phase1 layout project.kicad_sch --pcb project.kicad_pcb   # PCB layout prep (M12)
+phase1 pcb-review project.kicad_sch --pcb project.kicad_pcb  # PCB review (M13)
+phase1 autolayout project.kicad_sch --pcb project.kicad_pcb  # auto-layout (M14)
+phase1 route project.kicad_sch --pcb project.kicad_pcb       # auto-routing (M15)
 phase1 understand project.kicad_sch        # circuit understanding (M09)
 phase1 review project.kicad_sch            # design review (M10)
 phase1 validate project.kicad_sch          # validation only

@@ -41,6 +41,7 @@ from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_lo
 from ..reporting import build_manifest, write_html_report
 from ..pcb import run_layout_preparation
 from ..pcb.autolayout import run_auto_layout
+from ..pcb.autorouting import run_routing
 from ..pcb.review import run_pcb_review
 from ..review import run_design_review
 from ..understanding import (
@@ -78,6 +79,9 @@ class AnalysisOptions:
     enable_autolayout: bool = False
     autolayout_iterations: int = 2000
     autolayout_seed: int = 42
+    enable_autorouting: bool = False
+    routing_step_mm: float = 1.0
+    routing_max_nets: int | None = None
     pcb_path: Path | None = None
 
 
@@ -478,6 +482,24 @@ def _stage_autolayout(ctx: PipelineContext):
     return layout
 
 
+def _stage_autorouting(ctx: PipelineContext):
+    """Run the PCB intelligent auto-routing engine."""
+    pcb_path = ctx.options.pcb_path
+    if pcb_path is None:
+        return None
+    export_path = Path(ctx.options.out_dir) / "routed_board.kicad_pcb"
+    routing = run_routing(
+        pcb_path,
+        output_pcb=export_path,
+        kicad_cli=ctx.options.kicad_cli,
+        step_mm=ctx.options.routing_step_mm,
+        max_nets=ctx.options.routing_max_nets,
+        validate=True,
+    )
+    ctx.extras["autorouting_result"] = routing
+    return routing
+
+
 def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisResult, PipelineContext, PipelineRunner]:
     """Run the unified analysis pipeline with stage tracking."""
     schematic = Path(schematic).resolve()
@@ -539,6 +561,12 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
         runner.run("autolayout", _stage_autolayout, ctx)
     else:
         runner.skip("autolayout", "auto-layout disabled or no PCB file")
+
+    if (options.enable_autorouting and options.enable_layout
+            and options.pcb_path is not None):
+        runner.run("autorouting", _stage_autorouting, ctx)
+    else:
+        runner.skip("autorouting", "auto-routing disabled or no PCB file")
 
     ctx.summary = infer_circuit_summary(ctx.data.components, ctx.data.nets)
     ctx.summary["circuit_insight_count"] = (
