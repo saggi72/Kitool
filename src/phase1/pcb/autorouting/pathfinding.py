@@ -58,12 +58,17 @@ def find_path(
     start_layer: str = "F.Cu",
     end_layer: str | None = None,
     max_iterations: int | None = None,
+    via_allowed=None,
 ) -> PathResult:
     """A* path search between two points.
 
     The iteration limit scales with the grid size: a dense board needs many
     more expansions than a small one, and a fixed limit reports a false
     failure on large grids.
+
+    ``via_allowed`` is an optional callable ``(x_mm, y_mm) -> bool`` that
+    decides whether a via may be placed at a point. A via needs a drilled hole,
+    so it must not land on a pad of another net.
     """
     if grid.width_mm <= 0 or grid.height_mm <= 0:
         return PathResult(status="FAILED", reason="Grid has zero area.")
@@ -122,6 +127,12 @@ def find_path(
                 continue
             if grid.is_blocked(col, row, other_layer):
                 continue
+            # A via needs a drilled hole: it must not land on a pad of another
+            # net, even when the cell itself is free on both layers.
+            if via_allowed is not None:
+                vx, vy = grid.to_point(col, row)
+                if not via_allowed(vx, vy):
+                    continue
             neighbour = (col, row, other_layer)
             new_cost = current_cost + _VIA_COST
             if new_cost < cost_so_far.get(neighbour, float("inf")):

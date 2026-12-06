@@ -70,6 +70,11 @@ size (at least four times the number of cells), so a dense board does not
 report a false failure. A diagonal move never cuts a corner through a blocked
 cell.
 
+A via needs a drilled hole, so a layer change is only allowed at a point that
+is not on a pad of another net. The search takes a `via_allowed` check and
+skips a layer change where it fails; without it a via could be placed on top of
+a through-hole pad.
+
 ## Rip-up and retry
 
 Nets that fail in the first pass are retried after every other net is routed.

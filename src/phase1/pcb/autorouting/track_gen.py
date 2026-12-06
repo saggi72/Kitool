@@ -90,12 +90,19 @@ def generate_tracks(
         return geometry
 
     simplified = _simplify(points)
+    seen_vias: set[tuple[float, float]] = set()
     for i in range(len(simplified) - 1):
         start = simplified[i]
         end = simplified[i + 1]
 
         if start[2] != end[2]:
-            # Layer change: place a via at the start point.
+            # Layer change: place a via at the start point. Two layer changes
+            # at the same point would drill two holes in one place, so a via is
+            # only added once per point.
+            key = (round(start[0], 6), round(start[1], 6))
+            if key in seen_vias:
+                continue
+            seen_vias.add(key)
             geometry.vias.append(RoutingVia(
                 net=net.name,
                 x_mm=start[0],

@@ -322,12 +322,27 @@ def route_nets(
             board, layers, obstacles, step_mm=step_mm,
             clearance_mm=net.clearance_mm * clearance_scale, net=net.name,
         )
+
+        def _via_allowed(x_mm: float, y_mm: float) -> bool:
+            """A via must not land on any pad.
+
+            A via drills a hole; placing it on a pad, even one of the same net,
+            puts two holes in the same place and DRC reports hole_to_hole.
+            """
+            for obstacle in obstacles:
+                if obstacle.kind != "PAD":
+                    continue
+                if obstacle.contains_point(x_mm, y_mm):
+                    return False
+            return True
+
         current = pads[0]
         for target in pads[1:]:
             path = find_path(
                 grid,
                 (current.x_mm, current.y_mm),
                 (target.x_mm, target.y_mm),
+                via_allowed=_via_allowed,
             )
             if path.status != "FOUND":
                 candidate.status = UNROUTED
@@ -339,7 +354,18 @@ def route_nets(
                 candidate.reason = geometry.reason
                 return candidate
             candidate.segments.extend(geometry.segments)
-            candidate.vias.extend(geometry.vias)
+            # Two pad pairs of the same net can place a via at the same point;
+            # keep one hole per point.
+            known_vias = {
+                (round(v.x_mm, 6), round(v.y_mm, 6))
+                for v in candidate.vias
+            }
+            for via in geometry.vias:
+                key = (round(via.x_mm, 6), round(via.y_mm, 6))
+                if key in known_vias:
+                    continue
+                known_vias.add(key)
+                candidate.vias.append(via)
             candidate.path_points.extend(path.points)
             current = target
         candidate.status = ROUTED

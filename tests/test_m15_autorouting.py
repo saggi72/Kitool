@@ -436,6 +436,47 @@ def test_build_nets_falls_back_to_default_class():
     assert nets["SIG"].track_width_mm == pytest.approx(0.25)
 
 
+# --- via placement --------------------------------------------------------
+
+def test_find_path_via_allowed_blocks_layer_change():
+    # When no via position is allowed, a path that needs a layer change fails.
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    for row in range(0, 11):
+        grid.mark_blocked(5, row, "F.Cu")
+    path = find_path(
+        grid, (0.0, 0.0), (10.0, 0.0),
+        via_allowed=lambda x, y: False,
+    )
+    assert path.status == "FAILED"
+
+
+def test_find_path_via_allowed_permits_layer_change():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    for row in range(0, 11):
+        grid.mark_blocked(5, row, "F.Cu")
+    path = find_path(
+        grid, (0.0, 0.0), (10.0, 0.0),
+        via_allowed=lambda x, y: True,
+    )
+    assert path.status == "FOUND"
+    assert path.via_count >= 2
+
+
+def test_generate_tracks_dedupes_vias():
+    # Two layer changes at the same point must not drill two holes in one
+    # place.
+    net = RoutingNet("SIG", via_diameter_mm=0.8, via_drill_mm=0.4)
+    points = [
+        (5.0, 5.0, "F.Cu"),
+        (5.0, 5.0, "B.Cu"),
+        (5.0, 5.0, "F.Cu"),
+        (10.0, 5.0, "F.Cu"),
+    ]
+    geometry = generate_tracks(net, points)
+    positions = [(v.x_mm, v.y_mm) for v in geometry.vias]
+    assert len(positions) == len(set(positions))
+
+
 def test_generate_tracks_with_via():
     net = RoutingNet("SIG", via_diameter_mm=0.8, via_drill_mm=0.4)
     points = [
