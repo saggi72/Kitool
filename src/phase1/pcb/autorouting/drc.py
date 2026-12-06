@@ -77,6 +77,11 @@ def _signature(violation: DRCViolation) -> tuple:
     return (violation.type, violation.severity)
 
 
+def _item_uuids(violation: DRCViolation) -> set[str]:
+    """UUIDs of the items in a violation, ignoring empty ones."""
+    return {item.uuid for item in violation.items if item.uuid}
+
+
 def _status_for(violations: list[DRCViolation],
                 unconnected: list[DRCViolation]) -> str:
     if unconnected:
@@ -166,8 +171,25 @@ def validate_routing(
     validation.baseline_report = baseline
     validation.baseline_violation_count = len(baseline.violations)
 
-    # Compare counts per (type, severity). Item-level pairing is not stable
-    # across DRC runs, but the count per type is.
+    # Compare by item UUID first: existing objects keep their UUIDs across the
+    # board copy, so a violation whose items all existed on the baseline board
+    # is pre-existing even when DRC pairs the items differently between runs.
+    # A violation with any item that is not on the baseline board is new.
+    baseline_uuids: set[str] = set()
+    for violation in baseline.violations:
+        baseline_uuids |= _item_uuids(violation)
+
+    new_violations: list[DRCViolation] = []
+    for violation in report.violations:
+        uuids = _item_uuids(violation)
+        if not uuids:
+            # No UUIDs: fall back to the type comparison below.
+            new_violations.append(violation)
+            continue
+        if not uuids <= baseline_uuids:
+            new_violations.append(violation)
+
+    # Fallback for violations without UUIDs: compare counts per type.
     def _counts(violations: list[DRCViolation]) -> dict[tuple, int]:
         counts: dict[tuple, int] = {}
         for violation in violations:
@@ -177,8 +199,9 @@ def validate_routing(
 
     baseline_counts = _counts(baseline.violations)
     routed_counts = _counts(report.violations)
-    new_violations: list[DRCViolation] = []
     for violation in report.violations:
+        if _item_uuids(violation):
+            continue
         key = _signature(violation)
         if routed_counts.get(key, 0) > baseline_counts.get(key, 0):
             new_violations.append(violation)

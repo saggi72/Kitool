@@ -18,6 +18,7 @@ from .feedback import FeedbackResult, feedback_penalty, review_candidate
 from .geometry import Rect
 from .groups import build_placement_groups, group_membership
 from .initial import generate_initial_placement, placements_to_rects
+from .layout_check import LAYOUT_FAIL, LayoutCheck, check_layout
 from .models import (
     SOLUTION_INFEASIBLE,
     SOLUTION_INVALID,
@@ -49,6 +50,7 @@ class AutoLayoutResult:
     optimization: OptimizationResult | None = None
     solutions: list[PlacementSolution] = field(default_factory=list)
     ranking: RankingResult | None = None
+    layout_check: LayoutCheck | None = None
     feedback: FeedbackResult | None = None
     export: ExportResult | None = None
     reason: str = ""
@@ -70,6 +72,9 @@ class AutoLayoutResult:
                 self.optimization.to_dict() if self.optimization else None
             ),
             "ranking": self.ranking.to_dict() if self.ranking else None,
+            "layout_check": (
+                self.layout_check.to_dict() if self.layout_check else None
+            ),
             "feedback": self.feedback.to_dict() if self.feedback else None,
             "export": self.export.to_dict() if self.export else None,
         }
@@ -200,11 +205,22 @@ def run_auto_layout(
     # 7. Ranking.
     result.ranking = rank_candidates(result.solutions)
 
-    # 8. Export the best solution to a PCB copy.
+    # 8. Layout quality check: a layout that fails must not be routed.
+    layout_check = check_layout(
+        solution.component_placements, components, board
+    )
+    result.layout_check = layout_check
+    if layout_check.status == LAYOUT_FAIL:
+        solution.status = SOLUTION_INVALID
+        result.status = SOLUTION_INVALID
+        result.reason = "Layout quality check failed; not exported."
+        return result
+
+    # 9. Export the best solution to a PCB copy.
     if export_path is not None and pcb_path is not None:
         export = export_solution(pcb_path, solution, export_path)
         result.export = export
-        # 9. M13 feedback on the exported candidate.
+        # 10. M13 feedback on the exported candidate.
         if run_feedback and export.ok:
             feedback = review_candidate(
                 export_path,

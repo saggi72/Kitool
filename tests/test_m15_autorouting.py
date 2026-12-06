@@ -474,7 +474,8 @@ def test_validate_routing_signature_stable():
     from phase1.pcb.autorouting.drc import _signature
     from phase1.pcb.review.drc import DRCItem, DRCViolation
 
-    # DRC item pairing is not deterministic; the signature uses type+severity.
+    # DRC item pairing is not deterministic; the signature uses type+severity
+    # and is only a fallback when a violation has no item UUIDs.
     a = DRCViolation(type="t", severity="error", description="d", items=[
         DRCItem(description="pad", uuid="u1"),
         DRCItem(description="track", uuid="u2"),
@@ -488,6 +489,33 @@ def test_validate_routing_signature_stable():
     assert _signature(a) != _signature(
         DRCViolation(type="u", severity="error", description="d")
     )
+
+
+def test_validate_routing_uuid_match_marks_preexisting():
+    # A violation whose items all exist on the baseline board is pre-existing,
+    # even when DRC pairs the items differently between runs.
+    from phase1.pcb.autorouting.drc import _item_uuids
+    from phase1.pcb.review.drc import DRCItem, DRCViolation
+
+    baseline = DRCViolation(type="shorting_items", severity="error",
+                            description="d", items=[
+        DRCItem(description="pad MP", uuid="pad-1"),
+        DRCItem(description="track A", uuid="track-1"),
+    ])
+    # Same pad, different pairing of a track that is also on the baseline.
+    routed = DRCViolation(type="shorting_items", severity="error",
+                          description="d", items=[
+        DRCItem(description="pad MP", uuid="pad-1"),
+        DRCItem(description="track B", uuid="track-1"),
+    ])
+    assert _item_uuids(routed) <= _item_uuids(baseline)
+    # A track that is not on the baseline board makes the violation new.
+    new = DRCViolation(type="shorting_items", severity="error",
+                       description="d", items=[
+        DRCItem(description="pad MP", uuid="pad-1"),
+        DRCItem(description="track C", uuid="track-2"),
+    ])
+    assert not _item_uuids(new) <= _item_uuids(baseline)
 
 
 # --- GUI panel ------------------------------------------------------------

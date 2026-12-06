@@ -58,33 +58,71 @@ def _spiral_offsets(step_mm: float, count: int) -> list[tuple[float, float]]:
 
 
 def _grid_offsets(members: list[str], by_ref, step_mm: float) -> list[tuple[float, float]]:
-    """Grid offsets sized to the largest member footprint.
+    """Shelf-packed offsets around a group centre.
 
-    Members are laid out on a grid whose cell is large enough for the biggest
-    courtyard, so the initial placement does not overlap.
+    Components are sorted largest first and packed into rows (shelves). Each
+    row is as wide as the widest member, and every component keeps its own
+    width, so small parts do not reserve a large part's footprint. This keeps
+    a group compact instead of spreading it over a uniform large grid.
     """
-    max_w = step_mm
-    max_h = step_mm
+    entries = []
     for ref in members:
         component = by_ref.get(ref)
         if component is None:
             continue
-        max_w = max(max_w, (component.courtyard_w_mm or step_mm) + step_mm)
-        max_h = max(max_h, (component.courtyard_h_mm or step_mm) + step_mm)
+        entries.append((
+            ref,
+            (component.courtyard_w_mm or step_mm) + step_mm,
+            (component.courtyard_h_mm or step_mm) + step_mm,
+        ))
+    if not entries:
+        return []
 
-    cols = max(1, int(len(members) ** 0.5))
-    while cols * cols < len(members):
-        cols += 1
+    # Largest first, then by reference for a deterministic order.
+    entries.sort(key=lambda item: (-(item[1] * item[2]), item[0]))
+
+    # Target row width: about the square root of the total area, so the group
+    # stays roughly square instead of one long strip.
+    total_area = sum(w * h for _, w, h in entries)
+    target_width = max(max(w for _, w, _ in entries), total_area ** 0.5)
+
+    rows: list[list[tuple[str, float, float]]] = []
+    current: list[tuple[str, float, float]] = []
+    current_width = 0.0
+    for entry in entries:
+        _, w, _ = entry
+        if current and current_width + w > target_width:
+            rows.append(current)
+            current = []
+            current_width = 0.0
+        current.append(entry)
+        current_width += w
+    if current:
+        rows.append(current)
+
+    # Row heights and total block size.
+    row_heights = [max(h for _, _, h in row) for row in rows]
+    block_height = sum(row_heights)
+    block_width = max(
+        (sum(w for _, w, _ in row) for row in rows), default=0.0
+    )
 
     offsets: list[tuple[float, float]] = []
-    for index in range(len(members)):
-        row = index // cols
-        col = index % cols
-        offsets.append((
-            (col - (cols - 1) / 2.0) * max_w,
-            (row - (cols - 1) / 2.0) * max_h,
-        ))
-    return offsets
+    offset_by_ref: dict[str, tuple[float, float]] = {}
+    y_cursor = -block_height / 2.0
+    for row, row_height in zip(rows, row_heights):
+        row_width = sum(w for _, w, _ in row)
+        x_cursor = -row_width / 2.0
+        for ref, w, h in row:
+            offset_by_ref[ref] = (
+                x_cursor + w / 2.0,
+                y_cursor + row_height / 2.0,
+            )
+            x_cursor += w
+        y_cursor += row_height
+
+    # Return offsets in the caller's member order.
+    return [offset_by_ref[ref] for ref in members if ref in offset_by_ref]
 
 
 def generate_initial_placement(

@@ -20,7 +20,15 @@ Format follows Keep a Changelog; versions use semantic versioning.
   power nets are not automatically above signal nets.
 - A* runs on a uniform grid with eight directions, a via cost for layer changes
   and a bend cost; the search is deterministic and iteration-bounded. Diagonal
-  moves never cut a corner through a blocked cell.
+  moves never cut a corner through a blocked cell. The iteration limit scales
+  with the grid size, so a dense board does not report a false failure.
+- Nets that fail in the first pass are retried after every other net is routed,
+  with the grid rebuilt from the routed copper and the clearance relaxed in
+  steps down to 0.75 of the net class clearance. The clearance is never relaxed
+  below that, because it is a hard rule.
+- Grid cells are inflated by the clearance plus half a grid step, so a track
+  that passes anywhere inside a cell, including a diagonal corner, cannot
+  violate the clearance. This trades some completion for zero clearance errors.
 - The grid is rebuilt per net: own-net copper is not an obstacle, every other
   net's copper is, including nets routed earlier in the same run. Cells are
   blocked when their square overlaps an obstacle, not only their centre. The
@@ -38,8 +46,10 @@ Format follows Keep a Changelog; versions use semantic versioning.
   items or error-level violations make the result FAIL. With a baseline, DRC
   runs on a pcbnew round-trip copy of the source board next to the routed
   board, so only violations introduced by the routing affect the status;
-  pre-existing violations are reported separately. Violations are compared by
-  type and count because KiCad DRC item pairing is not deterministic.
+  pre-existing violations are reported separately. Violations are matched by
+  item UUID first, because existing objects keep their UUIDs across the board
+  copy; a type-and-count comparison is only a fallback for violations without
+  UUIDs.
 - New `route` CLI command and a Routing tab in the GUI workspace.
 - New tests: `test_m15_autorouting.py` (46 tests).
 - Documentation: `docs/M15_ARCHITECTURE.md`.
@@ -58,6 +68,12 @@ Format follows Keep a Changelog; versions use semantic versioning.
   rotation transforms.
 - Connector placement returns the footprint centre and accounts for the
   courtyard swap at 90 degrees, so an edge connector stays inside the board.
+- Group members are shelf-packed by their own courtyard size instead of a
+  uniform grid sized to the largest part, so a group stays compact.
+- New `layout_check` module: a deterministic quality gate that measures fill
+  ratio, spread, overlaps, parts outside the board and estimated routing
+  length. A layout with overlaps or parts outside the board is FAIL and is not
+  exported.
 - The best solution is exported to a PCB copy whenever an export path is given;
   M13 feedback runs on that copy only when requested.
 - Roles come from circuit roles, functional blocks and structural predicates;

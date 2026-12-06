@@ -114,7 +114,11 @@ def build_grid(
         if obstacle.kind in _KEEPOUT_KINDS:
             rect = obstacle
         else:
-            rect = obstacle.expanded(clearance_mm)
+            # Inflate by the clearance plus half a grid step. A track can pass
+            # anywhere inside a cell, and a diagonal move reaches the cell
+            # corner, so the cell must be blocked when any part of it could
+            # violate the clearance.
+            rect = obstacle.expanded(clearance_mm + grid.step_mm / 2.0)
         target_layers = (
             [obstacle.layer] if obstacle.layer else grid.layers
         )

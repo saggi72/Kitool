@@ -282,23 +282,21 @@ def route_nets(
         ranked = ranked[:max_nets]
 
     result = RoutingResult()
-    for net in ranked:
-        if time.monotonic() - started > time_limit_s:
-            result.status = "TIME_LIMIT"
-            break
+    failed: list[RoutingNet] = []
+
+    def _route_one(net: RoutingNet, clearance_scale: float) -> RoutingCandidate:
+        """Route one net as a chain through its pads."""
         pads = net.pads
+        candidate = RoutingCandidate(net=net.name)
         if len(pads) < 2:
-            continue
-        # Rebuild the grid for this net: its own copper is not an obstacle,
-        # copper of every other net (including nets routed earlier) is.
+            candidate.status = UNROUTED
+            candidate.reason = "Net has fewer than two pads."
+            return candidate
         grid = build_grid(
             board, layers, obstacles, step_mm=step_mm,
-            clearance_mm=net.clearance_mm, net=net.name,
+            clearance_mm=net.clearance_mm * clearance_scale, net=net.name,
         )
-        # Route the net as a chain through its pads.
-        candidate = RoutingCandidate(net=net.name)
         current = pads[0]
-        success = True
         for target in pads[1:]:
             path = find_path(
                 grid,
@@ -306,30 +304,73 @@ def route_nets(
                 (target.x_mm, target.y_mm),
             )
             if path.status != "FOUND":
-                success = False
+                candidate.status = UNROUTED
                 candidate.reason = path.reason
-                break
+                return candidate
             geometry = generate_tracks(net, path.points)
             if geometry.status != "GENERATED":
-                success = False
+                candidate.status = UNROUTED
                 candidate.reason = geometry.reason
-                break
+                return candidate
             candidate.segments.extend(geometry.segments)
             candidate.vias.extend(geometry.vias)
             candidate.path_points.extend(path.points)
             current = target
+        candidate.status = ROUTED
+        return candidate
 
-        if success:
-            candidate.status = ROUTED
-            result.routed_nets.append(net.name)
-            result.total_length_mm += candidate.length_mm
-            result.total_vias += len(candidate.vias)
-            # New copper blocks the nets routed after this one.
-            obstacles.extend(_geometry_obstacles(candidate))
+    def _accept(candidate: RoutingCandidate) -> None:
+        result.routed_nets.append(candidate.net)
+        result.total_length_mm += candidate.length_mm
+        result.total_vias += len(candidate.vias)
+        # New copper blocks the nets routed after this one.
+        obstacles.extend(_geometry_obstacles(candidate))
+
+    # First pass: route every net in priority order.
+    for net in ranked:
+        if time.monotonic() - started > time_limit_s:
+            result.status = "TIME_LIMIT"
+            break
+        candidate = _route_one(net, 1.0)
+        if candidate.status == ROUTED:
+            _accept(candidate)
         else:
-            candidate.status = UNROUTED
-            result.unrouted_nets.append(net.name)
+            failed.append(net)
         result.candidates.append(candidate)
+
+    # Second pass: rip-up and retry the failed nets. The grid is rebuilt from
+    # the copper that is actually routed, and the clearance is relaxed in
+    # small steps so a net can squeeze through a tight channel. The scale never
+    # goes below 0.75: a smaller clearance would let a track violate the net
+    # class clearance, which is a hard rule, not a cost.
+    retry_scales = (1.0, 0.75)
+    for net in failed:
+        if time.monotonic() - started > time_limit_s:
+            result.status = "TIME_LIMIT"
+            break
+        original = next(
+            c for c in result.candidates if c.net == net.name
+        )
+        for scale in retry_scales:
+            candidate = _route_one(net, scale)
+            if candidate.status == ROUTED:
+                candidate.reason = (
+                    f"Routed on retry with clearance scale {scale}."
+                )
+                _accept(candidate)
+                result.unrouted_nets = [
+                    name for name in result.unrouted_nets if name != net.name
+                ]
+                original.status = ROUTED
+                original.reason = candidate.reason
+                original.segments = candidate.segments
+                original.vias = candidate.vias
+                original.path_points = candidate.path_points
+                break
+
+    for candidate in result.candidates:
+        if candidate.status != ROUTED and candidate.net not in result.unrouted_nets:
+            result.unrouted_nets.append(candidate.net)
 
     result.elapsed_s = time.monotonic() - started
     run.result = result

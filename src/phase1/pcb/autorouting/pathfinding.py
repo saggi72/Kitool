@@ -57,11 +57,20 @@ def find_path(
     end_mm: tuple[float, float],
     start_layer: str = "F.Cu",
     end_layer: str | None = None,
-    max_iterations: int = 200_000,
+    max_iterations: int | None = None,
 ) -> PathResult:
-    """A* path search between two points."""
+    """A* path search between two points.
+
+    The iteration limit scales with the grid size: a dense board needs many
+    more expansions than a small one, and a fixed limit reports a false
+    failure on large grids.
+    """
     if grid.width_mm <= 0 or grid.height_mm <= 0:
         return PathResult(status="FAILED", reason="Grid has zero area.")
+
+    if max_iterations is None:
+        cells = grid.cols * grid.rows * max(1, len(grid.layers))
+        max_iterations = max(200_000, cells * 4)
 
     end_layer = end_layer or start_layer
     start = grid.to_cell(*start_mm)

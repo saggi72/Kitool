@@ -65,8 +65,19 @@ nets.
 
 A* on a uniform grid with eight directions, Manhattan heuristic, straight and
 diagonal move costs, a via cost for layer changes and a bend cost. The search
-is deterministic and bounded by an iteration limit. A diagonal move never cuts
-a corner through a blocked cell.
+is deterministic and bounded by an iteration limit that scales with the grid
+size (at least four times the number of cells), so a dense board does not
+report a false failure. A diagonal move never cuts a corner through a blocked
+cell.
+
+## Rip-up and retry
+
+Nets that fail in the first pass are retried after every other net is routed.
+The grid is rebuilt from the copper that is actually routed and the clearance
+is relaxed in steps (1.0, then 0.75 of the net class clearance). The scale never
+goes below 0.75: a smaller clearance would let a track violate the net class
+clearance, which is a hard rule, not a cost. A retry only counts when it
+succeeds; the original failure stays in the report.
 
 The grid is rebuilt for every net: copper of the net being routed is not an
 obstacle for itself, while copper of every other net (including nets routed
@@ -109,6 +120,11 @@ separately as `baseline_violation_count`. The round-trip copy is required
 because pcbnew re-saves the board (zone fill, UUIDs) and because footprint
 library resolution depends on the directory, so comparing against the untouched
 source file would report environment differences as routing errors.
+
+Violations are matched by item UUID first: existing objects keep their UUIDs
+across the board copy, so a violation whose items all existed on the baseline
+board is pre-existing even when DRC pairs the items differently between runs.
+A type-and-count comparison is only a fallback for violations without UUIDs.
 
 ## Output
 

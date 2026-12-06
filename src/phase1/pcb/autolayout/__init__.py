@@ -36,6 +36,13 @@ from .initial import (
     generate_initial_placement,
     placements_to_rects,
 )
+from .layout_check import (
+    LAYOUT_FAIL,
+    LAYOUT_PASS,
+    LAYOUT_WARNING,
+    LayoutCheck,
+    check_layout,
+)
 from .models import (
     BACK,
     FLEXIBLE,
@@ -199,6 +206,11 @@ __all__ = [
     "feedback_penalty",
     "footprint_rect",
     "forbidden_adjacency",
+    "LAYOUT_FAIL",
+    "LAYOUT_PASS",
+    "LAYOUT_WARNING",
+    "LayoutCheck",
+    "check_layout",
     "generate_initial_placement",
     "group_membership",
     "layer_from_side",
