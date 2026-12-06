@@ -148,6 +148,28 @@
 - [x] Documentation: `docs/M13_ARCHITECTURE.md`.
 - [x] PCB file is never modified.
 
+## M14 — PCB intelligent auto-layout
+- [x] Unified placement data model with coordinate adapter.
+- [x] Component role classification (18 roles) with evidence.
+- [x] Topology recognition for power, control, communication and driver.
+- [x] Functional groups with mobility (RIGID, SEMI_RIGID, FLEXIBLE).
+- [x] Functional zone allocation.
+- [x] Connector placement on board edges with mating clearance.
+- [x] Rectangle collision geometry with rotation.
+- [x] Hard and soft constraint engine; hard violations make a candidate INVALID.
+- [x] Initial placement (connectors, groups, members, locked/fixed).
+- [x] Simulated annealing optimization, deterministic for a given seed.
+- [x] Routing-aware estimation (Manhattan, congestion).
+- [x] Power path and thermal estimation without claiming junction temperature.
+- [x] M13 feedback on the exported candidate.
+- [x] Candidate comparison and ranking.
+- [x] KiCad PCB export through pcbnew; source PCB never modified.
+- [x] Thirteen output files plus HTML report.
+- [x] Auto-Layout tab in the GUI.
+- [x] `autolayout` CLI command.
+- [x] Tests pass; regression M01–M13 clean.
+- [x] Documentation: `docs/M14_ARCHITECTURE.md`.
+
 ## Release gate
 Phase 1 is accepted only after tests pass against representative projects:
 1. DC/DC power board.
