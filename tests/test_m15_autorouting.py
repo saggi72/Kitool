@@ -477,6 +477,113 @@ def test_generate_tracks_dedupes_vias():
     assert len(positions) == len(set(positions))
 
 
+# --- time limit -----------------------------------------------------------
+
+def test_time_limit_marks_untried_nets_unrouted():
+    # When the time limit stops the first pass, nets that were never tried
+    # must be reported unrouted, not missing from the totals.
+    from phase1.pcb.autorouting.engine import route_nets
+    from phase1.pcb.review.data_analyzer import PCBAnalysisModel
+
+    pads = []
+    for index in range(6):
+        pads.append({
+            "number": str(index + 1), "net": f"N{index}",
+            "x_mm": float(index * 10), "y_mm": 0.0,
+            "w_mm": 1.0, "h_mm": 1.0,
+        })
+        pads.append({
+            "number": str(index + 11), "net": f"N{index}",
+            "x_mm": float(index * 10), "y_mm": 20.0,
+            "w_mm": 1.0, "h_mm": 1.0,
+        })
+    model = PCBAnalysisModel(
+        board={"x_mm": 0.0, "y_mm": 0.0, "width_mm": 60.0,
+               "height_mm": 30.0},
+        net_classes=[{"name": "Default", "track_width_mm": 0.25,
+                      "clearance_mm": 0.2, "via_diameter_mm": 0.8,
+                      "via_drill_mm": 0.4}],
+        footprints=[{"reference": "U1", "pads": pads}],
+    )
+    run = route_nets(model, step_mm=1.0, time_limit_s=-1.0)
+    result = run.result
+    total = len(result.routed_nets) + len(result.unrouted_nets)
+    assert total == 6
+    assert result.status == "TIME_LIMIT"
+
+
+# --- spanning tree --------------------------------------------------------
+
+def test_route_nets_connects_multi_pad_net():
+    # A net with several pads is connected as a spanning tree, so every pad
+    # ends up on the routed copper.
+    from phase1.pcb.autorouting.engine import route_nets
+    from phase1.pcb.review.data_analyzer import PCBAnalysisModel
+
+    pads = [
+        {"number": "1", "net": "N1", "x_mm": 5.0, "y_mm": 5.0,
+         "w_mm": 1.0, "h_mm": 1.0},
+        {"number": "2", "net": "N1", "x_mm": 15.0, "y_mm": 5.0,
+         "w_mm": 1.0, "h_mm": 1.0},
+        {"number": "3", "net": "N1", "x_mm": 15.0, "y_mm": 15.0,
+         "w_mm": 1.0, "h_mm": 1.0},
+        {"number": "4", "net": "N1", "x_mm": 5.0, "y_mm": 15.0,
+         "w_mm": 1.0, "h_mm": 1.0},
+    ]
+    model = PCBAnalysisModel(
+        board={"x_mm": 0.0, "y_mm": 0.0, "width_mm": 20.0,
+               "height_mm": 20.0},
+        net_classes=[{"name": "Default", "track_width_mm": 0.25,
+                      "clearance_mm": 0.2, "via_diameter_mm": 0.8,
+                      "via_drill_mm": 0.4}],
+        footprints=[{"reference": "U1", "pads": pads}],
+    )
+    run = route_nets(model, step_mm=1.0, time_limit_s=30.0)
+    result = run.result
+    assert "N1" in result.routed_nets
+    candidate = next(c for c in result.candidates if c.net == "N1")
+    # Four pads need three connections.
+    assert len(candidate.segments) >= 3
+
+
+# --- copper drawings ------------------------------------------------------
+
+def test_build_obstacles_includes_copper_drawings():
+    from phase1.pcb.autorouting.engine import build_obstacles
+    from phase1.pcb.review.data_analyzer import PCBAnalysisModel
+
+    model = PCBAnalysisModel(
+        copper_drawings=[{
+            "kind": "PCB_TEXT", "layer": "F.Cu",
+            "x_mm": 10.0, "y_mm": 10.0,
+            "width_mm": 5.0, "height_mm": 2.0,
+        }],
+    )
+    obstacles = build_obstacles(model)
+    drawings = [o for o in obstacles if o.kind == "COPPER_DRAWING"]
+    assert len(drawings) == 1
+    assert drawings[0].layer == "F.Cu"
+    assert drawings[0].width_mm == pytest.approx(5.0)
+
+
+def test_build_grid_blocks_copper_drawing():
+    from phase1.pcb.autorouting.engine import build_obstacles
+    from phase1.pcb.review.data_analyzer import PCBAnalysisModel
+
+    model = PCBAnalysisModel(
+        copper_drawings=[{
+            "kind": "PCB_TEXT", "layer": "F.Cu",
+            "x_mm": 4.0, "y_mm": 4.0,
+            "width_mm": 2.0, "height_mm": 2.0,
+        }],
+    )
+    obstacles = build_obstacles(model)
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 10.0,
+             "height_mm": 10.0}
+    grid = build_grid(board, ["F.Cu"], obstacles, step_mm=1.0)
+    assert grid.is_blocked(5, 5, "F.Cu")
+
+
 def test_generate_tracks_with_via():
     net = RoutingNet("SIG", via_diameter_mm=0.8, via_drill_mm=0.4)
     points = [

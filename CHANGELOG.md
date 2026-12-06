@@ -15,7 +15,8 @@ Format follows Keep a Changelog; versions use semantic versioning.
   is routed only when existing tracks, vias or a filled copper zone cover it.
 - Hard constraints are validity conditions: own-net copper is not an obstacle,
   keepouts always are, and track width always comes from the net class and is
-  never reduced.
+  never reduced. Text and graphics on copper layers are obstacles too, because
+  they are real copper.
 - Priority combines the net classification base, pad count and track width;
   power nets are not automatically above signal nets.
 - A* runs on a uniform grid with eight directions, a via cost for layer changes
@@ -26,8 +27,12 @@ Format follows Keep a Changelog; versions use semantic versioning.
   with the grid rebuilt from the routed copper and the clearance relaxed in
   steps down to 0.75 of the net class clearance. The clearance is never relaxed
   below that, because it is a hard rule.
-- Grid cells are inflated by the clearance plus half a grid step, so a track
-  that passes anywhere inside a cell, including a diagonal corner, cannot
+- A net with more than two pads is connected as a spanning tree: the nearest
+  unconnected pad is always connected to the set that is already connected. A
+  chain through the pads in list order can fail on a long jump even when every
+  pad has a short neighbour.
+- Grid cells are inflated by the clearance plus half the cell diagonal, so a
+  track that passes anywhere inside a cell, including a diagonal corner, cannot
   violate the clearance. This trades some completion for zero clearance errors.
 - The grid is rebuilt per net: own-net copper is not an obstacle, every other
   net's copper is, including nets routed earlier in the same run. Cells are
@@ -55,7 +60,9 @@ Format follows Keep a Changelog; versions use semantic versioning.
   item UUID first, because existing objects keep their UUIDs across the board
   copy; a type-and-count comparison is only a fallback for violations without
   UUIDs.
-- New `route` CLI command and a Routing tab in the GUI workspace.
+- New `route` CLI command and a Routing tab in the GUI workspace. The command
+  takes `--step` for the grid step and `--time-limit` for the routing time
+  budget.
 - New tests: `test_m15_autorouting.py` (46 tests).
 - Documentation: `docs/M15_ARCHITECTURE.md`.
 - Real-board validation: six KiCad demo boards pass DRC with no new violations;

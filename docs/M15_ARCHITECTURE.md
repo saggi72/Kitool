@@ -51,8 +51,12 @@ the pads are chained by proximity and each pair becomes an unconnected item.
 
 Electrical: track width, clearance, via size, edge clearance, layer
 restriction. Geometrical: board boundary, copper keepout, routing keepout,
-pads, tracks, vias. Obstacle kinds stay separate; own-net copper is not an
-obstacle.
+pads, tracks, vias, text and graphics on copper layers. Obstacle kinds stay
+separate; own-net copper is not an obstacle.
+
+Text and graphics on a copper layer are real copper, so a track must not run
+over them. The pcbnew bridge reports their bounding boxes and the grid blocks
+them like any other copper.
 
 ## Priority
 
@@ -83,6 +87,14 @@ is relaxed in steps (1.0, then 0.75 of the net class clearance). The scale never
 goes below 0.75: a smaller clearance would let a track violate the net class
 clearance, which is a hard rule, not a cost. A retry only counts when it
 succeeds; the original failure stays in the report.
+
+## Multi-pad nets
+
+A net with more than two pads is connected as a spanning tree: starting from
+one pad, the nearest unconnected pad is always connected to the set that is
+already connected. A chain through the pads in list order can fail on a long
+jump even when every pad has a short neighbour, which matters for power nets
+with a dozen pads spread across the board.
 
 The grid is rebuilt for every net: copper of the net being routed is not an
 obstacle for itself, while copper of every other net (including nets routed
@@ -157,7 +169,11 @@ analysis_output/<project>/<analysis_id>/autorouting/
 
 ```bash
 phase1 route ./project.kicad_sch --pcb ./project.kicad_pcb --step 1.0 --max-nets 10
+phase1 route ./project.kicad_sch --pcb ./project.kicad_pcb --step 0.3 --time-limit 900
 ```
+
+`--step` sets the routing grid step and `--time-limit` the routing time budget
+in seconds. A finer step routes more nets but takes longer.
 
 ## GUI
 

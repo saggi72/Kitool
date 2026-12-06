@@ -357,6 +357,7 @@ def _cmd_route(args) -> int:
         enable_autorouting=True,
         routing_step_mm=args.step,
         routing_max_nets=args.max_nets,
+        routing_time_limit_s=args.time_limit,
         pcb_path=args.pcb,
     )
     result, ctx, runner = run_pipeline(args.schematic, options)
@@ -632,6 +633,8 @@ def main(argv: list[str] | None = None) -> int:
                    help="Routing grid step in mm (default 1.0)")
     p.add_argument("--max-nets", type=int, default=None,
                    help="Maximum nets to route (default all)")
+    p.add_argument("--time-limit", type=float, default=120.0,
+                   help="Routing time limit in seconds (default 120)")
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_route)
 

@@ -82,6 +82,7 @@ class AnalysisOptions:
     enable_autorouting: bool = False
     routing_step_mm: float = 1.0
     routing_max_nets: int | None = None
+    routing_time_limit_s: float = 120.0
     pcb_path: Path | None = None
 
 
@@ -494,6 +495,7 @@ def _stage_autorouting(ctx: PipelineContext):
         kicad_cli=ctx.options.kicad_cli,
         step_mm=ctx.options.routing_step_mm,
         max_nets=ctx.options.routing_max_nets,
+        time_limit_s=ctx.options.routing_time_limit_s,
         validate=True,
     )
     ctx.extras["autorouting_result"] = routing

@@ -150,6 +150,17 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
             height_mm=via.diameter_mm,
             net=via.net,
         ))
+    # Text and graphics on copper layers are real copper: a track must not run
+    # over them.
+    for drawing in model.copper_drawings:
+        obstacles.append(RoutingObstacle(
+            kind="COPPER_DRAWING",
+            x_mm=float(drawing.get("x_mm", 0.0)),
+            y_mm=float(drawing.get("y_mm", 0.0)),
+            width_mm=float(drawing.get("width_mm", 0.0)),
+            height_mm=float(drawing.get("height_mm", 0.0)),
+            layer=str(drawing.get("layer", "")),
+        ))
     return obstacles
 
 
@@ -336,8 +347,27 @@ def route_nets(
                     return False
             return True
 
-        current = pads[0]
-        for target in pads[1:]:
+        # Connect the pads as a spanning tree: start from one pad and always
+        # connect the nearest unconnected pad to the connected set. A chain
+        # through the pads in list order can fail on a long jump even when
+        # every pad has a short neighbour.
+        #
+        # A pair that cannot be routed is skipped and the next nearest pair is
+        # tried, so one blocked pad does not throw away the whole net.
+        connected = [pads[0]]
+        remaining = list(pads[1:])
+        skipped: list[str] = []
+        while remaining:
+            best = None
+            for source in connected:
+                for target in remaining:
+                    distance = (
+                        (source.x_mm - target.x_mm) ** 2
+                        + (source.y_mm - target.y_mm) ** 2
+                    )
+                    if best is None or distance < best[0]:
+                        best = (distance, source, target)
+            _, current, target = best
             path = find_path(
                 grid,
                 (current.x_mm, current.y_mm),
@@ -345,14 +375,20 @@ def route_nets(
                 via_allowed=_via_allowed,
             )
             if path.status != "FOUND":
-                candidate.status = UNROUTED
-                candidate.reason = path.reason
-                return candidate
+                skipped.append(
+                    f"{current.reference}.{current.number}->"
+                    f"{target.reference}.{target.number}"
+                )
+                remaining.remove(target)
+                continue
             geometry = generate_tracks(net, path.points)
             if geometry.status != "GENERATED":
-                candidate.status = UNROUTED
-                candidate.reason = geometry.reason
-                return candidate
+                skipped.append(
+                    f"{current.reference}.{current.number}->"
+                    f"{target.reference}.{target.number}"
+                )
+                remaining.remove(target)
+                continue
             candidate.segments.extend(geometry.segments)
             # Two pad pairs of the same net can place a via at the same point;
             # keep one hole per point.
@@ -367,8 +403,16 @@ def route_nets(
                 known_vias.add(key)
                 candidate.vias.append(via)
             candidate.path_points.extend(path.points)
-            current = target
-        candidate.status = ROUTED
+            connected.append(target)
+            remaining.remove(target)
+        if skipped:
+            candidate.status = UNROUTED
+            candidate.reason = (
+                f"{len(skipped)} pad pair(s) could not be routed: "
+                + ", ".join(skipped[:3])
+            )
+        else:
+            candidate.status = ROUTED
         return candidate
 
     def _accept(candidate: RoutingCandidate) -> None:
@@ -382,12 +426,29 @@ def route_nets(
     for net in ranked:
         if time.monotonic() - started > time_limit_s:
             result.status = "TIME_LIMIT"
+            # Nets that were never tried are unrouted, not missing: without
+            # this the completion percentage would be inflated.
+            tried = {c.net for c in result.candidates}
+            for pending in ranked:
+                if pending.name in tried:
+                    continue
+                result.candidates.append(RoutingCandidate(
+                    net=pending.name,
+                    status=UNROUTED,
+                    reason="Not tried: time limit reached.",
+                ))
+                result.unrouted_nets.append(pending.name)
             break
         candidate = _route_one(net, 1.0)
         if candidate.status == ROUTED:
             _accept(candidate)
         else:
             failed.append(net)
+            # Keep the copper that was routed before the failure: it is real
+            # copper on the board, so later nets must avoid it, and the report
+            # shows how far the net got.
+            if candidate.segments or candidate.vias:
+                obstacles.extend(_geometry_obstacles(candidate))
         result.candidates.append(candidate)
 
     # Second pass: rip-up and retry the failed nets. The grid is rebuilt from

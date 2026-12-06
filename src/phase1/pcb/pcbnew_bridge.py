@@ -57,6 +57,7 @@ def extract(path):
         "tracks": [],
         "vias": [],
         "zones": [],
+        "copper_drawings": [],
         "design_settings": {},
     }
 
@@ -131,6 +132,32 @@ def extract(path):
             "layer": str(zone.GetLayerName()),
             "filled": bool(zone.IsFilled()),
             "priority": int(zone.GetAssignedPriority()) if hasattr(zone, "GetAssignedPriority") else 0,
+        })
+
+    # Drawings on copper layers: text and graphics are real copper, so a
+    # track must not run over them.
+    copper_layer_names = {
+        str(board.GetLayerName(i)) for i in range(pcbnew.PCB_LAYER_ID_COUNT)
+        if board.IsLayerEnabled(i) and pcbnew.IsCopperLayer(i)
+    }
+    for drawing in board.GetDrawings():
+        try:
+            layer_name = str(drawing.GetLayerName())
+        except Exception:
+            continue
+        if layer_name not in copper_layer_names:
+            continue
+        try:
+            bbox = drawing.GetBoundingBox()
+        except Exception:
+            continue
+        result["copper_drawings"].append({
+            "kind": str(drawing.GetClass()),
+            "layer": layer_name,
+            "x_mm": mm(bbox.GetX()),
+            "y_mm": mm(bbox.GetY()),
+            "width_mm": mm(bbox.GetWidth()),
+            "height_mm": mm(bbox.GetHeight()),
         })
 
     # Footprints
