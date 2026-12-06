@@ -1,11 +1,13 @@
 """Pathfinding engine (M15.6).
 
-A* over the routing grid with layer transitions. The heuristic is Manhattan
-distance; layer changes and vias add cost. The search is deterministic.
+A* over the routing grid with layer transitions. The heuristic is the octile
+distance, which is admissible for eight-direction movement; layer changes add
+cost. The search is deterministic and can be stopped by a deadline.
 """
 from __future__ import annotations
 
 import heapq
+import time
 from dataclasses import dataclass, field
 
 from .grid import RoutingGrid
@@ -14,7 +16,6 @@ from .grid import RoutingGrid
 _STRAIGHT_COST = 1.0
 _DIAGONAL_COST = 1.414
 _VIA_COST = 8.0
-_BEND_COST = 0.5
 
 # Directions: (dcol, drow, cost).
 _DIRECTIONS = [
@@ -47,8 +48,17 @@ class PathResult:
         }
 
 
-def _manhattan(a: tuple[int, int], b: tuple[int, int]) -> float:
-    return abs(a[0] - b[0]) + abs(a[1] - b[1])
+def _octile(a: tuple[int, int], b: tuple[int, int]) -> float:
+    """Octile distance: admissible for eight-direction movement.
+
+    Manhattan distance underestimates a diagonal move (it counts 2 where the
+    move costs 1.414), which is admissible but weak; the octile distance is
+    the exact cost of the cheapest eight-direction path, so A* expands fewer
+    cells.
+    """
+    dx = abs(a[0] - b[0])
+    dy = abs(a[1] - b[1])
+    return max(dx, dy) + 0.414 * min(dx, dy)
 
 
 def find_path(
@@ -59,6 +69,9 @@ def find_path(
     end_layer: str | None = None,
     max_iterations: int | None = None,
     via_allowed=None,
+    start_layers: list[str] | None = None,
+    goal_layers: list[str] | None = None,
+    deadline: float | None = None,
 ) -> PathResult:
     """A* path search between two points.
 
@@ -67,8 +80,15 @@ def find_path(
     failure on large grids.
 
     ``via_allowed`` is an optional callable ``(x_mm, y_mm) -> bool`` that
-    decides whether a via may be placed at a point. A via needs a drilled hole,
-    so it must not land on a pad of another net.
+    decides whether a via may be placed at a point.
+
+    ``start_layers`` and ``goal_layers`` list the layers the start and goal may
+    sit on. A through-hole pad sits on every layer, so the path may start and
+    end on any of them; without this the search forces a needless via next to
+    the pad.
+
+    ``deadline`` is a ``time.monotonic()`` value; the search stops with
+    ``TIME_LIMIT`` when it passes.
     """
     if grid.width_mm <= 0 or grid.height_mm <= 0:
         return PathResult(status="FAILED", reason="Grid has zero area.")
@@ -81,24 +101,42 @@ def find_path(
     start = grid.to_cell(*start_mm)
     goal = grid.to_cell(*end_mm)
 
-    # Start and goal cells are always allowed even if they sit on a pad.
-    start_state = (start[0], start[1], start_layer)
-    goal_state = (goal[0], goal[1], end_layer)
+    start_layer_list = list(start_layers or [start_layer])
+    goal_layer_list = list(goal_layers or [end_layer])
+    # Only layers the grid knows about.
+    start_layer_list = [l for l in start_layer_list if l in grid.layers] \
+        or [start_layer]
+    goal_layer_list = [l for l in goal_layer_list if l in grid.layers] \
+        or [end_layer]
 
+    # Start and goal cells are always allowed even if they sit on a pad: the
+    # pad is the net's own copper, and the escape region around it is opened
+    # by the caller through the grid.
     open_heap: list[tuple[float, float, tuple[int, int, str]]] = []
-    heapq.heappush(open_heap, (0.0, 0.0, start_state))
-    came_from: dict[tuple[int, int, str], tuple[int, int, str] | None] = {
-        start_state: None
-    }
-    cost_so_far: dict[tuple[int, int, str], float] = {start_state: 0.0}
+    came_from: dict[tuple[int, int, str], tuple[int, int, str] | None] = {}
+    cost_so_far: dict[tuple[int, int, str], float] = {}
+    for layer in start_layer_list:
+        state = (start[0], start[1], layer)
+        heapq.heappush(open_heap, (0.0, 0.0, state))
+        came_from[state] = None
+        cost_so_far[state] = 0.0
+
+    goal_states = {(goal[0], goal[1], layer) for layer in goal_layer_list}
     iterations = 0
 
     while open_heap:
         iterations += 1
         if iterations > max_iterations:
             return PathResult(status="FAILED", reason="Iteration limit reached.")
+        if deadline is not None and iterations % 64 == 0:
+            if time.monotonic() > deadline:
+                return PathResult(status="FAILED", reason="Time limit reached.")
         _, current_cost, current = heapq.heappop(open_heap)
-        if current == goal_state:
+        # A stale heap entry: a cheaper path to this state was found already.
+        if current_cost > cost_so_far.get(current, float("inf")):
+            continue
+        if current in goal_states:
+            goal_state = current
             break
         col, row, layer = current
 
@@ -117,7 +155,7 @@ def find_path(
             new_cost = current_cost + move_cost
             if new_cost < cost_so_far.get(neighbour, float("inf")):
                 cost_so_far[neighbour] = new_cost
-                priority = new_cost + _manhattan((ncol, nrow), goal)
+                priority = new_cost + _octile((ncol, nrow), goal)
                 heapq.heappush(open_heap, (priority, new_cost, neighbour))
                 came_from[neighbour] = current
 
@@ -137,11 +175,11 @@ def find_path(
             new_cost = current_cost + _VIA_COST
             if new_cost < cost_so_far.get(neighbour, float("inf")):
                 cost_so_far[neighbour] = new_cost
-                priority = new_cost + _manhattan((col, row), goal)
+                priority = new_cost + _octile((col, row), goal)
                 heapq.heappush(open_heap, (priority, new_cost, neighbour))
                 came_from[neighbour] = current
 
-    if goal_state not in came_from:
+    else:
         return PathResult(status="FAILED", reason="No path found.")
 
     # Reconstruct.

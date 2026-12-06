@@ -71,6 +71,10 @@ def build_nets(model: PCBAnalysisModel) -> list[RoutingNet]:
             net = str(pad.get("net", ""))
             if not net or net.startswith("unconnected-("):
                 continue
+            layers = [str(name) for name in pad.get("layers", []) if name]
+            layer = str(pad.get("layer", "") or "")
+            if not layers and layer:
+                layers = [layer]
             pads_by_net.setdefault(net, []).append(RoutingPad(
                 reference=reference,
                 number=str(pad.get("number", "")),
@@ -79,8 +83,10 @@ def build_nets(model: PCBAnalysisModel) -> list[RoutingNet]:
                 y_mm=float(pad.get("y_mm", 0.0)),
                 width_mm=float(pad.get("w_mm", 0.0)),
                 height_mm=float(pad.get("h_mm", 0.0)),
-                layer=str(pad.get("layer", "")),
+                layer=layer or (layers[0] if layers else ""),
                 shape=int(pad.get("shape", 0)),
+                layers=layers,
+                drill_mm=float(pad.get("drill_mm", 0.0) or 0.0),
             ))
 
     nets: list[RoutingNet] = []
@@ -102,13 +108,27 @@ def build_nets(model: PCBAnalysisModel) -> list[RoutingNet]:
 
 
 def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
-    """Build routing obstacles from pads, tracks, vias and the board edge."""
+    """Build routing obstacles from pads, tracks, vias and the board edge.
+
+    Every obstacle carries the clearance of its own net class and, for pads and
+    vias, the drill diameter. KiCad uses the larger of the two clearances and
+    checks hole-to-hole distance, so the router needs both values.
+    """
+    netclass_by_name = {nc.get("name", ""): nc for nc in model.net_classes}
+    default_class = netclass_by_name.get("Default", {})
+    min_clearance = float(
+        model.design_settings.min_clearance_mm
+        or default_class.get("clearance_mm", 0.2)
+    )
+
+    def class_clearance(net: str) -> float:
+        class_name = model.net_class_by_net.get(net, "Default")
+        net_class = netclass_by_name.get(class_name, default_class)
+        return float(net_class.get("clearance_mm", min_clearance))
+
     obstacles: list[RoutingObstacle] = []
     for fp in model.footprints:
         for pad in fp.get("pads", []):
-            layer = pad.get("layer")
-            # A pad without a layer (PTH, NPTH, custom) blocks every layer.
-            layer_name = "" if layer in (None, "", "None") else str(layer)
             # Use the real copper bounding box: custom and rotated pads are
             # larger than GetSize() reports.
             if "bbox_w_mm" in pad:
@@ -121,16 +141,29 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
                 h = float(pad.get("h_mm", 0.0))
                 x = float(pad.get("x_mm", 0.0)) - w / 2.0
                 y = float(pad.get("y_mm", 0.0)) - h / 2.0
-            obstacles.append(RoutingObstacle(
-                kind="PAD",
-                x_mm=x,
-                y_mm=y,
-                width_mm=w,
-                height_mm=h,
-                layer=layer_name,
-                net=str(pad.get("net", "")),
-                reference=str(fp.get("reference", "")),
-            ))
+            net = str(pad.get("net", ""))
+            drill = float(pad.get("drill_mm", 0.0) or 0.0)
+            layers = [str(name) for name in pad.get("layers", []) if name]
+            layer = str(pad.get("layer", "") or "")
+            if not layers and layer:
+                layers = [layer]
+            # A through-hole pad blocks every copper layer; an SMD pad only
+            # the layers it sits on. One obstacle per layer keeps the layer
+            # check exact.
+            target_layers = layers if layers else [""]
+            for layer_name in target_layers:
+                obstacles.append(RoutingObstacle(
+                    kind="PAD",
+                    x_mm=x,
+                    y_mm=y,
+                    width_mm=w,
+                    height_mm=h,
+                    layer=layer_name,
+                    net=net,
+                    reference=str(fp.get("reference", "")),
+                    clearance_mm=class_clearance(net),
+                    drill_mm=drill,
+                ))
     for track in model.tracks:
         obstacles.append(RoutingObstacle(
             kind="TRACK",
@@ -140,6 +173,7 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
             height_mm=abs(track.end_y_mm - track.start_y_mm) + track.width_mm,
             layer=track.layer,
             net=track.net,
+            clearance_mm=class_clearance(track.net),
         ))
     for via in model.vias:
         obstacles.append(RoutingObstacle(
@@ -149,9 +183,11 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
             width_mm=via.diameter_mm,
             height_mm=via.diameter_mm,
             net=via.net,
+            clearance_mm=class_clearance(via.net),
+            drill_mm=via.drill_mm,
         ))
     # Text and graphics on copper layers are real copper: a track must not run
-    # over them.
+    # over them. They have no net, so the board minimum clearance applies.
     for drawing in model.copper_drawings:
         obstacles.append(RoutingObstacle(
             kind="COPPER_DRAWING",
@@ -160,6 +196,7 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
             width_mm=float(drawing.get("width_mm", 0.0)),
             height_mm=float(drawing.get("height_mm", 0.0)),
             layer=str(drawing.get("layer", "")),
+            clearance_mm=min_clearance,
         ))
     return obstacles
 
@@ -236,6 +273,7 @@ def _geometry_obstacles(
             width_mm=via.diameter_mm,
             height_mm=via.diameter_mm,
             net=via.net,
+            drill_mm=via.drill_mm,
         ))
     return obstacles
 
@@ -303,9 +341,14 @@ def route_nets(
         return run
 
     board = _routing_board_bounds(model.board, nets)
-    layers = ["F.Cu", "B.Cu"]
+    # Use the board's own copper layers, not a hardcoded pair: a board can
+    # have more than two layers, and the layer names must be canonical.
+    layers = list(model.board.get("copper_layer_names") or []) or ["F.Cu", "B.Cu"]
     edge_clearance = float(
         model.design_settings.copper_edge_clearance_mm or 0.0
+    )
+    hole_to_hole_min = float(
+        model.design_settings.hole_to_hole_min_mm or 0.25
     )
     # Edge keepouts follow the real board outline, not the extended grid area.
     # The extended area outside the outline is blocked as well, so a track
@@ -321,8 +364,8 @@ def route_nets(
     result = RoutingResult()
     failed: list[RoutingNet] = []
 
-    def _route_one(net: RoutingNet, clearance_scale: float) -> RoutingCandidate:
-        """Route one net as a chain through its pads."""
+    def _route_one(net: RoutingNet) -> RoutingCandidate:
+        """Route one net as a spanning tree through its pads."""
         pads = net.pads
         candidate = RoutingCandidate(net=net.name)
         if len(pads) < 2:
@@ -331,19 +374,61 @@ def route_nets(
             return candidate
         grid = build_grid(
             board, layers, obstacles, step_mm=step_mm,
-            clearance_mm=net.clearance_mm * clearance_scale, net=net.name,
+            clearance_mm=net.clearance_mm, net=net.name,
+            track_width_mm=net.track_width_mm,
+            edge_clearance_mm=edge_clearance,
         )
 
-        def _via_allowed(x_mm: float, y_mm: float) -> bool:
-            """A via must not land on any pad.
+        # Spatial index for the hole check: a via only needs the holes near it.
+        # Scanning all obstacles for every via candidate is O(obstacles) per
+        # expansion and makes a large board crawl.
+        hole_cell_mm = 2.0
+        hole_index: dict[tuple[int, int], list[RoutingObstacle]] = {}
+        for obstacle in obstacles:
+            if obstacle.drill_mm <= 0:
+                continue
+            cx = obstacle.x_mm + obstacle.width_mm / 2.0
+            cy = obstacle.y_mm + obstacle.height_mm / 2.0
+            key = (int(cx // hole_cell_mm), int(cy // hole_cell_mm))
+            hole_index.setdefault(key, []).append(obstacle)
 
-            A via drills a hole; placing it on a pad, even one of the same net,
-            puts two holes in the same place and DRC reports hole_to_hole.
+        def _nearby_holes(x_mm: float, y_mm: float):
+            """Holes in the cells around a point."""
+            base_col = int(x_mm // hole_cell_mm)
+            base_row = int(y_mm // hole_cell_mm)
+            for dcol in (-1, 0, 1):
+                for drow in (-1, 0, 1):
+                    for obstacle in hole_index.get(
+                        (base_col + dcol, base_row + drow), ()
+                    ):
+                        yield obstacle
+
+        def _via_allowed(x_mm: float, y_mm: float) -> bool:
+            """A via must keep hole-to-hole distance from every other hole.
+
+            A via drills a hole. Placing it on a pad, even one of the same net,
+            puts two holes in the same place, and placing it close to another
+            hole violates the board hole-to-hole rule. The check covers pads of
+            every net, existing vias and vias placed earlier in this run.
             """
-            for obstacle in obstacles:
-                if obstacle.kind != "PAD":
-                    continue
+            via_radius = net.via_drill_mm / 2.0
+            for obstacle in _nearby_holes(x_mm, y_mm):
+                other_radius = obstacle.drill_mm / 2.0
+                required = via_radius + other_radius + hole_to_hole_min
                 if obstacle.contains_point(x_mm, y_mm):
+                    return False
+                # Distance from the via centre to the obstacle centre.
+                cx = obstacle.x_mm + obstacle.width_mm / 2.0
+                cy = obstacle.y_mm + obstacle.height_mm / 2.0
+                dx = x_mm - cx
+                dy = y_mm - cy
+                if (dx * dx + dy * dy) ** 0.5 < required:
+                    return False
+            for via in candidate.vias:
+                required = via_radius + via.drill_mm / 2.0 + hole_to_hole_min
+                dx = x_mm - via.x_mm
+                dy = y_mm - via.y_mm
+                if (dx * dx + dy * dy) ** 0.5 < required:
                     return False
             return True
 
@@ -353,35 +438,61 @@ def route_nets(
         # every pad has a short neighbour.
         #
         # A pair that cannot be routed is skipped and the next nearest pair is
-        # tried, so one blocked pad does not throw away the whole net.
+        # tried, so one blocked pad does not throw away the whole net. For the
+        # nearest target, the three nearest sources are tried before the target
+        # is dropped; trying every pair would run A* O(n^2) times per net and
+        # burn the time budget.
         connected = [pads[0]]
         remaining = list(pads[1:])
         skipped: list[str] = []
+        deadline = started + time_limit_s
         while remaining:
-            best = None
-            for source in connected:
-                for target in remaining:
-                    distance = (
-                        (source.x_mm - target.x_mm) ** 2
-                        + (source.y_mm - target.y_mm) ** 2
-                    )
-                    if best is None or distance < best[0]:
-                        best = (distance, source, target)
-            _, current, target = best
-            path = find_path(
-                grid,
-                (current.x_mm, current.y_mm),
-                (target.x_mm, target.y_mm),
-                via_allowed=_via_allowed,
+            # Nearest target first, then the nearest sources for it.
+            target = min(
+                remaining,
+                key=lambda t: min(
+                    (s.x_mm - t.x_mm) ** 2 + (s.y_mm - t.y_mm) ** 2
+                    for s in connected
+                ),
             )
-            if path.status != "FOUND":
+            sources = sorted(
+                connected,
+                key=lambda s: (s.x_mm - target.x_mm) ** 2
+                + (s.y_mm - target.y_mm) ** 2,
+            )[:3]
+
+            routed_pair = None
+            for current in sources:
+                if time.monotonic() > deadline:
+                    break
+                path = find_path(
+                    grid,
+                    (current.x_mm, current.y_mm),
+                    (target.x_mm, target.y_mm),
+                    start_layers=current.copper_layers,
+                    goal_layers=target.copper_layers,
+                    via_allowed=_via_allowed,
+                    deadline=deadline,
+                )
+                if path.status == "FOUND":
+                    routed_pair = (current, target, path)
+                    break
+
+            if routed_pair is None:
+                # No source worked: drop the target and continue.
                 skipped.append(
-                    f"{current.reference}.{current.number}->"
+                    f"{sources[0].reference}.{sources[0].number}->"
                     f"{target.reference}.{target.number}"
                 )
                 remaining.remove(target)
                 continue
-            geometry = generate_tracks(net, path.points)
+
+            current, target, path = routed_pair
+            geometry = generate_tracks(
+                net, path.points,
+                start_pad=(current.x_mm, current.y_mm),
+                end_pad=(target.x_mm, target.y_mm),
+            )
             if geometry.status != "GENERATED":
                 skipped.append(
                     f"{current.reference}.{current.number}->"
@@ -405,7 +516,10 @@ def route_nets(
             candidate.path_points.extend(path.points)
             connected.append(target)
             remaining.remove(target)
-        if skipped:
+        if time.monotonic() > deadline and remaining:
+            candidate.status = UNROUTED
+            candidate.reason = "Time limit reached inside the net."
+        elif skipped:
             candidate.status = UNROUTED
             candidate.reason = (
                 f"{len(skipped)} pad pair(s) could not be routed: "
@@ -439,24 +553,20 @@ def route_nets(
                 ))
                 result.unrouted_nets.append(pending.name)
             break
-        candidate = _route_one(net, 1.0)
+        candidate = _route_one(net)
         if candidate.status == ROUTED:
             _accept(candidate)
         else:
             failed.append(net)
-            # Keep the copper that was routed before the failure: it is real
-            # copper on the board, so later nets must avoid it, and the report
-            # shows how far the net got.
-            if candidate.segments or candidate.vias:
-                obstacles.extend(_geometry_obstacles(candidate))
+            # Do not add the copper of a failed net to the obstacles: the
+            # export only writes ROUTED candidates, so that copper would not
+            # exist on the board while still blocking later nets.
         result.candidates.append(candidate)
 
-    # Second pass: rip-up and retry the failed nets. The grid is rebuilt from
-    # the copper that is actually routed, and the clearance is relaxed in
-    # small steps so a net can squeeze through a tight channel. The scale never
-    # goes below 0.75: a smaller clearance would let a track violate the net
-    # class clearance, which is a hard rule, not a cost.
-    retry_scales = (1.0, 0.75)
+    # Second pass: retry the failed nets. The grid is rebuilt from the copper
+    # that is actually routed. The clearance is never relaxed: it is a hard
+    # rule, not a cost, so a retry only changes the order and the copper that
+    # is already there.
     for net in failed:
         if time.monotonic() - started > time_limit_s:
             result.status = "TIME_LIMIT"
@@ -464,22 +574,18 @@ def route_nets(
         original = next(
             c for c in result.candidates if c.net == net.name
         )
-        for scale in retry_scales:
-            candidate = _route_one(net, scale)
-            if candidate.status == ROUTED:
-                candidate.reason = (
-                    f"Routed on retry with clearance scale {scale}."
-                )
-                _accept(candidate)
-                result.unrouted_nets = [
-                    name for name in result.unrouted_nets if name != net.name
-                ]
-                original.status = ROUTED
-                original.reason = candidate.reason
-                original.segments = candidate.segments
-                original.vias = candidate.vias
-                original.path_points = candidate.path_points
-                break
+        candidate = _route_one(net)
+        if candidate.status == ROUTED:
+            candidate.reason = "Routed on retry."
+            _accept(candidate)
+            result.unrouted_nets = [
+                name for name in result.unrouted_nets if name != net.name
+            ]
+            original.status = ROUTED
+            original.reason = candidate.reason
+            original.segments = candidate.segments
+            original.vias = candidate.vias
+            original.path_points = candidate.path_points
 
     for candidate in result.candidates:
         if candidate.status != ROUTED and candidate.net not in result.unrouted_nets:
@@ -511,7 +617,8 @@ def run_routing(
         run.export = apply_routing(pcb_path, run.result, output_pcb)
         if validate and run.export.status == "COMPLETED":
             run.validation = validate_routing(
-                output_pcb, kicad_cli, baseline_pcb=pcb_path
+                output_pcb, kicad_cli, baseline_pcb=pcb_path,
+                unrouted_nets=run.result.unrouted_nets,
             )
 
     return run

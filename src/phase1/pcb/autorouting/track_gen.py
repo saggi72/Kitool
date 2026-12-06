@@ -81,8 +81,16 @@ def generate_tracks(
     net: RoutingNet,
     points: list[tuple[float, float, str]],
     snap_45: bool = True,
+    start_pad: tuple[float, float] | None = None,
+    end_pad: tuple[float, float] | None = None,
 ) -> TrackGeometry:
-    """Generate track segments and vias from a path."""
+    """Generate track segments and vias from a path.
+
+    ``start_pad`` and ``end_pad`` are the real pad centres. The path runs on
+    grid points, so the first and last points can sit a fraction of a step
+    away from the pad; the extra segments connect the pad centre to the first
+    and last grid points, so the track really lands on the pad.
+    """
     geometry = TrackGeometry(net=net.name)
     if len(points) < 2:
         geometry.status = "FAILED"
@@ -91,6 +99,17 @@ def generate_tracks(
 
     simplified = _simplify(points)
     seen_vias: set[tuple[float, float]] = set()
+
+    # Connect the real pad centre to the first grid point.
+    if start_pad is not None:
+        first = simplified[0]
+        dx = start_pad[0] - first[0]
+        dy = start_pad[1] - first[1]
+        if abs(dx) > 1e-9 or abs(dy) > 1e-9:
+            simplified = [
+                (start_pad[0], start_pad[1], first[2])
+            ] + simplified
+
     for i in range(len(simplified) - 1):
         start = simplified[i]
         end = simplified[i + 1]
@@ -145,6 +164,22 @@ def generate_tracks(
             end_y_mm=end_xy[1],
             width_mm=net.track_width_mm,
         ))
+
+    # Connect the last grid point to the real pad centre.
+    if end_pad is not None and geometry.segments:
+        last = geometry.segments[-1]
+        dx = end_pad[0] - last.end_x_mm
+        dy = end_pad[1] - last.end_y_mm
+        if abs(dx) > 1e-9 or abs(dy) > 1e-9:
+            geometry.segments.append(RoutingSegment(
+                net=net.name,
+                layer=last.layer,
+                start_x_mm=last.end_x_mm,
+                start_y_mm=last.end_y_mm,
+                end_x_mm=end_pad[0],
+                end_y_mm=end_pad[1],
+                width_mm=net.track_width_mm,
+            ))
 
     if not geometry.segments and not geometry.vias:
         geometry.status = "FAILED"
