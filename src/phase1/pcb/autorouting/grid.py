@@ -91,11 +91,26 @@ def build_grid(
     step_mm: float = 0.5,
     clearance_mm: float = 0.2,
     net: str = "",
+    track_width_mm: float = 0.0,
+    edge_clearance_mm: float = 0.0,
 ) -> RoutingGrid:
     """Build a routing grid and mark blocked cells.
 
     Obstacles are marked by their bounding box instead of scanning every cell,
     so the grid can be rebuilt per net. Copper of ``net`` itself is skipped.
+
+    The inflation is the larger of the two net class clearances plus half the
+    track width plus half the cell diagonal:
+
+    - KiCad uses ``max(clearance_A, clearance_B)``, so the obstacle's own
+      clearance matters, not only the routed net's.
+    - The track has width, so its centre must stay ``track_width/2`` further
+      away than a zero-width line.
+    - A diagonal move reaches the cell corner, ``step/2*sqrt(2)`` from the
+      centre, so the cell must be blocked when any part of it could violate.
+
+    Edge keepouts get the same treatment: the track must stay
+    ``edge_clearance + track_width/2`` inside the outline.
     """
     grid = RoutingGrid(
         origin_x_mm=float(board.get("x_mm", 0.0)),
@@ -108,20 +123,20 @@ def build_grid(
     if grid.width_mm <= 0 or grid.height_mm <= 0:
         return grid
 
+    half_diagonal = grid.step_mm * 0.7071
+    half_track = max(track_width_mm, 0.0) / 2.0
+
     for obstacle in obstacles:
         if obstacle.net and obstacle.net == net:
             continue  # own net copper is not an obstacle
         if obstacle.kind in _KEEPOUT_KINDS:
-            rect = obstacle
+            # Keepouts have no net class; the edge clearance is the rule.
+            margin = edge_clearance_mm + half_track + half_diagonal
+            rect = obstacle.expanded(margin)
         else:
-            # Inflate by the clearance plus half the cell diagonal. A track can
-            # pass anywhere inside a cell, and a diagonal move reaches the cell
-            # corner, which is step/2*sqrt(2) from the cell centre. Blocking
-            # only step/2 leaves a gap where a diagonal track can violate the
-            # clearance, and the gap is worst on a fine grid.
-            rect = obstacle.expanded(
-                clearance_mm + grid.step_mm * 0.7071
-            )
+            # KiCad uses the larger of the two clearances.
+            clearance = max(clearance_mm, obstacle.clearance_mm)
+            rect = obstacle.expanded(clearance + half_track + half_diagonal)
         target_layers = (
             [obstacle.layer] if obstacle.layer else grid.layers
         )
