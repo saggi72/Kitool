@@ -111,7 +111,12 @@ def generate_tracks(
         end_xy = (end[0], end[1])
         if snap_45:
             elbow = _elbow_45(start_xy, end_xy)
-            if elbow is not None:
+            # Skip an elbow that lands on the start point: it would create a
+            # zero-length track.
+            if elbow is not None and (
+                abs(elbow[0] - start_xy[0]) > 1e-9
+                or abs(elbow[1] - start_xy[1]) > 1e-9
+            ):
                 geometry.segments.append(RoutingSegment(
                     net=net.name,
                     layer=start[2],

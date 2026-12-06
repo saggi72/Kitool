@@ -35,7 +35,12 @@ Format follows Keep a Changelog; versions use semantic versioning.
   grid covers the board outline and every pad; edge keepouts follow the real
   outline with the design edge clearance.
 - Track generation keeps the final point exactly on the pad and inserts a
-  45-degree elbow instead of moving the endpoint.
+  45-degree elbow instead of moving the endpoint. An elbow that would land on
+  the start point is skipped, so a repeated path point never becomes a
+  zero-length track.
+- Every net is routed with its own net class: a power net uses the power width
+  and clearance, not the default signal values. The pcbnew bridge reports the
+  net to net class mapping next to the class definitions.
 - KiCad export applies the routing to a copy of the source PCB through pcbnew;
   the source file is never modified and existing objects are preserved. Copper
   zones are refilled after the new copper is added, and the track payload goes

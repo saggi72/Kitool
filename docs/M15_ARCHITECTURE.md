@@ -91,9 +91,18 @@ keepouts follow the real board outline with the design edge clearance.
 
 Points are simplified (collinear points dropped) and snapped to 45-degree
 directions with an intermediate elbow point; the final point is never moved, so
-the track still lands on its pad. Track width always comes from the net class
-and is never reduced. Layer changes produce vias with the net class via size
-and drill.
+the track still lands on its pad. An elbow that would land on the start point
+is skipped, so a repeated path point never becomes a zero-length track. Track
+width always comes from the net class and is never reduced. Layer changes
+produce vias with the net class via size and drill.
+
+## Net classes
+
+Every net is routed with its own net class: a power net uses the power width
+and clearance, not the default signal values. The pcbnew bridge reports the net
+to net class mapping next to the class definitions. The class definitions live
+in the KiCad project file, so a board copied without its `.kicad_pro` falls back
+to the default class.
 
 ## KiCad integration
 

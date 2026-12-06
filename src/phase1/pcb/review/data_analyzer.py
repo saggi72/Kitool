@@ -115,6 +115,7 @@ class PCBAnalysisModel:
     vias: list[PCBVia] = field(default_factory=list)
     zones: list[PCBZone] = field(default_factory=list)
     net_classes: list[dict] = field(default_factory=list)
+    net_class_by_net: dict[str, str] = field(default_factory=dict)
     design_settings: DesignSettings = field(default_factory=DesignSettings)
     warnings: list[str] = field(default_factory=list)
 
@@ -194,6 +195,7 @@ def analyze_pcb(
         board=data.get("board", {}),
         footprints=data.get("footprints", []),
         net_classes=data.get("net_classes", []),
+        net_class_by_net=data.get("net_class_by_net", {}),
     )
 
     settings = data.get("design_settings", {})

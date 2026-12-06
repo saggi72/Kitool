@@ -53,6 +53,7 @@ def extract(path):
         },
         "footprints": [],
         "net_classes": [],
+        "net_class_by_net": {},
         "tracks": [],
         "vias": [],
         "zones": [],
@@ -82,6 +83,21 @@ def extract(path):
                 "via_diameter_mm": mm(nc.GetViaDiameter()),
                 "via_drill_mm": mm(nc.GetViaDrill()),
             })
+    except Exception:
+        pass
+
+    # Net to net class mapping. A net inherits its class width and clearance,
+    # so a power net must not be routed with the default signal width.
+    try:
+        for net in board.GetNetInfo().NetsByNetcode().values():
+            name = str(net.GetNetname())
+            if not name:
+                continue
+            try:
+                class_name = str(net.GetNetClassName())
+            except Exception:
+                class_name = "Default"
+            result["net_class_by_net"][name] = class_name
     except Exception:
         pass
 

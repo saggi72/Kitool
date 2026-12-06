@@ -85,13 +85,17 @@ def build_nets(model: PCBAnalysisModel) -> list[RoutingNet]:
 
     nets: list[RoutingNet] = []
     for net_name, pads in sorted(pads_by_net.items()):
+        # Use the net's own class: a power net must not be routed with the
+        # default signal width.
+        class_name = model.net_class_by_net.get(net_name, "Default")
+        net_class = netclass_by_name.get(class_name, default_class)
         nets.append(RoutingNet(
             name=net_name,
-            net_class="Default",
-            track_width_mm=float(default_class.get("track_width_mm", 0.25)),
-            clearance_mm=float(default_class.get("clearance_mm", 0.2)),
-            via_diameter_mm=float(default_class.get("via_diameter_mm", 0.8)),
-            via_drill_mm=float(default_class.get("via_drill_mm", 0.4)),
+            net_class=class_name,
+            track_width_mm=float(net_class.get("track_width_mm", 0.25)),
+            clearance_mm=float(net_class.get("clearance_mm", 0.2)),
+            via_diameter_mm=float(net_class.get("via_diameter_mm", 0.8)),
+            via_drill_mm=float(net_class.get("via_drill_mm", 0.4)),
             pads=pads,
         ))
     return nets

@@ -353,6 +353,89 @@ def test_generate_tracks_keeps_endpoint():
                - abs(last.end_y_mm - last.start_y_mm)) < 1e-9
 
 
+def test_generate_tracks_never_zero_length():
+    # A path with a repeated point must not produce a zero-length track.
+    net = RoutingNet("SIG")
+    points = [
+        (5.0, 5.0, "F.Cu"),
+        (5.0, 5.0, "F.Cu"),
+        (10.0, 5.0, "F.Cu"),
+    ]
+    geometry = generate_tracks(net, points)
+    for segment in geometry.segments:
+        length = abs(segment.end_x_mm - segment.start_x_mm) + \
+            abs(segment.end_y_mm - segment.start_y_mm)
+        assert length > 1e-9
+
+
+def test_generate_tracks_elbow_not_on_start():
+    # A tiny offset must not create an elbow that lands on the start point.
+    net = RoutingNet("SIG")
+    points = [(0.0, 0.0, "F.Cu"), (0.0, 5.0, "F.Cu")]
+    geometry = generate_tracks(net, points)
+    for segment in geometry.segments:
+        length = abs(segment.end_x_mm - segment.start_x_mm) + \
+            abs(segment.end_y_mm - segment.start_y_mm)
+        assert length > 1e-9
+
+
+# --- net class ------------------------------------------------------------
+
+def test_build_nets_uses_net_class():
+    # A power net must be routed with its own class width, not the default.
+    from phase1.pcb.autorouting.engine import build_nets
+    from phase1.pcb.review.data_analyzer import PCBAnalysisModel
+
+    model = PCBAnalysisModel(
+        net_classes=[
+            {"name": "Default", "track_width_mm": 0.2,
+             "clearance_mm": 0.2, "via_diameter_mm": 0.6,
+             "via_drill_mm": 0.3},
+            {"name": "POWER", "track_width_mm": 0.8,
+             "clearance_mm": 0.28, "via_diameter_mm": 1.0,
+             "via_drill_mm": 0.5},
+        ],
+        net_class_by_net={"VCC": "POWER", "SIG": "Default"},
+        footprints=[{
+            "reference": "U1",
+            "pads": [
+                {"number": "1", "net": "VCC", "x_mm": 0.0, "y_mm": 0.0},
+                {"number": "2", "net": "VCC", "x_mm": 10.0, "y_mm": 0.0},
+                {"number": "3", "net": "SIG", "x_mm": 0.0, "y_mm": 5.0},
+                {"number": "4", "net": "SIG", "x_mm": 10.0, "y_mm": 5.0},
+            ],
+        }],
+    )
+    nets = {n.name: n for n in build_nets(model)}
+    assert nets["VCC"].net_class == "POWER"
+    assert nets["VCC"].track_width_mm == pytest.approx(0.8)
+    assert nets["VCC"].clearance_mm == pytest.approx(0.28)
+    assert nets["SIG"].net_class == "Default"
+    assert nets["SIG"].track_width_mm == pytest.approx(0.2)
+
+
+def test_build_nets_falls_back_to_default_class():
+    from phase1.pcb.autorouting.engine import build_nets
+    from phase1.pcb.review.data_analyzer import PCBAnalysisModel
+
+    model = PCBAnalysisModel(
+        net_classes=[{"name": "Default", "track_width_mm": 0.25,
+                      "clearance_mm": 0.2, "via_diameter_mm": 0.8,
+                      "via_drill_mm": 0.4}],
+        net_class_by_net={},
+        footprints=[{
+            "reference": "U1",
+            "pads": [
+                {"number": "1", "net": "SIG", "x_mm": 0.0, "y_mm": 0.0},
+                {"number": "2", "net": "SIG", "x_mm": 10.0, "y_mm": 0.0},
+            ],
+        }],
+    )
+    nets = {n.name: n for n in build_nets(model)}
+    assert nets["SIG"].net_class == "Default"
+    assert nets["SIG"].track_width_mm == pytest.approx(0.25)
+
+
 def test_generate_tracks_with_via():
     net = RoutingNet("SIG", via_diameter_mm=0.8, via_drill_mm=0.4)
     points = [
