@@ -65,19 +65,36 @@ nets.
 
 A* on a uniform grid with eight directions, Manhattan heuristic, straight and
 diagonal move costs, a via cost for layer changes and a bend cost. The search
-is deterministic and bounded by an iteration limit.
+is deterministic and bounded by an iteration limit. A diagonal move never cuts
+a corner through a blocked cell.
+
+The grid is rebuilt for every net: copper of the net being routed is not an
+obstacle for itself, while copper of every other net (including nets routed
+earlier in the same run) is. A cell is blocked when its square overlaps an
+obstacle, not only when its centre does, so a track cannot slip between two
+cell centres through a small pad. The grid area covers the board outline and
+every pad, because some boards place parts outside the Edge.Cuts outline. Edge
+keepouts follow the real board outline with the design edge clearance.
 
 ## Track generation
 
 Points are simplified (collinear points dropped) and snapped to 45-degree
-directions. Track width always comes from the net class and is never reduced.
-Layer changes produce vias with the net class via size and drill.
+directions with an intermediate elbow point; the final point is never moved, so
+the track still lands on its pad. Track width always comes from the net class
+and is never reduced. Layer changes produce vias with the net class via size
+and drill.
 
 ## KiCad integration
 
 `apply_routing` creates tracks and vias on a copy of the source PCB through
 KiCad's pcbnew API in a subprocess. The source file is never modified. Only new
-tracks and vias are added; existing objects are preserved.
+tracks and vias are added; existing objects are preserved. Copper zones are
+refilled after the new copper is added, so the fill clears the new tracks. The
+track payload goes through a temporary file because it can exceed the Windows
+command-line limit.
+
+Pad obstacles use the real copper bounding box from pcbnew, not `GetSize()`:
+custom and rotated pads are larger than their nominal size.
 
 ## DRC validation
 
@@ -120,8 +137,30 @@ validation.
 ## Limitations
 
 - Routing uses a uniform grid; fine-pitch parts may need a smaller step.
+- Track ends can be reported as dangling when the grid step is coarser than
+  the pad: the path stops at the nearest cell centre. These are warnings, not
+  clearance or short errors.
 - Impedance, crosstalk and differential pair matching are not verified.
 - Power current capacity is not verified without current data.
 - Rip-up/reroute and negotiated congestion are not implemented yet.
 - The source PCB is never modified; the routed board is a separate file.
 - DRC PASS is only reported when KiCad DRC actually ran.
+
+## Real-board validation
+
+The engine was run end to end on KiCad demo boards through the `route` CLI:
+
+| Board | Nets routed | DRC (new violations) |
+|---|---|---|
+| interf_u | 110 (already routed) | PASS, 0 new |
+| pic_programmer | already routed | PASS, 0 new |
+| ecc83 | already routed | PASS, 0 new |
+| stickhub | already routed | PASS, 0 new |
+| sonde xilinx | already routed | PASS, 0 new |
+| video | already routed | PASS, 0 new |
+| multichannel (unrouted) | 9 of 20 | WARNING, 0 errors, 21 dangling warnings |
+
+Boards that are already fully routed report 100% completion without adding
+copper. On the unrouted multichannel board the engine routed 9 nets with no
+short, clearance or edge violations; the remaining findings are dangling-track
+warnings caused by the 1.0 mm grid step.

@@ -214,6 +214,50 @@ def test_build_grid_marks_obstacles():
     assert grid.is_blocked(5, 5, "F.Cu")
 
 
+def test_build_grid_skips_own_net():
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 10.0, "height_mm": 10.0}
+    obstacle = RoutingObstacle(OB_PAD, 4.0, 4.0, 2.0, 2.0, net="SIG")
+    grid = build_grid(board, ["F.Cu"], [obstacle], step_mm=1.0, net="SIG")
+    assert not grid.is_blocked(5, 5, "F.Cu")
+
+
+def test_build_grid_blocks_cell_overlapping_obstacle():
+    # A small pad between two cell centres must still block both cells.
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 10.0, "height_mm": 10.0}
+    obstacle = RoutingObstacle(OB_PAD, 4.9, 4.9, 0.2, 0.2, net="OTHER")
+    grid = build_grid(board, ["F.Cu"], [obstacle], step_mm=1.0)
+    assert grid.is_blocked(5, 5, "F.Cu")
+
+
+def test_build_grid_layerless_obstacle_blocks_all_layers():
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 10.0, "height_mm": 10.0}
+    obstacle = RoutingObstacle(OB_PAD, 4.0, 4.0, 2.0, 2.0, net="OTHER")
+    grid = build_grid(board, ["F.Cu", "B.Cu"], [obstacle], step_mm=1.0)
+    assert grid.is_blocked(5, 5, "F.Cu")
+    assert grid.is_blocked(5, 5, "B.Cu")
+
+
+def test_build_edge_obstacles_ring():
+    from phase1.pcb.autorouting import build_edge_obstacles
+
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 10.0, "height_mm": 10.0}
+    obstacles = build_edge_obstacles(board, 0.5)
+    assert len(obstacles) == 4
+    assert all(o.kind == "BOARD_EDGE" for o in obstacles)
+
+
+def test_routing_board_bounds_covers_pads():
+    from phase1.pcb.autorouting.engine import _routing_board_bounds
+
+    board = {"x_mm": 10.0, "y_mm": 10.0, "width_mm": 10.0, "height_mm": 10.0}
+    net = RoutingNet("SIG", pads=[
+        RoutingPad("U1", "1", "SIG", 5.0, 15.0, width_mm=1.0, height_mm=1.0),
+    ])
+    bounds = _routing_board_bounds(board, [net])
+    assert bounds["x_mm"] == pytest.approx(4.5)
+    assert bounds["width_mm"] == pytest.approx(15.5)
+
+
 # --- pathfinding ----------------------------------------------------------
 
 def test_find_path_straight():
@@ -245,6 +289,21 @@ def test_find_path_no_route():
     assert path.status == "FAILED"
 
 
+def test_find_path_does_not_cut_diagonal_corner():
+    grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
+    # Two blocked cells forming a corner; a diagonal move between them would
+    # pass through the corner point.
+    grid.mark_blocked(5, 4, "F.Cu")
+    grid.mark_blocked(4, 5, "F.Cu")
+    path = find_path(grid, (4.0, 4.0), (5.0, 5.0))
+    # The direct diagonal is forbidden, so the path must go around.
+    assert path.status == "FOUND"
+    points = [(round(x), round(y)) for x, y, _ in path.points]
+    assert (5, 5) in points
+    # It must not step from (4,4) straight to (5,5).
+    assert points[:2] != [(4, 4), (5, 5)]
+
+
 def test_find_path_uses_via():
     grid = RoutingGrid(0.0, 0.0, 10.0, 10.0, step_mm=1.0)
     # Block F.Cu completely, leave B.Cu open.
@@ -264,6 +323,19 @@ def test_generate_tracks_straight():
     assert geometry.status == "GENERATED"
     assert len(geometry.segments) == 1
     assert geometry.segments[0].width_mm == 0.25
+
+
+def test_generate_tracks_keeps_endpoint():
+    # A non-45-degree leg must still end exactly on the target pad.
+    net = RoutingNet("SIG")
+    points = [(0.0, 0.0, "F.Cu"), (10.0, 3.0, "F.Cu")]
+    geometry = generate_tracks(net, points)
+    assert geometry.segments[-1].end_x_mm == pytest.approx(10.0)
+    assert geometry.segments[-1].end_y_mm == pytest.approx(3.0)
+    # The last leg is 45 degrees.
+    last = geometry.segments[-1]
+    assert abs(abs(last.end_x_mm - last.start_x_mm)
+               - abs(last.end_y_mm - last.start_y_mm)) < 1e-9
 
 
 def test_generate_tracks_with_via():
@@ -402,6 +474,7 @@ def test_validate_routing_signature_stable():
     from phase1.pcb.autorouting.drc import _signature
     from phase1.pcb.review.drc import DRCItem, DRCViolation
 
+    # DRC item pairing is not deterministic; the signature uses type+severity.
     a = DRCViolation(type="t", severity="error", description="d", items=[
         DRCItem(description="pad", uuid="u1"),
         DRCItem(description="track", uuid="u2"),
@@ -410,7 +483,11 @@ def test_validate_routing_signature_stable():
         DRCItem(description="track", uuid="u2"),
         DRCItem(description="pad", uuid="u1"),
     ])
-    assert _signature(a) == _signature(b)
+    c = DRCViolation(type="t", severity="error", description="other", items=[])
+    assert _signature(a) == _signature(b) == _signature(c)
+    assert _signature(a) != _signature(
+        DRCViolation(type="u", severity="error", description="d")
+    )
 
 
 # --- GUI panel ------------------------------------------------------------

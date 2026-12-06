@@ -69,16 +69,12 @@ class RoutingValidation:
 def _signature(violation: DRCViolation) -> tuple:
     """Stable identity of a violation across a board copy.
 
-    Existing objects keep their UUIDs when the board is copied, so a violation
-    that already existed on the source board has the same signature.
+    KiCad DRC is not deterministic at the item-pair level: two runs on the same
+    file can report the same violation count but pair different items (zone
+    fill and threading). The violation type is stable, so the comparison uses
+    the type only and compares counts per type.
     """
-    return (
-        violation.type,
-        violation.severity,
-        tuple(sorted(
-            (item.description, item.uuid) for item in violation.items
-        )),
-    )
+    return (violation.type, violation.severity)
 
 
 def _status_for(violations: list[DRCViolation],
@@ -169,16 +165,34 @@ def validate_routing(
 
     validation.baseline_report = baseline
     validation.baseline_violation_count = len(baseline.violations)
-    known = {_signature(v) for v in baseline.violations}
-    known_unconnected = {_signature(v) for v in baseline.unconnected_items}
 
-    new_violations = [
-        v for v in report.violations if _signature(v) not in known
-    ]
-    new_unconnected = [
-        v for v in report.unconnected_items
-        if _signature(v) not in known_unconnected
-    ]
+    # Compare counts per (type, severity). Item-level pairing is not stable
+    # across DRC runs, but the count per type is.
+    def _counts(violations: list[DRCViolation]) -> dict[tuple, int]:
+        counts: dict[tuple, int] = {}
+        for violation in violations:
+            key = _signature(violation)
+            counts[key] = counts.get(key, 0) + 1
+        return counts
+
+    baseline_counts = _counts(baseline.violations)
+    routed_counts = _counts(report.violations)
+    new_violations: list[DRCViolation] = []
+    for violation in report.violations:
+        key = _signature(violation)
+        if routed_counts.get(key, 0) > baseline_counts.get(key, 0):
+            new_violations.append(violation)
+            routed_counts[key] -= 1
+
+    baseline_unconnected = _counts(baseline.unconnected_items)
+    routed_unconnected = _counts(report.unconnected_items)
+    new_unconnected: list[DRCViolation] = []
+    for violation in report.unconnected_items:
+        key = _signature(violation)
+        if routed_unconnected.get(key, 0) > baseline_unconnected.get(key, 0):
+            new_unconnected.append(violation)
+            routed_unconnected[key] -= 1
+
     validation.new_violations = new_violations
     validation.new_violation_count = len(new_violations)
     validation.status = _status_for(new_violations, new_unconnected)

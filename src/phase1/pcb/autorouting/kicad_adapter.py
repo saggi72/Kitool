@@ -22,7 +22,9 @@ import pcbnew
 
 source = sys.argv[1]
 output = sys.argv[2]
-payload = json.loads(sys.argv[3])
+payload_path = sys.argv[3]
+with open(payload_path, "r", encoding="utf-8") as handle:
+    payload = json.load(handle)
 
 board = pcbnew.LoadBoard(source)
 applied_segments = 0
@@ -68,6 +70,11 @@ for via in payload.get("vias", []):
     item.SetNet(net)
     board.Add(item)
     applied_vias += 1
+
+# Refill copper zones so the fill clears the new tracks and vias.
+if board.Zones():
+    filler = pcbnew.ZONE_FILLER(board)
+    filler.Fill(board.Zones())
 
 pcbnew.SaveBoard(output, board)
 
@@ -143,11 +150,20 @@ def apply_routing(
 
     output_pcb.parent.mkdir(parents=True, exist_ok=True)
     python = bridge.resolve_python()
-    proc = subprocess.run(
-        [python, "-c", _APPLY_SCRIPT, str(source_pcb), str(output_pcb),
-         json.dumps({"segments": segments, "vias": vias})],
-        capture_output=True, text=True, timeout=bridge.timeout,
+    # The payload can exceed the Windows command-line limit, so it goes
+    # through a temporary file next to the output board.
+    payload_path = output_pcb.parent / (output_pcb.stem + ".routing_payload.json")
+    payload_path.write_text(
+        json.dumps({"segments": segments, "vias": vias}), encoding="utf-8"
     )
+    try:
+        proc = subprocess.run(
+            [python, "-c", _APPLY_SCRIPT, str(source_pcb), str(output_pcb),
+             str(payload_path)],
+            capture_output=True, text=True, timeout=bridge.timeout,
+        )
+    finally:
+        payload_path.unlink(missing_ok=True)
     if proc.returncode != 0:
         return RoutingExportResult(
             status="FAILED",

@@ -98,19 +98,32 @@ def build_nets(model: PCBAnalysisModel) -> list[RoutingNet]:
 
 
 def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
-    """Build routing obstacles from pads, tracks and vias."""
+    """Build routing obstacles from pads, tracks, vias and the board edge."""
     obstacles: list[RoutingObstacle] = []
     for fp in model.footprints:
         for pad in fp.get("pads", []):
-            w = float(pad.get("w_mm", 0.0))
-            h = float(pad.get("h_mm", 0.0))
+            layer = pad.get("layer")
+            # A pad without a layer (PTH, NPTH, custom) blocks every layer.
+            layer_name = "" if layer in (None, "", "None") else str(layer)
+            # Use the real copper bounding box: custom and rotated pads are
+            # larger than GetSize() reports.
+            if "bbox_w_mm" in pad:
+                x = float(pad.get("bbox_x_mm", 0.0))
+                y = float(pad.get("bbox_y_mm", 0.0))
+                w = float(pad.get("bbox_w_mm", 0.0))
+                h = float(pad.get("bbox_h_mm", 0.0))
+            else:
+                w = float(pad.get("w_mm", 0.0))
+                h = float(pad.get("h_mm", 0.0))
+                x = float(pad.get("x_mm", 0.0)) - w / 2.0
+                y = float(pad.get("y_mm", 0.0)) - h / 2.0
             obstacles.append(RoutingObstacle(
                 kind="PAD",
-                x_mm=float(pad.get("x_mm", 0.0)) - w / 2.0,
-                y_mm=float(pad.get("y_mm", 0.0)) - h / 2.0,
+                x_mm=x,
+                y_mm=y,
                 width_mm=w,
                 height_mm=h,
-                layer=str(pad.get("layer", "")),
+                layer=layer_name,
                 net=str(pad.get("net", "")),
                 reference=str(fp.get("reference", "")),
             ))
@@ -134,6 +147,100 @@ def build_obstacles(model: PCBAnalysisModel) -> list[RoutingObstacle]:
             net=via.net,
         ))
     return obstacles
+
+
+def build_edge_obstacles(
+    board: dict,
+    edge_clearance_mm: float,
+) -> list[RoutingObstacle]:
+    """Build a keepout ring along the board edge.
+
+    Tracks must stay at least ``edge_clearance_mm`` inside the board outline.
+    """
+    if edge_clearance_mm <= 0:
+        return []
+    x = float(board.get("x_mm", 0.0))
+    y = float(board.get("y_mm", 0.0))
+    w = float(board.get("width_mm", 0.0))
+    h = float(board.get("height_mm", 0.0))
+    if w <= 0 or h <= 0:
+        return []
+    margin = edge_clearance_mm
+    return [
+        RoutingObstacle("BOARD_EDGE", x - margin, y - margin,
+                        w + 2 * margin, margin),
+        RoutingObstacle("BOARD_EDGE", x - margin, y + h,
+                        w + 2 * margin, margin),
+        RoutingObstacle("BOARD_EDGE", x - margin, y, margin, h),
+        RoutingObstacle("BOARD_EDGE", x + w, y, margin, h),
+    ]
+
+
+def _geometry_obstacles(
+    candidate: RoutingCandidate,
+) -> list[RoutingObstacle]:
+    """Turn a routed candidate into obstacles for the next nets."""
+    obstacles: list[RoutingObstacle] = []
+    for segment in candidate.segments:
+        obstacles.append(RoutingObstacle(
+            kind="TRACK",
+            x_mm=min(segment.start_x_mm, segment.end_x_mm)
+            - segment.width_mm / 2.0,
+            y_mm=min(segment.start_y_mm, segment.end_y_mm)
+            - segment.width_mm / 2.0,
+            width_mm=abs(segment.end_x_mm - segment.start_x_mm)
+            + segment.width_mm,
+            height_mm=abs(segment.end_y_mm - segment.start_y_mm)
+            + segment.width_mm,
+            layer=segment.layer,
+            net=segment.net,
+        ))
+    for via in candidate.vias:
+        obstacles.append(RoutingObstacle(
+            kind="VIA",
+            x_mm=via.x_mm - via.diameter_mm / 2.0,
+            y_mm=via.y_mm - via.diameter_mm / 2.0,
+            width_mm=via.diameter_mm,
+            height_mm=via.diameter_mm,
+            net=via.net,
+        ))
+    return obstacles
+
+
+def _routing_board_bounds(
+    board: dict,
+    nets: list[RoutingNet],
+) -> dict:
+    """Board bounds for the routing grid.
+
+    The Edge.Cuts bounding box does not always cover every pad (some demo
+    boards place parts outside the outline). The grid must cover the board and
+    every pad, otherwise paths are clamped to the wrong area.
+    """
+    x = float(board.get("x_mm", 0.0))
+    y = float(board.get("y_mm", 0.0))
+    w = float(board.get("width_mm", 0.0))
+    h = float(board.get("height_mm", 0.0))
+    if w <= 0 or h <= 0:
+        return dict(board)
+    min_x, min_y = x, y
+    max_x, max_y = x + w, y + h
+    for net in nets:
+        for pad in net.pads:
+            half_w = pad.width_mm / 2.0
+            half_h = pad.height_mm / 2.0
+            min_x = min(min_x, pad.x_mm - half_w)
+            min_y = min(min_y, pad.y_mm - half_h)
+            max_x = max(max_x, pad.x_mm + half_w)
+            max_y = max(max_y, pad.y_mm + half_h)
+    bounds = dict(board)
+    bounds.update({
+        "x_mm": min_x,
+        "y_mm": min_y,
+        "width_mm": max_x - min_x,
+        "height_mm": max_y - min_y,
+    })
+    return bounds
 
 
 def route_nets(
@@ -162,9 +269,13 @@ def route_nets(
         run.result.routed_nets = [n.name for n in nets]
         return run
 
-    board = model.board
+    board = _routing_board_bounds(model.board, nets)
     layers = ["F.Cu", "B.Cu"]
-    grid = build_grid(board, layers, obstacles, step_mm=step_mm)
+    edge_clearance = float(
+        model.design_settings.copper_edge_clearance_mm or 0.0
+    )
+    # Edge keepouts follow the real board outline, not the extended grid area.
+    obstacles.extend(build_edge_obstacles(model.board, edge_clearance))
 
     ranked = rank_nets([n for n in nets if n.name in needs_routing])
     if max_nets is not None:
@@ -178,6 +289,12 @@ def route_nets(
         pads = net.pads
         if len(pads) < 2:
             continue
+        # Rebuild the grid for this net: its own copper is not an obstacle,
+        # copper of every other net (including nets routed earlier) is.
+        grid = build_grid(
+            board, layers, obstacles, step_mm=step_mm,
+            clearance_mm=net.clearance_mm, net=net.name,
+        )
         # Route the net as a chain through its pads.
         candidate = RoutingCandidate(net=net.name)
         current = pads[0]
@@ -207,6 +324,8 @@ def route_nets(
             result.routed_nets.append(net.name)
             result.total_length_mm += candidate.length_mm
             result.total_vias += len(candidate.vias)
+            # New copper blocks the nets routed after this one.
+            obstacles.extend(_geometry_obstacles(candidate))
         else:
             candidate.status = UNROUTED
             result.unrouted_nets.append(net.name)

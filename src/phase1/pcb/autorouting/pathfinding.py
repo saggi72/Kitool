@@ -94,6 +94,11 @@ def find_path(
                 continue
             if grid.is_blocked(ncol, nrow, layer):
                 continue
+            # A diagonal move must not cut a corner through a blocked cell.
+            if dcol != 0 and drow != 0:
+                if (grid.is_blocked(col + dcol, row, layer)
+                        or grid.is_blocked(col, row + drow, layer)):
+                    continue
             neighbour = (ncol, nrow, layer)
             new_cost = current_cost + move_cost
             if new_cost < cost_so_far.get(neighbour, float("inf")):

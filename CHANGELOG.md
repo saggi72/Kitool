@@ -19,17 +19,33 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - Priority combines the net classification base, pad count and track width;
   power nets are not automatically above signal nets.
 - A* runs on a uniform grid with eight directions, a via cost for layer changes
-  and a bend cost; the search is deterministic and iteration-bounded.
+  and a bend cost; the search is deterministic and iteration-bounded. Diagonal
+  moves never cut a corner through a blocked cell.
+- The grid is rebuilt per net: own-net copper is not an obstacle, every other
+  net's copper is, including nets routed earlier in the same run. Cells are
+  blocked when their square overlaps an obstacle, not only their centre. The
+  grid covers the board outline and every pad; edge keepouts follow the real
+  outline with the design edge clearance.
+- Track generation keeps the final point exactly on the pad and inserts a
+  45-degree elbow instead of moving the endpoint.
 - KiCad export applies the routing to a copy of the source PCB through pcbnew;
-  the source file is never modified and existing objects are preserved.
+  the source file is never modified and existing objects are preserved. Copper
+  zones are refilled after the new copper is added, and the track payload goes
+  through a temporary file to avoid the Windows command-line limit.
+- Pad obstacles use the real copper bounding box from pcbnew, so custom and
+  rotated pads are not underestimated.
 - DRC PASS is only reported when `kicad-cli pcb drc` actually ran; unconnected
   items or error-level violations make the result FAIL. With a baseline, DRC
   runs on a pcbnew round-trip copy of the source board next to the routed
   board, so only violations introduced by the routing affect the status;
-  pre-existing violations are reported separately.
+  pre-existing violations are reported separately. Violations are compared by
+  type and count because KiCad DRC item pairing is not deterministic.
 - New `route` CLI command and a Routing tab in the GUI workspace.
-- New tests: `test_m15_autorouting.py` (39 tests).
+- New tests: `test_m15_autorouting.py` (46 tests).
 - Documentation: `docs/M15_ARCHITECTURE.md`.
+- Real-board validation: six KiCad demo boards pass DRC with no new violations;
+  the unrouted multichannel board routes 9 nets with no short, clearance or
+  edge errors.
 
 ### M14 — PCB Intelligent Auto-Layout Engine (complete)
 - New `pcb/autolayout/` package: placement data model with a coordinate

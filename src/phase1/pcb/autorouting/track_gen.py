@@ -62,16 +62,19 @@ def _simplify(points: list[tuple[float, float, str]]) -> list[tuple[float, float
     return simplified
 
 
-def _snap_45(start: tuple[float, float], end: tuple[float, float]) -> tuple[float, float]:
-    """Snap the end point to a 45-degree direction from the start."""
+def _elbow_45(start: tuple[float, float],
+              end: tuple[float, float]) -> tuple[float, float] | None:
+    """Intermediate point that makes start -> elbow -> end two 45-degree legs.
+
+    The end point is never moved, so the track still lands on its pad.
+    """
     dx = end[0] - start[0]
     dy = end[1] - start[1]
     if dx == 0 or dy == 0 or abs(dx) == abs(dy):
-        return end
-    # Choose the dominant axis and keep the smaller one equal to it.
+        return None
     if abs(dx) > abs(dy):
-        return (end[0], start[1] + (1 if dy >= 0 else -1) * abs(dx))
-    return (start[0] + (1 if dx >= 0 else -1) * abs(dy), end[1])
+        return (end[0] - (1 if dx >= 0 else -1) * abs(dy), start[1])
+    return (start[0], end[1] - (1 if dy >= 0 else -1) * abs(dx))
 
 
 def generate_tracks(
@@ -104,15 +107,28 @@ def generate_tracks(
             ))
             continue
 
-        end_xy = _snap_45((start[0], start[1]), (end[0], end[1])) if snap_45 \
-            else (end[0], end[1])
-        if abs(end_xy[0] - start[0]) < 1e-9 and abs(end_xy[1] - start[1]) < 1e-9:
+        start_xy = (start[0], start[1])
+        end_xy = (end[0], end[1])
+        if snap_45:
+            elbow = _elbow_45(start_xy, end_xy)
+            if elbow is not None:
+                geometry.segments.append(RoutingSegment(
+                    net=net.name,
+                    layer=start[2],
+                    start_x_mm=start_xy[0],
+                    start_y_mm=start_xy[1],
+                    end_x_mm=elbow[0],
+                    end_y_mm=elbow[1],
+                    width_mm=net.track_width_mm,
+                ))
+                start_xy = elbow
+        if abs(end_xy[0] - start_xy[0]) < 1e-9 and abs(end_xy[1] - start_xy[1]) < 1e-9:
             continue
         geometry.segments.append(RoutingSegment(
             net=net.name,
             layer=start[2],
-            start_x_mm=start[0],
-            start_y_mm=start[1],
+            start_x_mm=start_xy[0],
+            start_y_mm=start_xy[1],
             end_x_mm=end_xy[0],
             end_y_mm=end_xy[1],
             width_mm=net.track_width_mm,

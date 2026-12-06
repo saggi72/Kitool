@@ -2,13 +2,28 @@
 
 A uniform grid per layer with obstacle inflation. The grid is only used to
 find paths; the final geometry is validated separately.
+
+The grid is rebuilt per net so that copper of the net being routed is not an
+obstacle for itself, while copper of every other net is.
 """
 from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .constraints import point_blocked
+from .constraints import (
+    OB_BOARD_EDGE,
+    OB_COPPER_KEEPOUT,
+    OB_MECHANICAL,
+    OB_ROUTING_KEEPOUT,
+)
 from .models import RoutingObstacle
+
+_KEEPOUT_KINDS = {
+    OB_COPPER_KEEPOUT,
+    OB_ROUTING_KEEPOUT,
+    OB_BOARD_EDGE,
+    OB_MECHANICAL,
+}
 
 
 @dataclass
@@ -75,8 +90,13 @@ def build_grid(
     obstacles: list[RoutingObstacle],
     step_mm: float = 0.5,
     clearance_mm: float = 0.2,
+    net: str = "",
 ) -> RoutingGrid:
-    """Build a routing grid and mark blocked cells."""
+    """Build a routing grid and mark blocked cells.
+
+    Obstacles are marked by their bounding box instead of scanning every cell,
+    so the grid can be rebuilt per net. Copper of ``net`` itself is skipped.
+    """
     grid = RoutingGrid(
         origin_x_mm=float(board.get("x_mm", 0.0)),
         origin_y_mm=float(board.get("y_mm", 0.0)),
@@ -88,10 +108,35 @@ def build_grid(
     if grid.width_mm <= 0 or grid.height_mm <= 0:
         return grid
 
-    for layer in grid.layers:
-        for col in range(grid.cols):
-            for row in range(grid.rows):
-                x, y = grid.to_point(col, row)
-                if point_blocked(x, y, layer, obstacles, "", clearance_mm):
-                    grid.mark_blocked(col, row, layer)
+    for obstacle in obstacles:
+        if obstacle.net and obstacle.net == net:
+            continue  # own net copper is not an obstacle
+        if obstacle.kind in _KEEPOUT_KINDS:
+            rect = obstacle
+        else:
+            rect = obstacle.expanded(clearance_mm)
+        target_layers = (
+            [obstacle.layer] if obstacle.layer else grid.layers
+        )
+        for layer in target_layers:
+            if layer not in grid.layers:
+                continue
+            col0, row0 = grid.to_cell(rect.x_mm, rect.y_mm)
+            col1, row1 = grid.to_cell(rect.right, rect.bottom)
+            half = grid.step_mm / 2.0
+            for col in range(col0, col1 + 1):
+                for row in range(row0, row1 + 1):
+                    # A cell is blocked when its square overlaps the obstacle,
+                    # not only when its centre does; otherwise a track between
+                    # two cell centres can pass through a small pad.
+                    x, y = grid.to_point(col, row)
+                    if rect.contains_point(x, y):
+                        grid.mark_blocked(col, row, layer)
+                        continue
+                    cell_left, cell_top = x - half, y - half
+                    cell_right, cell_bottom = x + half, y + half
+                    if (cell_right >= rect.x_mm and cell_left <= rect.right
+                            and cell_bottom >= rect.y_mm
+                            and cell_top <= rect.bottom):
+                        grid.mark_blocked(col, row, layer)
     return grid

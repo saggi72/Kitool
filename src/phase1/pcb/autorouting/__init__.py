@@ -31,6 +31,7 @@ from .drc import (
 )
 from .engine import (
     RoutingRunResult,
+    build_edge_obstacles,
     build_nets,
     build_obstacles,
     route_nets,
@@ -113,6 +114,7 @@ __all__ = [
     "analyze_connectivity",
     "apply_routing",
     "build_constraints",
+    "build_edge_obstacles",
     "build_grid",
     "build_nets",
     "build_obstacles",
