@@ -5,6 +5,33 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M14 — PCB Intelligent Auto-Layout Engine (complete)
+- New `pcb/autolayout/` package: placement data model with a coordinate
+  adapter, component role classification (18 roles), topology recognition,
+  functional groups with mobility, functional zone allocation, connector
+  placement, rectangle collision geometry, hard and soft constraints, initial
+  placement, simulated annealing optimization, routing and thermal estimation,
+  M13 feedback, candidate ranking, KiCad PCB export and a thirteen-file report.
+- Coordinate adapter is the single place for KiCad nanometre conversion and
+  rotation transforms.
+- Roles come from circuit roles, functional blocks and structural predicates;
+  a reference prefix alone is never enough.
+- Hard constraints decide validity: a candidate with any hard violation is
+  INVALID and never selected. Soft constraints are weighted costs.
+- Simulated annealing accepts moves that reduce hard violations and rejects
+  moves that keep or add them; the search is deterministic for a given seed.
+- Routing cost uses Manhattan distance weighted by net class; thermal
+  estimation reports power density and close heat sources. Impedance,
+  crosstalk and junction temperature are never claimed.
+- M13 feedback runs on the exported candidate; blocking findings make the
+  candidate INVALID.
+- KiCad export applies the placement to a copy of the source PCB through
+  pcbnew; the source file is never modified and UUIDs, nets, pads, tracks,
+  vias, zones and design rules are preserved.
+- New `autolayout` CLI command and an Auto-Layout tab in the GUI workspace.
+- New tests: `test_m14_autolayout.py` (37 tests).
+- Documentation: `docs/M14_ARCHITECTURE.md`.
+
 ### M13 — PCB Design Rule & Layout Review Engine (complete)
 - New `pcb/review/` package: PCB findings, data analyzer, KiCad DRC
   integration, connectivity, placement, functional zone, power, thermal,

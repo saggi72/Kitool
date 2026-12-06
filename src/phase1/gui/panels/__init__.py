@@ -1,5 +1,6 @@
 """GUI panels package (M11.2-M11.9)."""
 from .ai_assistant import AIAssistant
+from .autolayout import AutoLayoutWorkspace
 from .block_explorer import BlockExplorer
 from .component_explorer import ComponentExplorer
 from .connectivity import ConnectivityExplorer
@@ -15,6 +16,7 @@ from .schematic_viewer import SchematicViewer
 
 __all__ = [
     "AIAssistant",
+    "AutoLayoutWorkspace",
     "BlockExplorer",
     "ComponentExplorer",
     "ConnectivityExplorer",

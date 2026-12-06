@@ -68,6 +68,13 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   path review, thermal layout review, routing quality, DFM, signal integrity
   risk, KiCad DRC integration, a unified review engine, a controlled AI review
   and a fifteen-file report. See `docs/M13_ARCHITECTURE.md`.
+- M14: PCB intelligent auto-layout engine: unified placement data model with a
+  coordinate adapter, component role classification, topology recognition,
+  functional groups with mobility, functional zone allocation, connector
+  placement, rectangle collision geometry, hard and soft constraints, initial
+  placement, simulated annealing optimization, routing and thermal estimation,
+  M13 feedback, candidate ranking and KiCad PCB export through pcbnew. See
+  `docs/M14_ARCHITECTURE.md`.
 
 This version does **not** perform PCB placement, routing, electrical simulation, ERC/DRC, EMI/EMC certification, or datasheet-based electrical verification.
 

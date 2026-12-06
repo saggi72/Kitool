@@ -271,6 +271,66 @@ def _cmd_pcb_review(args) -> int:
     return 0
 
 
+def _cmd_autolayout(args) -> int:
+    from .orchestration import AnalysisOptions, run_pipeline
+    from .reporting.output import write_structured_output
+
+    if args.pcb is None:
+        print("ERROR: --pcb is required for autolayout", file=sys.stderr)
+        return 1
+    options = AnalysisOptions(
+        out_dir=args.output,
+        pin_logic_path=args.pin_logic,
+        kicad_cli=args.kicad_cli,
+        config_dir=args.config_dir,
+        ai_config_path=args.ai_config,
+        disable_ai=args.no_ai,
+        waiver_path=args.waivers,
+        project_name=args.project_name or "",
+        component_db_path=args.component_db,
+        user_db_path=args.user_db,
+        knowledge_rules_path=args.knowledge_rules,
+        enable_understanding=True,
+        enable_review=True,
+        enable_layout=True,
+        enable_pcb_review=True,
+        enable_autolayout=True,
+        autolayout_iterations=args.iterations,
+        autolayout_seed=args.seed,
+        pcb_path=args.pcb,
+    )
+    result, ctx, runner = run_pipeline(args.schematic, options)
+    out_dir = write_structured_output(ctx, result, runner, args.output)
+    layout = ctx.extras.get("autolayout_result")
+    payload = {
+        "analysis_id": out_dir.name,
+        "output_dir": str(out_dir),
+        "autolayout_dir": str(out_dir / "autolayout"),
+        "pipeline_status": runner.status,
+        "status": layout.status if layout else "",
+        "component_count": len(layout.components) if layout else 0,
+        "group_count": len(layout.groups) if layout else 0,
+        "zone_count": (
+            len(layout.zones.zones) if layout and layout.zones else 0
+        ),
+        "best_solution_id": (
+            layout.ranking.best_solution_id
+            if layout and layout.ranking else ""
+        ),
+        "hard_violations": (
+            layout.optimization.best_score.hard_violations
+            if layout and layout.optimization else 0
+        ),
+        "export_ok": (
+            layout.export.ok if layout and layout.export else False
+        ),
+    }
+    _print(payload)
+    if runner.status == "FAILED":
+        return 2
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
 
@@ -483,6 +543,19 @@ def main(argv: list[str] | None = None) -> int:
                    help="Existing .kicad_pcb file")
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_pcb_review)
+
+    p = sub.add_parser("autolayout",
+                       help="PCB intelligent auto-layout engine")
+    _add_common(p)
+    _add_understanding(p)
+    p.add_argument("--pcb", type=Path, required=True,
+                   help="Existing .kicad_pcb file")
+    p.add_argument("--iterations", type=int, default=2000,
+                   help="Optimization iterations (default 2000)")
+    p.add_argument("--seed", type=int, default=42,
+                   help="Random seed (default 42)")
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_autolayout)
 
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)

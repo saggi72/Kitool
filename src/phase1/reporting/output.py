@@ -225,6 +225,18 @@ def write_structured_output(
             pcb_path=ctx.options.pcb_path,
             schematic_path=ctx.schematic,
         )
+
+    # M14 auto-layout output in a dedicated subdirectory.
+    autolayout_result = ctx.extras.get("autolayout_result")
+    if autolayout_result is not None:
+        from ..pcb.autolayout.report import write_autolayout_output
+
+        write_autolayout_output(
+            out_dir,
+            autolayout_result,
+            pcb_path=ctx.options.pcb_path,
+            schematic_path=ctx.schematic,
+        )
     return out_dir
 
 

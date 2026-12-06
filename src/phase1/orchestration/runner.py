@@ -40,6 +40,7 @@ from ..parser_validator import validate_netlist
 from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
 from ..reporting import build_manifest, write_html_report
 from ..pcb import run_layout_preparation
+from ..pcb.autolayout import run_auto_layout
 from ..pcb.review import run_pcb_review
 from ..review import run_design_review
 from ..understanding import (
@@ -74,6 +75,9 @@ class AnalysisOptions:
     enable_review: bool = True
     enable_layout: bool = True
     enable_pcb_review: bool = True
+    enable_autolayout: bool = False
+    autolayout_iterations: int = 2000
+    autolayout_seed: int = 42
     pcb_path: Path | None = None
 
 
@@ -450,6 +454,30 @@ def _stage_pcb_review(ctx: PipelineContext):
     return review_result
 
 
+def _stage_autolayout(ctx: PipelineContext):
+    """Run the PCB intelligent auto-layout engine."""
+    from ..pcb.autolayout import OptimizationConfig
+
+    pcb_path = ctx.options.pcb_path
+    if pcb_path is None:
+        return None
+    config = OptimizationConfig(
+        iterations=ctx.options.autolayout_iterations,
+        seed=ctx.options.autolayout_seed,
+    )
+    export_path = Path(ctx.options.out_dir) / "optimized_board.kicad_pcb"
+    layout = run_auto_layout(
+        ctx,
+        pcb_path=pcb_path,
+        config=config,
+        kicad_cli=ctx.options.kicad_cli,
+        export_path=export_path,
+        run_feedback=False,
+    )
+    ctx.extras["autolayout_result"] = layout
+    return layout
+
+
 def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisResult, PipelineContext, PipelineRunner]:
     """Run the unified analysis pipeline with stage tracking."""
     schematic = Path(schematic).resolve()
@@ -505,6 +533,12 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
         runner.run("pcb_review", _stage_pcb_review, ctx)
     else:
         runner.skip("pcb_review", "no PCB file or review disabled")
+
+    if (options.enable_autolayout and options.enable_layout
+            and options.pcb_path is not None):
+        runner.run("autolayout", _stage_autolayout, ctx)
+    else:
+        runner.skip("autolayout", "auto-layout disabled or no PCB file")
 
     ctx.summary = infer_circuit_summary(ctx.data.components, ctx.data.nets)
     ctx.summary["circuit_insight_count"] = (
