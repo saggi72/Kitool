@@ -200,11 +200,12 @@ def run_auto_layout(
     # 7. Ranking.
     result.ranking = rank_candidates(result.solutions)
 
-    # 8. M13 feedback on the exported candidate.
-    if run_feedback and export_path is not None and pcb_path is not None:
+    # 8. Export the best solution to a PCB copy.
+    if export_path is not None and pcb_path is not None:
         export = export_solution(pcb_path, solution, export_path)
         result.export = export
-        if export.ok:
+        # 9. M13 feedback on the exported candidate.
+        if run_feedback and export.ok:
             feedback = review_candidate(
                 export_path,
                 context=context,

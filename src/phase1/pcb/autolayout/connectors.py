@@ -178,25 +178,35 @@ def place_connectors(board, specs: list[ConnectorSpec]) -> list[ConnectorPlaceme
                 edge = BOTTOM
 
         offset = spec.edge_offset_mm
+        final_rotation = (
+            spec.orientation if spec.orientation is not None else None
+        )
+        # A 90-degree rotation swaps the courtyard width and height.
+        rotated = (final_rotation if final_rotation is not None else 0.0)
+        if edge in (TOP, BOTTOM):
+            rotated = 90.0 if final_rotation is None else final_rotation
+        span_w = h if rotated % 180.0 == 90.0 else w
+        span_h = w if rotated % 180.0 == 90.0 else h
+
         if edge == LEFT:
-            x = x0 + offset
-            y = y0 + offset + used[LEFT]
-            used[LEFT] += h + offset
+            x = x0 + offset + span_w / 2.0
+            y = y0 + offset + used[LEFT] + span_h / 2.0
+            used[LEFT] += span_h + offset
             rotation = 0.0
         elif edge == RIGHT:
-            x = x0 + width - offset - w
-            y = y0 + offset + used[RIGHT]
-            used[RIGHT] += h + offset
+            x = x0 + width - offset - span_w / 2.0
+            y = y0 + offset + used[RIGHT] + span_h / 2.0
+            used[RIGHT] += span_h + offset
             rotation = 0.0
         elif edge == TOP:
-            x = x0 + offset + used[TOP]
-            y = y0 + offset
-            used[TOP] += w + offset
+            x = x0 + offset + used[TOP] + span_w / 2.0
+            y = y0 + offset + span_h / 2.0
+            used[TOP] += span_w + offset
             rotation = 90.0
         else:  # BOTTOM
-            x = x0 + offset + used[BOTTOM]
-            y = y0 + height - offset - h
-            used[BOTTOM] += w + offset
+            x = x0 + offset + used[BOTTOM] + span_w / 2.0
+            y = y0 + height - offset - span_h / 2.0
+            used[BOTTOM] += span_w + offset
             rotation = 90.0
 
         placements.append(ConnectorPlacement(

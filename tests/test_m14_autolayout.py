@@ -283,6 +283,25 @@ def test_place_connectors_fixed_position():
     assert placements[0].edge == "USER_DEFINED"
 
 
+def test_place_connectors_bottom_stays_inside_board():
+    # A bottom connector is rotated 90 degrees, so its courtyard width and
+    # height swap. The placement is the footprint centre and must keep the
+    # rotated courtyard inside the board.
+    from phase1.pcb.autolayout.geometry import footprint_rect
+
+    board = {"x_mm": 0.0, "y_mm": 0.0, "width_mm": 100.0, "height_mm": 80.0}
+    specs = [ConnectorSpec("J7", connector_class="CUSTOM",
+                           preferred_edge="BOTTOM", width_mm=20.0,
+                           height_mm=28.0)]
+    placement = place_connectors(board, specs)[0]
+    assert placement.rotation == 90.0
+    rect = footprint_rect(placement.x_mm, placement.y_mm, 20.0, 28.0, 90.0)
+    assert rect.x_mm >= 0.0
+    assert rect.right <= 100.0
+    assert rect.y_mm >= 0.0
+    assert rect.bottom <= 80.0
+
+
 # --- zones ----------------------------------------------------------------
 
 def test_allocate_zones_grid():

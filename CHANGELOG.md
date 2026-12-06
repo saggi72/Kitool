@@ -56,6 +56,10 @@ Format follows Keep a Changelog; versions use semantic versioning.
   M13 feedback, candidate ranking, KiCad PCB export and a thirteen-file report.
 - Coordinate adapter is the single place for KiCad nanometre conversion and
   rotation transforms.
+- Connector placement returns the footprint centre and accounts for the
+  courtyard swap at 90 degrees, so an edge connector stays inside the board.
+- The best solution is exported to a PCB copy whenever an export path is given;
+  M13 feedback runs on that copy only when requested.
 - Roles come from circuit roles, functional blocks and structural predicates;
   a reference prefix alone is never enough.
 - Hard constraints decide validity: a candidate with any hard violation is
