@@ -12,8 +12,9 @@ from __future__ import annotations
 import shutil
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
+from typing import Any
 
-from .. import __version__
+from .. import default_config_dir
 from ..ai import load_ai_config, run_ai_analysis
 from ..analysis import classify_components, infer_circuit_summary, load_rules
 from ..blocks import build_hierarchy, classify_blocks, load_block_config
@@ -38,7 +39,6 @@ from ..model import build_conflict_records, build_unified_model, check_consisten
 from ..models import Finding
 from ..parser_validator import validate_netlist
 from ..pin_logic import apply_pin_logic, check_block_hint_conflicts, load_pin_logic
-from ..reporting import build_manifest, write_html_report
 from ..pcb import run_layout_preparation
 from ..pcb.autolayout import run_auto_layout
 from ..pcb.autorouting import run_routing
@@ -228,8 +228,7 @@ def ai_analysis_output(ai_result) -> dict:
 
 
 def _stage_config(ctx: PipelineContext):
-    package_root = Path(__file__).resolve().parents[3]
-    config_dir = ctx.options.config_dir or package_root / "config"
+    config_dir = ctx.options.config_dir or default_config_dir()
     ctx.config_dir = config_dir
     ctx.block_rules = load_rules(config_dir / "block_rules.yaml")
     ctx.block_config = load_block_config(config_dir / "block_hierarchy.yaml")

@@ -19,7 +19,7 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   SIGNAL_TO edges) and analyze net fanout, isolated components, connected
   component groups, signal paths, power distribution paths and feedback loops.
 - M05: Suggest functional blocks using a configurable hierarchy
-  (`config/block_hierarchy.yaml`): POWER, CONTROL, COMMUNICATION and their
+  (`src/phase1/config/block_hierarchy.yaml`): POWER, CONTROL, COMMUNICATION and their
   sub-blocks. Components can have a primary block and secondary roles; each
   block record carries components, input/output/internal nets, dependencies,
   confidence, evidence and review status.
@@ -80,6 +80,16 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   routing grid, A* pathfinding with layer transitions, track and via
   generation, KiCad track/via creation through pcbnew, KiCad DRC validation and
   a seven-file report. See `docs/M15_ARCHITECTURE.md`.
+- M16: End-to-end KiCad flow: KiCad ERC integration (`kicad-cli sch erc`) with
+  findings merged into the validation report, BOM export
+  (`kicad-cli sch export bom`) with CSV parsing, and a one-command
+  schematic-to-routed-PCB chain (ERC, BOM, analysis, auto-layout,
+  auto-routing) that can open the result in KiCad's editors. See
+  `docs/M16_ARCHITECTURE.md`.
+- M17: Generated demo circuits: three real KiCad 10 schematics (power module,
+  control module, signal module) produced by a deterministic generator, with a
+  test suite that drives them through netlist export, ERC, BOM and the M16
+  flow. See `tests/demo_circuits/README.md`.
 
 This version does **not** perform electrical simulation, ERC/DRC certification, EMI/EMC certification, or datasheet-based electrical verification. PCB placement and routing are produced as separate candidate files and validated with KiCad DRC; the source files are never modified.
 
@@ -157,6 +167,11 @@ phase1 route project.kicad_sch --pcb project.kicad_pcb       # auto-routing (M15
 phase1 understand project.kicad_sch        # circuit understanding (M09)
 phase1 review project.kicad_sch            # design review (M10)
 phase1 validate project.kicad_sch          # validation only
+phase1 erc project.kicad_sch               # KiCad ERC (M16)
+phase1 bom project.kicad_sch               # BOM export (M16)
+phase1 flow project.kicad_sch --pcb project.kicad_pcb --autolayout --route --open
+                                           # full flow: ERC, BOM, analysis,
+                                           # auto-layout, auto-routing, open in KiCad (M16)
 phase1 export project.kicad_sch --format manifest.json
 phase1 inspect project.kicad_sch           # parser-level summary
 phase1 config                              # check configuration files
@@ -229,7 +244,7 @@ The loader records provenance (path, SHA-256, load time) for the manifest.
 ## Local AI (optional)
 
 The engine works fully without AI. To enable local AI analysis, edit
-`config/ai.yaml`:
+`src/phase1/config/ai.yaml`:
 
 ```yaml
 local_ai:

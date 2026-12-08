@@ -31,7 +31,7 @@ def _graph(name="stm32_can"):
     data = parse_netlist_xml(FIXTURES / f"{name}.xml")
     topology = analyze_topology(data.components, data.nets)
     ctx = CircuitContext(data.components, data.nets)
-    config = load_block_config(ROOT / "config" / "block_hierarchy.yaml")
+    config = load_block_config(ROOT / "src" / "phase1" / "config" / "block_hierarchy.yaml")
     assignments = classify_blocks(data.components, topology, config)
     blocks = build_hierarchy(data.components, data.nets, assignments, config)
     electrical = build_connectivity_graph(data.components, data.nets, topology)
@@ -40,7 +40,7 @@ def _graph(name="stm32_can"):
     knowledge = build_component_knowledge(data.components, store)
     functions = build_functions(topology, blocks, store)
     relationships = build_relationships(topology, ctx, store)
-    rules = load_knowledge_rules(ROOT / "config" / "knowledge_rules.yaml")
+    rules = load_knowledge_rules(ROOT / "src" / "phase1" / "config" / "knowledge_rules.yaml")
     evaluations = evaluate_rules(rules, ctx, knowledge, store)
 
     graph = build_knowledge_graph(

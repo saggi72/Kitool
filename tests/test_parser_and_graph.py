@@ -28,7 +28,7 @@ def test_graph_contains_connectivity():
 
 def test_classification_is_explainable():
     data = parse_netlist_xml(ROOT / "tests/fixtures/minimal_netlist.xml")
-    rules = yaml.safe_load((ROOT / "config/block_rules.yaml").read_text())["rules"]
+    rules = yaml.safe_load((ROOT / "src/phase1/config/block_rules.yaml").read_text())["rules"]
     classify_components(data.components, rules)
     mapping = {c.reference: c.block for c in data.components}
     assert mapping["U1"] == "MCU"

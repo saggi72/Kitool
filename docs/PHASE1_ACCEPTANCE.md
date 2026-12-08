@@ -24,7 +24,7 @@
 - [x] Graph has component, pin, net and block nodes with HAS_PIN, CONNECTED_TO, BELONGS_TO, POWERED_BY, DEPENDS_ON and SIGNAL_TO edges.
 
 ## M05 — Functional blocks
-- [x] Rules are external/configurable (`config/block_hierarchy.yaml`).
+- [x] Rules are external/configurable (`src/phase1/config/block_hierarchy.yaml`).
 - [x] Every assignment includes evidence.
 - [x] Ambiguous components remain NEEDS_REVIEW.
 - [x] Multi-level hierarchy with primary and secondary roles.

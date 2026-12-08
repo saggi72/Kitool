@@ -22,7 +22,7 @@ from phase1.validation import (
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "tests" / "fixtures"
-CONFIG = ROOT / "config"
+CONFIG = ROOT / "src" / "phase1" / "config"
 
 
 def _data(name="stm32_can"):

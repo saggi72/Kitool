@@ -10,7 +10,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__
+from . import __version__, default_config_dir
 from .ai import AIConfigError
 from .blocks import BlockConfigError
 from .kicad import KiCadError, find_kicad_cli
@@ -19,7 +19,7 @@ from .validation import WaiverError
 
 
 def _package_config_dir() -> Path:
-    return Path(__file__).resolve().parents[2] / "config"
+    return default_config_dir()
 
 
 def _print(data) -> None:
@@ -134,10 +134,7 @@ def _cmd_review(args) -> int:
         "review_dir": str(review_dir),
         "pipeline_status": runner.status,
         "finding_count": len(review_result.findings) if review_result else 0,
-        "severity_counts": (
-            review_result.to_dict().get("finding_count") and
-            _severity_counts(review_result)
-        ) if review_result else {},
+        "severity_counts": _severity_counts(review_result) if review_result else {},
         "overall_risk": (
             review_result.risk_assessment.get("overall_risk", "")
             if review_result else ""
@@ -397,9 +394,90 @@ def _cmd_route(args) -> int:
     return 0
 
 
+def _cmd_erc(args) -> int:
+    from .kicad_flow import run_kicad_erc
+
+    report = run_kicad_erc(args.schematic, args.kicad_cli)
+    target = args.output / "erc_report.json"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    import json
+
+    target.write_text(
+        json.dumps(report.to_dict(), indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    _print({
+        "output": str(target),
+        "kicad_version": report.kicad_version,
+        "error_count": report.error_count,
+        "warning_count": report.warning_count,
+        "exclusion_count": report.exclusion_count,
+        "violation_count": len(report.violations),
+    })
+    return 0 if report.error_count == 0 else 2
+
+
+def _cmd_bom(args) -> int:
+    from .kicad_flow import run_kicad_bom
+
+    report = run_kicad_bom(
+        args.schematic,
+        args.kicad_cli,
+        fields=args.fields,
+        group_by=args.group_by,
+        exclude_dnp=args.exclude_dnp,
+    )
+    target = args.output / "bom.csv"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(report.csv_text, encoding="utf-8")
+    _print({
+        "output": str(target),
+        "row_count": len(report.rows),
+        "total_components": report.total_components,
+        "total_quantity": report.total_quantity,
+        "dnp_count": report.dnp_count,
+    })
+    return 0
+
+
+def _cmd_flow(args) -> int:
+    from .kicad_flow import run_flow
+
+    result = run_flow(
+        args.schematic,
+        args.output,
+        pcb_path=args.pcb,
+        kicad_cli=args.kicad_cli,
+        run_erc=not args.no_erc,
+        run_bom=not args.no_bom,
+        run_analysis=not args.no_analysis,
+        run_autolayout=args.autolayout,
+        run_routing=args.route,
+        autolayout_iterations=args.iterations,
+        autolayout_seed=args.seed,
+        routing_step_mm=args.step,
+        routing_max_nets=args.max_nets,
+        routing_time_limit_s=args.time_limit,
+        open_when_done=args.open,
+        project_name=args.project_name or "",
+    )
+    _print({
+        "status": result.status,
+        "reason": result.reason,
+        "steps": [s.to_dict() for s in result.steps],
+        "analysis_dir": result.analysis_dir,
+        "layout_pcb": result.layout_pcb,
+        "routed_pcb": result.routed_pcb,
+        "erc_errors": result.erc.error_count if result.erc else None,
+        "bom_rows": len(result.bom.rows) if result.bom else None,
+    })
+    if result.status == "FAILED":
+        return 2
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
-
     result = analyze(
         args.schematic,
         args.output,
@@ -641,6 +719,54 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)
     p.set_defaults(func=_cmd_validate)
+
+    p = sub.add_parser("erc", help="Run KiCad ERC on the schematic")
+    p.add_argument("schematic", type=Path)
+    p.add_argument("--kicad-cli")
+    p.add_argument("--output", "--out", dest="output", type=Path,
+                   default=Path("analysis_output"))
+    p.set_defaults(func=_cmd_erc)
+
+    p = sub.add_parser("bom", help="Export the schematic BOM")
+    p.add_argument("schematic", type=Path)
+    p.add_argument("--kicad-cli")
+    p.add_argument("--output", "--out", dest="output", type=Path,
+                   default=Path("analysis_output"))
+    p.add_argument("--fields", help="Ordered BOM fields (KiCad syntax)")
+    p.add_argument("--group-by", help="Fields to group references by")
+    p.add_argument("--exclude-dnp", action="store_true",
+                   help="Exclude Do-Not-Populate symbols")
+    p.set_defaults(func=_cmd_bom)
+
+    p = sub.add_parser(
+        "flow",
+        help="Full flow: ERC, BOM, analysis, auto-layout, auto-routing",
+    )
+    _add_common(p)
+    p.add_argument("--pcb", type=Path, help="Existing .kicad_pcb file")
+    p.add_argument("--no-erc", action="store_true", help="Skip KiCad ERC")
+    p.add_argument("--no-bom", action="store_true", help="Skip BOM export")
+    p.add_argument("--no-analysis", action="store_true",
+                   help="Skip the Phase 1 analysis pipeline")
+    p.add_argument("--autolayout", action="store_true",
+                   help="Run auto-layout before routing")
+    p.add_argument("--route", action="store_true",
+                   help="Run auto-routing after layout")
+    p.add_argument("--iterations", type=int, default=2000,
+                   help="Auto-layout iterations (default 2000)")
+    p.add_argument("--seed", type=int, default=42,
+                   help="Auto-layout random seed (default 42)")
+    p.add_argument("--step", type=float, default=1.0,
+                   help="Routing grid step in mm (default 1.0)")
+    p.add_argument("--max-nets", type=int, default=None,
+                   help="Maximum nets to route (default all)")
+    p.add_argument("--time-limit", type=float, default=120.0,
+                   help="Routing time limit in seconds (default 120)")
+    p.add_argument("--open", action="store_true",
+                   help="Open the result in KiCad when done")
+    p.add_argument("--project-name", help="Override the project name in outputs")
+    p.set_defaults(func=_cmd_flow)
+
     p = sub.add_parser("export", help="Export one analysis output file")
     _add_common(p)
     p.add_argument("--format", default="list",

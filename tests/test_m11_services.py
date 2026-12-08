@@ -180,7 +180,7 @@ def test_knowledge_service_search():
 
 def test_knowledge_service_loads_rules():
     service = KnowledgeService()
-    rules = service.load_rules(ROOT / "config" / "knowledge_rules.yaml")
+    rules = service.load_rules(ROOT / "src" / "phase1" / "config" / "knowledge_rules.yaml")
     assert len(rules) >= 10
 
 

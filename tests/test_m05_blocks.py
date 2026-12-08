@@ -13,7 +13,7 @@ from phase1.kicad import parse_netlist_xml
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "tests" / "fixtures"
-CONFIG = ROOT / "config" / "block_hierarchy.yaml"
+CONFIG = ROOT / "src" / "phase1" / "config" / "block_hierarchy.yaml"
 
 
 def _run(name: str):

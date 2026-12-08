@@ -81,7 +81,7 @@ overwrites. PDF extraction is optional (`pypdf`) and never required.
 
 ## Engineering rule engine
 
-Rules live in `config/knowledge_rules.yaml`. Each rule declares ID, version,
+Rules live in `src/phase1/config/knowledge_rules.yaml`. Each rule declares ID, version,
 category, description, required inputs, severity, suggested correction and
 applicability. A rule whose required inputs are missing returns `NOT_VERIFIED`,
 never `PASS`.

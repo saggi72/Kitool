@@ -26,7 +26,7 @@ def _load(name="stm32_can"):
     data = parse_netlist_xml(FIXTURES / f"{name}.xml")
     topology = analyze_topology(data.components, data.nets)
     ctx = CircuitContext(data.components, data.nets)
-    config = load_block_config(ROOT / "config" / "block_hierarchy.yaml")
+    config = load_block_config(ROOT / "src" / "phase1" / "config" / "block_hierarchy.yaml")
     assignments = classify_blocks(data.components, topology, config)
     blocks = build_hierarchy(data.components, data.nets, assignments, config)
     return data, topology, ctx, blocks

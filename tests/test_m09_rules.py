@@ -15,7 +15,7 @@ from phase1.knowledge import (
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "tests" / "fixtures"
-RULES = ROOT / "config" / "knowledge_rules.yaml"
+RULES = ROOT / "src" / "phase1" / "config" / "knowledge_rules.yaml"
 
 
 def _evaluate(name):

@@ -157,7 +157,7 @@ def test_block_hint_conflict_with_rule_engine(tmp_path):
     doc = load_pin_logic(path)
     data = _load_stm32()
     apply_pin_logic(data.components, doc)
-    rules = load_rules(ROOT / "config" / "block_rules.yaml")
+    rules = load_rules(ROOT / "src" / "phase1" / "config" / "block_rules.yaml")
     classify_components(data.components, rules)
 
     u2 = next(c for c in data.components if c.reference == "U2")
@@ -178,7 +178,7 @@ def test_no_conflict_when_hint_matches_rule(tmp_path):
     doc = load_pin_logic(path)
     data = _load_stm32()
     apply_pin_logic(data.components, doc)
-    classify_components(data.components, load_rules(ROOT / "config" / "block_rules.yaml"))
+    classify_components(data.components, load_rules(ROOT / "src" / "phase1" / "config" / "block_rules.yaml"))
     assert check_block_hint_conflicts(data.components) == []
 
 

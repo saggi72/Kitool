@@ -5,6 +5,43 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M17 — Generated Demo Circuits (complete)
+- New `tests/demo_circuits/generate_demos.py`: a deterministic generator that
+  writes three real KiCad 10 schematics with embedded symbol definitions and
+  label-based connectivity.
+  - `power_module` — 12V → 5V 3A buck converter (LM2596S-5, SS34, 33uH,
+    SMAJ15A TVS, 2A fuse, bulk and decoupling capacitors, status LED).
+  - `control_module` — ATtiny85 controller (reset network, decoupling, status
+    LED, BC817 relay driver with 1N4148 flyback diode).
+  - `signal_module` — LM358 non-inverting amplifier (10k/100k gain network,
+    input and output RC filters, 10pF compensation, second op-amp follower).
+- All three schematics pass KiCad ERC with zero errors. Power nets use KiCad
+  power symbols, `PWR_FLAG` marks the power sources and unused pins carry
+  `no_connect` flags.
+- New `tests/test_m17_demo_circuits.py`: 19 tests covering generation, netlist
+  export, net membership, ERC (no errors), BOM contents and the M16 flow,
+  including a full Phase 1 analysis run on a generated schematic.
+
+### M16 — End-to-End KiCad Flow (complete)
+- New `kicad_flow/` package: KiCad ERC integration, BOM export and a
+  one-command schematic-to-routed-PCB chain.
+- ERC: `kicad-cli sch erc --format json` runs read-only on the schematic.
+  Violations are parsed with type, severity, description, sheet path and
+  affected items, then mapped onto the Phase 1 finding contract
+  (`ERC-<type>` rule IDs; error → ERROR/FAIL, warning → WARNING/WARNING,
+  exclusion → INFO/INFO).
+- BOM: `kicad-cli sch export bom` output is parsed into structured rows with
+  expanded reference ranges, value, footprint, quantity, DNP flag and raw
+  fields, plus component/quantity/DNP totals.
+- Flow: ERC → BOM → analysis → auto-layout → auto-routing → open in KiCad.
+  Every step records its own status; optional failures never abort the flow.
+  ERC findings are merged into `validation_report.json`. The source schematic
+  and PCB files are never modified.
+- CLI: new `erc`, `bom` and `flow` commands. `phase1 erc` exits with code 2
+  when ERC reports errors so it can gate CI. `phase1 flow --open` launches
+  `pcbnew`/`eeschema` detached when the flow finishes.
+- See `docs/M16_ARCHITECTURE.md`.
+
 ### M15 — PCB Intelligent Auto-Routing Engine (complete)
 - New `pcb/autorouting/` package: routing data model, connectivity analysis,
   electrical/geometrical/layer constraints, priority scoring, uniform routing
@@ -275,7 +312,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - Datasheet integration: YAML/JSON component databases, parameters with value,
   unit, source and page, absolute maximum ratings kept separate from
   recommended operating conditions, conflict records for disagreeing sources.
-- Engineering rules (`config/knowledge_rules.yaml`): CAN termination,
+- Engineering rules (`src/phase1/config/knowledge_rules.yaml`): CAN termination,
   decoupling, MCU reset pull-up, MCU supply, gate resistor, feedback divider,
   voltage divider, current sensing, capacitor voltage rating, op-amp supply.
   Rules with missing inputs return NOT_VERIFIED.
@@ -302,7 +339,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - New `model/` package: unified circuit model (project, components,
   connectivity, functional blocks, validation) and cross-module consistency
   checks (CONS-001..CONS-006) plus conflict records.
-- Waiver support: `config/waivers.yaml`, `validation/waiver.py`; waived
+- Waiver support: `src/phase1/config/waivers.yaml`, `validation/waiver.py`; waived
   findings keep evidence and no longer affect the overall status.
 - Findings gain `rule_version`, `suggested_action`, `related_components` and
   `related_nets`; `validation_rules.yaml` gains versions and suggested actions.
@@ -348,7 +385,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
 - Findings carry rule ID, severity, subject, evidence, source and review
   status (PASS, FAIL, WARNING, INFO, NOT_VERIFIED, NEEDS_REVIEW, WAIVED,
   ACCEPTED, REJECTED).
-- Validation engine loads `config/validation_rules.yaml`, applies configured
+- Validation engine loads `src/phase1/config/validation_rules.yaml`, applies configured
   severities, aggregates findings from every stage and computes the overall
   status (FAIL > WARNING > NEEDS_REVIEW > PASS).
 - Conflict resolver implements the data priority order (netlist > library >
@@ -385,7 +422,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
 ### M05 — Functional Block Analyzer (complete)
 - New `blocks/` package: rule loading, component classifier and hierarchy
   builder.
-- Configurable block hierarchy (`config/block_hierarchy.yaml`) with POWER,
+- Configurable block hierarchy (`src/phase1/config/block_hierarchy.yaml`) with POWER,
   CONTROL, COMMUNICATION parents and sub-blocks (POWER_INPUT,
   INPUT_PROTECTION, DC_DC_CONVERTER, POWER_DISTRIBUTION, OUTPUT_CONNECTOR,
   MCU, CLOCK_RESET, DEBUG, CAN, LIN, UART, USB, RS485, ETHERNET, SENSOR,
@@ -459,7 +496,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
   library, orphan net node, single-node net, pin on multiple nets, duplicate
   library pin, unknown pin status, incomplete pin definition, driven single-node
   net).
-- Validation severities are now loaded from `config/validation_rules.yaml`
+- Validation severities are now loaded from `src/phase1/config/validation_rules.yaml`
   instead of being hardcoded.
 - Findings carry a `status` field (`NOT_VERIFIED` by default).
 - Test fixtures for DC/DC converter, STM32 + CAN, analog sensor, MOSFET driver,
