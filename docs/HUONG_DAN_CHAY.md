@@ -108,7 +108,7 @@ Các bước và file kết quả:
 | `bom` | `build/bom.csv` |
 | `analysis` | `build/<project>/<timestamp>_<hash>/` (bộ file M08) |
 | `autolayout` | `build/optimized_board.kicad_pcb` |
-| `routing` | `build/routed_board.kicad_pcb` |
+| `routing` | `build/routed_board.kicad_pcb` + `build/autorouting/` (7 file báo cáo) |
 | `open` | mở `pcbnew`/`eeschema` (chạy nền, CLI trả về ngay) |
 
 Tuỳ chọn hữu ích:
@@ -126,6 +126,41 @@ Tuỳ chọn hữu ích:
 
 Lỗi ở bước tuỳ chọn không làm dừng flow; chỉ bước `analysis` là bắt buộc.
 File schematic và PCB gốc **không bao giờ bị sửa**.
+
+### Ví dụ thực tế: routing board chưa nối dây
+
+Board `demo_projects/ecc83/unrouted_board.kicad_pcb` (15 footprint, 0 track)
+được nối dây bằng lệnh:
+
+```bash
+phase1 flow demo_projects/ecc83/unrouted_board.kicad_pcb \
+  --pcb demo_projects/ecc83/unrouted_board.kicad_pcb \
+  --route --no-analysis --no-erc --no-bom \
+  --output output/ecc83 \
+  --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe" \
+  --step 0.5 --time-limit 180
+```
+
+Kết quả: 8 net nối xong, 168.6 mm track, 0 vi phạm DRC mới.
+Board kết quả: `output/ecc83/routed_board.kicad_pcb` (97 track).
+
+Lưu ý: `--autolayout` cần schematic thật (để lấy ngữ cảnh mạch); nếu chỉ có
+PCB thì bỏ `--autolayout` và chạy routing trực tiếp trên board có sẵn.
+
+### Ví dụ thực tế: flow đầy đủ trên demo KiCad
+
+Demo `interf_u` của KiCad có cả schematic và PCB:
+
+```bash
+phase1 flow "C:/Program Files/KiCad/10.0/share/kicad/demos/interf_u/interf_u.kicad_sch" \
+  --pcb "C:/Program Files/KiCad/10.0/share/kicad/demos/interf_u/interf_u.kicad_pcb" \
+  --route \
+  --output output/interf_u \
+  --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe"
+```
+
+Kết quả: ERC 0 lỗi, BOM 24 dòng, routing 110 net (board đã nối sẵn),
+DRC PASS với 0 vi phạm mới.
 
 ## 8. Các lệnh khác
 

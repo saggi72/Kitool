@@ -297,6 +297,7 @@ def run_flow(
     if run_routing:
         def _routing():
             from ..pcb.autorouting import run_routing as route
+            from ..pcb.autorouting.report import write_routing_output
 
             source = Path(result.layout_pcb) if result.layout_pcb else board
             export_path = out_dir / "routed_board.kicad_pcb"
@@ -308,6 +309,11 @@ def run_flow(
                 max_nets=routing_max_nets,
                 time_limit_s=routing_time_limit_s,
                 validate=True,
+            )
+            # Write the M15 report set next to the routed board.
+            write_routing_output(
+                out_dir, routing,
+                pcb_path=source, schematic_path=schematic,
             )
             if routing.export and routing.export.status == "COMPLETED":
                 result.routed_pcb = str(export_path)

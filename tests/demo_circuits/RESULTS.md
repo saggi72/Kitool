@@ -10,6 +10,20 @@ mạch điều khiển và mạch tín hiệu. Sinh tự động bởi
 | `control_module` | 0 | 22 | 10 rows | 10 | 11 | WARNING |
 | `signal_module` | 0 | 20 | 10 rows | 10 | 8 | WARNING |
 
+## Kết quả routing PCB
+
+| Board | Track trước | Track sau | Net nối | Chiều dài | Via | DRC mới |
+|---|---|---|---|---|---|---|
+| `ecc83/unrouted_board` | 0 | 97 | 8 | 168.6 mm | 0 | 0 vi phạm (PASS) |
+| `interf_u` (đã nối sẵn) | 731 | 731 | 110 | — | 84 | 0 vi phạm (PASS) |
+
+- `ecc83`: board chưa nối dây được routing bằng
+  `phase1 flow ... --route --no-analysis --no-erc --no-bom --step 0.5`.
+  Kết quả: 8/8 net nối xong, 0 vi phạm DRC mới.
+- `interf_u`: demo KiCad có cả schematic + PCB; flow đầy đủ chạy ERC (0 lỗi),
+  BOM (24 dòng), phân tích và routing. Board đã nối sẵn nên routing xác nhận
+  100% hoàn thành, DRC PASS.
+
 ## power_module
 
 - Thư mục kết quả: `output\power_module\power_module\20261208T092847Z_40680a86`
