@@ -14,6 +14,7 @@ from .properties import PropertiesPanel
 from .review_dashboard import ReviewDashboard
 from .routing import RoutingWorkspace
 from .schematic_viewer import SchematicViewer
+from .vision_inspector import VisionInspector
 
 __all__ = [
     "AIAssistant",
@@ -32,4 +33,5 @@ __all__ = [
     "RoutingWorkspace",
     "SchematicViewer",
     "SignalFlowViewer",
+    "VisionInspector",
 ]

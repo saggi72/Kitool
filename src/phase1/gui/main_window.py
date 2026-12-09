@@ -39,6 +39,7 @@ from .panels import (
     RoutingWorkspace,
     SchematicViewer,
     SignalFlowViewer,
+    VisionInspector,
 )
 from .services import (
     AnalysisRequest,
@@ -107,6 +108,7 @@ class MainWindow(QMainWindow):
         self.pcb_review_dashboard = PCBReviewDashboard()
         self.autolayout_workspace = AutoLayoutWorkspace()
         self.routing_workspace = RoutingWorkspace()
+        self.vision_inspector = VisionInspector()
 
         self.tabs.addTab(self.component_explorer, "Components")
         self.tabs.addTab(self.block_explorer, "Functional Blocks")
@@ -121,6 +123,7 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self.pcb_review_dashboard, "PCB Review")
         self.tabs.addTab(self.autolayout_workspace, "Auto-Layout")
         self.tabs.addTab(self.routing_workspace, "Routing")
+        self.tabs.addTab(self.vision_inspector, "Vision Inspector")
         self.setCentralWidget(self.tabs)
 
     def _build_docks(self) -> None:
