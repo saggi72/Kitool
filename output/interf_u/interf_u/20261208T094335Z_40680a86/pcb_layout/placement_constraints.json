@@ -1,0 +1,788 @@
+{
+  "schema_version": 1,
+  "constraint_count": 37,
+  "hard_count": 28,
+  "soft_count": 9,
+  "constraints": [
+    {
+      "constraint_id": "HC-LOCKED-BUS1",
+      "constraint_type": "HARD",
+      "kind": "LOCKED",
+      "priority": 1,
+      "source": "pcb",
+      "components": [
+        "BUS1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 131.445,
+        "y_mm": 138.43
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint is locked in the PCB.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-FIXED-BUS1",
+      "constraint_type": "HARD",
+      "kind": "FIXED_POSITION",
+      "priority": 1,
+      "source": "user",
+      "components": [
+        "BUS1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 131.445,
+        "y_mm": 138.43
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Position is fixed.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-BUS1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "BUS1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 131.445,
+        "y_mm": 138.43,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 83.185,
+        "y_mm": 83.82,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.305,
+        "y_mm": 91.44,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C3",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C3"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.305,
+        "y_mm": 99.06,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C4",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C4"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 170.688,
+        "y_mm": 52.197,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C5",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C5"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 86.995,
+        "y_mm": 113.03,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C6",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C6"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 159.385,
+        "y_mm": 111.76,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-D1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "D1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 155.58,
+        "y_mm": 38.06,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-D2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "D2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 165.71,
+        "y_mm": 38.08,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-JP1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "JP1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 116.205,
+        "y_mm": 105.41,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-LOCKED-P1",
+      "constraint_type": "HARD",
+      "kind": "LOCKED",
+      "priority": 1,
+      "source": "pcb",
+      "components": [
+        "P1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 182.1,
+        "y_mm": 72.4
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint is locked in the PCB.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-FIXED-P1",
+      "constraint_type": "HARD",
+      "kind": "FIXED_POSITION",
+      "priority": 1,
+      "source": "user",
+      "components": [
+        "P1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 182.1,
+        "y_mm": 72.4
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Position is fixed.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-P1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "P1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 182.1,
+        "y_mm": 72.4,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 117.475,
+        "y_mm": 99.06,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 127.635,
+        "y_mm": 91.44,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R3",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R3"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 92.075,
+        "y_mm": 57.15,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R4",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R4"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 151.765,
+        "y_mm": 41.91,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R5",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R5"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 171.958,
+        "y_mm": 42.037,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-RR1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "RR1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 95.885,
+        "y_mm": 113.03,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 151.765,
+        "y_mm": 124.46,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 95.885,
+        "y_mm": 124.46,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U3",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U3"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 123.825,
+        "y_mm": 124.46,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U5",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U5"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 86.995,
+        "y_mm": 76.2,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U8",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U8"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 123.825,
+        "y_mm": 112.903,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U9",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U9"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 158.115,
+        "y_mm": 82.55,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-X1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "X1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 113.665,
+        "y_mm": 92.71,
+        "board_width_mm": 115.697,
+        "board_height_mm": 108.331
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U1",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "U1"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U1 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U2",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "U2"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U2 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U3",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "U3"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U3 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U5",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "U5"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U5 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U8",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "U8"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U8 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U9",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "U9"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U9 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-NEEDS_REVIEW",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "BUS1",
+        "D1",
+        "D2",
+        "JP1",
+        "R3",
+        "R4",
+        "R5",
+        "RR1",
+        "U1",
+        "U2",
+        "U3",
+        "U5",
+        "U8",
+        "U9",
+        "X1"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-NEEDS_REVIEW belongs to one functional area.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-POWER_DISTRIBUTION",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-POWER_DISTRIBUTION belongs to one functional area.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-SIGNAL_CONDITIONING",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "C2",
+        "C3",
+        "R1",
+        "R2"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-SIGNAL_CONDITIONING belongs to one functional area.",
+      "user_approved": false
+    }
+  ]
+}

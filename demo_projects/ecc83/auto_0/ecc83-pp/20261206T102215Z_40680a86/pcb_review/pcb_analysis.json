@@ -1,0 +1,1059 @@
+{
+  "schema_version": 1,
+  "pcb_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\ecc83\\unrouted_board.kicad_pcb",
+  "kicad_version": "10.0.7",
+  "source": "pcbnew",
+  "board": {
+    "x_mm": 121.2215,
+    "y_mm": 90.1065,
+    "width_mm": 52.197,
+    "height_mm": 46.482,
+    "thickness_mm": 1.6,
+    "copper_layers": 2,
+    "copper_layer_names": [
+      "F.Cu",
+      "B.Cu"
+    ],
+    "track_count": 0,
+    "zone_count": 1
+  },
+  "footprint_count": 15,
+  "track_count": 0,
+  "via_count": 0,
+  "zone_count": 1,
+  "net_class_count": 1,
+  "footprints": [
+    {
+      "reference": "C1",
+      "value": "10uF",
+      "fpid": "CP_Radial_D10.0mm_P5.00mm",
+      "library": "Footprints",
+      "x_mm": 141.605,
+      "y_mm": 99.695,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f4be",
+      "courtyard_w_mm": 10.587501,
+      "courtyard_h_mm": 10.585004,
+      "courtyard_local_w_mm": 10.585004,
+      "courtyard_local_h_mm": 10.587501,
+      "courtyard_local_dx_mm": 2.5,
+      "courtyard_local_dy_mm": 0.0012485000000024972,
+      "courtyard_x_mm": 136.312498,
+      "courtyard_y_mm": 91.902498,
+      "fab_w_mm": 10.587501,
+      "fab_h_mm": 10.585004,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P3-P1)",
+          "x_mm": 141.605,
+          "y_mm": 99.695,
+          "w_mm": 2.0,
+          "h_mm": 2.0,
+          "bbox_x_mm": 140.605,
+          "bbox_y_mm": 98.695,
+          "bbox_w_mm": 2.0,
+          "bbox_h_mm": 2.0,
+          "shape": 1,
+          "attribute": 0,
+          "drill_mm": 1.0,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 141.605,
+          "y_mm": 94.695,
+          "w_mm": 2.0,
+          "h_mm": 2.0,
+          "bbox_x_mm": 140.605,
+          "bbox_y_mm": 93.695,
+          "bbox_w_mm": 2.0,
+          "bbox_h_mm": 2.0,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.0,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "680nF",
+      "fpid": "C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "library": "Footprints",
+      "x_mm": 137.16,
+      "y_mm": 125.095,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f3be",
+      "courtyard_w_mm": 3.09,
+      "courtyard_h_mm": 7.19,
+      "courtyard_local_w_mm": 7.19,
+      "courtyard_local_h_mm": 3.09,
+      "courtyard_local_dx_mm": 2.5,
+      "courtyard_local_dy_mm": -1.5308084989341916e-16,
+      "courtyard_x_mm": 135.615,
+      "courtyard_y_mm": 119.0,
+      "fab_w_mm": 3.09,
+      "fab_h_mm": 7.19,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P2-P1)",
+          "x_mm": 137.16,
+          "y_mm": 125.095,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 136.36,
+          "bbox_y_mm": 124.295,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1A-K)",
+          "x_mm": 137.16,
+          "y_mm": 120.095,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 136.36,
+          "bbox_y_mm": 119.295,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P5",
+      "value": "MOUNTING_HOLE",
+      "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+      "library": "Footprints",
+      "x_mm": 125.095,
+      "y_mm": 93.98,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-000054a5890a",
+      "courtyard_w_mm": 6.192482,
+      "courtyard_h_mm": 6.192479,
+      "courtyard_local_w_mm": 6.192482,
+      "courtyard_local_h_mm": 6.192479,
+      "courtyard_local_dx_mm": -0.0012419999999906395,
+      "courtyard_local_dy_mm": -5.000000129484761e-07,
+      "courtyard_x_mm": 121.997517,
+      "courtyard_y_mm": 90.88376,
+      "fab_w_mm": 6.192482,
+      "fab_h_mm": 6.192479,
+      "pads": [
+        {
+          "number": "1",
+          "net": "unconnected-(P5-Pad1)",
+          "x_mm": 125.095,
+          "y_mm": 93.98,
+          "w_mm": 5.6,
+          "h_mm": 5.6,
+          "bbox_x_mm": 122.295,
+          "bbox_y_mm": 91.18,
+          "bbox_w_mm": 5.6,
+          "bbox_h_mm": 5.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 3.2,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P6",
+      "value": "MOUNTING_HOLE",
+      "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+      "library": "Footprints",
+      "x_mm": 169.545,
+      "y_mm": 93.98,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-000054a58c65",
+      "courtyard_w_mm": 6.192482,
+      "courtyard_h_mm": 6.192479,
+      "courtyard_local_w_mm": 6.192482,
+      "courtyard_local_h_mm": 6.192479,
+      "courtyard_local_dx_mm": -0.0012419999999906395,
+      "courtyard_local_dy_mm": -5.000000129484761e-07,
+      "courtyard_x_mm": 166.447517,
+      "courtyard_y_mm": 90.88376,
+      "fab_w_mm": 6.192482,
+      "fab_h_mm": 6.192479,
+      "pads": [
+        {
+          "number": "1",
+          "net": "unconnected-(P6-Pad1)",
+          "x_mm": 169.545,
+          "y_mm": 93.98,
+          "w_mm": 5.6,
+          "h_mm": 5.6,
+          "bbox_x_mm": 166.745,
+          "bbox_y_mm": 91.18,
+          "bbox_w_mm": 5.6,
+          "bbox_h_mm": 5.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 3.2,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P7",
+      "value": "MOUNTING_HOLE",
+      "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+      "library": "Footprints",
+      "x_mm": 169.545,
+      "y_mm": 132.715,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-000054a58c8a",
+      "courtyard_w_mm": 6.192482,
+      "courtyard_h_mm": 6.192479,
+      "courtyard_local_w_mm": 6.192482,
+      "courtyard_local_h_mm": 6.192479,
+      "courtyard_local_dx_mm": -0.0012419999999906395,
+      "courtyard_local_dy_mm": -4.999999987376214e-07,
+      "courtyard_x_mm": 166.447517,
+      "courtyard_y_mm": 129.61876,
+      "fab_w_mm": 6.192482,
+      "fab_h_mm": 6.192479,
+      "pads": [
+        {
+          "number": "1",
+          "net": "unconnected-(P7-Pad1)",
+          "x_mm": 169.545,
+          "y_mm": 132.715,
+          "w_mm": 5.6,
+          "h_mm": 5.6,
+          "bbox_x_mm": 166.745,
+          "bbox_y_mm": 129.915,
+          "bbox_w_mm": 5.6,
+          "bbox_h_mm": 5.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 3.2,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "1.5K",
+      "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library": "Footprints",
+      "x_mm": 136.271,
+      "y_mm": 107.95,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f38a",
+      "courtyard_w_mm": 3.09,
+      "courtyard_h_mm": 9.81,
+      "courtyard_local_w_mm": 9.81,
+      "courtyard_local_h_mm": 3.09,
+      "courtyard_local_dx_mm": 3.8100000000000023,
+      "courtyard_local_dy_mm": 2.332952152375709e-16,
+      "courtyard_x_mm": 134.726,
+      "courtyard_y_mm": 106.855,
+      "fab_w_mm": 3.09,
+      "fab_h_mm": 9.81,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1A-G)",
+          "x_mm": 136.271,
+          "y_mm": 107.95,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 135.471,
+          "bbox_y_mm": 107.15,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1A-K)",
+          "x_mm": 136.271,
+          "y_mm": 115.57,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 135.471,
+          "bbox_y_mm": 114.77,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 2,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "1.5K",
+      "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library": "Footprints",
+      "x_mm": 156.21,
+      "y_mm": 95.885,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f39d",
+      "courtyard_w_mm": 9.81,
+      "courtyard_h_mm": 3.09,
+      "courtyard_local_w_mm": 9.81,
+      "courtyard_local_h_mm": 3.09,
+      "courtyard_local_dx_mm": 3.8100000000000023,
+      "courtyard_local_dy_mm": -4.665904304751418e-16,
+      "courtyard_x_mm": 147.495,
+      "courtyard_y_mm": 94.34,
+      "fab_w_mm": 9.81,
+      "fab_h_mm": 3.09,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1B-K)",
+          "x_mm": 156.21,
+          "y_mm": 95.885,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 155.41,
+          "bbox_y_mm": 95.085,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 148.59,
+          "y_mm": 95.885,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 147.79,
+          "bbox_y_mm": 95.085,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 2,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "47K",
+      "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library": "Footprints",
+      "x_mm": 164.465,
+      "y_mm": 117.475,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f3a2",
+      "courtyard_w_mm": 3.09,
+      "courtyard_h_mm": 9.81,
+      "courtyard_local_w_mm": 9.81,
+      "courtyard_local_h_mm": 3.09,
+      "courtyard_local_dx_mm": 3.8100000000000023,
+      "courtyard_local_dy_mm": 2.865500464564158e-14,
+      "courtyard_x_mm": 162.92,
+      "courtyard_y_mm": 116.38,
+      "fab_w_mm": 3.09,
+      "fab_h_mm": 9.81,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P1-PM)",
+          "x_mm": 164.465,
+          "y_mm": 117.475,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 163.665,
+          "bbox_y_mm": 116.675,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 164.465,
+          "y_mm": 125.095,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 163.665,
+          "bbox_y_mm": 124.295,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 2,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P2",
+      "value": "OUT",
+      "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library": "Footprints",
+      "x_mm": 128.27,
+      "y_mm": 112.776,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f46c",
+      "courtyard_w_mm": 13.09,
+      "courtyard_h_mm": 10.59,
+      "courtyard_local_w_mm": 10.59,
+      "courtyard_local_h_mm": 13.09,
+      "courtyard_local_dx_mm": 2.5,
+      "courtyard_local_dy_mm": 0.2500000000000286,
+      "courtyard_x_mm": 121.475,
+      "courtyard_y_mm": 109.981,
+      "fab_w_mm": 13.09,
+      "fab_h_mm": 10.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P2-P1)",
+          "x_mm": 128.27,
+          "y_mm": 112.776,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 126.77,
+          "bbox_y_mm": 111.276,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 1,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 128.27,
+          "y_mm": 117.776,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 126.77,
+          "bbox_y_mm": 116.276,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P3",
+      "value": "POWER",
+      "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library": "Footprints",
+      "x_mm": 128.27,
+      "y_mm": 100.711,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f4a5",
+      "courtyard_w_mm": 13.09,
+      "courtyard_h_mm": 10.59,
+      "courtyard_local_w_mm": 10.59,
+      "courtyard_local_h_mm": 13.09,
+      "courtyard_local_dx_mm": 2.5,
+      "courtyard_local_dy_mm": 0.2500000000000286,
+      "courtyard_x_mm": 121.475,
+      "courtyard_y_mm": 97.916,
+      "fab_w_mm": 13.09,
+      "fab_h_mm": 10.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P3-P1)",
+          "x_mm": 128.27,
+          "y_mm": 100.711,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 126.77,
+          "bbox_y_mm": 99.211,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 1,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 128.27,
+          "y_mm": 105.711,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 126.77,
+          "bbox_y_mm": 104.211,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P4",
+      "value": "CONN_2",
+      "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library": "Footprints",
+      "x_mm": 145.542,
+      "y_mm": 131.191,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-0000456a8acc",
+      "courtyard_w_mm": 10.59,
+      "courtyard_h_mm": 13.09,
+      "courtyard_local_w_mm": 10.59,
+      "courtyard_local_h_mm": 13.09,
+      "courtyard_local_dx_mm": 2.5,
+      "courtyard_local_dy_mm": 0.25,
+      "courtyard_x_mm": 142.747,
+      "courtyard_y_mm": 124.896,
+      "fab_w_mm": 10.59,
+      "fab_h_mm": 13.09,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P4-P1)",
+          "x_mm": 145.542,
+          "y_mm": 131.191,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 144.042,
+          "bbox_y_mm": 129.691,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 1,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(P4-PM)",
+          "x_mm": 150.542,
+          "y_mm": 131.191,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 149.042,
+          "bbox_y_mm": 129.691,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "100K",
+      "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library": "Footprints",
+      "x_mm": 133.985,
+      "y_mm": 125.095,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f3ad",
+      "courtyard_w_mm": 9.81,
+      "courtyard_h_mm": 3.09,
+      "courtyard_local_w_mm": 9.81,
+      "courtyard_local_h_mm": 3.09,
+      "courtyard_local_dx_mm": 3.8100000000000307,
+      "courtyard_local_dy_mm": -4.665904304751453e-16,
+      "courtyard_x_mm": 125.27,
+      "courtyard_y_mm": 123.55,
+      "fab_w_mm": 9.81,
+      "fab_h_mm": 3.09,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(P2-P1)",
+          "x_mm": 133.985,
+          "y_mm": 125.095,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 133.185,
+          "bbox_y_mm": 124.295,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 126.365,
+          "y_mm": 125.095,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "bbox_x_mm": 125.565,
+          "bbox_y_mm": 124.295,
+          "bbox_w_mm": 1.6,
+          "bbox_h_mm": 1.6,
+          "shape": 2,
+          "attribute": 0,
+          "drill_mm": 0.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "ECC83",
+      "fpid": "Valve_ECC-83-1",
+      "library": "Footprints",
+      "x_mm": 149.225,
+      "y_mm": 113.665,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-000048b4f266",
+      "courtyard_w_mm": 21.287485,
+      "courtyard_h_mm": 21.295025,
+      "courtyard_local_w_mm": 21.287485,
+      "courtyard_local_h_mm": 21.295025,
+      "courtyard_local_dx_mm": 0.001256500000010874,
+      "courtyard_local_dy_mm": 0.04999949999999842,
+      "courtyard_x_mm": 138.582514,
+      "courtyard_y_mm": 103.067487,
+      "fab_w_mm": 21.287485,
+      "fab_h_mm": 21.295025,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1A-G)",
+          "x_mm": 152.675,
+          "y_mm": 118.465,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 151.66,
+          "bbox_y_mm": 117.45,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(P1-PM)",
+          "x_mm": 154.825,
+          "y_mm": 115.535,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 153.81,
+          "bbox_y_mm": 114.52,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "Net-(U1B-K)",
+          "x_mm": 154.825,
+          "y_mm": 111.885,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 153.81,
+          "bbox_y_mm": 110.87,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "Net-(P4-PM)",
+          "x_mm": 152.675,
+          "y_mm": 108.955,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 151.66,
+          "bbox_y_mm": 107.94,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "5",
+          "net": "Net-(P4-PM)",
+          "x_mm": 149.225,
+          "y_mm": 107.815,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 148.21,
+          "bbox_y_mm": 106.8,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "6",
+          "net": "Net-(P3-P1)",
+          "x_mm": 145.765,
+          "y_mm": 108.955,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 144.75,
+          "bbox_y_mm": 107.94,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "7",
+          "net": "Net-(U1A-G)",
+          "x_mm": 143.615,
+          "y_mm": 111.885,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 142.6,
+          "bbox_y_mm": 110.87,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "8",
+          "net": "Net-(U1A-K)",
+          "x_mm": 143.615,
+          "y_mm": 115.495,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 142.6,
+          "bbox_y_mm": 114.48,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "9",
+          "net": "Net-(P4-P1)",
+          "x_mm": 145.765,
+          "y_mm": 118.465,
+          "w_mm": 2.03,
+          "h_mm": 2.03,
+          "bbox_x_mm": 144.75,
+          "bbox_y_mm": 117.45,
+          "bbox_w_mm": 2.03,
+          "bbox_h_mm": 2.03,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.02,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "IN",
+      "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library": "Footprints",
+      "x_mm": 166.37,
+      "y_mm": 105.41,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-00004549f464",
+      "courtyard_w_mm": 13.09,
+      "courtyard_h_mm": 10.59,
+      "courtyard_local_w_mm": 10.59,
+      "courtyard_local_h_mm": 13.09,
+      "courtyard_local_dx_mm": 2.5,
+      "courtyard_local_dy_mm": 0.2499999999999714,
+      "courtyard_x_mm": 160.075,
+      "courtyard_y_mm": 97.615,
+      "fab_w_mm": 13.09,
+      "fab_h_mm": 10.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 166.37,
+          "y_mm": 105.41,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 164.87,
+          "bbox_y_mm": 103.91,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 1,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(P1-PM)",
+          "x_mm": 166.37,
+          "y_mm": 100.41,
+          "w_mm": 3.0,
+          "h_mm": 3.0,
+          "bbox_x_mm": 164.87,
+          "bbox_y_mm": 98.91,
+          "bbox_w_mm": 3.0,
+          "bbox_h_mm": 3.0,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 1.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "P8",
+      "value": "MOUNTING_HOLE",
+      "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+      "library": "Footprints",
+      "x_mm": 125.095,
+      "y_mm": 132.715,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/00000000-0000-0000-0000-000054a58ca3",
+      "courtyard_w_mm": 6.192482,
+      "courtyard_h_mm": 6.192479,
+      "courtyard_local_w_mm": 6.192482,
+      "courtyard_local_h_mm": 6.192479,
+      "courtyard_local_dx_mm": -0.0012419999999906395,
+      "courtyard_local_dy_mm": -4.999999987376214e-07,
+      "courtyard_x_mm": 121.997517,
+      "courtyard_y_mm": 129.61876,
+      "fab_w_mm": 6.192482,
+      "fab_h_mm": 6.192479,
+      "pads": [
+        {
+          "number": "1",
+          "net": "unconnected-(P8-Pad1)",
+          "x_mm": 125.095,
+          "y_mm": 132.715,
+          "w_mm": 5.6,
+          "h_mm": 5.6,
+          "bbox_x_mm": 122.295,
+          "bbox_y_mm": 129.915,
+          "bbox_w_mm": 5.6,
+          "bbox_h_mm": 5.6,
+          "shape": 0,
+          "attribute": 0,
+          "drill_mm": 3.2,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    }
+  ],
+  "tracks": [],
+  "vias": [],
+  "zones": [
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "filled": true,
+      "priority": 0
+    }
+  ],
+  "net_classes": [
+    {
+      "name": "Default",
+      "clearance_mm": 0.4,
+      "track_width_mm": 0.8,
+      "via_diameter_mm": 1.2,
+      "via_drill_mm": 0.6
+    }
+  ],
+  "design_settings": {
+    "min_track_width_mm": 0.2,
+    "min_via_size_mm": 0.4,
+    "min_via_drill_mm": null,
+    "min_clearance_mm": 0.0,
+    "copper_edge_clearance_mm": 0.01,
+    "solder_mask_expansion_mm": 0.0,
+    "hole_to_hole_min_mm": 0.25,
+    "hole_clearance_mm": 0.0
+  },
+  "warnings": []
+}

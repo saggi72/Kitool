@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "C1",
+        "C2",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "U1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "input_nets": [
+        "Net-(P1-PM)",
+        "Net-(P2-P1)",
+        "Net-(P3-P1)",
+        "Net-(P4-P1)",
+        "Net-(P4-PM)"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(P5-Pad1)",
+        "unconnected-(P6-Pad1)",
+        "unconnected-(P7-Pad1)",
+        "unconnected-(P8-Pad1)"
+      ],
+      "dependencies": [],
+      "confidence": 0.7,
+      "evidence": [
+        "P1: CONN-P1: P1 is a passive connector",
+        "P1: CONN-P1: Signal net(s): Net-(P1-PM)",
+        "P2: CONN-P2: P2 is a passive connector",
+        "P2: CONN-P2: Signal net(s): Net-(P2-P1)",
+        "P3: CONN-P3: P3 is a passive connector",
+        "P3: CONN-P3: Signal net(s): Net-(P3-P1)",
+        "P4: CONN-P4: P4 is a passive connector",
+        "P4: CONN-P4: Signal net(s): Net-(P4-P1), Net-(P4-PM)",
+        "P5: CONN-P5: P5 is a passive connector",
+        "P5: CONN-P5: Signal net(s): unconnected-(P5-Pad1)",
+        "P6: CONN-P6: P6 is a passive connector",
+        "P6: CONN-P6: Signal net(s): unconnected-(P6-Pad1)",
+        "P7: CONN-P7: P7 is a passive connector",
+        "P7: CONN-P7: Signal net(s): unconnected-(P7-Pad1)",
+        "P8: CONN-P8: P8 is a passive connector",
+        "P8: CONN-P8: Signal net(s): unconnected-(P8-Pad1)"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "children": []
+    },
+    {
+      "id": "POWER",
+      "name": "Power",
+      "children": [
+        {
+          "id": "OUTPUT_CONNECTOR",
+          "name": "Output Connector",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

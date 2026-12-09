@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "category": "PLACEMENT",
+  "finding_count": 19,
+  "findings": [
+    {
+      "finding_id": "PCB-PLC-002-P101",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P101 lies outside the board outline.",
+      "component": "P101",
+      "net": "",
+      "footprint": "MountingHole_4.3mm_M4",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 77.47,
+        "y_mm": 135.89
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-P102",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P102 lies outside the board outline.",
+      "component": "P102",
+      "net": "",
+      "footprint": "MountingHole_4.3mm_M4",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 158.75,
+        "y_mm": 135.89
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-P103",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P103 lies outside the board outline.",
+      "component": "P103",
+      "net": "",
+      "footprint": "MountingHole_4.3mm_M4",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 229.87,
+        "y_mm": 135.89
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-P104",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P104 lies outside the board outline.",
+      "component": "P104",
+      "net": "",
+      "footprint": "MountingHole_4.3mm_M4",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 229.87,
+        "y_mm": 44.45
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-P105",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P105 lies outside the board outline.",
+      "component": "P105",
+      "net": "",
+      "footprint": "MountingHole_4.3mm_M4",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 158.75,
+        "y_mm": 44.45
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-P106",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P106 lies outside the board outline.",
+      "component": "P106",
+      "net": "",
+      "footprint": "MountingHole_4.3mm_M4",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 77.47,
+        "y_mm": 44.45
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-P3",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P3 lies outside the board outline.",
+      "component": "P3",
+      "net": "",
+      "footprint": "40tex-Ell600",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 175.26,
+        "y_mm": 50.8
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-J1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint J1 lies outside the board outline.",
+      "component": "J1",
+      "net": "",
+      "footprint": "DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 82.6,
+        "y_mm": 120.2
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-JP1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint JP1 lies outside the board outline.",
+      "component": "JP1",
+      "net": "",
+      "footprint": "SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 148.082,
+        "y_mm": 97.79
+      },
+      "evidence": [
+        "Board 73.61,40.59 to 233.73,139.75 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-P3/C7",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between P3 and C7.",
+      "component": "P3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "P3 courtyard (165.735, 24.785, 34.29, 82.79)",
+        "C7 courtyard (196.86, 70.025, 3.79, 7.19)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P101",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P101 is -0.74 mm from the board edge (required 0.01 mm).",
+      "component": "P101",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 77.47,
+        "y_mm": 135.89
+      },
+      "evidence": [
+        "margin -0.737 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P102",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P102 is -0.74 mm from the board edge (required 0.01 mm).",
+      "component": "P102",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 158.75,
+        "y_mm": 135.89
+      },
+      "evidence": [
+        "margin -0.736 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P103",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P103 is -0.74 mm from the board edge (required 0.01 mm).",
+      "component": "P103",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 229.87,
+        "y_mm": 135.89
+      },
+      "evidence": [
+        "margin -0.736 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P104",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P104 is -0.74 mm from the board edge (required 0.01 mm).",
+      "component": "P104",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 229.87,
+        "y_mm": 44.45
+      },
+      "evidence": [
+        "margin -0.736 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P105",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P105 is -0.74 mm from the board edge (required 0.01 mm).",
+      "component": "P105",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 158.75,
+        "y_mm": 44.45
+      },
+      "evidence": [
+        "margin -0.736 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P106",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P106 is -0.74 mm from the board edge (required 0.01 mm).",
+      "component": "P106",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 77.47,
+        "y_mm": 44.45
+      },
+      "evidence": [
+        "margin -0.737 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P3",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P3 is -15.81 mm from the board edge (required 0.01 mm).",
+      "component": "P3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 175.26,
+        "y_mm": 50.8
+      },
+      "evidence": [
+        "margin -15.805 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-J1",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "J1 is -8.67 mm from the board edge (required 0.01 mm).",
+      "component": "J1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 82.6,
+        "y_mm": 120.2
+      },
+      "evidence": [
+        "margin -8.665 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-JP1",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "JP1 is -73.61 mm from the board edge (required 0.01 mm).",
+      "component": "JP1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 148.082,
+        "y_mm": 97.79
+      },
+      "evidence": [
+        "margin -73.610 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

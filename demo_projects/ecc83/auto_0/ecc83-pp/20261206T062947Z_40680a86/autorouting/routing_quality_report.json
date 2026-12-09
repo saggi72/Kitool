@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "completion_pct": 100.0,
+  "total_length_mm": 163.083,
+  "total_vias": 2,
+  "candidates": [
+    {
+      "net": "Net-(P1-PM)",
+      "status": "ROUTED",
+      "segment_count": 7,
+      "via_count": 0,
+      "length_mm": 28.864,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 164.2215,
+          "start_y_mm": 117.6065,
+          "end_x_mm": 162.2215,
+          "end_y_mm": 115.6065,
+          "width_mm": 0.8,
+          "length_mm": 2.8284
+        },
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 162.2215,
+          "start_y_mm": 115.6065,
+          "end_x_mm": 154.7215,
+          "end_y_mm": 115.6065,
+          "width_mm": 0.8,
+          "length_mm": 7.5
+        },
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 164.2215,
+          "start_y_mm": 117.6065,
+          "end_x_mm": 164.2215,
+          "end_y_mm": 108.6065,
+          "width_mm": 0.8,
+          "length_mm": 9.0
+        },
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 164.2215,
+          "start_y_mm": 108.6065,
+          "end_x_mm": 163.7215,
+          "end_y_mm": 108.1065,
+          "width_mm": 0.8,
+          "length_mm": 0.7071
+        },
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 163.7215,
+          "start_y_mm": 108.1065,
+          "end_x_mm": 163.7215,
+          "end_y_mm": 102.6065,
+          "width_mm": 0.8,
+          "length_mm": 5.5
+        },
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 163.7215,
+          "start_y_mm": 102.6065,
+          "end_x_mm": 165.7215,
+          "end_y_mm": 100.6065,
+          "width_mm": 0.8,
+          "length_mm": 2.8284
+        },
+        {
+          "net": "Net-(P1-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 165.7215,
+          "start_y_mm": 100.6065,
+          "end_x_mm": 166.2215,
+          "end_y_mm": 100.6065,
+          "width_mm": 0.8,
+          "length_mm": 0.5
+        }
+      ],
+      "vias": []
+    },
+    {
+      "net": "Net-(P2-P1)",
+      "status": "ROUTED",
+      "segment_count": 5,
+      "via_count": 0,
+      "length_mm": 18.278,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(P2-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 137.2215,
+          "start_y_mm": 125.1065,
+          "end_x_mm": 134.2215,
+          "end_y_mm": 125.1065,
+          "width_mm": 0.8,
+          "length_mm": 3.0
+        },
+        {
+          "net": "Net-(P2-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 134.2215,
+          "start_y_mm": 125.1065,
+          "end_x_mm": 131.2215,
+          "end_y_mm": 122.1065,
+          "width_mm": 0.8,
+          "length_mm": 4.2426
+        },
+        {
+          "net": "Net-(P2-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 131.2215,
+          "start_y_mm": 122.1065,
+          "end_x_mm": 131.2215,
+          "end_y_mm": 115.1065,
+          "width_mm": 0.8,
+          "length_mm": 7.0
+        },
+        {
+          "net": "Net-(P2-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 131.2215,
+          "start_y_mm": 115.1065,
+          "end_x_mm": 128.7215,
+          "end_y_mm": 112.6065,
+          "width_mm": 0.8,
+          "length_mm": 3.5355
+        },
+        {
+          "net": "Net-(P2-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 128.7215,
+          "start_y_mm": 112.6065,
+          "end_x_mm": 128.2215,
+          "end_y_mm": 112.6065,
+          "width_mm": 0.8,
+          "length_mm": 0.5
+        }
+      ],
+      "vias": []
+    },
+    {
+      "net": "Net-(P3-P1)",
+      "status": "ROUTED",
+      "segment_count": 4,
+      "via_count": 0,
+      "length_mm": 25.071,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(P3-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 141.7215,
+          "start_y_mm": 99.6065,
+          "end_x_mm": 145.7215,
+          "end_y_mm": 103.6065,
+          "width_mm": 0.8,
+          "length_mm": 5.6569
+        },
+        {
+          "net": "Net-(P3-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 145.7215,
+          "start_y_mm": 103.6065,
+          "end_x_mm": 145.7215,
+          "end_y_mm": 109.1065,
+          "width_mm": 0.8,
+          "length_mm": 5.5
+        },
+        {
+          "net": "Net-(P3-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 141.7215,
+          "start_y_mm": 99.6065,
+          "end_x_mm": 140.7215,
+          "end_y_mm": 100.6065,
+          "width_mm": 0.8,
+          "length_mm": 1.4142
+        },
+        {
+          "net": "Net-(P3-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 140.7215,
+          "start_y_mm": 100.6065,
+          "end_x_mm": 128.2215,
+          "end_y_mm": 100.6065,
+          "width_mm": 0.8,
+          "length_mm": 12.5
+        }
+      ],
+      "vias": []
+    },
+    {
+      "net": "Net-(P4-PM)",
+      "status": "ROUTED",
+      "segment_count": 7,
+      "via_count": 0,
+      "length_mm": 27.364,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 150.7215,
+          "start_y_mm": 131.1065,
+          "end_x_mm": 150.7215,
+          "end_y_mm": 121.1065,
+          "width_mm": 0.8,
+          "length_mm": 10.0
+        },
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 150.7215,
+          "start_y_mm": 121.1065,
+          "end_x_mm": 150.2215,
+          "end_y_mm": 120.6065,
+          "width_mm": 0.8,
+          "length_mm": 0.7071
+        },
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 150.2215,
+          "start_y_mm": 120.6065,
+          "end_x_mm": 150.2215,
+          "end_y_mm": 116.1065,
+          "width_mm": 0.8,
+          "length_mm": 4.5
+        },
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 150.2215,
+          "start_y_mm": 116.1065,
+          "end_x_mm": 152.7215,
+          "end_y_mm": 113.6065,
+          "width_mm": 0.8,
+          "length_mm": 3.5355
+        },
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 152.7215,
+          "start_y_mm": 113.6065,
+          "end_x_mm": 152.7215,
+          "end_y_mm": 109.1065,
+          "width_mm": 0.8,
+          "length_mm": 4.5
+        },
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 152.7215,
+          "start_y_mm": 109.1065,
+          "end_x_mm": 151.2215,
+          "end_y_mm": 107.6065,
+          "width_mm": 0.8,
+          "length_mm": 2.1213
+        },
+        {
+          "net": "Net-(P4-PM)",
+          "layer": "F.Cu",
+          "start_x_mm": 151.2215,
+          "start_y_mm": 107.6065,
+          "end_x_mm": 149.2215,
+          "end_y_mm": 107.6065,
+          "width_mm": 0.8,
+          "length_mm": 2.0
+        }
+      ],
+      "vias": []
+    },
+    {
+      "net": "Net-(U1A-G)",
+      "status": "ROUTED",
+      "segment_count": 10,
+      "via_count": 2,
+      "length_mm": 21.971,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 136.2215,
+          "start_y_mm": 108.1065,
+          "end_x_mm": 140.2215,
+          "end_y_mm": 112.1065,
+          "width_mm": 0.8,
+          "length_mm": 5.6569
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 140.2215,
+          "start_y_mm": 112.1065,
+          "end_x_mm": 143.7215,
+          "end_y_mm": 112.1065,
+          "width_mm": 0.8,
+          "length_mm": 3.5
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 143.7215,
+          "start_y_mm": 112.1065,
+          "end_x_mm": 144.2215,
+          "end_y_mm": 112.6065,
+          "width_mm": 0.8,
+          "length_mm": 0.7071
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 144.2215,
+          "start_y_mm": 112.6065,
+          "end_x_mm": 144.7215,
+          "end_y_mm": 112.6065,
+          "width_mm": 0.8,
+          "length_mm": 0.5
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 144.7215,
+          "start_y_mm": 112.6065,
+          "end_x_mm": 145.2215,
+          "end_y_mm": 113.1065,
+          "width_mm": 0.8,
+          "length_mm": 0.7071
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 145.2215,
+          "start_y_mm": 113.1065,
+          "end_x_mm": 145.7215,
+          "end_y_mm": 113.1065,
+          "width_mm": 0.8,
+          "length_mm": 0.5
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 145.7215,
+          "start_y_mm": 113.1065,
+          "end_x_mm": 148.7215,
+          "end_y_mm": 116.1065,
+          "width_mm": 0.8,
+          "length_mm": 4.2426
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "B.Cu",
+          "start_x_mm": 148.7215,
+          "start_y_mm": 116.1065,
+          "end_x_mm": 152.2215,
+          "end_y_mm": 119.6065,
+          "width_mm": 0.8,
+          "length_mm": 4.9497
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 152.2215,
+          "start_y_mm": 119.6065,
+          "end_x_mm": 152.7215,
+          "end_y_mm": 119.1065,
+          "width_mm": 0.8,
+          "length_mm": 0.7071
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "layer": "F.Cu",
+          "start_x_mm": 152.7215,
+          "start_y_mm": 119.1065,
+          "end_x_mm": 152.7215,
+          "end_y_mm": 118.6065,
+          "width_mm": 0.8,
+          "length_mm": 0.5
+        }
+      ],
+      "vias": [
+        {
+          "net": "Net-(U1A-G)",
+          "x_mm": 148.7215,
+          "y_mm": 116.1065,
+          "diameter_mm": 1.2,
+          "drill_mm": 0.6,
+          "from_layer": "F.Cu",
+          "to_layer": "B.Cu"
+        },
+        {
+          "net": "Net-(U1A-G)",
+          "x_mm": 152.2215,
+          "y_mm": 119.6065,
+          "diameter_mm": 1.2,
+          "drill_mm": 0.6,
+          "from_layer": "B.Cu",
+          "to_layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "net": "Net-(U1A-K)",
+      "status": "ROUTED",
+      "segment_count": 3,
+      "via_count": 0,
+      "length_mm": 12.414,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(U1A-K)",
+          "layer": "F.Cu",
+          "start_x_mm": 137.2215,
+          "start_y_mm": 120.1065,
+          "end_x_mm": 136.2215,
+          "end_y_mm": 119.1065,
+          "width_mm": 0.8,
+          "length_mm": 1.4142
+        },
+        {
+          "net": "Net-(U1A-K)",
+          "layer": "F.Cu",
+          "start_x_mm": 136.2215,
+          "start_y_mm": 119.1065,
+          "end_x_mm": 136.2215,
+          "end_y_mm": 115.6065,
+          "width_mm": 0.8,
+          "length_mm": 3.5
+        },
+        {
+          "net": "Net-(U1A-K)",
+          "layer": "F.Cu",
+          "start_x_mm": 136.2215,
+          "start_y_mm": 115.6065,
+          "end_x_mm": 143.7215,
+          "end_y_mm": 115.6065,
+          "width_mm": 0.8,
+          "length_mm": 7.5
+        }
+      ],
+      "vias": []
+    },
+    {
+      "net": "Net-(P4-P1)",
+      "status": "ROUTED",
+      "segment_count": 1,
+      "via_count": 0,
+      "length_mm": 12.5,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(P4-P1)",
+          "layer": "F.Cu",
+          "start_x_mm": 145.7215,
+          "start_y_mm": 131.1065,
+          "end_x_mm": 145.7215,
+          "end_y_mm": 118.6065,
+          "width_mm": 0.8,
+          "length_mm": 12.5
+        }
+      ],
+      "vias": []
+    },
+    {
+      "net": "Net-(U1B-K)",
+      "status": "ROUTED",
+      "segment_count": 2,
+      "via_count": 0,
+      "length_mm": 16.621,
+      "cost": 0.0,
+      "reason": "",
+      "segments": [
+        {
+          "net": "Net-(U1B-K)",
+          "layer": "F.Cu",
+          "start_x_mm": 156.2215,
+          "start_y_mm": 96.1065,
+          "end_x_mm": 154.7215,
+          "end_y_mm": 97.6065,
+          "width_mm": 0.8,
+          "length_mm": 2.1213
+        },
+        {
+          "net": "Net-(U1B-K)",
+          "layer": "F.Cu",
+          "start_x_mm": 154.7215,
+          "start_y_mm": 97.6065,
+          "end_x_mm": 154.7215,
+          "end_y_mm": 112.1065,
+          "width_mm": 0.8,
+          "length_mm": 14.5
+        }
+      ],
+      "vias": []
+    }
+  ]
+}

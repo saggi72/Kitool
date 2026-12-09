@@ -1,0 +1,4661 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "1uF 10V",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "10uF 6.3V",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "10uF 6.3V",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C6",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C8",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C10",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C11",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C12",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C13",
+      "value": "0.1uF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C14",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C15",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C16",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C17",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C18",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C19",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C20",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C21",
+      "value": "0.1uF 100V",
+      "footprint": "footprints:2012_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C22",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C23",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C24",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C25",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C26",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C27",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C28",
+      "value": "15nF",
+      "footprint": "footprints:1005_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U2-CAP)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C29",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C30",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C31",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C32",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C33",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C34",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C35",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C36",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C37",
+      "value": "22uF 10V",
+      "footprint": "footprints:1608_C",
+      "library_id": "RobotProtos:Csmall",
+      "datasheet": "",
+      "properties": {
+        "Voltage": "16V",
+        "Tolerance": "10%",
+        "Package": "1608",
+        "Footprint_Density": "C",
+        "Dielectric": "X7R",
+        "Sim.Device": "C",
+        "Sim.Params": "c=\"\"",
+        "Sim.Pins": "1=+ 2=-",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C38",
+      "value": "330uF 10V",
+      "footprint": "footprints:CP_Elec_6.3x11_Board_Edge_Mirrored",
+      "library_id": "RobotProtos:CPsmall",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "CP* SM*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "+",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "-",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U1D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U1D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U2D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D4",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U2D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D5",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U3D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D6",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U3D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D7",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U4D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D8",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U4D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D9",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U5D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D10",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U5D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D11",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U6D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D12",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U6D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D13",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U7D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D14",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/U7D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D15",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D15-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D15-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D16",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D16-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D16-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D17",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D17-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D17-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D18",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D18-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D18-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D19",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D19-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D19-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D20",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D20-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D20-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D21",
+      "value": "USB",
+      "footprint": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library_id": "RobotProtos:LED_DUAL_red_green",
+      "datasheet": "",
+      "properties": {
+        "MPN": "APHB1608SGEC",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "LED-* LED_*"
+      },
+      "pins": [
+        {
+          "number": "GA",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D21-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "GK",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RA",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "RK",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "Net-(D21-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D22",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D23",
+      "value": "TVS",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "AR0521P1",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "/D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D24",
+      "value": "5V",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "D5V0H1B2LP-7B",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D25",
+      "value": "5V",
+      "footprint": "footprints:D_0402",
+      "library_id": "RobotProtos:D_TVS_Filled",
+      "datasheet": "",
+      "properties": {
+        "MPN": "D5V0H1B2LP-7B",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "H1",
+      "value": "Strap",
+      "footprint": "footprints:Plain_Hole_3mm",
+      "library_id": "RobotProtos:MountingHole",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "mounting hole",
+        "ki_fp_filters": "MountingHole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "HOST",
+      "footprint": "footprints:USB_A_PCB_traces_small",
+      "library_id": "RobotProtos:Conn_01x04_Male",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "Net-(J1-Pin_1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "USB1",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U1D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U1D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J3",
+      "value": "USB2",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U2D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U2D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J4",
+      "value": "USB3",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U3D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U3D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J5",
+      "value": "USB4",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U4D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U4D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J6",
+      "value": "USB5",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U5D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U5D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J7",
+      "value": "USB6",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U6D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U6D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J8",
+      "value": "USB7",
+      "footprint": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library_id": "RobotProtos:Conn_01x04_MountingPin",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SM04B-SRSS-TB(LF)(SN) ",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??-1MP*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "/U7D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "electrical_type": "passive",
+          "net": "/U7D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "MP",
+          "name": "MountPin",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J9",
+      "value": "EXTGND",
+      "footprint": "footprints:1P-1.5x1.5",
+      "library_id": "RobotProtos:Conn_01x01",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "JP1",
+      "value": "EXTPWR",
+      "footprint": "footprints:JP-2_1.5x1.5",
+      "library_id": "RobotProtos:JUMPER",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(J1-Pin_1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "LOGO1",
+      "value": "Logo",
+      "footprint": "footprints:Creative_Commons_CC_Mask",
+      "library_id": "RobotProtos:Logo",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "LOGO2",
+      "value": "Logo",
+      "footprint": "footprints:Creative_Commons_BY_Mask",
+      "library_id": "RobotProtos:Logo",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "LOGO3",
+      "value": "Logo",
+      "footprint": "footprints:Creative_Commons_NC_Mask",
+      "library_id": "Logo_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "LOGO4",
+      "value": "Logo",
+      "footprint": "footprints:Creative_Commons_SA_Mask",
+      "library_id": "Logo_3",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "10k",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF1002TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "100k",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF1003TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "100k",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF1003TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-EXT_RST#)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "100k",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF1003TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-TEST3#)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "100k",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF1003TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-TEST1#)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "2.7k",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF2701TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1-REXT)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R7",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D15-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED1",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R8",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D16-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED2",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R9",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D17-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED3",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R10",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D18-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED4",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R11",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D19-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED5",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R12",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D20-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R13",
+      "value": "470",
+      "footprint": "footprints:R_1005_C",
+      "library_id": "RobotProtos:RSMALL",
+      "datasheet": "",
+      "properties": {
+        "USD_per_1000": "0,024",
+        "USD_per_1": "0,08",
+        "MPN": "0402WGF4700TCE",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D21-1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "MaxLinear_XR22417-48",
+      "footprint": "footprints:LQFP-48_7x7mm_P0.5mm",
+      "library_id": "RobotProtos:MaxLinear_XR22417-48",
+      "datasheet": "",
+      "properties": {
+        "MPN": "XR22417CV48TR-F",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "LED_CTL",
+          "electrical_type": "output",
+          "net": "/LC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "TEST#/SDA",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "LED1/SCL",
+          "electrical_type": "bidirectional",
+          "net": "/LED1",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "LED2",
+          "electrical_type": "output",
+          "net": "/LED2",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "LED3",
+          "electrical_type": "output",
+          "net": "/LED3",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "VCC18",
+          "electrical_type": "power_in",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "LED4",
+          "electrical_type": "output",
+          "net": "/LED4",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "VCC5",
+          "electrical_type": "power_in",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "3V3_OUT",
+          "electrical_type": "power_out",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "GND",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "USB4D-",
+          "electrical_type": "bidirectional",
+          "net": "/U4D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "USB4D+",
+          "electrical_type": "bidirectional",
+          "net": "/U4D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "USB3D-",
+          "electrical_type": "bidirectional",
+          "net": "/U3D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "USB3D+",
+          "electrical_type": "bidirectional",
+          "net": "/U3D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "VCC33",
+          "electrical_type": "power_in",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "USB2D-",
+          "electrical_type": "bidirectional",
+          "net": "/U2D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "USB2D+",
+          "electrical_type": "bidirectional",
+          "net": "/U2D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "USB1D-",
+          "electrical_type": "bidirectional",
+          "net": "/U1D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "19",
+          "name": "USB1D+",
+          "electrical_type": "bidirectional",
+          "net": "/U1D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "20",
+          "name": "VCC33",
+          "electrical_type": "power_in",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "21",
+          "name": "VCC18",
+          "electrical_type": "power_in",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "22",
+          "name": "XTALIN",
+          "electrical_type": "input",
+          "net": "/XI",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "23",
+          "name": "XTALOUT",
+          "electrical_type": "output",
+          "net": "/XO",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "24",
+          "name": "GND",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "25",
+          "name": "1V8_OUT",
+          "electrical_type": "power_out",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "26",
+          "name": "VCC33",
+          "electrical_type": "power_in",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "27",
+          "name": "REXT",
+          "electrical_type": "input",
+          "net": "Net-(U1-REXT)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "28",
+          "name": "VCC18",
+          "electrical_type": "power_in",
+          "net": "+1V8",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "29",
+          "name": "UP_D-",
+          "electrical_type": "bidirectional",
+          "net": "/D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "30",
+          "name": "UP_D+",
+          "electrical_type": "bidirectional",
+          "net": "/D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "31",
+          "name": "VCC33",
+          "electrical_type": "power_in",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "32",
+          "name": "USB5D-",
+          "electrical_type": "bidirectional",
+          "net": "/U5D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "33",
+          "name": "USB5D+",
+          "electrical_type": "bidirectional",
+          "net": "/U5D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "34",
+          "name": "USB6D-",
+          "electrical_type": "bidirectional",
+          "net": "/U6D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "35",
+          "name": "USB6D+",
+          "electrical_type": "bidirectional",
+          "net": "/U6D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "36",
+          "name": "VCC33",
+          "electrical_type": "power_in",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "37",
+          "name": "USB7D-",
+          "electrical_type": "bidirectional",
+          "net": "/U7D-",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "38",
+          "name": "USB7D+",
+          "electrical_type": "bidirectional",
+          "net": "/U7D+",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "39",
+          "name": "GND",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "40",
+          "name": "EXT_RST#",
+          "electrical_type": "input",
+          "net": "Net-(U1-EXT_RST#)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "41",
+          "name": "VBUS_SENSE",
+          "electrical_type": "input",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "42",
+          "name": "VCC33",
+          "electrical_type": "power_in",
+          "net": "+3.3V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "43",
+          "name": "TEST1#",
+          "electrical_type": "input",
+          "net": "Net-(U1-TEST1#)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "44",
+          "name": "TEST#2/DNC",
+          "electrical_type": "output",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "45",
+          "name": "TEST3#",
+          "electrical_type": "input",
+          "net": "Net-(U1-TEST3#)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "46",
+          "name": "LED7",
+          "electrical_type": "output",
+          "net": "/LED7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "47",
+          "name": "LED6",
+          "electrical_type": "output",
+          "net": "/LED6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "48",
+          "name": "LED5",
+          "electrical_type": "output",
+          "net": "/LED5",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "MCU",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "MCU",
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "Dialog_SLG5NT1487V",
+      "footprint": "footprints:TDFN-8_1.5x2mm_Fused-Lead_JEDEC_MO-252_W2015D",
+      "library_id": "RobotProtos:Dialog_SLG5NT1487V",
+      "datasheet": "",
+      "properties": {
+        "MPN": "SLG5NT1487VTR",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VDD",
+          "electrical_type": "power_in",
+          "net": "VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "ON",
+          "electrical_type": "input",
+          "net": "VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "D",
+          "electrical_type": "power_in",
+          "net": "VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "S",
+          "electrical_type": "power_out",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "CAP",
+          "electrical_type": "input",
+          "net": "Net-(U2-CAP)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "GND",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "Y1",
+      "value": "12MHz 50ppm 16-20pF",
+      "footprint": "footprints:Crystal_4-SMD_2.5x2mm",
+      "library_id": "RobotProtos:Crystal_small_4P",
+      "datasheet": "",
+      "properties": {
+        "MPN": "CM4012M00020T8188026",
+        "Sheetname": "StickHub",
+        "Sheetfile": "StickHub.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/XI",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/XO",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "GND",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    }
+  ]
+}

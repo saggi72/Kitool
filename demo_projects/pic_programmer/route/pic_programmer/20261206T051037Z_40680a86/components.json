@@ -1,0 +1,3311 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "100µF",
+      "footprint": "Capacitor_THT:CP_Axial_L18.0mm_D6.5mm_P25.00mm_Horizontal",
+      "library_id": "pic_programmer:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "CP* Elko* TantalC* C*elec c_elec* SMD*_Pol"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "220uF",
+      "footprint": "Capacitor_THT:CP_Axial_L18.0mm_D6.5mm_P25.00mm_Horizontal",
+      "library_id": "pic_programmer:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "CP* Elko* TantalC* C*elec c_elec* SMD*_Pol"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "22uF/25V",
+      "footprint": "Capacitor_THT:C_Axial_L12.0mm_D6.5mm_P20.00mm_Horizontal",
+      "library_id": "pic_programmer:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "CP* Elko* TantalC* C*elec c_elec* SMD*_Pol"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "0",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U4-Vc)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "10nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(C5-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "220nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "1N4004",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P12.70mm_Horizontal",
+      "library_id": "pic_programmer:D",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "Diode_* D-Pak_TO252AA *SingleDiode *_Diode_* *SingleDiode*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D1-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D4",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D5",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D6",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D7",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D8",
+      "value": "RED-LED",
+      "footprint": "LED_THT:LED_D5.0mm",
+      "library_id": "pic_programmer:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "LED-3MM LED-5MM LED-10MM LED-0603 LED-0805 LED-1206 LEDV"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D8-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D9",
+      "value": "GREEN-LED",
+      "footprint": "LED_THT:LED_D5.0mm",
+      "library_id": "pic_programmer:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "LED-3MM LED-5MM LED-10MM LED-0603 LED-0805 LED-1206 LEDV"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D9-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D10",
+      "value": "SCHOTTKY",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P12.70mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D10-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D11",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D11-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D11-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D12",
+      "value": "YELLOW-LED",
+      "footprint": "LED_THT:LED_D5.0mm",
+      "library_id": "pic_programmer:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "LED-3MM LED-5MM LED-10MM LED-0603 LED-0805 LED-1206 LEDV"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D12-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "DB9-FEMAL",
+      "footprint": "Connector_Dsub:DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm",
+      "library_id": "pic_programmer:DB9",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "DB9*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/VPP_ON",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "P6",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "P7",
+          "electrical_type": "passive",
+          "net": "/PC-CLOCK-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "P8",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-IN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "P9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "JP1",
+      "value": "JUMPER",
+      "footprint": "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm",
+      "library_id": "pic_programmer:JUMPER",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "L1",
+      "value": "22uH",
+      "footprint": "Inductor_THT:L_Radial_D7.8mm_P5.00mm_Fastron_07HCP",
+      "library_id": "pic_programmer:INDUCTOR",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D10-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "CONN_2",
+      "footprint": "TerminalBlock_Altech:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "pic_programmer:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "Net-(D1-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P101",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P102",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P103",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P104",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P105",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P106",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "Q1",
+      "value": "BC237",
+      "footprint": "footprints:TO-92",
+      "library_id": "pic_programmer:BC237",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "Net-(D11-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "Net-(Q1-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "Q2",
+      "value": "BC307",
+      "footprint": "footprints:TO-92",
+      "library_id": "pic_programmer:BC307",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "Q3",
+      "value": "BC307",
+      "footprint": "footprints:TO-92",
+      "library_id": "pic_programmer:BC307",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "Net-(Q3-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VPP_ON",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VPP_ON",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-CLOCK-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-CLOCK-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R7",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R8",
+      "value": "1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R8-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q1-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R9",
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D8-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R10",
+      "value": "5,1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U4-Vc)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(C5-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R11",
+      "value": "22K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D11-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R12",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R12-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R13",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R13-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R14",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D9-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R15",
+      "value": "6.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R15-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R16",
+      "value": "62K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R16-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R17",
+      "value": "22K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R18",
+      "value": "220",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R19",
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D11-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q3-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R20",
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q3-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R21",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D12-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "RV1",
+      "value": "1K",
+      "footprint": "footprints:RV2X4",
+      "library_id": "pic_programmer:POT",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(R15-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "Net-(U4-FB+)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "Net-(R16-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "74HC125",
+      "footprint": "Package_DIP:DIP-14_W7.62mm_LongPads",
+      "library_id": "pic_programmer:74LS125",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "DIP?14*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "input",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "Net-(R8-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "",
+          "electrical_type": "input",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "Net-(R12-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "Net-(R13-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "",
+          "electrical_type": "input",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "/PC-DATA-IN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "",
+          "electrical_type": "input",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U3",
+      "value": "7805",
+      "footprint": "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown",
+      "library_id": "pic_programmer:7805",
+      "datasheet": "www.st.com/resource/en/datasheet/l78.pdf",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VI",
+          "electrical_type": "input",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "VO",
+          "electrical_type": "power_out",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_CONVERSION"
+      ],
+      "functional_blocks": [
+        "DC_DC_CONVERTER"
+      ]
+    },
+    {
+      "reference": "U4",
+      "value": "LT1373",
+      "footprint": "Package_DIP:DIP-8_W7.62mm_LongPads",
+      "library_id": "pic_programmer:LT1373",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Vc",
+          "electrical_type": "input",
+          "net": "Net-(U4-Vc)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "FB+",
+          "electrical_type": "input",
+          "net": "Net-(U4-FB+)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "FB-",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "S/S",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "Vin",
+          "electrical_type": "power_in",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "GND_S",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "Vsw",
+          "electrical_type": "input",
+          "net": "Net-(D10-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C6",
+      "value": "100nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "100nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "P2",
+      "value": "SUPP28",
+      "footprint": "Package_DIP:DIP-28_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:SUPP28",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "13",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "14",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "15",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "16",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "17",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "18",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "19",
+          "name": "19",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "20",
+          "name": "20",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "21",
+          "name": "21",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "22",
+          "name": "22",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "23",
+          "name": "23",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "24",
+          "name": "24",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "25",
+          "name": "25",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "26",
+          "name": "26",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "27",
+          "name": "27",
+          "electrical_type": "passive",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "28",
+          "name": "28",
+          "electrical_type": "passive",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "P3",
+      "value": "SUPP40",
+      "footprint": "footprints:40tex-Ell600",
+      "library_id": "pic_programmer:SUPP40",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "13",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "14",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "15",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "16",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "17",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "18",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "19",
+          "name": "19",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "20",
+          "name": "20",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "21",
+          "name": "21",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "22",
+          "name": "22",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "23",
+          "name": "23",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "24",
+          "name": "24",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "25",
+          "name": "25",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "26",
+          "name": "26",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "27",
+          "name": "27",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "28",
+          "name": "28",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "29",
+          "name": "29",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "30",
+          "name": "30",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "31",
+          "name": "31",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "32",
+          "name": "32",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "33",
+          "name": "33",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "34",
+          "name": "34",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "35",
+          "name": "35",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "36",
+          "name": "36",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "37",
+          "name": "37",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "38",
+          "name": "38",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "39",
+          "name": "39",
+          "electrical_type": "passive",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "40",
+          "name": "40",
+          "electrical_type": "passive",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "24Cxx",
+      "footprint": "Package_DIP:DIP-8_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:24C16",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A0",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A1",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "A2",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "SDA",
+          "electrical_type": "bidirectional",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "SCL",
+          "electrical_type": "input",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "WP",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U5",
+      "value": "PIC_18_PINS",
+      "footprint": "Package_DIP:DIP-18_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:PIC16F54",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "RA2",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "RA3",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "T0ckl",
+          "electrical_type": "output",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "MCLR",
+          "electrical_type": "input",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "VSS",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "RB0",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "RB1",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "RB2",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "RB3",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "RB4",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "RB5",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "ICSPC/RB6",
+          "electrical_type": "bidirectional",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "ICSPD/RB7",
+          "electrical_type": "bidirectional",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "VDD",
+          "electrical_type": "power_in",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "OSC2/CLKO",
+          "electrical_type": "output",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "OSC1/CLKI",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "RA0",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "RA1",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "MCU",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "MCU",
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "U6",
+      "value": "PIC_8_PINS",
+      "footprint": "Package_DIP:DIP-8_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:PIC12C508A",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VDD",
+          "electrical_type": "power_in",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "GP5/OSC1",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "GP4/OSC2",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "GP3/MCLR",
+          "electrical_type": "input",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "GP2",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "GP1",
+          "electrical_type": "input",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GP0",
+          "electrical_type": "input",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "VSS",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    }
+  ]
+}

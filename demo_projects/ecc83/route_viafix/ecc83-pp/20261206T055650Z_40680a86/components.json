@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "10uF",
+      "footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+      "library_id": "ecc83-pp:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "CP_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P3-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "680nF",
+      "footprint": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "library_id": "ecc83-pp:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P2-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "IN",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "Net-(P1-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P2",
+      "value": "OUT",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "Net-(P2-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P3",
+      "value": "POWER",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "Net-(P3-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P4",
+      "value": "CONN_2",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "Net-(P4-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "Net-(P4-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P5",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P6",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P7",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P8",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "1.5K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-G)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "1.5K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "100K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P2-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "47K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P1-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "ECC83",
+      "footprint": "Footprints:Valve_ECC-83-1",
+      "library_id": "ecc83-pp:ECC83",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-G)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "G",
+          "electrical_type": "input",
+          "net": "Net-(P1-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "F1",
+          "electrical_type": "input",
+          "net": "Net-(P4-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "F1",
+          "electrical_type": "input",
+          "net": "Net-(P4-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(P3-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "G",
+          "electrical_type": "input",
+          "net": "Net-(U1A-G)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "F2",
+          "electrical_type": "input",
+          "net": "Net-(P4-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    }
+  ]
+}

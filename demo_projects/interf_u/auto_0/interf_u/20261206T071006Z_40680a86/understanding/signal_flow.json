@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "signal_edges": [],
+  "signal_topologies": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U9-P/A3)"
+      ],
+      "inputs": [
+        "Net-(U9-P/A3)"
+      ],
+      "outputs": [
+        "Net-(U9-P/A3)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C2 form an RC filter on Net-(U9-P/A3)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R2",
+        "R1",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(C3-Pad1)"
+      ],
+      "inputs": [
+        "Net-(C3-Pad1)"
+      ],
+      "outputs": [
+        "Net-(C3-Pad1)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R2, R1 and C3 form an RC filter on Net-(C3-Pad1)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [
+        "GND",
+        "Net-(D1-A)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D1 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D2"
+      ],
+      "pins": [],
+      "nets": [
+        "GND",
+        "Net-(D2-A)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D2 identified as LED"
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

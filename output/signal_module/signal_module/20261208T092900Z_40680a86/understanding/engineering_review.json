@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "NEEDS_REVIEW",
+  "rule_status_counts": {
+    "WARNING": 1,
+    "PASS": 1
+  },
+  "rule_findings": [
+    {
+      "rule_id": "KN-PWR-001",
+      "rule_version": 1,
+      "category": "POWER",
+      "status": "WARNING",
+      "severity": "WARNING",
+      "subject": "U1",
+      "message": "No decoupling capacitor detected on the supply net.",
+      "evidence_ids": [],
+      "suggested_correction": "Add a 100nF decoupling capacitor near the supply pin."
+    }
+  ],
+  "partial_topologies": [
+    {
+      "topology_id": "INVERTING_AMPLIFIER",
+      "name": "Inverting Amplifier",
+      "domain": "ANALOG",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/FB_NODE",
+        "/OP2_FOLLOWER",
+        "/SENSOR_FILTERED"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "feedback network"
+      ],
+      "evidence": [
+        "U1 op-amp without a detected feedback path"
+      ],
+      "confidence": 0.5
+    }
+  ]
+}

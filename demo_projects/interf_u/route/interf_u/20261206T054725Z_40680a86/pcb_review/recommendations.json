@@ -1,0 +1,1246 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 155,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-PCB-CON-001-U5.1",
+      "finding_id": "PCB-CON-001-U5.1",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-P1.0",
+      "finding_id": "PCB-CON-001-P1.0",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-P1.0-2",
+      "finding_id": "PCB-CON-001-P1.0-2",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-U9.C7",
+      "finding_id": "PCB-CON-001-U9.C7",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-U9.G3",
+      "finding_id": "PCB-CON-001-U9.G3",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-U9.M13",
+      "finding_id": "PCB-CON-001-U9.M13",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-C2",
+      "finding_id": "PCB-CON-004-C2",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-U3",
+      "finding_id": "PCB-CON-004-U3",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-U8",
+      "finding_id": "PCB-CON-004-U8",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-X1",
+      "finding_id": "PCB-CON-004-X1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-RR1",
+      "finding_id": "PCB-CON-004-RR1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-U9",
+      "finding_id": "PCB-CON-004-U9",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-BUS1",
+      "finding_id": "PCB-CON-004-BUS1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-R1",
+      "finding_id": "PCB-CON-004-R1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-003-G1",
+      "finding_id": "PCB-CON-003-G1",
+      "action": "Confirm the footprint belongs to this project.",
+      "rationale": "The footprint is not present in the schematic.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/8MH-OUT",
+      "finding_id": "PCB-CON-005-/8MH-OUT",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/ACK",
+      "finding_id": "PCB-CON-005-/ACK",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/AUTOFD-",
+      "finding_id": "PCB-CON-005-/AUTOFD-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT0",
+      "finding_id": "PCB-CON-005-/BIT0",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT1",
+      "finding_id": "PCB-CON-005-/BIT1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT2",
+      "finding_id": "PCB-CON-005-/BIT2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT3",
+      "finding_id": "PCB-CON-005-/BIT3",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT4",
+      "finding_id": "PCB-CON-005-/BIT4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT5",
+      "finding_id": "PCB-CON-005-/BIT5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT6",
+      "finding_id": "PCB-CON-005-/BIT6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BIT7",
+      "finding_id": "PCB-CON-005-/BIT7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/BUST+",
+      "finding_id": "PCB-CON-005-/BUST+",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/CLKLCA",
+      "finding_id": "PCB-CON-005-/CLKLCA",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/CS1-",
+      "finding_id": "PCB-CON-005-/CS1-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D0",
+      "finding_id": "PCB-CON-005-/D0",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D1",
+      "finding_id": "PCB-CON-005-/D1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D2",
+      "finding_id": "PCB-CON-005-/D2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D3",
+      "finding_id": "PCB-CON-005-/D3",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D4",
+      "finding_id": "PCB-CON-005-/D4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D5",
+      "finding_id": "PCB-CON-005-/D5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D6",
+      "finding_id": "PCB-CON-005-/D6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/D7",
+      "finding_id": "PCB-CON-005-/D7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/DIR",
+      "finding_id": "PCB-CON-005-/DIR",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/DONE",
+      "finding_id": "PCB-CON-005-/DONE",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/ENBBUF",
+      "finding_id": "PCB-CON-005-/ENBBUF",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/ERROR-",
+      "finding_id": "PCB-CON-005-/ERROR-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/INIT-",
+      "finding_id": "PCB-CON-005-/INIT-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/LED1",
+      "finding_id": "PCB-CON-005-/LED1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/LED2",
+      "finding_id": "PCB-CON-005-/LED2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA0",
+      "finding_id": "PCB-CON-005-/MA0",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA1",
+      "finding_id": "PCB-CON-005-/MA1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA10",
+      "finding_id": "PCB-CON-005-/MA10",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA11",
+      "finding_id": "PCB-CON-005-/MA11",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA12",
+      "finding_id": "PCB-CON-005-/MA12",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA13",
+      "finding_id": "PCB-CON-005-/MA13",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA14",
+      "finding_id": "PCB-CON-005-/MA14",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA15",
+      "finding_id": "PCB-CON-005-/MA15",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA16",
+      "finding_id": "PCB-CON-005-/MA16",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA2",
+      "finding_id": "PCB-CON-005-/MA2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA3",
+      "finding_id": "PCB-CON-005-/MA3",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA4",
+      "finding_id": "PCB-CON-005-/MA4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA5",
+      "finding_id": "PCB-CON-005-/MA5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA6",
+      "finding_id": "PCB-CON-005-/MA6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA7",
+      "finding_id": "PCB-CON-005-/MA7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA8",
+      "finding_id": "PCB-CON-005-/MA8",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MA9",
+      "finding_id": "PCB-CON-005-/MA9",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MATCHL",
+      "finding_id": "PCB-CON-005-/MATCHL",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD0",
+      "finding_id": "PCB-CON-005-/MD0",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD1",
+      "finding_id": "PCB-CON-005-/MD1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD2",
+      "finding_id": "PCB-CON-005-/MD2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD3",
+      "finding_id": "PCB-CON-005-/MD3",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD4",
+      "finding_id": "PCB-CON-005-/MD4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD5",
+      "finding_id": "PCB-CON-005-/MD5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD6",
+      "finding_id": "PCB-CON-005-/MD6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/MD7",
+      "finding_id": "PCB-CON-005-/MD7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/OE-",
+      "finding_id": "PCB-CON-005-/OE-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A0",
+      "finding_id": "PCB-CON-005-/PC-A0",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A1",
+      "finding_id": "PCB-CON-005-/PC-A1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A10",
+      "finding_id": "PCB-CON-005-/PC-A10",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A11",
+      "finding_id": "PCB-CON-005-/PC-A11",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A2",
+      "finding_id": "PCB-CON-005-/PC-A2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A3",
+      "finding_id": "PCB-CON-005-/PC-A3",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A4",
+      "finding_id": "PCB-CON-005-/PC-A4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A5",
+      "finding_id": "PCB-CON-005-/PC-A5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A6",
+      "finding_id": "PCB-CON-005-/PC-A6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A7",
+      "finding_id": "PCB-CON-005-/PC-A7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A8",
+      "finding_id": "PCB-CON-005-/PC-A8",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-A9",
+      "finding_id": "PCB-CON-005-/PC-A9",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-AEN",
+      "finding_id": "PCB-CON-005-/PC-AEN",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB0",
+      "finding_id": "PCB-CON-005-/PC-DB0",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB1",
+      "finding_id": "PCB-CON-005-/PC-DB1",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB2",
+      "finding_id": "PCB-CON-005-/PC-DB2",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB3",
+      "finding_id": "PCB-CON-005-/PC-DB3",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB4",
+      "finding_id": "PCB-CON-005-/PC-DB4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB5",
+      "finding_id": "PCB-CON-005-/PC-DB5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB6",
+      "finding_id": "PCB-CON-005-/PC-DB6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-DB7",
+      "finding_id": "PCB-CON-005-/PC-DB7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-IOR",
+      "finding_id": "PCB-CON-005-/PC-IOR",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-IOW",
+      "finding_id": "PCB-CON-005-/PC-IOW",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-RD",
+      "finding_id": "PCB-CON-005-/PC-RD",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-RST",
+      "finding_id": "PCB-CON-005-/PC-RST",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PC-WR",
+      "finding_id": "PCB-CON-005-/PC-WR",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PE+",
+      "finding_id": "PCB-CON-005-/PE+",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/PROG-",
+      "finding_id": "PCB-CON-005-/PROG-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF10",
+      "finding_id": "PCB-CON-005-/REF10",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF11",
+      "finding_id": "PCB-CON-005-/REF11",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF4",
+      "finding_id": "PCB-CON-005-/REF4",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF5",
+      "finding_id": "PCB-CON-005-/REF5",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF6",
+      "finding_id": "PCB-CON-005-/REF6",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF7",
+      "finding_id": "PCB-CON-005-/REF7",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF8",
+      "finding_id": "PCB-CON-005-/REF8",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/REF9",
+      "finding_id": "PCB-CON-005-/REF9",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/RSTL",
+      "finding_id": "PCB-CON-005-/RSTL",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/SEL_LPT",
+      "finding_id": "PCB-CON-005-/SEL_LPT",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/SLCT+",
+      "finding_id": "PCB-CON-005-/SLCT+",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/SLCTIN-",
+      "finding_id": "PCB-CON-005-/SLCTIN-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/STROBE",
+      "finding_id": "PCB-CON-005-/STROBE",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/WR-",
+      "finding_id": "PCB-CON-005-/WR-",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/WR_REG",
+      "finding_id": "PCB-CON-005-/WR_REG",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(C3-Pad1)",
+      "finding_id": "PCB-CON-005-Net-(C3-Pad1)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(D1-A)",
+      "finding_id": "PCB-CON-005-Net-(D1-A)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(D2-A)",
+      "finding_id": "PCB-CON-005-Net-(D2-A)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U3-Y0)",
+      "finding_id": "PCB-CON-005-Net-(U3-Y0)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U3-Y1)",
+      "finding_id": "PCB-CON-005-Net-(U3-Y1)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U3-Y2)",
+      "finding_id": "PCB-CON-005-Net-(U3-Y2)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U3-Y3)",
+      "finding_id": "PCB-CON-005-Net-(U3-Y3)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U5-CS2)",
+      "finding_id": "PCB-CON-005-Net-(U5-CS2)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U9-P{slash}A3)",
+      "finding_id": "PCB-CON-005-Net-(U9-P{slash}A3)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-VCC",
+      "finding_id": "PCB-CON-005-VCC",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-P1",
+      "finding_id": "PCB-PLC-002-P1",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-BUS1",
+      "finding_id": "PCB-PLC-002-BUS1",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-G1",
+      "finding_id": "PCB-PLC-002-G1",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-006-locked",
+      "finding_id": "PCB-PLC-006-locked",
+      "action": "Keep locked footprints in place.",
+      "rationale": "Locked footprints are fixed by the designer.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R5",
+      "finding_id": "PCB-ZON-002-R5",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-JP1",
+      "finding_id": "PCB-ZON-002-JP1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U1",
+      "finding_id": "PCB-ZON-002-U1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U2",
+      "finding_id": "PCB-ZON-002-U2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U3",
+      "finding_id": "PCB-ZON-002-U3",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U5",
+      "finding_id": "PCB-ZON-002-U5",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U8",
+      "finding_id": "PCB-ZON-002-U8",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-X1",
+      "finding_id": "PCB-ZON-002-X1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R4",
+      "finding_id": "PCB-ZON-002-R4",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-D1",
+      "finding_id": "PCB-ZON-002-D1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-D2",
+      "finding_id": "PCB-ZON-002-D2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-RR1",
+      "finding_id": "PCB-ZON-002-RR1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U9",
+      "finding_id": "PCB-ZON-002-U9",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-BUS1",
+      "finding_id": "PCB-ZON-002-BUS1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R3",
+      "finding_id": "PCB-ZON-002-R3",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-G1",
+      "finding_id": "PCB-ZON-002-G1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U1",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U1",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U2",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U2",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U3",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U3",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U5",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U5",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U8",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U8",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U9",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U9",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-006-current",
+      "finding_id": "PCB-PWR-006-current",
+      "action": "Provide net currents to verify capacity.",
+      "rationale": "Current values were not provided.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-002-density",
+      "finding_id": "PCB-THM-002-density",
+      "action": "Confirm thermal performance with a simulation.",
+      "rationale": "Geometric thermal density indicator.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-005-junction",
+      "finding_id": "PCB-THM-005-junction",
+      "action": "Run a thermal simulation for junction temperature.",
+      "rationale": "A thermal model and boundary conditions are required.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-RTG-005-impedance",
+      "finding_id": "PCB-RTG-005-impedance",
+      "action": "Provide the stackup to verify impedance.",
+      "rationale": "Impedance needs stackup and material data.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-SIG-004-crosstalk",
+      "finding_id": "PCB-SIG-004-crosstalk",
+      "action": "Run an SI simulation for crosstalk.",
+      "rationale": "Crosstalk depends on stackup, spacing and signal edges.",
+      "severity": "INFO",
+      "human_approval_required": true
+    }
+  ]
+}

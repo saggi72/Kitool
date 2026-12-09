@@ -1,0 +1,1454 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "1uF",
+      "footprint": "Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal",
+      "library_id": "sonde_xilinx:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "CP* SM*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "100pF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "100pF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "100pF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1D-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "100pF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "SM* C? C1-1"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1C-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "BAT46",
+      "footprint": "Diode_THT:D_A-405_P7.62mm_Horizontal",
+      "library_id": "sonde_xilinx:DIODESCH",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "D? S*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_REVERSE_POLARITY"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "BAT46",
+      "footprint": "Diode_THT:D_A-405_P7.62mm_Horizontal",
+      "library_id": "sonde_xilinx:DIODESCH",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "D? S*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "/PWR_3,3-5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_REVERSE_POLARITY"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "DB25MALE",
+      "footprint": "Connector_Dsub:DSUB-25_Male_EdgeMount_P2.77mm",
+      "library_id": "sonde_xilinx:DB25",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "DB25*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/TDI-DIN-D0",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/CLK-D1",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "/TMS-PROG-D2",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": "/CTRL-D3",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "electrical_type": "passive",
+          "net": "/TD0-PROG-D4",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "electrical_type": "passive",
+          "net": "Net-(J1-Pad11)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "electrical_type": "passive",
+          "net": "Net-(J1-Pad11)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "electrical_type": "passive",
+          "net": "Net-(J1-Pad11)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "13",
+          "electrical_type": "passive",
+          "net": "/DONE-SELECT*",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "P14",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "P15",
+          "electrical_type": "passive",
+          "net": "/VCC_SENSE-ERROR*",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "P16",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "P17",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "P18",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "19",
+          "name": "P19",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "20",
+          "name": "P20",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "21",
+          "name": "P21",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "22",
+          "name": "P22",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "23",
+          "name": "P23",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "24",
+          "name": "P24",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "25",
+          "name": "P25",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "DB9MALE",
+      "footprint": "Connector_Dsub:DSUB-9_Male_EdgeMount_P2.77mm",
+      "library_id": "sonde_xilinx:DB9",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "DB9*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/PWR_3,3-5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/TD0-DONE",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/TDI-DIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "/TCK-CCLK",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": "/TMS-PROG",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "P6",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "P7",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "P8",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "P9",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "CONN_6",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "library_id": "sonde_xilinx:CONN_6",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/PWR_3,3-5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/TD0-DONE",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "/TDI-DIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": "/TCK-CCLK",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "electrical_type": "passive",
+          "net": "/TMS-PROG",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VCC_SENSE-ERROR*",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "5,1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "47",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U2A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/DONE-SELECT*",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-E)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TD0-PROG-D4",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R7",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-D)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TDI-DIN-D0",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R8",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-E)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/CTRL-D3",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R9",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1D-D)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TMS-PROG-D2",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R10",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1C-D)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/CLK-D1",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R11",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TDI-DIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R12",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TCK-CCLK",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1C-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R13",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TMS-PROG",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1D-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R14",
+      "value": "100",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch",
+        "ki_fp_filters": "R? SM0603 SM0805 R?-* SM1206"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/TD0-DONE",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "74LS125",
+      "footprint": "Package_DIP:DIP-14_W7.62mm_LongPads",
+      "library_id": "74LS125_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "Net-(U1A-E)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": "Net-(U1A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "Net-(U1B-E)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "Net-(U1B-D)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": "Net-(U1B-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": "Net-(U1C-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "Net-(U1C-D)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "Net-(U1B-E)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": "Net-(U1D-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "Net-(U1D-D)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "Net-(U1B-E)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "74LS125",
+      "footprint": "Package_DIP:DIP-14_W7.62mm_LongPads",
+      "library_id": "74LS125_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "sonde xilinx",
+        "Sheetfile": "sonde xilinx.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "Net-(U1A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": "Net-(U2A-O)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "O",
+          "electrical_type": "tri_state",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "D",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "E",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    }
+  ]
+}

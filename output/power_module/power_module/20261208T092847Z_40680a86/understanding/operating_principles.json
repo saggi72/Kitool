@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "/+5V"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "/+5V"
+      ],
+      "power": [
+        "/+5V"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for C2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "/+5V"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "/+5V"
+      ],
+      "power": [
+        "/+5V"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for C3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LED_A",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D3"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "INPUT_PROTECTION",
+      "subject_name": "Input Protection",
+      "purpose": "Implement the Input Protection function.",
+      "input": [],
+      "processing": "The fuse limits fault current and the TVS diode clamps transient overvoltage, protecting downstream circuitry.",
+      "output": [],
+      "power": [
+        "/VIN"
+      ],
+      "control": [],
+      "protection": [
+        "D1",
+        "F1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for F1; electrical limits not verified.",
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-INPUT_PROTECTION"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LDO",
+      "subject_name": "LDO",
+      "purpose": "Implement the LDO function.",
+      "input": [],
+      "processing": "The regulator passes current through a pass element and adjusts it continuously to hold the output voltage at the set value.",
+      "output": [
+        "/SW"
+      ],
+      "power": [
+        "/SW"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [
+        "U1"
+      ],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LDO"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "OVERCURRENT_PROTECTION",
+      "subject_name": "Overcurrent Protection",
+      "purpose": "Implement the Overcurrent Protection function.",
+      "input": [],
+      "processing": "A fuse or shunt-based limiter interrupts or limits current above the designed threshold.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [
+        "F1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for F1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-OVERCURRENT_PROTECTION"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "/+5V"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C2.",
+        "No datasheet operating conditions for C3.",
+        "No datasheet operating conditions for R1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R1-C2",
+        "EV-RULE-COND-RC-R1-C3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LINEAR_REGULATOR",
+      "subject_name": "Linear Regulator",
+      "purpose": "Implement the Linear Regulator function.",
+      "input": [
+        "/+5V",
+        "/SW",
+        "/VIN",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-CONV-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MOSFET_DRIVER",
+      "subject_name": "MOSFET Driver",
+      "purpose": "Implement the MOSFET Driver function.",
+      "input": [
+        "/SW",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-DRV-FLYBACK-D2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "/VIN",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for D1.",
+        "No datasheet operating conditions for F1.",
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-DIST-/VIN",
+        "EV-RULE-PWR-CAP-C1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "PROTECTION",
+      "subject_name": "Protection Circuit",
+      "purpose": "Implement the Protection Circuit function.",
+      "input": [
+        "/VIN",
+        "/VIN_FUSED",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1.",
+        "No datasheet operating conditions for F1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-FUSE-F1",
+        "EV-RULE-PWR-TVS-D1"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

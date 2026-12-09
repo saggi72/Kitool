@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "signal_edges": [],
+  "signal_topologies": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R10",
+        "C4"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U4-Vc)"
+      ],
+      "inputs": [
+        "Net-(U4-Vc)"
+      ],
+      "outputs": [
+        "Net-(U4-Vc)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R10 and C4 form an RC filter on Net-(U4-Vc)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R10",
+        "C5"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(C5-Pad1)"
+      ],
+      "inputs": [
+        "Net-(C5-Pad1)"
+      ],
+      "outputs": [
+        "Net-(C5-Pad1)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R10 and C5 form an RC filter on Net-(C5-Pad1)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R7",
+        "R16",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "VPP"
+      ],
+      "inputs": [
+        "VPP"
+      ],
+      "outputs": [
+        "VPP"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R7, R16 and C3 form an RC filter on VPP"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "I2C",
+      "name": "I2C",
+      "domain": "COMMUNICATION",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/CLOCK-RB6",
+        "/DATA-RB7"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "U1 I2C pin(s): SCL, SDA"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "topology_id": "GPIO_INTERFACE",
+      "name": "GPIO Interface",
+      "domain": "CONTROL",
+      "status": "CONFIRMED",
+      "components": [
+        "U5"
+      ],
+      "pins": [],
+      "nets": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "unconnected-(U5-RA0-Pad17)",
+        "unconnected-(U5-RA1-Pad18)",
+        "unconnected-(U5-RA2-Pad1)",
+        "unconnected-(U5-RA3-Pad2)",
+        "unconnected-(U5-RB0-Pad6)",
+        "unconnected-(U5-RB1-Pad7)",
+        "unconnected-(U5-RB2-Pad8)",
+        "unconnected-(U5-RB3-Pad9)",
+        "unconnected-(U5-RB4-Pad10)",
+        "unconnected-(U5-RB5-Pad11)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "12 bidirectional GPIO net(s) on U5"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "MCU_MINIMUM_SYSTEM",
+      "name": "MCU Minimum System",
+      "domain": "CONTROL",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U5"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "/pic_sockets/VCC_PIC"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "clock",
+        "reset",
+        "debug"
+      ],
+      "evidence": [
+        "U5 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D12"
+      ],
+      "pins": [],
+      "nets": [
+        "GND",
+        "Net-(D12-A)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D12 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D8"
+      ],
+      "pins": [],
+      "nets": [
+        "GND",
+        "Net-(D8-A)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D8 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D9"
+      ],
+      "pins": [],
+      "nets": [
+        "GND",
+        "Net-(D9-A)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D9 identified as LED"
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

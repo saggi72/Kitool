@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "category": "DFT",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "FND-DFT-006-VCC",
+      "rule_id": "DFT-006",
+      "category": "DFT",
+      "title": "Power rail has no measurement access",
+      "description": "Power net VCC does not reach a connector or test point.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "BUS1",
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "R3",
+        "RR1",
+        "U1",
+        "U2",
+        "U3",
+        "U5",
+        "U8",
+        "U9"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "VCC"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Add a test point if production measurement is required.",
+      "source": ""
+    }
+  ]
+}

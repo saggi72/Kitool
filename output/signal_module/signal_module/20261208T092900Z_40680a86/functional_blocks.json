@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "C2",
+        "R2",
+        "R3"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "J1",
+        "J2"
+      ],
+      "input_nets": [
+        "+5V",
+        "/ADC_FILTERED",
+        "/SENSOR_RAW"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "POWER_INPUT",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "J1: PWR-INPUT-J1: J1 is a passive connector",
+        "J1: PWR-INPUT-J1: Connects to power net(s): +5V",
+        "J2: COND-ADC-J2: J2 has ADC input pin(s): ",
+        "J2: CONN-J2: J2 is a passive connector"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_INPUT",
+      "name": "Power Input",
+      "parent": "POWER",
+      "components": [
+        "J1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/SENSOR_RAW"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "OUTPUT_CONNECTOR",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "J1: PWR-INPUT-J1: J1 is a passive connector",
+        "J1: PWR-INPUT-J1: Connects to power net(s): +5V"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SENSOR",
+      "name": "Sensor",
+      "parent": null,
+      "components": [
+        "J1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/SENSOR_RAW"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "J1: PWR-INPUT-J1: J1 is a passive connector",
+        "J1: PWR-INPUT-J1: Connects to power net(s): +5V"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C1",
+        "C3",
+        "J2",
+        "R1",
+        "R4",
+        "U1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/FB_NODE",
+        "/SENSOR_RAW"
+      ],
+      "output_nets": [
+        "/AMP_OUT"
+      ],
+      "internal_nets": [
+        "/ADC_FILTERED",
+        "/OP2_FOLLOWER",
+        "/SENSOR_FILTERED"
+      ],
+      "dependencies": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT",
+        "SENSOR"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "C1: COND-RC-R1-C1: R1 and C1 share signal net /SENSOR_FILTERED",
+        "C1: COND-RC-R1-C1: C1 returns to ground",
+        "C3: COND-RC-R4-C3: R4 and C3 share signal net /ADC_FILTERED",
+        "C3: COND-RC-R4-C3: C3 returns to ground",
+        "J2: COND-ADC-J2: J2 has ADC input pin(s): ",
+        "J2: CONN-J2: J2 is a passive connector",
+        "R1: COND-RC-R1-C1: R1 and C1 share signal net /SENSOR_FILTERED",
+        "R1: COND-RC-R1-C1: C1 returns to ground",
+        "R4: COND-RC-R4-C3: R4 and C3 share signal net /ADC_FILTERED",
+        "R4: COND-RC-R4-C3: C3 returns to ground",
+        "U1: COND-OPAMP-U1: U1 has +, - and output pins"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "children": []
+    },
+    {
+      "id": "POWER",
+      "name": "Power",
+      "children": [
+        {
+          "id": "OUTPUT_CONNECTOR",
+          "name": "Output Connector",
+          "children": []
+        },
+        {
+          "id": "POWER_INPUT",
+          "name": "Power Input",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "SENSOR",
+      "name": "Sensor",
+      "children": []
+    },
+    {
+      "id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "children": []
+    }
+  ]
+}

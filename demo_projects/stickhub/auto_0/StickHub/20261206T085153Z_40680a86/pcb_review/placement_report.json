@@ -1,0 +1,2674 @@
+{
+  "schema_version": 1,
+  "category": "PLACEMENT",
+  "finding_count": 116,
+  "findings": [
+    {
+      "finding_id": "PCB-PLC-002-J5",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint J5 lies outside the board outline.",
+      "component": "J5",
+      "net": "",
+      "footprint": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 153.85,
+        "y_mm": 83.75
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-H1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint H1 lies outside the board outline.",
+      "component": "H1",
+      "net": "",
+      "footprint": "Plain_Hole_3mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.0,
+        "y_mm": 109.25
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C36",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C36 lies outside the board outline.",
+      "component": "C36",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 151.392893,
+        "y_mm": 88.342893
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R7",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R7 lies outside the board outline.",
+      "component": "R7",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 153.37132,
+        "y_mm": 92.343146
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C32",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C32 lies outside the board outline.",
+      "component": "C32",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 142.65,
+        "y_mm": 104.6
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-D23",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint D23 lies outside the board outline.",
+      "component": "D23",
+      "net": "",
+      "footprint": "D_0402",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 146.25,
+        "y_mm": 107.2
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C37",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C37 lies outside the board outline.",
+      "component": "C37",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.685786,
+        "y_mm": 87.635786
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C11",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C11 lies outside the board outline.",
+      "component": "C11",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 154.96231,
+        "y_mm": 93.934136
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R13",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R13 lies outside the board outline.",
+      "component": "R13",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.891242,
+        "y_mm": 92.873476
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-U2",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint U2 lies outside the board outline.",
+      "component": "U2",
+      "net": "",
+      "footprint": "TDFN-8_1.5x2mm_Fused-Lead_JEDEC_MO-252_W2015D",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 154.9,
+        "y_mm": 105.85
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-J9",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint J9 lies outside the board outline.",
+      "component": "J9",
+      "net": "",
+      "footprint": "1P-1.5x1.5",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 157.25,
+        "y_mm": 100.25
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R4",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R4 lies outside the board outline.",
+      "component": "R4",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.360912,
+        "y_mm": 93.403806
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C8",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C8 lies outside the board outline.",
+      "component": "C8",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 155.75,
+        "y_mm": 101.6
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R11",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R11 lies outside the board outline.",
+      "component": "R11",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 148.951902,
+        "y_mm": 91.812816
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C6",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C6 lies outside the board outline.",
+      "component": "C6",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 146.05,
+        "y_mm": 102.55
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C2",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C2 lies outside the board outline.",
+      "component": "C2",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 144.178932,
+        "y_mm": 96.585787
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R6",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R6 lies outside the board outline.",
+      "component": "R6",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.8,
+        "y_mm": 104.3
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C4",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C4 lies outside the board outline.",
+      "component": "C4",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 148.8,
+        "y_mm": 105.3
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-D24",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint D24 lies outside the board outline.",
+      "component": "D24",
+      "net": "",
+      "footprint": "D_0402",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 155.9,
+        "y_mm": 103.1
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-LOGO2",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint LOGO2 lies outside the board outline.",
+      "component": "LOGO2",
+      "net": "",
+      "footprint": "Creative_Commons_BY_Mask",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-D25",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint D25 lies outside the board outline.",
+      "component": "D25",
+      "net": "",
+      "footprint": "D_0402",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.15,
+        "y_mm": 87.65
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R10",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R10 lies outside the board outline.",
+      "component": "R10",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 155.49264,
+        "y_mm": 94.464466
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R2",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R2 lies outside the board outline.",
+      "component": "R2",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 144.709262,
+        "y_mm": 96.055456
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R8",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R8 lies outside the board outline.",
+      "component": "R8",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 153.90165,
+        "y_mm": 92.873476
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C28",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C28 lies outside the board outline.",
+      "component": "C28",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 152.5,
+        "y_mm": 107.75
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C3",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C3 lies outside the board outline.",
+      "component": "C3",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 156.5533,
+        "y_mm": 95.525126
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C5",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C5 lies outside the board outline.",
+      "component": "C5",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 148.3,
+        "y_mm": 104.8
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C22",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C22 lies outside the board outline.",
+      "component": "C22",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 153.75,
+        "y_mm": 107.0
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C26",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C26 lies outside the board outline.",
+      "component": "C26",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 151.2,
+        "y_mm": 91.35
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-LOGO1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint LOGO1 lies outside the board outline.",
+      "component": "LOGO1",
+      "net": "",
+      "footprint": "Creative_Commons_CC_Mask",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-LOGO3",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint LOGO3 lies outside the board outline.",
+      "component": "LOGO3",
+      "net": "",
+      "footprint": "Creative_Commons_NC_Mask",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 97.1
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-LOGO4",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint LOGO4 lies outside the board outline.",
+      "component": "LOGO4",
+      "net": "",
+      "footprint": "Creative_Commons_SA_Mask",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 97.1
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C25",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C25 lies outside the board outline.",
+      "component": "C25",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.492893,
+        "y_mm": 90.642893
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-Y1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint Y1 lies outside the board outline.",
+      "component": "Y1",
+      "net": "",
+      "footprint": "Crystal_4-SMD_2.5x2mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.997487,
+        "y_mm": 105.927135
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C34",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C34 lies outside the board outline.",
+      "component": "C34",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 152.807107,
+        "y_mm": 89.757107
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C29",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C29 lies outside the board outline.",
+      "component": "C29",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 144.15,
+        "y_mm": 106.7
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R12",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R12 lies outside the board outline.",
+      "component": "R12",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 148.421572,
+        "y_mm": 92.343146
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-D22",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint D22 lies outside the board outline.",
+      "component": "D22",
+      "net": "",
+      "footprint": "D_0402",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.1,
+        "y_mm": 107.2
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-U1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint U1 lies outside the board outline.",
+      "component": "U1",
+      "net": "",
+      "footprint": "LQFP-48_7x7mm_P0.5mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.75,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-JP1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint JP1 lies outside the board outline.",
+      "component": "JP1",
+      "net": "",
+      "footprint": "JP-2_1.5x1.5",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 157.25,
+        "y_mm": 105.9
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R1 lies outside the board outline.",
+      "component": "R1",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.769922,
+        "y_mm": 94.994796
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R9",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R9 lies outside the board outline.",
+      "component": "R9",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 154.43198,
+        "y_mm": 93.403806
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C24",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C24 lies outside the board outline.",
+      "component": "C24",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.785785,
+        "y_mm": 89.935786
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C35",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C35 lies outside the board outline.",
+      "component": "C35",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 152.1,
+        "y_mm": 89.05
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C38",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C38 lies outside the board outline.",
+      "component": "C38",
+      "net": "",
+      "footprint": "CP_Elec_6.3x11_Board_Edge_Mirrored",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 155.0,
+        "y_mm": 80.0
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C7",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C7 lies outside the board outline.",
+      "component": "C7",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 144.562816,
+        "y_mm": 101.048097
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C1 lies outside the board outline.",
+      "component": "C1",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 156.02297,
+        "y_mm": 94.994796
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C9",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C9 lies outside the board outline.",
+      "component": "C9",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 146.300252,
+        "y_mm": 94.464466
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C13",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C13 lies outside the board outline.",
+      "component": "C13",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.3,
+        "y_mm": 103.8
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C10",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C10 lies outside the board outline.",
+      "component": "C10",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 154.639086,
+        "y_mm": 103.346194
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C31",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C31 lies outside the board outline.",
+      "component": "C31",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 143.15,
+        "y_mm": 106.7
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C12",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C12 lies outside the board outline.",
+      "component": "C12",
+      "net": "",
+      "footprint": "1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 153.55,
+        "y_mm": 104.35
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R5",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R5 lies outside the board outline.",
+      "component": "R5",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 146.830582,
+        "y_mm": 93.934136
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C33",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C33 lies outside the board outline.",
+      "component": "C33",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 143.65,
+        "y_mm": 104.6
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C30",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C30 lies outside the board outline.",
+      "component": "C30",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.15,
+        "y_mm": 106.7
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-R3",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint R3 lies outside the board outline.",
+      "component": "R3",
+      "net": "",
+      "footprint": "R_1005_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.239592,
+        "y_mm": 95.525126
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C27",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C27 lies outside the board outline.",
+      "component": "C27",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 151.907106,
+        "y_mm": 92.057107
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C23",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C23 lies outside the board outline.",
+      "component": "C23",
+      "net": "",
+      "footprint": "1608_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.078679,
+        "y_mm": 89.22868
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-C21",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint C21 lies outside the board outline.",
+      "component": "C21",
+      "net": "",
+      "footprint": "2012_C",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 157.25,
+        "y_mm": 102.5
+      },
+      "evidence": [
+        "Board 141.70,79.95 to 158.30,120.05 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D4/D11",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D4 and D11.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D4 courtyard (149.955, 95.955, 0.89, 1.59)",
+        "D11 courtyard (149.155, 95.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D4/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D4 and J3.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D4 courtyard (149.955, 95.955, 0.89, 1.59)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/J8",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and J8.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/C18",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and C18.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "C18 courtyard (148.705, 92.73, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/C16",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and C16.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "C16 courtyard (148.705, 99.73, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/C15",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and C15.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "C15 courtyard (148.705, 101.23, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/C17",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and C17.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "C17 courtyard (148.705, 94.18, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/D11",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and D11.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "D11 courtyard (149.155, 95.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and J6.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J7/D12",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J7 and D12.",
+      "component": "J7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J7 courtyard (142.825, 93.805, 6.65, 7.89)",
+        "D12 courtyard (149.155, 97.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/C18",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and C18.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "C18 courtyard (148.705, 92.73, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/D15",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and D15.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "D15 courtyard (146.157792, 85.455, 1.99, 1.39)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/D19",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and D19.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "D19 courtyard (144.157792, 85.455, 1.99, 1.39)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/C20",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and C20.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "C20 courtyard (148.705, 85.73, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/C17",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and C17.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "C17 courtyard (148.705, 94.18, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/D14",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and D14.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "D14 courtyard (149.155, 90.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/C19",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and C19.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "C19 courtyard (148.705, 87.23, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J8/D13",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J8 and D13.",
+      "component": "J8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J8 courtyard (142.825, 86.805, 6.65, 7.89)",
+        "D13 courtyard (149.155, 88.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D10/D1",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D10 and D1.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D10 courtyard (149.155, 104.955, 0.89, 1.59)",
+        "D1 courtyard (149.955, 104.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D10/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D10 and J6.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D10 courtyard (149.155, 104.955, 0.89, 1.59)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C18/C17",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C18 and C17.",
+      "component": "C18",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C18 courtyard (148.705, 92.73, 2.59, 1.54)",
+        "C17 courtyard (148.705, 94.18, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C18/J4",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C18 and J4.",
+      "component": "C18",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C18 courtyard (148.705, 92.73, 2.59, 1.54)",
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C18/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C18 and J3.",
+      "component": "C18",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C18 courtyard (148.705, 92.73, 2.59, 1.54)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C16/C15",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C16 and C15.",
+      "component": "C16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C16 courtyard (148.705, 99.73, 2.59, 1.54)",
+        "C15 courtyard (148.705, 101.23, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C16/J2",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C16 and J2.",
+      "component": "C16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C16 courtyard (148.705, 99.73, 2.59, 1.54)",
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C16/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C16 and J6.",
+      "component": "C16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C16 courtyard (148.705, 99.73, 2.59, 1.54)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C16/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C16 and J3.",
+      "component": "C16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C16 courtyard (148.705, 99.73, 2.59, 1.54)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C14/J2",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C14 and J2.",
+      "component": "C14",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C14 courtyard (148.705, 106.73, 2.59, 1.54)",
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C14/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C14 and J6.",
+      "component": "C14",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C14 courtyard (148.705, 106.73, 2.59, 1.54)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D8/J5",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D8 and J5.",
+      "component": "D8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D8 courtyard (149.955, 81.955, 0.89, 1.59)",
+        "J5 courtyard (150.525, 79.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D9/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D9 and J6.",
+      "component": "D9",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D9 courtyard (149.155, 102.955, 0.89, 1.59)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D9/D2",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D9 and D2.",
+      "component": "D9",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D9 courtyard (149.155, 102.955, 0.89, 1.59)",
+        "D2 courtyard (149.955, 102.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D1/J2",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D1 and J2.",
+      "component": "D1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D1 courtyard (149.955, 104.955, 0.89, 1.59)",
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D5/D14",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D5 and D14.",
+      "component": "D5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D5 courtyard (149.955, 90.955, 0.89, 1.59)",
+        "D14 courtyard (149.155, 90.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D5/J4",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D5 and J4.",
+      "component": "D5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D5 courtyard (149.955, 90.955, 0.89, 1.59)",
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D3/D12",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D3 and D12.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D3 courtyard (149.955, 97.955, 0.89, 1.59)",
+        "D12 courtyard (149.155, 97.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D3/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D3 and J3.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D3 courtyard (149.955, 97.955, 0.89, 1.59)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C15/J2",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C15 and J2.",
+      "component": "C15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C15 courtyard (148.705, 101.23, 2.59, 1.54)",
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C15/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C15 and J6.",
+      "component": "C15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C15 courtyard (148.705, 101.23, 2.59, 1.54)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C15/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C15 and J3.",
+      "component": "C15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C15 courtyard (148.705, 101.23, 2.59, 1.54)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J2/J1",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J2 and J1.",
+      "component": "J2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)",
+        "J1 courtyard (143.855, 108.455, 12.29, 11.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J2/D2",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J2 and D2.",
+      "component": "J2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)",
+        "D2 courtyard (149.955, 102.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J2/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J2 and J3.",
+      "component": "J2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J2 courtyard (150.525, 100.805, 6.65, 7.89)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J5/C20",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J5 and C20.",
+      "component": "J5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J5 courtyard (150.525, 79.805, 6.65, 7.89)",
+        "C20 courtyard (148.705, 85.73, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J5/D7",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J5 and D7.",
+      "component": "J5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J5 courtyard (150.525, 79.805, 6.65, 7.89)",
+        "D7 courtyard (149.955, 83.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J5/J4",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J5 and J4.",
+      "component": "J5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J5 courtyard (150.525, 79.805, 6.65, 7.89)",
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J5/C19",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J5 and C19.",
+      "component": "J5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J5 courtyard (150.525, 79.805, 6.65, 7.89)",
+        "C19 courtyard (148.705, 87.23, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C20/J4",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C20 and J4.",
+      "component": "C20",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C20 courtyard (148.705, 85.73, 2.59, 1.54)",
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C20/C19",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C20 and C19.",
+      "component": "C20",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C20 courtyard (148.705, 85.73, 2.59, 1.54)",
+        "C19 courtyard (148.705, 87.23, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D6/J4",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D6 and J4.",
+      "component": "D6",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D6 courtyard (149.955, 88.955, 0.89, 1.59)",
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-D6/D13",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between D6 and D13.",
+      "component": "D6",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "D6 courtyard (149.955, 88.955, 0.89, 1.59)",
+        "D13 courtyard (149.155, 88.955, 0.89, 1.59)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J1/J6",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J1 and J6.",
+      "component": "J1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J1 courtyard (143.855, 108.455, 12.29, 11.59)",
+        "J6 courtyard (142.825, 100.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C17/J4",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C17 and J4.",
+      "component": "C17",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C17 courtyard (148.705, 94.18, 2.59, 1.54)",
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C17/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C17 and J3.",
+      "component": "C17",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C17 courtyard (148.705, 94.18, 2.59, 1.54)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J4/C19",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J4 and C19.",
+      "component": "J4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)",
+        "C19 courtyard (148.705, 87.23, 2.59, 1.54)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-J4/J3",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between J4 and J3.",
+      "component": "J4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "J4 courtyard (150.525, 86.805, 6.65, 7.89)",
+        "J3 courtyard (150.525, 93.805, 6.65, 7.89)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-004-board",
+      "rule_id": "PLC-004",
+      "category": "PLACEMENT",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "Edge clearance check skipped: no clearance configured.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Copper edge clearance is zero or not configured.",
+      "recommended_action": "",
+      "confidence": 0.0,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U9-P/A3)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U9-P/A3)"
+      ],
+      "power": [
+        "Net-(U9-P/A3)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for C2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(C3-Pad1)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(C3-Pad1)"
+      ],
+      "power": [
+        "Net-(C3-Pad1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for R2; electrical limits not verified.",
+        "No datasheet operating conditions for C3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "GND",
+        "Net-(D1-A)"
+      ],
+      "control": [],
+      "protection": [
+        "D1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "GND",
+        "Net-(D2-A)"
+      ],
+      "control": [],
+      "protection": [
+        "D2"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "Net-(C3-Pad1)",
+        "Net-(U9-P/A3)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C2.",
+        "No datasheet operating conditions for C3.",
+        "No datasheet operating conditions for R1.",
+        "No datasheet operating conditions for R2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R1-C2",
+        "EV-RULE-COND-RC-R1-C3",
+        "EV-RULE-COND-RC-R2-C3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "GND",
+        "VCC"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for BUS1.",
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for C4.",
+        "No datasheet operating conditions for C5.",
+        "No datasheet operating conditions for C6.",
+        "No datasheet operating conditions for R3.",
+        "No datasheet operating conditions for RR1.",
+        "No datasheet operating conditions for U1.",
+        "No datasheet operating conditions for U2.",
+        "No datasheet operating conditions for U3.",
+        "No datasheet operating conditions for U5.",
+        "No datasheet operating conditions for U8.",
+        "No datasheet operating conditions for U9."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-DIST-VCC",
+        "EV-RULE-PWR-CAP-C1",
+        "EV-RULE-PWR-CAP-C4",
+        "EV-RULE-PWR-CAP-C5",
+        "EV-RULE-PWR-CAP-C6"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

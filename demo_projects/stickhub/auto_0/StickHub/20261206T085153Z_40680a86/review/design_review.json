@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "StickHub",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\stickhub\\StickHub.kicad_sch",
+    "schematic_sha256": "f8a9731ce735b1b2668307a9bd77f9bfc0040cd7f1b9562b9d42ba1c7fea282f",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T08:51:44.685609+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "finding_count": 187,
+  "severity_counts": {
+    "INFO": 148,
+    "MEDIUM": 33,
+    "LOW": 6
+  },
+  "overall_risk": "HIGH",
+  "module_findings": {
+    "electrical": 70,
+    "power": 10,
+    "signal": 9,
+    "protection": 17,
+    "thermal": 13,
+    "dfm": 63,
+    "dft": 5
+  },
+  "recommendation_count": 187,
+  "ai_review_status": "DISABLED"
+}

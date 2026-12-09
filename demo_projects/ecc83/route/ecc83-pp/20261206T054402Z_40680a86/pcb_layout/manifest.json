@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "created_utc": "2026-12-06T05:43:53.125147+00:00",
+  "mode": "EXISTING_PCB",
+  "kicad_version": "10.0.7",
+  "component_count": 15,
+  "zone_count": 1,
+  "group_count": 2,
+  "constraint_count": 17,
+  "validation_status": "WARNING",
+  "can_handoff": true,
+  "outputs": [
+    "pcb_component_model.json",
+    "footprint_inventory.json",
+    "functional_zones.json",
+    "component_groups.json",
+    "board_geometry.json",
+    "placement_constraints.json",
+    "routing_constraints.json",
+    "placement_priorities.json",
+    "electrical_net_classes.json",
+    "layout_validation.json",
+    "layout_specification.json",
+    "manifest.json"
+  ],
+  "provenance": {
+    "source": "pcbnew",
+    "warnings": []
+  }
+}

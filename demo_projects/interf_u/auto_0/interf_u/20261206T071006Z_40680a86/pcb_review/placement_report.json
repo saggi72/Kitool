@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "category": "PLACEMENT",
+  "finding_count": 5,
+  "findings": [
+    {
+      "finding_id": "PCB-PLC-002-P1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P1 lies outside the board outline.",
+      "component": "P1",
+      "net": "",
+      "footprint": "DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 182.1,
+        "y_mm": 72.4
+      },
+      "evidence": [
+        "Board 79.31,34.23 to 195.01,142.56 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-BUS1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint BUS1 lies outside the board outline.",
+      "component": "BUS1",
+      "net": "",
+      "footprint": "BUS_PC",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 131.445,
+        "y_mm": 138.43
+      },
+      "evidence": [
+        "Board 79.31,34.23 to 195.01,142.56 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-G1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint G1 lies outside the board outline.",
+      "component": "G1",
+      "net": "",
+      "footprint": "tux",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 134.0,
+        "y_mm": 47.0
+      },
+      "evidence": [
+        "Board 79.31,34.23 to 195.01,142.56 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-004-board",
+      "rule_id": "PLC-004",
+      "category": "PLACEMENT",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "Edge clearance check skipped: no clearance configured.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Copper edge clearance is zero or not configured.",
+      "recommended_action": "",
+      "confidence": 0.0,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-006-locked",
+      "rule_id": "PLC-006",
+      "category": "PLACEMENT",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "2 locked footprint(s) must not be moved.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "BUS1",
+        "P1"
+      ],
+      "rationale": "Locked footprints are fixed by the designer.",
+      "recommended_action": "Keep locked footprints in place.",
+      "confidence": 1.0,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

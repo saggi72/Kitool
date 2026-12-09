@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "signal_module",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\generated\\signal_module.kicad_sch",
+    "schematic_sha256": "2c704530c716ab74768bb90cdc2ecb9b57954683bd938881dd162bbd8920f84d",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-08T09:29:00.289004+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "functions": [
+    {
+      "function_id": "ANALOG_CONDITIONING",
+      "function_name": "Analog Signal Conditioning",
+      "category": "ANALOG",
+      "inputs": [
+        "+5V",
+        "/ADC_FILTERED",
+        "/AMP_OUT",
+        "/FB_NODE",
+        "/OP2_FOLLOWER",
+        "/SENSOR_FILTERED",
+        "GND"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "C1",
+        "C3",
+        "J2",
+        "R1",
+        "R4",
+        "U1"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-COND-ADC-J2",
+        "EV-RULE-COND-OPAMP-U1",
+        "EV-RULE-COND-RC-R1-C1",
+        "EV-RULE-COND-RC-R4-C3"
+      ],
+      "confidence": 0.8,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "function_id": "POWER_SUPPLY",
+      "function_name": "Power Supply",
+      "category": "POWER",
+      "inputs": [
+        "+5V"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "J1"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-PWR-INPUT-J1"
+      ],
+      "confidence": 0.8,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "function_id": "SENSOR_INTERFACE",
+      "function_name": "Sensor Interface",
+      "category": "ANALOG",
+      "inputs": [
+        "+5V",
+        "/SENSOR_RAW",
+        "GND"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "J1"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-SENS-J1"
+      ],
+      "confidence": 0.75,
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "U1",
+      "target": "+5V",
+      "kind": "POWERED_BY",
+      "via_net": "+5V",
+      "evidence_ids": [
+        "EV-PARSER-U1.7"
+      ],
+      "confidence": 0.9,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "J2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "J2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "J2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J2",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J2",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    }
+  ],
+  "topology_count": 4,
+  "confirmed_topologies": [
+    "RC_FILTER",
+    "RC_FILTER",
+    "SENSOR_SIGNAL_CONDITIONING"
+  ],
+  "partial_topologies": [
+    "INVERTING_AMPLIFIER"
+  ],
+  "ai_reasoning_status": "DISABLED"
+}

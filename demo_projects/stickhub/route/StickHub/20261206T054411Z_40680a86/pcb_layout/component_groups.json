@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "group_count": 8,
+  "groups": [
+    {
+      "group_id": "GRP-DECOUPLING-U1",
+      "components": [
+        "C1",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C29",
+        "C3",
+        "C30",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "U1"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U1 supply pins on +1V8, +3.3V, +5V",
+        "Decoupling capacitors: C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C22, C23, C24, C25, C26, C27, C29, C3, C30, C31, C32, C33, C34, C35, C36, C37, C38, C4, C5, C6, C7, C8, C9"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U2",
+      "components": [
+        "C21",
+        "U2"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U2 supply pins on VIN",
+        "Decoupling capacitors: C21"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-FUNC-INPUT_PROTECTION",
+      "components": [
+        "D1",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D2",
+        "D22",
+        "D23",
+        "D24",
+        "D25",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block INPUT_PROTECTION",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-NEEDS_REVIEW",
+      "components": [
+        "C28",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19",
+        "D20",
+        "D21",
+        "H1",
+        "J9",
+        "JP1",
+        "LOGO1",
+        "LOGO2",
+        "LOGO3",
+        "LOGO4",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "U2",
+        "Y1"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block NEEDS_REVIEW",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-OUTPUT_CONNECTOR",
+      "components": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block OUTPUT_CONNECTOR",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-POWER_DISTRIBUTION",
+      "components": [
+        "C1",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C29",
+        "C3",
+        "C30",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "U1"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block POWER_DISTRIBUTION",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-POWER_INPUT",
+      "components": [
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block POWER_INPUT",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-SIGNAL_CONDITIONING",
+      "components": [
+        "C2",
+        "R1",
+        "R2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block SIGNAL_CONDITIONING",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    }
+  ]
+}

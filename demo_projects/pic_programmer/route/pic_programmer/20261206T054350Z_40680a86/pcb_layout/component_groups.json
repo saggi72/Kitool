@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "group_count": 11,
+  "groups": [
+    {
+      "group_id": "GRP-DECOUPLING-U2",
+      "components": [
+        "C1",
+        "U2"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U2 supply pins on VCC",
+        "Decoupling capacitors: C1"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U4",
+      "components": [
+        "C1",
+        "U4"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U4 supply pins on VCC",
+        "Decoupling capacitors: C1"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U1",
+      "components": [
+        "C6",
+        "C7",
+        "U1"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U1 supply pins on /pic_sockets/VCC_PIC",
+        "Decoupling capacitors: C6, C7"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U5",
+      "components": [
+        "C6",
+        "C7",
+        "U5"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U5 supply pins on /pic_sockets/VCC_PIC",
+        "Decoupling capacitors: C6, C7"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U6",
+      "components": [
+        "C6",
+        "C7",
+        "U6"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U6 supply pins on /pic_sockets/VCC_PIC",
+        "Decoupling capacitors: C6, C7"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-FUNC-ACTUATOR_DRIVER",
+      "components": [
+        "D10",
+        "D11",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block ACTUATOR_DRIVER",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-NEEDS_REVIEW",
+      "components": [
+        "C2",
+        "C9",
+        "D1",
+        "D12",
+        "D8",
+        "D9",
+        "JP1",
+        "L1",
+        "P101",
+        "P102",
+        "P103",
+        "P104",
+        "P105",
+        "P106",
+        "R1",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R2",
+        "R20",
+        "R21",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R8",
+        "R9",
+        "RV1",
+        "U1",
+        "U2",
+        "U4",
+        "U6"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block NEEDS_REVIEW",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-OUTPUT_CONNECTOR",
+      "components": [
+        "J1",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block OUTPUT_CONNECTOR",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-POWER_DISTRIBUTION",
+      "components": [
+        "C1",
+        "C6",
+        "C7",
+        "U5"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block POWER_DISTRIBUTION",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-POWER_INPUT",
+      "components": [
+        "P2",
+        "P3"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block POWER_INPUT",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-SIGNAL_CONDITIONING",
+      "components": [
+        "C3",
+        "C4",
+        "C5",
+        "R10",
+        "R16",
+        "R7"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block SIGNAL_CONDITIONING",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    }
+  ]
+}

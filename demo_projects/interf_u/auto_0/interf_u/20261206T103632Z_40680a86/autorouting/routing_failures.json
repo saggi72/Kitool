@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "failure_count": 57,
+  "failures": [
+    {
+      "net": "VCC",
+      "reason": "9 pad pair(s) could not be routed: C6.1->U9.M7, C6.1->U9.L10, C6.1->U9.L3"
+    },
+    {
+      "net": "/CLKLCA",
+      "reason": "2 pad pair(s) could not be routed: U8.16->U9.M4, U8.16->U9.L4"
+    },
+    {
+      "net": "/PC-A0",
+      "reason": "1 pad pair(s) could not be routed: U3.3->U9.M6"
+    },
+    {
+      "net": "/PC-A10",
+      "reason": "1 pad pair(s) could not be routed: U2.11->U9.L8"
+    },
+    {
+      "net": "/PC-A2",
+      "reason": "2 pad pair(s) could not be routed: U3.4->BUS1.60, U3.4->U9.M5"
+    },
+    {
+      "net": "/PC-A3",
+      "reason": "2 pad pair(s) could not be routed: U3.5->BUS1.59, U3.5->U9.K2"
+    },
+    {
+      "net": "/PC-A4",
+      "reason": "2 pad pair(s) could not be routed: U2.17->BUS1.58, U2.17->U9.H3"
+    },
+    {
+      "net": "/PC-A5",
+      "reason": "1 pad pair(s) could not be routed: U2.2->U9.J2"
+    },
+    {
+      "net": "/PC-A7",
+      "reason": "1 pad pair(s) could not be routed: U2.13->U9.H2"
+    },
+    {
+      "net": "/PC-RD",
+      "reason": "2 pad pair(s) could not be routed: U3.13->U8.14, U3.13->U9.M8"
+    },
+    {
+      "net": "/REF11",
+      "reason": "1 pad pair(s) could not be routed: RR1.8->U2.9"
+    },
+    {
+      "net": "/REF9",
+      "reason": "1 pad pair(s) could not be routed: RR1.6->U2.7"
+    },
+    {
+      "net": "/AUTOFD-",
+      "reason": "1 pad pair(s) could not be routed: P1.14->U9.C12"
+    },
+    {
+      "net": "/BIT0",
+      "reason": "1 pad pair(s) could not be routed: P1.2->U9.D12"
+    },
+    {
+      "net": "/BIT2",
+      "reason": "1 pad pair(s) could not be routed: P1.4->U9.F12"
+    },
+    {
+      "net": "/BIT5",
+      "reason": "1 pad pair(s) could not be routed: P1.7->U9.H12"
+    },
+    {
+      "net": "/BIT7",
+      "reason": "1 pad pair(s) could not be routed: P1.9->U9.H11"
+    },
+    {
+      "net": "/BUST+",
+      "reason": "1 pad pair(s) could not be routed: P1.11->U9.J12"
+    },
+    {
+      "net": "/D2",
+      "reason": "1 pad pair(s) could not be routed: U1.16->U9.N9"
+    },
+    {
+      "net": "/D3",
+      "reason": "1 pad pair(s) could not be routed: U1.15->U9.M9"
+    },
+    {
+      "net": "/D4",
+      "reason": "1 pad pair(s) could not be routed: U1.14->U9.M10"
+    },
+    {
+      "net": "/D5",
+      "reason": "1 pad pair(s) could not be routed: U1.13->U9.N11"
+    },
+    {
+      "net": "/D6",
+      "reason": "1 pad pair(s) could not be routed: U1.12->U9.M11"
+    },
+    {
+      "net": "/D7",
+      "reason": "1 pad pair(s) could not be routed: U1.11->U9.L12"
+    },
+    {
+      "net": "/DIR",
+      "reason": "1 pad pair(s) could not be routed: U1.1->U8.17"
+    },
+    {
+      "net": "/DONE",
+      "reason": "1 pad pair(s) could not be routed: U8.20->U9.L11"
+    },
+    {
+      "net": "/INIT-",
+      "reason": "1 pad pair(s) could not be routed: P1.16->U9.E12"
+    },
+    {
+      "net": "/LED1",
+      "reason": "1 pad pair(s) could not be routed: R4.2->U9.M3"
+    },
+    {
+      "net": "/MA1",
+      "reason": "1 pad pair(s) could not be routed: U5.11->U9.B2"
+    },
+    {
+      "net": "/MA10",
+      "reason": "1 pad pair(s) could not be routed: U5.23->U9.C9"
+    },
+    {
+      "net": "/MA11",
+      "reason": "1 pad pair(s) could not be routed: U5.25->U9.D2"
+    },
+    {
+      "net": "/MA12",
+      "reason": "1 pad pair(s) could not be routed: U5.4->U9.F3"
+    },
+    {
+      "net": "/MA16",
+      "reason": "1 pad pair(s) could not be routed: U5.2->U9.C8"
+    },
+    {
+      "net": "/MA2",
+      "reason": "1 pad pair(s) could not be routed: U5.10->U9.D3"
+    },
+    {
+      "net": "/MA3",
+      "reason": "1 pad pair(s) could not be routed: U5.9->U9.C2"
+    },
+    {
+      "net": "/MA6",
+      "reason": "1 pad pair(s) could not be routed: U5.6->U9.F2"
+    },
+    {
+      "net": "/MA7",
+      "reason": "1 pad pair(s) could not be routed: U5.5->U9.B3"
+    },
+    {
+      "net": "/MA9",
+      "reason": "1 pad pair(s) could not be routed: U5.26->U9.A4"
+    },
+    {
+      "net": "/MATCHL",
+      "reason": "1 pad pair(s) could not be routed: U2.19->U8.2"
+    },
+    {
+      "net": "/MD0",
+      "reason": "1 pad pair(s) could not be routed: U5.13->U9.C6"
+    },
+    {
+      "net": "/MD1",
+      "reason": "1 pad pair(s) could not be routed: U5.14->U9.A5"
+    },
+    {
+      "net": "/MD2",
+      "reason": "1 pad pair(s) could not be routed: U5.15->U9.B6"
+    },
+    {
+      "net": "/MD3",
+      "reason": "1 pad pair(s) could not be routed: U5.17->U9.A6"
+    },
+    {
+      "net": "/MD4",
+      "reason": "1 pad pair(s) could not be routed: U5.18->U9.A7"
+    },
+    {
+      "net": "/MD5",
+      "reason": "1 pad pair(s) could not be routed: U5.19->U9.A8"
+    },
+    {
+      "net": "/MD6",
+      "reason": "1 pad pair(s) could not be routed: U5.20->U9.A9"
+    },
+    {
+      "net": "/MD7",
+      "reason": "1 pad pair(s) could not be routed: U5.21->U9.B8"
+    },
+    {
+      "net": "/OE-",
+      "reason": "1 pad pair(s) could not be routed: U5.24->U9.B9"
+    },
+    {
+      "net": "/PC-A11",
+      "reason": "1 pad pair(s) could not be routed: U2.8->BUS1.51"
+    },
+    {
+      "net": "/PC-DB2",
+      "reason": "1 pad pair(s) could not be routed: U1.4->BUS1.38"
+    },
+    {
+      "net": "/PC-DB3",
+      "reason": "1 pad pair(s) could not be routed: U1.5->BUS1.37"
+    },
+    {
+      "net": "/PC-DB6",
+      "reason": "1 pad pair(s) could not be routed: U1.8->BUS1.34"
+    },
+    {
+      "net": "/PC-DB7",
+      "reason": "1 pad pair(s) could not be routed: U1.9->BUS1.33"
+    },
+    {
+      "net": "/PROG-",
+      "reason": "1 pad pair(s) could not be routed: U8.19->U9.M12"
+    },
+    {
+      "net": "/SEL_LPT",
+      "reason": "1 pad pair(s) could not be routed: U8.18->U9.L2"
+    },
+    {
+      "net": "/SLCTIN-",
+      "reason": "1 pad pair(s) could not be routed: P1.17->U9.F11"
+    },
+    {
+      "net": "/WR-",
+      "reason": "1 pad pair(s) could not be routed: U5.29->U9.A13"
+    }
+  ]
+}

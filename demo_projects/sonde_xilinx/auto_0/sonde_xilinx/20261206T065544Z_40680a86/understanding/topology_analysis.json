@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "match_count": 30,
+  "matches": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R11",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U1B-O)"
+      ],
+      "inputs": [
+        "Net-(U1B-O)"
+      ],
+      "outputs": [
+        "Net-(U1B-O)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R11 and C2 form an RC filter on Net-(U1B-O)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R12",
+        "C5"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U1C-O)"
+      ],
+      "inputs": [
+        "Net-(U1C-O)"
+      ],
+      "outputs": [
+        "Net-(U1C-O)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R12 and C5 form an RC filter on Net-(U1C-O)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R13",
+        "C4"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U1D-O)"
+      ],
+      "inputs": [
+        "Net-(U1D-O)"
+      ],
+      "outputs": [
+        "Net-(U1D-O)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R13 and C4 form an RC filter on Net-(U1D-O)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R14",
+        "R2",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U1A-O)"
+      ],
+      "inputs": [
+        "Net-(U1A-O)"
+      ],
+      "outputs": [
+        "Net-(U1A-O)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R14, R2 and C3 form an RC filter on Net-(U1A-O)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "C1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "C1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "C2"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "C2 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "C3"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "C3 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "C4"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "C4 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "C5"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "C5 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "D1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D2"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "D2 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "J1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "J1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "J2"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "J2 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "P1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "P1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R10"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R10 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R11"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R11 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R12"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R12 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R13"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R13 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R14"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R14 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R2"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R2 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R4"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R4 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R5"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R5 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R6"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R6 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R7"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R7 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R8"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R8 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "R9"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "R9 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "REVERSE_POLARITY_PROTECTION",
+      "name": "Reverse Polarity Protection",
+      "domain": "POWER",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "confirmed diode orientation"
+      ],
+      "evidence": [
+        "D1 is a series diode between power nets: Net-(D1-K), VCC"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "REVERSE_POLARITY_PROTECTION",
+      "name": "Reverse Polarity Protection",
+      "domain": "POWER",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D2"
+      ],
+      "pins": [],
+      "nets": [
+        "/PWR_3,3-5V",
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "confirmed diode orientation"
+      ],
+      "evidence": [
+        "D2 is a series diode between power nets: /PWR_3,3-5V, VCC"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "VOLTAGE_DIVIDER",
+      "name": "Voltage Divider",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "R2",
+        "R5"
+      ],
+      "pins": [],
+      "nets": [
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [
+        "VCC"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R2 and R5 form a divider via VCC"
+      ],
+      "confidence": 0.85
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "category": "PLACEMENT",
+  "finding_count": 4,
+  "findings": [
+    {
+      "finding_id": "PCB-PLC-002-J1",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint J1 lies outside the board outline.",
+      "component": "J1",
+      "net": "",
+      "footprint": "DSUB-25_Male_EdgeMount_P2.77mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 105.5116,
+        "y_mm": 89.1032
+      },
+      "evidence": [
+        "Board 103.20,67.21 to 183.80,110.59 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-002-J2",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint J2 lies outside the board outline.",
+      "component": "J2",
+      "net": "",
+      "footprint": "DSUB-9_Male_EdgeMount_P2.77mm",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 181.61,
+        "y_mm": 90.1192
+      },
+      "evidence": [
+        "Board 103.20,67.21 to 183.80,110.59 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-J1",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "J1 is -13.92 mm from the board edge (required 0.01 mm).",
+      "component": "J1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 105.5116,
+        "y_mm": 89.1032
+      },
+      "evidence": [
+        "margin -13.923 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-J2",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "J2 is -103.20 mm from the board edge (required 0.01 mm).",
+      "component": "J2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 181.61,
+        "y_mm": 90.1192
+      },
+      "evidence": [
+        "margin -103.200 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

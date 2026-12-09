@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "failure_count": 5,
+  "failures": [
+    {
+      "net": "Net-(U1B-O)",
+      "reason": "2 pad pair(s) could not be routed: R11.2->C2.1, R11.2->U1.6"
+    },
+    {
+      "net": "/TD0-PROG-D4",
+      "reason": "1 pad pair(s) could not be routed: R6.2->J1.6"
+    },
+    {
+      "net": "/VCC_SENSE-ERROR*",
+      "reason": "1 pad pair(s) could not be routed: R1.2->J1.15"
+    },
+    {
+      "net": "Net-(U1D-D)",
+      "reason": "1 pad pair(s) could not be routed: R9.1->U1.12"
+    },
+    {
+      "net": "Net-(U2A-O)",
+      "reason": "1 pad pair(s) could not be routed: R4.1->U2.3"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "category": "THERMAL",
+  "finding_count": 4,
+  "findings": [
+    {
+      "finding_id": "FND-THM-001-R1",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (10k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R2",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R2 (10k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R3",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R3 (100k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R3"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R4",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R4 (1k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R4"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    }
+  ]
+}

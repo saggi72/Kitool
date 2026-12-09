@@ -1,0 +1,4755 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "pic_programmer",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\pic_programmer\\pic_programmer.kicad_sch",
+    "schematic_sha256": "e5464cb02c5a045d8faea8568ad21a68f89e803c07d0901a41114d30bce60618",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T05:42:21.567585+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "functions": [
+    {
+      "function_id": "ANALOG_CONDITIONING",
+      "function_name": "Analog Signal Conditioning",
+      "category": "ANALOG",
+      "inputs": [
+        "Net-(C5-Pad1)",
+        "Net-(U4-Vc)",
+        "VPP"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "C3",
+        "C4",
+        "C5",
+        "R10",
+        "R16",
+        "R7"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R7-C3",
+        "EV-RULE-COND-RC-R16-C3",
+        "EV-RULE-COND-RC-R10-C4",
+        "EV-RULE-COND-RC-R10-C5"
+      ],
+      "confidence": 0.7,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "function_id": "LINEAR_REGULATOR",
+      "function_name": "Linear Regulator",
+      "category": "POWER",
+      "inputs": [
+        "GND",
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "U3"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-PWR-CONV-U3"
+      ],
+      "confidence": 0.7,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "function_id": "MCU_CONTROL",
+      "function_name": "MCU Control",
+      "category": "CONTROL",
+      "inputs": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "/VPP/MCLR",
+        "/pic_sockets/VCC_PIC",
+        "GND",
+        "unconnected-(U5-OSC1/CLKI-Pad16)",
+        "unconnected-(U5-OSC2/CLKO-Pad15)",
+        "unconnected-(U5-RA0-Pad17)",
+        "unconnected-(U5-RA1-Pad18)",
+        "unconnected-(U5-RA2-Pad1)",
+        "unconnected-(U5-RA3-Pad2)",
+        "unconnected-(U5-RB0-Pad6)",
+        "unconnected-(U5-RB1-Pad7)",
+        "unconnected-(U5-RB2-Pad8)",
+        "unconnected-(U5-RB3-Pad9)",
+        "unconnected-(U5-RB4-Pad10)",
+        "unconnected-(U5-RB5-Pad11)",
+        "unconnected-(U5-T0ckl-Pad3)"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "U5"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-MCU-U5"
+      ],
+      "confidence": 0.85,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "function_id": "MOSFET_DRIVER",
+      "function_name": "MOSFET Driver",
+      "category": "DRIVER",
+      "inputs": [
+        "/pic_sockets/VCC_PIC",
+        "GND",
+        "Net-(D10-A)",
+        "Net-(D11-A)",
+        "Net-(D11-K)",
+        "Net-(D2-A)",
+        "Net-(D4-A)",
+        "Net-(D6-A)",
+        "Net-(Q1-B)",
+        "Net-(Q2-B)",
+        "Net-(Q2-C)",
+        "Net-(Q3-B)",
+        "VCC",
+        "VPP"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "D10",
+        "D11",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-DRV-FLYBACK-D2",
+        "EV-RULE-DRV-FLYBACK-D3",
+        "EV-RULE-DRV-FLYBACK-D4",
+        "EV-RULE-DRV-FLYBACK-D5",
+        "EV-RULE-DRV-FLYBACK-D6",
+        "EV-RULE-DRV-FLYBACK-D7",
+        "EV-RULE-DRV-FLYBACK-D10",
+        "EV-RULE-DRV-FLYBACK-D11",
+        "EV-RULE-DRV-BJT-Q1",
+        "EV-RULE-DRV-BJT-Q2",
+        "EV-RULE-DRV-BJT-Q3"
+      ],
+      "confidence": 0.85,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "function_id": "POWER_SUPPLY",
+      "function_name": "Power Supply",
+      "category": "POWER",
+      "inputs": [
+        "/pic_sockets/VCC_PIC",
+        "GND",
+        "VCC"
+      ],
+      "outputs": [],
+      "power_requirement": [],
+      "main_components": [
+        "C1",
+        "C6",
+        "C7",
+        "D2",
+        "D4",
+        "D6",
+        "JP1",
+        "L1",
+        "P2",
+        "P3",
+        "Q3",
+        "R14",
+        "R20",
+        "R21",
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U6"
+      ],
+      "supporting_components": [],
+      "operating_principle": "",
+      "required_conditions": [],
+      "dependencies": [],
+      "evidence_ids": [
+        "EV-RULE-PWR-INPUT-P2",
+        "EV-RULE-PWR-INPUT-P3",
+        "EV-RULE-PWR-DIST-/pic_sockets/VCC_PIC",
+        "EV-RULE-PWR-DIST-VCC",
+        "EV-RULE-PWR-CAP-C1",
+        "EV-RULE-PWR-CAP-C6",
+        "EV-RULE-PWR-CAP-C7",
+        "EV-RULE-DEC-U5"
+      ],
+      "confidence": 0.8,
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "U2",
+      "target": "VCC",
+      "kind": "POWERED_BY",
+      "via_net": "VCC",
+      "evidence_ids": [
+        "EV-PARSER-U2.14"
+      ],
+      "confidence": 0.9,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U4",
+      "target": "VCC",
+      "kind": "POWERED_BY",
+      "via_net": "VCC",
+      "evidence_ids": [
+        "EV-PARSER-U4.5"
+      ],
+      "confidence": 0.9,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U1",
+      "target": "/pic_sockets/VCC_PIC",
+      "kind": "POWERED_BY",
+      "via_net": "/pic_sockets/VCC_PIC",
+      "evidence_ids": [
+        "EV-PARSER-U1.8"
+      ],
+      "confidence": 0.9,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U5",
+      "target": "/pic_sockets/VCC_PIC",
+      "kind": "POWERED_BY",
+      "via_net": "/pic_sockets/VCC_PIC",
+      "evidence_ids": [
+        "EV-PARSER-U5.14"
+      ],
+      "confidence": 0.9,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U6",
+      "target": "/pic_sockets/VCC_PIC",
+      "kind": "POWERED_BY",
+      "via_net": "/pic_sockets/VCC_PIC",
+      "evidence_ids": [
+        "EV-PARSER-U6.1"
+      ],
+      "confidence": 0.9,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "C7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "C3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "C4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "C5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "C6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "C7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C2",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "C4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "C5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "C6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "C7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C3",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "C5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "C6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "C7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C4",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "C6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "C7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C5",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "C7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C6",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "D12",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C7",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "D3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D12",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "D5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D3",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "D7",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D5",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "D8",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D7",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "D9",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D8",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "J1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "D9",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "J1",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "Q1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "R15",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "Q1",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "R17",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R15",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R17",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "R6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R4",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R6",
+      "target": "U1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R6",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R6",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R6",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R6",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R6",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U1",
+      "target": "U2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U1",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U1",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U1",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U1",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U2",
+      "target": "U3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U2",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U2",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U2",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U3",
+      "target": "U4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U3",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U3",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U4",
+      "target": "U5",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U4",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "U5",
+      "target": "U6",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    }
+  ],
+  "topology_count": 10,
+  "confirmed_topologies": [
+    "RC_FILTER",
+    "RC_FILTER",
+    "RC_FILTER",
+    "I2C",
+    "GPIO_INTERFACE",
+    "LED_DRIVER",
+    "LED_DRIVER",
+    "LED_DRIVER",
+    "LDO"
+  ],
+  "partial_topologies": [
+    "MCU_MINIMUM_SYSTEM"
+  ],
+  "ai_reasoning_status": "DISABLED"
+}

@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U4-Vc)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U4-Vc)"
+      ],
+      "power": [
+        "Net-(U4-Vc)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R10; electrical limits not verified.",
+        "No datasheet operating conditions for C4; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(C5-Pad1)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(C5-Pad1)"
+      ],
+      "power": [
+        "Net-(C5-Pad1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R10; electrical limits not verified.",
+        "No datasheet operating conditions for C5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "VPP"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "VPP"
+      ],
+      "power": [
+        "VPP"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R7; electrical limits not verified.",
+        "No datasheet operating conditions for R16; electrical limits not verified.",
+        "No datasheet operating conditions for C3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "I2C",
+      "subject_name": "I2C",
+      "purpose": "Implement the I2C function.",
+      "input": [],
+      "processing": "SDA and SCL form a two-wire bus with pull-ups and addressed devices.",
+      "output": [],
+      "power": [
+        "/CLOCK-RB6",
+        "/DATA-RB7"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-I2C"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "GPIO_INTERFACE",
+      "subject_name": "GPIO Interface",
+      "purpose": "Implement the GPIO Interface function.",
+      "input": [],
+      "processing": "Bidirectional GPIO pins carry digital signals between the MCU and other devices.",
+      "output": [],
+      "power": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "unconnected-(U5-RA0-Pad17)",
+        "unconnected-(U5-RA1-Pad18)",
+        "unconnected-(U5-RA2-Pad1)",
+        "unconnected-(U5-RA3-Pad2)",
+        "unconnected-(U5-RB0-Pad6)",
+        "unconnected-(U5-RB1-Pad7)",
+        "unconnected-(U5-RB2-Pad8)",
+        "unconnected-(U5-RB3-Pad9)",
+        "unconnected-(U5-RB4-Pad10)",
+        "unconnected-(U5-RB5-Pad11)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-GPIO_INTERFACE"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_MINIMUM_SYSTEM",
+      "subject_name": "MCU Minimum System",
+      "purpose": "Implement the MCU Minimum System function.",
+      "input": [],
+      "processing": "The MCU runs from its supply rails with a clock source, reset network, boot configuration and debug interface.",
+      "output": [],
+      "power": [
+        "/pic_sockets/VCC_PIC"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: clock, reset, debug",
+        "No datasheet operating conditions for U5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU_MINIMUM_SYSTEM"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "GND",
+        "Net-(D12-A)"
+      ],
+      "control": [],
+      "protection": [
+        "D12"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D12; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "GND",
+        "Net-(D8-A)"
+      ],
+      "control": [],
+      "protection": [
+        "D8"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D8; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "GND",
+        "Net-(D9-A)"
+      ],
+      "control": [],
+      "protection": [
+        "D9"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D9; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LDO",
+      "subject_name": "LDO",
+      "purpose": "Implement the LDO function.",
+      "input": [],
+      "processing": "The regulator passes current through a pass element and adjusts it continuously to hold the output voltage at the set value.",
+      "output": [
+        "VCC"
+      ],
+      "power": [
+        "VCC"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LDO"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "Net-(C5-Pad1)",
+        "Net-(U4-Vc)",
+        "VPP"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C3.",
+        "No datasheet operating conditions for C4.",
+        "No datasheet operating conditions for C5.",
+        "No datasheet operating conditions for R10.",
+        "No datasheet operating conditions for R16.",
+        "No datasheet operating conditions for R7."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R7-C3",
+        "EV-RULE-COND-RC-R16-C3",
+        "EV-RULE-COND-RC-R10-C4",
+        "EV-RULE-COND-RC-R10-C5"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LINEAR_REGULATOR",
+      "subject_name": "Linear Regulator",
+      "purpose": "Implement the Linear Regulator function.",
+      "input": [
+        "GND",
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U3."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-CONV-U3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_CONTROL",
+      "subject_name": "MCU Control",
+      "purpose": "Implement the MCU Control function.",
+      "input": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "/VPP/MCLR",
+        "/pic_sockets/VCC_PIC",
+        "GND",
+        "unconnected-(U5-OSC1/CLKI-Pad16)",
+        "unconnected-(U5-OSC2/CLKO-Pad15)",
+        "unconnected-(U5-RA0-Pad17)",
+        "unconnected-(U5-RA1-Pad18)",
+        "unconnected-(U5-RA2-Pad1)",
+        "unconnected-(U5-RA3-Pad2)",
+        "unconnected-(U5-RB0-Pad6)",
+        "unconnected-(U5-RB1-Pad7)",
+        "unconnected-(U5-RB2-Pad8)",
+        "unconnected-(U5-RB3-Pad9)",
+        "unconnected-(U5-RB4-Pad10)",
+        "unconnected-(U5-RB5-Pad11)",
+        "unconnected-(U5-T0ckl-Pad3)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U5."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU-U5"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MOSFET_DRIVER",
+      "subject_name": "MOSFET Driver",
+      "purpose": "Implement the MOSFET Driver function.",
+      "input": [
+        "/pic_sockets/VCC_PIC",
+        "GND",
+        "Net-(D10-A)",
+        "Net-(D11-A)",
+        "Net-(D11-K)",
+        "Net-(D2-A)",
+        "Net-(D4-A)",
+        "Net-(D6-A)",
+        "Net-(Q1-B)",
+        "Net-(Q2-B)",
+        "Net-(Q2-C)",
+        "Net-(Q3-B)",
+        "VCC",
+        "VPP"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D10.",
+        "No datasheet operating conditions for D11.",
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for D3.",
+        "No datasheet operating conditions for D4.",
+        "No datasheet operating conditions for D5.",
+        "No datasheet operating conditions for D6.",
+        "No datasheet operating conditions for D7.",
+        "No datasheet operating conditions for Q1.",
+        "No datasheet operating conditions for Q2.",
+        "No datasheet operating conditions for Q3."
+      ],
+      "evidence_ids": [
+        "EV-RULE-DRV-FLYBACK-D2",
+        "EV-RULE-DRV-FLYBACK-D3",
+        "EV-RULE-DRV-FLYBACK-D4",
+        "EV-RULE-DRV-FLYBACK-D5",
+        "EV-RULE-DRV-FLYBACK-D6",
+        "EV-RULE-DRV-FLYBACK-D7",
+        "EV-RULE-DRV-FLYBACK-D10",
+        "EV-RULE-DRV-FLYBACK-D11",
+        "EV-RULE-DRV-BJT-Q1",
+        "EV-RULE-DRV-BJT-Q2",
+        "EV-RULE-DRV-BJT-Q3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "/pic_sockets/VCC_PIC",
+        "GND",
+        "VCC"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for C6.",
+        "No datasheet operating conditions for C7.",
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for D4.",
+        "No datasheet operating conditions for D6.",
+        "No datasheet operating conditions for JP1.",
+        "No datasheet operating conditions for L1.",
+        "No datasheet operating conditions for P2.",
+        "No datasheet operating conditions for P3.",
+        "No datasheet operating conditions for Q3.",
+        "No datasheet operating conditions for R14.",
+        "No datasheet operating conditions for R20.",
+        "No datasheet operating conditions for R21.",
+        "No datasheet operating conditions for U1.",
+        "No datasheet operating conditions for U2.",
+        "No datasheet operating conditions for U3.",
+        "No datasheet operating conditions for U4.",
+        "No datasheet operating conditions for U5.",
+        "No datasheet operating conditions for U6."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-INPUT-P2",
+        "EV-RULE-PWR-INPUT-P3",
+        "EV-RULE-PWR-DIST-/pic_sockets/VCC_PIC",
+        "EV-RULE-PWR-DIST-VCC",
+        "EV-RULE-PWR-CAP-C1",
+        "EV-RULE-PWR-CAP-C6",
+        "EV-RULE-PWR-CAP-C7",
+        "EV-RULE-DEC-U5"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

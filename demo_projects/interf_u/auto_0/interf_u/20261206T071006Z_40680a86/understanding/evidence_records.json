@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "record_count": 48,
+  "records": [
+    {
+      "evidence_id": "EV-LIBRARY-BUS1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "BUS1",
+      "description": "Component BUS1 (BUSPC) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:Bus_ISA_8bit",
+        "footprint": "interf_u:BUS_PC"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C1",
+      "description": "Component C1 (47uF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:CP",
+        "footprint": "Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C2",
+      "description": "Component C2 (47pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:C",
+        "footprint": "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C3",
+      "description": "Component C3 (47pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:C",
+        "footprint": "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C4",
+      "description": "Component C4 (47uF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:CP",
+        "footprint": "Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C5",
+      "description": "Component C5 (47uF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:CP",
+        "footprint": "Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C6",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C6",
+      "description": "Component C6 (47uF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:CP",
+        "footprint": "Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-D1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "D1",
+      "description": "Component D1 (LED) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:LED",
+        "footprint": "LED_THT:LED_D5.0mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-D2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "D2",
+      "description": "Component D2 (LED) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:LED",
+        "footprint": "LED_THT:LED_D5.0mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-JP1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "JP1",
+      "description": "Component JP1 (CONN_8X2) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:Conn_02x08_Odd_Even",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P1",
+      "description": "Component P1 (DB25FEMELLE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:DB25_Female",
+        "footprint": "Connector_Dsub:DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R1",
+      "description": "Component R1 (100K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R2",
+      "description": "Component R2 (1K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R3",
+      "description": "Component R3 (10K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R4",
+      "description": "Component R4 (330) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R5",
+      "description": "Component R5 (330) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-RR1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "RR1",
+      "description": "Component RR1 (9x1K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:RR9",
+        "footprint": "Resistor_THT:R_Array_SIP10"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U1",
+      "description": "Component U1 (74LS245) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:74LS245",
+        "footprint": "Package_DIP:DIP-20_W7.62mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U2",
+      "description": "Component U2 (74LS688) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:74LS688",
+        "footprint": "Package_DIP:DIP-20_W7.62mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U3",
+      "description": "Component U3 (74LS541) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:74LS541",
+        "footprint": "Package_DIP:DIP-20_W7.62mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U5",
+      "description": "Component U5 (628128) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:628128",
+        "footprint": "Package_DIP:DIP-32_W15.24mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U8",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U8",
+      "description": "Component U8 (EP600) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:EP600",
+        "footprint": "Package_DIP:DIP-24_W7.62mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U9",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U9",
+      "description": "Component U9 (4003APG120) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:4003APG120",
+        "footprint": "interf_u:PGA120"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-X1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "X1",
+      "description": "Component X1 (8MHz) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "interf_u:Crystal",
+        "footprint": "Crystal:Crystal_HC18-U_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R1-C2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R1-C2",
+      "description": "RC_FILTER: R1 and C2 share signal net Net-(U9-P/A3); C2 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R1",
+          "C2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R2-C3",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R2-C3",
+      "description": "RC_FILTER: R2 and C3 share signal net Net-(C3-Pad1); C3 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R2",
+          "C3"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R1-C3",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R1-C3",
+      "description": "RC_FILTER: R1 and C3 share signal net Net-(C3-Pad1); C3 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R1",
+          "C3"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-DIST-VCC",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-DIST-VCC",
+      "description": "POWER_DISTRIBUTION: Power net VCC feeds 13 component(s): BUS1, C1, C4, C5, C6, R3, RR1, U1, U2, U3, U5, U8, U9",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_DISTRIBUTION",
+        "components": [
+          "BUS1",
+          "C1",
+          "C4",
+          "C5",
+          "C6",
+          "R3",
+          "RR1",
+          "U1",
+          "U2",
+          "U3",
+          "U5",
+          "U8",
+          "U9"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-CAP-C1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-CAP-C1",
+      "description": "POWER_CAPACITOR: C1 is a capacitor between power and ground; Power net(s): VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_CAPACITOR",
+        "components": [
+          "C1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-CAP-C4",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-CAP-C4",
+      "description": "POWER_CAPACITOR: C4 is a capacitor between power and ground; Power net(s): VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_CAPACITOR",
+        "components": [
+          "C4"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-CAP-C5",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-CAP-C5",
+      "description": "POWER_CAPACITOR: C5 is a capacitor between power and ground; Power net(s): VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_CAPACITOR",
+        "components": [
+          "C5"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-CAP-C6",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-CAP-C6",
+      "description": "POWER_CAPACITOR: C6 is a capacitor between power and ground; Power net(s): VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_CAPACITOR",
+        "components": [
+          "C6"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U1.20",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U1.20",
+      "description": "U1 pin 20 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U2.20",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U2.20",
+      "description": "U2 pin 20 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U3.20",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U3.20",
+      "description": "U3 pin 20 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U5.32",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U5.32",
+      "description": "U5 pin 32 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U8.24",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U8.24",
+      "description": "U8 pin 24 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U9.C3",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U9.C3",
+      "description": "U9 pin C3 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U9.D11",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U9.D11",
+      "description": "U9 pin D11 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U9.G12",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U9.G12",
+      "description": "U9 pin G12 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U9.L10",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U9.L10",
+      "description": "U9 pin L10 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U9.L3",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U9.L3",
+      "description": "U9 pin L3 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U9.M7",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U9.M7",
+      "description": "U9 pin M7 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-GND",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "GND",
+      "description": "Ground net GND shared by 17 components",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "net": "GND",
+        "components": [
+          "BUS1",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "D1",
+          "D2",
+          "JP1",
+          "P1",
+          "U1",
+          "U2",
+          "U3",
+          "U5",
+          "U8",
+          "U9"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R1",
+          "C2"
+        ],
+        "nets": [
+          "Net-(U9-P/A3)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER-2",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R2",
+          "R1",
+          "C3"
+        ],
+        "nets": [
+          "Net-(C3-Pad1)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LED_DRIVER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LED_DRIVER",
+      "description": "Topology LED Driver matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "D1"
+        ],
+        "nets": [
+          "GND",
+          "Net-(D1-A)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LED_DRIVER-2",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LED_DRIVER",
+      "description": "Topology LED Driver matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "D2"
+        ],
+        "nets": [
+          "GND",
+          "Net-(D2-A)"
+        ]
+      }
+    }
+  ]
+}

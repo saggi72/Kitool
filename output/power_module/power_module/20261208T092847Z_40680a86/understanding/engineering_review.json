@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "NEEDS_REVIEW",
+  "rule_status_counts": {
+    "PASS": 1,
+    "NEEDS_REVIEW": 1
+  },
+  "rule_findings": [
+    {
+      "rule_id": "KN-PWR-002",
+      "rule_version": 1,
+      "category": "POWER",
+      "status": "NEEDS_REVIEW",
+      "severity": "WARNING",
+      "subject": "U1",
+      "message": "Only one resistor on feedback net /+5V; divider may be incomplete.",
+      "evidence_ids": [],
+      "suggested_correction": "Add the upper and lower feedback resistors."
+    }
+  ],
+  "partial_topologies": []
+}

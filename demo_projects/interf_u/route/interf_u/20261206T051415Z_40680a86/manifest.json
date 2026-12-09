@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "module_versions": {
+    "parser": "1.0.0",
+    "pin_logic": "1.0.0",
+    "circuit": "1.0.0",
+    "graph": "1.0.0",
+    "blocks": "1.0.0",
+    "ai": "1.0.0",
+    "validation": "1.0.0",
+    "reporting": "1.0.0"
+  },
+  "created_utc": "2026-12-06T05:14:15.918243+00:00",
+  "input": {
+    "schematic": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\interf_u\\interf_u.kicad_sch",
+    "sha256": "81b2f7b4db7fe17db5681406dc7f3a3bb9bc885595a80f94c1bd4cdc32271b72"
+  },
+  "pin_logic": null,
+  "configuration": {
+    "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\config",
+    "sha256": "40680a86fa180173d67b93b1f4817c6d968d8c0dac8cfc6dd8ed3d168e1e0acd"
+  },
+  "kicad_version": "10.0.7",
+  "ai": {
+    "enabled": false,
+    "provider": "ollama",
+    "model": "qwen2.5:7b",
+    "status": "DISABLED"
+  },
+  "analysis_status": "WARNING",
+  "outputs": [
+    "circuit_model.json",
+    "components.json",
+    "connectivity_graph.json",
+    "functional_blocks.json",
+    "power_tree.json",
+    "signal_paths.json",
+    "validation_report.json",
+    "ai_analysis.json",
+    "conflicts.json",
+    "pipeline_log.json",
+    "manifest.json",
+    "analysis_report.html"
+  ],
+  "analysis_id": "20261206T051415Z_40680a86",
+  "project": "interf_u",
+  "pipeline_status": "COMPLETED",
+  "consistency_status": "PASS",
+  "conflict_count": 0
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "status": "WARNING",
+  "hard_conflicts": 0,
+  "can_handoff": true,
+  "finding_count": 15,
+  "findings": [
+    {
+      "rule_id": "LAY-004",
+      "severity": "WARNING",
+      "message": "PCB pad nets not present in the schematic component.",
+      "subject": "P5",
+      "evidence": {
+        "nets": [
+          "unconnected-(P5-Pad1)"
+        ]
+      },
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-004",
+      "severity": "WARNING",
+      "message": "PCB pad nets not present in the schematic component.",
+      "subject": "P6",
+      "evidence": {
+        "nets": [
+          "unconnected-(P6-Pad1)"
+        ]
+      },
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-004",
+      "severity": "WARNING",
+      "message": "PCB pad nets not present in the schematic component.",
+      "subject": "P7",
+      "evidence": {
+        "nets": [
+          "unconnected-(P7-Pad1)"
+        ]
+      },
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-004",
+      "severity": "WARNING",
+      "message": "PCB pad nets not present in the schematic component.",
+      "subject": "P8",
+      "evidence": {
+        "nets": [
+          "unconnected-(P8-Pad1)"
+        ]
+      },
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "C1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "C2",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R2",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R3",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R4",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "U1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(P5-Pad1)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(P6-Pad1)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(P7-Pad1)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(P8-Pad1)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

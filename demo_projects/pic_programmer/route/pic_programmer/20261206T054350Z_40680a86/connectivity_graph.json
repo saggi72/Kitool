@@ -1,0 +1,6470 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "id": "component:C1",
+      "type": "component",
+      "reference": "C1",
+      "value": "100µF",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C1:1",
+      "type": "pin",
+      "reference": "C1",
+      "number": "1",
+      "name": "",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C1:2",
+      "type": "pin",
+      "reference": "C1",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C2",
+      "type": "component",
+      "reference": "C2",
+      "value": "220uF",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C2:1",
+      "type": "pin",
+      "reference": "C2",
+      "number": "1",
+      "name": "",
+      "net": "Net-(D1-K)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C2:2",
+      "type": "pin",
+      "reference": "C2",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C3",
+      "type": "component",
+      "reference": "C3",
+      "value": "22uF/25V",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C3:1",
+      "type": "pin",
+      "reference": "C3",
+      "number": "1",
+      "name": "",
+      "net": "VPP",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C3:2",
+      "type": "pin",
+      "reference": "C3",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C4",
+      "type": "component",
+      "reference": "C4",
+      "value": "0",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C4:1",
+      "type": "pin",
+      "reference": "C4",
+      "number": "1",
+      "name": "",
+      "net": "Net-(U4-Vc)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C4:2",
+      "type": "pin",
+      "reference": "C4",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C5",
+      "type": "component",
+      "reference": "C5",
+      "value": "10nF",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C5:1",
+      "type": "pin",
+      "reference": "C5",
+      "number": "1",
+      "name": "",
+      "net": "Net-(C5-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C5:2",
+      "type": "pin",
+      "reference": "C5",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C9",
+      "type": "component",
+      "reference": "C9",
+      "value": "220nF",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C9:1",
+      "type": "pin",
+      "reference": "C9",
+      "number": "1",
+      "name": "",
+      "net": "VPP",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C9:2",
+      "type": "pin",
+      "reference": "C9",
+      "number": "2",
+      "name": "",
+      "net": "Net-(Q2-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D1",
+      "type": "component",
+      "reference": "D1",
+      "value": "1N4004",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D1:1",
+      "type": "pin",
+      "reference": "D1",
+      "number": "1",
+      "name": "K",
+      "net": "Net-(D1-K)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D1:2",
+      "type": "pin",
+      "reference": "D1",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D1-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D2",
+      "type": "component",
+      "reference": "D2",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D2:1",
+      "type": "pin",
+      "reference": "D2",
+      "number": "1",
+      "name": "K",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D2:2",
+      "type": "pin",
+      "reference": "D2",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D2-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D3",
+      "type": "component",
+      "reference": "D3",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D3:1",
+      "type": "pin",
+      "reference": "D3",
+      "number": "1",
+      "name": "K",
+      "net": "Net-(D2-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D3:2",
+      "type": "pin",
+      "reference": "D3",
+      "number": "2",
+      "name": "A",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D4",
+      "type": "component",
+      "reference": "D4",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D4:1",
+      "type": "pin",
+      "reference": "D4",
+      "number": "1",
+      "name": "K",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D4:2",
+      "type": "pin",
+      "reference": "D4",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D4-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D5",
+      "type": "component",
+      "reference": "D5",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D5:1",
+      "type": "pin",
+      "reference": "D5",
+      "number": "1",
+      "name": "K",
+      "net": "Net-(D4-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D5:2",
+      "type": "pin",
+      "reference": "D5",
+      "number": "2",
+      "name": "A",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D6",
+      "type": "component",
+      "reference": "D6",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D6:1",
+      "type": "pin",
+      "reference": "D6",
+      "number": "1",
+      "name": "K",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D6:2",
+      "type": "pin",
+      "reference": "D6",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D6-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D7",
+      "type": "component",
+      "reference": "D7",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D7:1",
+      "type": "pin",
+      "reference": "D7",
+      "number": "1",
+      "name": "K",
+      "net": "Net-(D6-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D7:2",
+      "type": "pin",
+      "reference": "D7",
+      "number": "2",
+      "name": "A",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D8",
+      "type": "component",
+      "reference": "D8",
+      "value": "RED-LED",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D8:1",
+      "type": "pin",
+      "reference": "D8",
+      "number": "1",
+      "name": "K",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D8:2",
+      "type": "pin",
+      "reference": "D8",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D8-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D9",
+      "type": "component",
+      "reference": "D9",
+      "value": "GREEN-LED",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D9:1",
+      "type": "pin",
+      "reference": "D9",
+      "number": "1",
+      "name": "K",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D9:2",
+      "type": "pin",
+      "reference": "D9",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D9-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D10",
+      "type": "component",
+      "reference": "D10",
+      "value": "SCHOTTKY",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D10:1",
+      "type": "pin",
+      "reference": "D10",
+      "number": "1",
+      "name": "K",
+      "net": "VPP",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D10:2",
+      "type": "pin",
+      "reference": "D10",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D10-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D11",
+      "type": "component",
+      "reference": "D11",
+      "value": "BAT43",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D11:1",
+      "type": "pin",
+      "reference": "D11",
+      "number": "1",
+      "name": "K",
+      "net": "Net-(D11-K)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D11:2",
+      "type": "pin",
+      "reference": "D11",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D11-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:D12",
+      "type": "component",
+      "reference": "D12",
+      "value": "YELLOW-LED",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:D12:1",
+      "type": "pin",
+      "reference": "D12",
+      "number": "1",
+      "name": "K",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:D12:2",
+      "type": "pin",
+      "reference": "D12",
+      "number": "2",
+      "name": "A",
+      "net": "Net-(D12-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:J1",
+      "type": "component",
+      "reference": "J1",
+      "value": "DB9-FEMAL",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "pin:J1:1",
+      "type": "pin",
+      "reference": "J1",
+      "number": "1",
+      "name": "1",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:2",
+      "type": "pin",
+      "reference": "J1",
+      "number": "2",
+      "name": "2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:3",
+      "type": "pin",
+      "reference": "J1",
+      "number": "3",
+      "name": "3",
+      "net": "/VPP_ON",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:4",
+      "type": "pin",
+      "reference": "J1",
+      "number": "4",
+      "name": "4",
+      "net": "/PC-DATA-OUT",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:5",
+      "type": "pin",
+      "reference": "J1",
+      "number": "5",
+      "name": "5",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:6",
+      "type": "pin",
+      "reference": "J1",
+      "number": "6",
+      "name": "P6",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:7",
+      "type": "pin",
+      "reference": "J1",
+      "number": "7",
+      "name": "P7",
+      "net": "/PC-CLOCK-OUT",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:8",
+      "type": "pin",
+      "reference": "J1",
+      "number": "8",
+      "name": "P8",
+      "net": "/PC-DATA-IN",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:J1:9",
+      "type": "pin",
+      "reference": "J1",
+      "number": "9",
+      "name": "P9",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:JP1",
+      "type": "component",
+      "reference": "JP1",
+      "value": "JUMPER",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "pin:JP1:1",
+      "type": "pin",
+      "reference": "JP1",
+      "number": "1",
+      "name": "1",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:JP1:2",
+      "type": "pin",
+      "reference": "JP1",
+      "number": "2",
+      "name": "2",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:L1",
+      "type": "component",
+      "reference": "L1",
+      "value": "22uH",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:L1:1",
+      "type": "pin",
+      "reference": "L1",
+      "number": "1",
+      "name": "1",
+      "net": "Net-(D10-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:L1:2",
+      "type": "pin",
+      "reference": "L1",
+      "number": "2",
+      "name": "2",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:P1",
+      "type": "component",
+      "reference": "P1",
+      "value": "CONN_2",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "pin:P1:1",
+      "type": "pin",
+      "reference": "P1",
+      "number": "1",
+      "name": "P1",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P1:2",
+      "type": "pin",
+      "reference": "P1",
+      "number": "2",
+      "name": "PM",
+      "net": "Net-(D1-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:P101",
+      "type": "component",
+      "reference": "P101",
+      "value": "CONN_1",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "component:P102",
+      "type": "component",
+      "reference": "P102",
+      "value": "CONN_1",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "component:P103",
+      "type": "component",
+      "reference": "P103",
+      "value": "CONN_1",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "component:P104",
+      "type": "component",
+      "reference": "P104",
+      "value": "CONN_1",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "component:P105",
+      "type": "component",
+      "reference": "P105",
+      "value": "CONN_1",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "component:P106",
+      "type": "component",
+      "reference": "P106",
+      "value": "CONN_1",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "component:Q1",
+      "type": "component",
+      "reference": "Q1",
+      "value": "BC237",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:Q1:1",
+      "type": "pin",
+      "reference": "Q1",
+      "number": "1",
+      "name": "C",
+      "net": "Net-(D11-K)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:Q1:2",
+      "type": "pin",
+      "reference": "Q1",
+      "number": "2",
+      "name": "B",
+      "net": "Net-(Q1-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:Q1:3",
+      "type": "pin",
+      "reference": "Q1",
+      "number": "3",
+      "name": "E",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:Q2",
+      "type": "component",
+      "reference": "Q2",
+      "value": "BC307",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:Q2:1",
+      "type": "pin",
+      "reference": "Q2",
+      "number": "1",
+      "name": "C",
+      "net": "Net-(Q2-C)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:Q2:2",
+      "type": "pin",
+      "reference": "Q2",
+      "number": "2",
+      "name": "B",
+      "net": "Net-(Q2-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:Q2:3",
+      "type": "pin",
+      "reference": "Q2",
+      "number": "3",
+      "name": "E",
+      "net": "VPP",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:Q3",
+      "type": "component",
+      "reference": "Q3",
+      "value": "BC307",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:Q3:1",
+      "type": "pin",
+      "reference": "Q3",
+      "number": "1",
+      "name": "C",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:Q3:2",
+      "type": "pin",
+      "reference": "Q3",
+      "number": "2",
+      "name": "B",
+      "net": "Net-(Q3-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:Q3:3",
+      "type": "pin",
+      "reference": "Q3",
+      "number": "3",
+      "name": "E",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R1",
+      "type": "component",
+      "reference": "R1",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R1:1",
+      "type": "pin",
+      "reference": "R1",
+      "number": "1",
+      "name": "",
+      "net": "/VPP_ON",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R1:2",
+      "type": "pin",
+      "reference": "R1",
+      "number": "2",
+      "name": "",
+      "net": "Net-(D2-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R2",
+      "type": "component",
+      "reference": "R2",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R2:1",
+      "type": "pin",
+      "reference": "R2",
+      "number": "1",
+      "name": "",
+      "net": "/VPP_ON",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R2:2",
+      "type": "pin",
+      "reference": "R2",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R3",
+      "type": "component",
+      "reference": "R3",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R3:1",
+      "type": "pin",
+      "reference": "R3",
+      "number": "1",
+      "name": "",
+      "net": "/PC-DATA-OUT",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R3:2",
+      "type": "pin",
+      "reference": "R3",
+      "number": "2",
+      "name": "",
+      "net": "Net-(D4-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R4",
+      "type": "component",
+      "reference": "R4",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R4:1",
+      "type": "pin",
+      "reference": "R4",
+      "number": "1",
+      "name": "",
+      "net": "/PC-DATA-OUT",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R4:2",
+      "type": "pin",
+      "reference": "R4",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R5",
+      "type": "component",
+      "reference": "R5",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R5:1",
+      "type": "pin",
+      "reference": "R5",
+      "number": "1",
+      "name": "",
+      "net": "/PC-CLOCK-OUT",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R5:2",
+      "type": "pin",
+      "reference": "R5",
+      "number": "2",
+      "name": "",
+      "net": "Net-(D6-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R6",
+      "type": "component",
+      "reference": "R6",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R6:1",
+      "type": "pin",
+      "reference": "R6",
+      "number": "1",
+      "name": "",
+      "net": "/PC-CLOCK-OUT",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R6:2",
+      "type": "pin",
+      "reference": "R6",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R7",
+      "type": "component",
+      "reference": "R7",
+      "value": "10K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R7:1",
+      "type": "pin",
+      "reference": "R7",
+      "number": "1",
+      "name": "",
+      "net": "VPP",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R7:2",
+      "type": "pin",
+      "reference": "R7",
+      "number": "2",
+      "name": "",
+      "net": "Net-(Q2-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R8",
+      "type": "component",
+      "reference": "R8",
+      "value": "1K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R8:1",
+      "type": "pin",
+      "reference": "R8",
+      "number": "1",
+      "name": "",
+      "net": "Net-(R8-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R8:2",
+      "type": "pin",
+      "reference": "R8",
+      "number": "2",
+      "name": "",
+      "net": "Net-(Q1-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R9",
+      "type": "component",
+      "reference": "R9",
+      "value": "2.2K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R9:1",
+      "type": "pin",
+      "reference": "R9",
+      "number": "1",
+      "name": "",
+      "net": "Net-(Q2-C)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R9:2",
+      "type": "pin",
+      "reference": "R9",
+      "number": "2",
+      "name": "",
+      "net": "Net-(D8-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R10",
+      "type": "component",
+      "reference": "R10",
+      "value": "5,1K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R10:1",
+      "type": "pin",
+      "reference": "R10",
+      "number": "1",
+      "name": "",
+      "net": "Net-(U4-Vc)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R10:2",
+      "type": "pin",
+      "reference": "R10",
+      "number": "2",
+      "name": "",
+      "net": "Net-(C5-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R11",
+      "type": "component",
+      "reference": "R11",
+      "value": "22K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R11:1",
+      "type": "pin",
+      "reference": "R11",
+      "number": "1",
+      "name": "",
+      "net": "Net-(D11-K)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R11:2",
+      "type": "pin",
+      "reference": "R11",
+      "number": "2",
+      "name": "",
+      "net": "Net-(Q2-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R12",
+      "type": "component",
+      "reference": "R12",
+      "value": "470",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R12:1",
+      "type": "pin",
+      "reference": "R12",
+      "number": "1",
+      "name": "",
+      "net": "Net-(R12-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R12:2",
+      "type": "pin",
+      "reference": "R12",
+      "number": "2",
+      "name": "",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R13",
+      "type": "component",
+      "reference": "R13",
+      "value": "470",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R13:1",
+      "type": "pin",
+      "reference": "R13",
+      "number": "1",
+      "name": "",
+      "net": "Net-(R13-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R13:2",
+      "type": "pin",
+      "reference": "R13",
+      "number": "2",
+      "name": "",
+      "net": "/CLOCK-RB6",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R14",
+      "type": "component",
+      "reference": "R14",
+      "value": "470",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R14:1",
+      "type": "pin",
+      "reference": "R14",
+      "number": "1",
+      "name": "",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R14:2",
+      "type": "pin",
+      "reference": "R14",
+      "number": "2",
+      "name": "",
+      "net": "Net-(D9-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R15",
+      "type": "component",
+      "reference": "R15",
+      "value": "6.2K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R15:1",
+      "type": "pin",
+      "reference": "R15",
+      "number": "1",
+      "name": "",
+      "net": "Net-(R15-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R15:2",
+      "type": "pin",
+      "reference": "R15",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R16",
+      "type": "component",
+      "reference": "R16",
+      "value": "62K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R16:1",
+      "type": "pin",
+      "reference": "R16",
+      "number": "1",
+      "name": "",
+      "net": "Net-(R16-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R16:2",
+      "type": "pin",
+      "reference": "R16",
+      "number": "2",
+      "name": "",
+      "net": "VPP",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R17",
+      "type": "component",
+      "reference": "R17",
+      "value": "22K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R17:1",
+      "type": "pin",
+      "reference": "R17",
+      "number": "1",
+      "name": "",
+      "net": "Net-(Q2-C)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R17:2",
+      "type": "pin",
+      "reference": "R17",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R18",
+      "type": "component",
+      "reference": "R18",
+      "value": "220",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R18:1",
+      "type": "pin",
+      "reference": "R18",
+      "number": "1",
+      "name": "",
+      "net": "Net-(Q2-C)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R18:2",
+      "type": "pin",
+      "reference": "R18",
+      "number": "2",
+      "name": "",
+      "net": "/VPP/MCLR",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R19",
+      "type": "component",
+      "reference": "R19",
+      "value": "2.2K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R19:1",
+      "type": "pin",
+      "reference": "R19",
+      "number": "1",
+      "name": "",
+      "net": "Net-(D11-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R19:2",
+      "type": "pin",
+      "reference": "R19",
+      "number": "2",
+      "name": "",
+      "net": "Net-(Q3-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R20",
+      "type": "component",
+      "reference": "R20",
+      "value": "2.2K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R20:1",
+      "type": "pin",
+      "reference": "R20",
+      "number": "1",
+      "name": "",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R20:2",
+      "type": "pin",
+      "reference": "R20",
+      "number": "2",
+      "name": "",
+      "net": "Net-(Q3-B)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:R21",
+      "type": "component",
+      "reference": "R21",
+      "value": "470",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:R21:1",
+      "type": "pin",
+      "reference": "R21",
+      "number": "1",
+      "name": "",
+      "net": "Net-(D12-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:R21:2",
+      "type": "pin",
+      "reference": "R21",
+      "number": "2",
+      "name": "",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:RV1",
+      "type": "component",
+      "reference": "RV1",
+      "value": "1K",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:RV1:1",
+      "type": "pin",
+      "reference": "RV1",
+      "number": "1",
+      "name": "1",
+      "net": "Net-(R15-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:RV1:2",
+      "type": "pin",
+      "reference": "RV1",
+      "number": "2",
+      "name": "2",
+      "net": "Net-(U4-FB+)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:RV1:3",
+      "type": "pin",
+      "reference": "RV1",
+      "number": "3",
+      "name": "3",
+      "net": "Net-(R16-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:U2",
+      "type": "component",
+      "reference": "U2",
+      "value": "74HC125",
+      "block": "MCU"
+    },
+    {
+      "id": "pin:U2:1",
+      "type": "pin",
+      "reference": "U2",
+      "number": "1",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:2",
+      "type": "pin",
+      "reference": "U2",
+      "number": "2",
+      "name": "",
+      "net": "Net-(D2-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:3",
+      "type": "pin",
+      "reference": "U2",
+      "number": "3",
+      "name": "",
+      "net": "Net-(R8-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:4",
+      "type": "pin",
+      "reference": "U2",
+      "number": "4",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:5",
+      "type": "pin",
+      "reference": "U2",
+      "number": "5",
+      "name": "",
+      "net": "Net-(D4-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:6",
+      "type": "pin",
+      "reference": "U2",
+      "number": "6",
+      "name": "",
+      "net": "Net-(R12-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:7",
+      "type": "pin",
+      "reference": "U2",
+      "number": "7",
+      "name": "GND",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:8",
+      "type": "pin",
+      "reference": "U2",
+      "number": "8",
+      "name": "",
+      "net": "Net-(R13-Pad1)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:9",
+      "type": "pin",
+      "reference": "U2",
+      "number": "9",
+      "name": "",
+      "net": "Net-(D6-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:10",
+      "type": "pin",
+      "reference": "U2",
+      "number": "10",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:11",
+      "type": "pin",
+      "reference": "U2",
+      "number": "11",
+      "name": "",
+      "net": "/PC-DATA-IN",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:12",
+      "type": "pin",
+      "reference": "U2",
+      "number": "12",
+      "name": "",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:13",
+      "type": "pin",
+      "reference": "U2",
+      "number": "13",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U2:14",
+      "type": "pin",
+      "reference": "U2",
+      "number": "14",
+      "name": "VCC",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:U3",
+      "type": "component",
+      "reference": "U3",
+      "value": "7805",
+      "block": "POWER"
+    },
+    {
+      "id": "pin:U3:1",
+      "type": "pin",
+      "reference": "U3",
+      "number": "1",
+      "name": "VI",
+      "net": "Net-(D1-K)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U3:2",
+      "type": "pin",
+      "reference": "U3",
+      "number": "2",
+      "name": "GND",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U3:3",
+      "type": "pin",
+      "reference": "U3",
+      "number": "3",
+      "name": "VO",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:U4",
+      "type": "component",
+      "reference": "U4",
+      "value": "LT1373",
+      "block": "MCU"
+    },
+    {
+      "id": "pin:U4:1",
+      "type": "pin",
+      "reference": "U4",
+      "number": "1",
+      "name": "Vc",
+      "net": "Net-(U4-Vc)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:2",
+      "type": "pin",
+      "reference": "U4",
+      "number": "2",
+      "name": "FB+",
+      "net": "Net-(U4-FB+)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:3",
+      "type": "pin",
+      "reference": "U4",
+      "number": "3",
+      "name": "FB-",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:4",
+      "type": "pin",
+      "reference": "U4",
+      "number": "4",
+      "name": "S/S",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:5",
+      "type": "pin",
+      "reference": "U4",
+      "number": "5",
+      "name": "Vin",
+      "net": "VCC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:6",
+      "type": "pin",
+      "reference": "U4",
+      "number": "6",
+      "name": "GND_S",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:7",
+      "type": "pin",
+      "reference": "U4",
+      "number": "7",
+      "name": "GND",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U4:8",
+      "type": "pin",
+      "reference": "U4",
+      "number": "8",
+      "name": "Vsw",
+      "net": "Net-(D10-A)",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C6",
+      "type": "component",
+      "reference": "C6",
+      "value": "100nF",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C6:1",
+      "type": "pin",
+      "reference": "C6",
+      "number": "1",
+      "name": "",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C6:2",
+      "type": "pin",
+      "reference": "C6",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:C7",
+      "type": "component",
+      "reference": "C7",
+      "value": "100nF",
+      "block": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pin:C7:1",
+      "type": "pin",
+      "reference": "C7",
+      "number": "1",
+      "name": "",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:C7:2",
+      "type": "pin",
+      "reference": "C7",
+      "number": "2",
+      "name": "",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:P2",
+      "type": "component",
+      "reference": "P2",
+      "value": "SUPP28",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "pin:P2:1",
+      "type": "pin",
+      "reference": "P2",
+      "number": "1",
+      "name": "1",
+      "net": "/VPP/MCLR",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:2",
+      "type": "pin",
+      "reference": "P2",
+      "number": "2",
+      "name": "2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:3",
+      "type": "pin",
+      "reference": "P2",
+      "number": "3",
+      "name": "3",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:4",
+      "type": "pin",
+      "reference": "P2",
+      "number": "4",
+      "name": "4",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:5",
+      "type": "pin",
+      "reference": "P2",
+      "number": "5",
+      "name": "5",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:6",
+      "type": "pin",
+      "reference": "P2",
+      "number": "6",
+      "name": "6",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:7",
+      "type": "pin",
+      "reference": "P2",
+      "number": "7",
+      "name": "7",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:8",
+      "type": "pin",
+      "reference": "P2",
+      "number": "8",
+      "name": "8",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:9",
+      "type": "pin",
+      "reference": "P2",
+      "number": "9",
+      "name": "9",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:10",
+      "type": "pin",
+      "reference": "P2",
+      "number": "10",
+      "name": "10",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:11",
+      "type": "pin",
+      "reference": "P2",
+      "number": "11",
+      "name": "11",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:12",
+      "type": "pin",
+      "reference": "P2",
+      "number": "12",
+      "name": "12",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:13",
+      "type": "pin",
+      "reference": "P2",
+      "number": "13",
+      "name": "13",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:14",
+      "type": "pin",
+      "reference": "P2",
+      "number": "14",
+      "name": "14",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:15",
+      "type": "pin",
+      "reference": "P2",
+      "number": "15",
+      "name": "15",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:16",
+      "type": "pin",
+      "reference": "P2",
+      "number": "16",
+      "name": "16",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:17",
+      "type": "pin",
+      "reference": "P2",
+      "number": "17",
+      "name": "17",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:18",
+      "type": "pin",
+      "reference": "P2",
+      "number": "18",
+      "name": "18",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:19",
+      "type": "pin",
+      "reference": "P2",
+      "number": "19",
+      "name": "19",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:20",
+      "type": "pin",
+      "reference": "P2",
+      "number": "20",
+      "name": "20",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:21",
+      "type": "pin",
+      "reference": "P2",
+      "number": "21",
+      "name": "21",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:22",
+      "type": "pin",
+      "reference": "P2",
+      "number": "22",
+      "name": "22",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:23",
+      "type": "pin",
+      "reference": "P2",
+      "number": "23",
+      "name": "23",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:24",
+      "type": "pin",
+      "reference": "P2",
+      "number": "24",
+      "name": "24",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:25",
+      "type": "pin",
+      "reference": "P2",
+      "number": "25",
+      "name": "25",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:26",
+      "type": "pin",
+      "reference": "P2",
+      "number": "26",
+      "name": "26",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:27",
+      "type": "pin",
+      "reference": "P2",
+      "number": "27",
+      "name": "27",
+      "net": "/CLOCK-RB6",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P2:28",
+      "type": "pin",
+      "reference": "P2",
+      "number": "28",
+      "name": "28",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:P3",
+      "type": "component",
+      "reference": "P3",
+      "value": "SUPP40",
+      "block": "CONNECTOR"
+    },
+    {
+      "id": "pin:P3:1",
+      "type": "pin",
+      "reference": "P3",
+      "number": "1",
+      "name": "1",
+      "net": "/VPP/MCLR",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:2",
+      "type": "pin",
+      "reference": "P3",
+      "number": "2",
+      "name": "2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:3",
+      "type": "pin",
+      "reference": "P3",
+      "number": "3",
+      "name": "3",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:4",
+      "type": "pin",
+      "reference": "P3",
+      "number": "4",
+      "name": "4",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:5",
+      "type": "pin",
+      "reference": "P3",
+      "number": "5",
+      "name": "5",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:6",
+      "type": "pin",
+      "reference": "P3",
+      "number": "6",
+      "name": "6",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:7",
+      "type": "pin",
+      "reference": "P3",
+      "number": "7",
+      "name": "7",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:8",
+      "type": "pin",
+      "reference": "P3",
+      "number": "8",
+      "name": "8",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:9",
+      "type": "pin",
+      "reference": "P3",
+      "number": "9",
+      "name": "9",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:10",
+      "type": "pin",
+      "reference": "P3",
+      "number": "10",
+      "name": "10",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:11",
+      "type": "pin",
+      "reference": "P3",
+      "number": "11",
+      "name": "11",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:12",
+      "type": "pin",
+      "reference": "P3",
+      "number": "12",
+      "name": "12",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:13",
+      "type": "pin",
+      "reference": "P3",
+      "number": "13",
+      "name": "13",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:14",
+      "type": "pin",
+      "reference": "P3",
+      "number": "14",
+      "name": "14",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:15",
+      "type": "pin",
+      "reference": "P3",
+      "number": "15",
+      "name": "15",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:16",
+      "type": "pin",
+      "reference": "P3",
+      "number": "16",
+      "name": "16",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:17",
+      "type": "pin",
+      "reference": "P3",
+      "number": "17",
+      "name": "17",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:18",
+      "type": "pin",
+      "reference": "P3",
+      "number": "18",
+      "name": "18",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:19",
+      "type": "pin",
+      "reference": "P3",
+      "number": "19",
+      "name": "19",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:20",
+      "type": "pin",
+      "reference": "P3",
+      "number": "20",
+      "name": "20",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:21",
+      "type": "pin",
+      "reference": "P3",
+      "number": "21",
+      "name": "21",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:22",
+      "type": "pin",
+      "reference": "P3",
+      "number": "22",
+      "name": "22",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:23",
+      "type": "pin",
+      "reference": "P3",
+      "number": "23",
+      "name": "23",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:24",
+      "type": "pin",
+      "reference": "P3",
+      "number": "24",
+      "name": "24",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:25",
+      "type": "pin",
+      "reference": "P3",
+      "number": "25",
+      "name": "25",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:26",
+      "type": "pin",
+      "reference": "P3",
+      "number": "26",
+      "name": "26",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:27",
+      "type": "pin",
+      "reference": "P3",
+      "number": "27",
+      "name": "27",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:28",
+      "type": "pin",
+      "reference": "P3",
+      "number": "28",
+      "name": "28",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:29",
+      "type": "pin",
+      "reference": "P3",
+      "number": "29",
+      "name": "29",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:30",
+      "type": "pin",
+      "reference": "P3",
+      "number": "30",
+      "name": "30",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:31",
+      "type": "pin",
+      "reference": "P3",
+      "number": "31",
+      "name": "31",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:32",
+      "type": "pin",
+      "reference": "P3",
+      "number": "32",
+      "name": "32",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:33",
+      "type": "pin",
+      "reference": "P3",
+      "number": "33",
+      "name": "33",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:34",
+      "type": "pin",
+      "reference": "P3",
+      "number": "34",
+      "name": "34",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:35",
+      "type": "pin",
+      "reference": "P3",
+      "number": "35",
+      "name": "35",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:36",
+      "type": "pin",
+      "reference": "P3",
+      "number": "36",
+      "name": "36",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:37",
+      "type": "pin",
+      "reference": "P3",
+      "number": "37",
+      "name": "37",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:38",
+      "type": "pin",
+      "reference": "P3",
+      "number": "38",
+      "name": "38",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:39",
+      "type": "pin",
+      "reference": "P3",
+      "number": "39",
+      "name": "39",
+      "net": "/CLOCK-RB6",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:P3:40",
+      "type": "pin",
+      "reference": "P3",
+      "number": "40",
+      "name": "40",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:U1",
+      "type": "component",
+      "reference": "U1",
+      "value": "24Cxx",
+      "block": "MCU"
+    },
+    {
+      "id": "pin:U1:1",
+      "type": "pin",
+      "reference": "U1",
+      "number": "1",
+      "name": "A0",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:2",
+      "type": "pin",
+      "reference": "U1",
+      "number": "2",
+      "name": "A1",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:3",
+      "type": "pin",
+      "reference": "U1",
+      "number": "3",
+      "name": "A2",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:4",
+      "type": "pin",
+      "reference": "U1",
+      "number": "4",
+      "name": "GND",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:5",
+      "type": "pin",
+      "reference": "U1",
+      "number": "5",
+      "name": "SDA",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:6",
+      "type": "pin",
+      "reference": "U1",
+      "number": "6",
+      "name": "SCL",
+      "net": "/CLOCK-RB6",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:7",
+      "type": "pin",
+      "reference": "U1",
+      "number": "7",
+      "name": "WP",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U1:8",
+      "type": "pin",
+      "reference": "U1",
+      "number": "8",
+      "name": "VCC",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:U5",
+      "type": "component",
+      "reference": "U5",
+      "value": "PIC_18_PINS",
+      "block": "MCU"
+    },
+    {
+      "id": "pin:U5:1",
+      "type": "pin",
+      "reference": "U5",
+      "number": "1",
+      "name": "RA2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:2",
+      "type": "pin",
+      "reference": "U5",
+      "number": "2",
+      "name": "RA3",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:3",
+      "type": "pin",
+      "reference": "U5",
+      "number": "3",
+      "name": "T0ckl",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:4",
+      "type": "pin",
+      "reference": "U5",
+      "number": "4",
+      "name": "MCLR",
+      "net": "/VPP/MCLR",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:5",
+      "type": "pin",
+      "reference": "U5",
+      "number": "5",
+      "name": "VSS",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:6",
+      "type": "pin",
+      "reference": "U5",
+      "number": "6",
+      "name": "RB0",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:7",
+      "type": "pin",
+      "reference": "U5",
+      "number": "7",
+      "name": "RB1",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:8",
+      "type": "pin",
+      "reference": "U5",
+      "number": "8",
+      "name": "RB2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:9",
+      "type": "pin",
+      "reference": "U5",
+      "number": "9",
+      "name": "RB3",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:10",
+      "type": "pin",
+      "reference": "U5",
+      "number": "10",
+      "name": "RB4",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:11",
+      "type": "pin",
+      "reference": "U5",
+      "number": "11",
+      "name": "RB5",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:12",
+      "type": "pin",
+      "reference": "U5",
+      "number": "12",
+      "name": "ICSPC/RB6",
+      "net": "/CLOCK-RB6",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:13",
+      "type": "pin",
+      "reference": "U5",
+      "number": "13",
+      "name": "ICSPD/RB7",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:14",
+      "type": "pin",
+      "reference": "U5",
+      "number": "14",
+      "name": "VDD",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:15",
+      "type": "pin",
+      "reference": "U5",
+      "number": "15",
+      "name": "OSC2/CLKO",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:16",
+      "type": "pin",
+      "reference": "U5",
+      "number": "16",
+      "name": "OSC1/CLKI",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:17",
+      "type": "pin",
+      "reference": "U5",
+      "number": "17",
+      "name": "RA0",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U5:18",
+      "type": "pin",
+      "reference": "U5",
+      "number": "18",
+      "name": "RA1",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "component:U6",
+      "type": "component",
+      "reference": "U6",
+      "value": "PIC_8_PINS",
+      "block": "MCU"
+    },
+    {
+      "id": "pin:U6:1",
+      "type": "pin",
+      "reference": "U6",
+      "number": "1",
+      "name": "VDD",
+      "net": "/pic_sockets/VCC_PIC",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:2",
+      "type": "pin",
+      "reference": "U6",
+      "number": "2",
+      "name": "GP5/OSC1",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:3",
+      "type": "pin",
+      "reference": "U6",
+      "number": "3",
+      "name": "GP4/OSC2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:4",
+      "type": "pin",
+      "reference": "U6",
+      "number": "4",
+      "name": "GP3/MCLR",
+      "net": "/VPP/MCLR",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:5",
+      "type": "pin",
+      "reference": "U6",
+      "number": "5",
+      "name": "GP2",
+      "net": null,
+      "status": "UNCONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:6",
+      "type": "pin",
+      "reference": "U6",
+      "number": "6",
+      "name": "GP1",
+      "net": "/CLOCK-RB6",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:7",
+      "type": "pin",
+      "reference": "U6",
+      "number": "7",
+      "name": "GP0",
+      "net": "/DATA-RB7",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "pin:U6:8",
+      "type": "pin",
+      "reference": "U6",
+      "number": "8",
+      "name": "VSS",
+      "net": "GND",
+      "status": "CONNECTED",
+      "logic": {}
+    },
+    {
+      "id": "net:1:/CLOCK-RB6",
+      "type": "net",
+      "name": "/CLOCK-RB6",
+      "code": "1"
+    },
+    {
+      "id": "net:2:/DATA-RB7",
+      "type": "net",
+      "name": "/DATA-RB7",
+      "code": "2"
+    },
+    {
+      "id": "net:3:/PC-CLOCK-OUT",
+      "type": "net",
+      "name": "/PC-CLOCK-OUT",
+      "code": "3"
+    },
+    {
+      "id": "net:4:/PC-DATA-IN",
+      "type": "net",
+      "name": "/PC-DATA-IN",
+      "code": "4"
+    },
+    {
+      "id": "net:5:/PC-DATA-OUT",
+      "type": "net",
+      "name": "/PC-DATA-OUT",
+      "code": "5"
+    },
+    {
+      "id": "net:6:/VPP/MCLR",
+      "type": "net",
+      "name": "/VPP/MCLR",
+      "code": "6"
+    },
+    {
+      "id": "net:7:/VPP_ON",
+      "type": "net",
+      "name": "/VPP_ON",
+      "code": "7"
+    },
+    {
+      "id": "net:8:/pic_sockets/VCC_PIC",
+      "type": "net",
+      "name": "/pic_sockets/VCC_PIC",
+      "code": "8"
+    },
+    {
+      "id": "net:9:GND",
+      "type": "net",
+      "name": "GND",
+      "code": "9"
+    },
+    {
+      "id": "net:10:Net-(C5-Pad1)",
+      "type": "net",
+      "name": "Net-(C5-Pad1)",
+      "code": "10"
+    },
+    {
+      "id": "net:11:Net-(D1-A)",
+      "type": "net",
+      "name": "Net-(D1-A)",
+      "code": "11"
+    },
+    {
+      "id": "net:12:Net-(D1-K)",
+      "type": "net",
+      "name": "Net-(D1-K)",
+      "code": "12"
+    },
+    {
+      "id": "net:13:Net-(D2-A)",
+      "type": "net",
+      "name": "Net-(D2-A)",
+      "code": "13"
+    },
+    {
+      "id": "net:14:Net-(D4-A)",
+      "type": "net",
+      "name": "Net-(D4-A)",
+      "code": "14"
+    },
+    {
+      "id": "net:15:Net-(D6-A)",
+      "type": "net",
+      "name": "Net-(D6-A)",
+      "code": "15"
+    },
+    {
+      "id": "net:16:Net-(D8-A)",
+      "type": "net",
+      "name": "Net-(D8-A)",
+      "code": "16"
+    },
+    {
+      "id": "net:17:Net-(D9-A)",
+      "type": "net",
+      "name": "Net-(D9-A)",
+      "code": "17"
+    },
+    {
+      "id": "net:18:Net-(D10-A)",
+      "type": "net",
+      "name": "Net-(D10-A)",
+      "code": "18"
+    },
+    {
+      "id": "net:19:Net-(D11-A)",
+      "type": "net",
+      "name": "Net-(D11-A)",
+      "code": "19"
+    },
+    {
+      "id": "net:20:Net-(D11-K)",
+      "type": "net",
+      "name": "Net-(D11-K)",
+      "code": "20"
+    },
+    {
+      "id": "net:21:Net-(D12-A)",
+      "type": "net",
+      "name": "Net-(D12-A)",
+      "code": "21"
+    },
+    {
+      "id": "net:22:Net-(Q1-B)",
+      "type": "net",
+      "name": "Net-(Q1-B)",
+      "code": "22"
+    },
+    {
+      "id": "net:23:Net-(Q2-B)",
+      "type": "net",
+      "name": "Net-(Q2-B)",
+      "code": "23"
+    },
+    {
+      "id": "net:24:Net-(Q2-C)",
+      "type": "net",
+      "name": "Net-(Q2-C)",
+      "code": "24"
+    },
+    {
+      "id": "net:25:Net-(Q3-B)",
+      "type": "net",
+      "name": "Net-(Q3-B)",
+      "code": "25"
+    },
+    {
+      "id": "net:26:Net-(R8-Pad1)",
+      "type": "net",
+      "name": "Net-(R8-Pad1)",
+      "code": "26"
+    },
+    {
+      "id": "net:27:Net-(R12-Pad1)",
+      "type": "net",
+      "name": "Net-(R12-Pad1)",
+      "code": "27"
+    },
+    {
+      "id": "net:28:Net-(R13-Pad1)",
+      "type": "net",
+      "name": "Net-(R13-Pad1)",
+      "code": "28"
+    },
+    {
+      "id": "net:29:Net-(R15-Pad1)",
+      "type": "net",
+      "name": "Net-(R15-Pad1)",
+      "code": "29"
+    },
+    {
+      "id": "net:30:Net-(R16-Pad1)",
+      "type": "net",
+      "name": "Net-(R16-Pad1)",
+      "code": "30"
+    },
+    {
+      "id": "net:31:Net-(U4-FB+)",
+      "type": "net",
+      "name": "Net-(U4-FB+)",
+      "code": "31"
+    },
+    {
+      "id": "net:32:Net-(U4-Vc)",
+      "type": "net",
+      "name": "Net-(U4-Vc)",
+      "code": "32"
+    },
+    {
+      "id": "net:33:VCC",
+      "type": "net",
+      "name": "VCC",
+      "code": "33"
+    },
+    {
+      "id": "net:34:VPP",
+      "type": "net",
+      "name": "VPP",
+      "code": "34"
+    },
+    {
+      "id": "net:35:unconnected-(J1-P6-Pad6)",
+      "type": "net",
+      "name": "unconnected-(J1-P6-Pad6)",
+      "code": "35"
+    },
+    {
+      "id": "net:36:unconnected-(J1-P9-Pad9)",
+      "type": "net",
+      "name": "unconnected-(J1-P9-Pad9)",
+      "code": "36"
+    },
+    {
+      "id": "net:37:unconnected-(J1-Pad1)",
+      "type": "net",
+      "name": "unconnected-(J1-Pad1)",
+      "code": "37"
+    },
+    {
+      "id": "net:38:unconnected-(J1-Pad2)",
+      "type": "net",
+      "name": "unconnected-(J1-Pad2)",
+      "code": "38"
+    },
+    {
+      "id": "net:39:unconnected-(P2-Pad2)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad2)",
+      "code": "39"
+    },
+    {
+      "id": "net:40:unconnected-(P2-Pad3)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad3)",
+      "code": "40"
+    },
+    {
+      "id": "net:41:unconnected-(P2-Pad4)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad4)",
+      "code": "41"
+    },
+    {
+      "id": "net:42:unconnected-(P2-Pad5)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad5)",
+      "code": "42"
+    },
+    {
+      "id": "net:43:unconnected-(P2-Pad6)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad6)",
+      "code": "43"
+    },
+    {
+      "id": "net:44:unconnected-(P2-Pad7)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad7)",
+      "code": "44"
+    },
+    {
+      "id": "net:45:unconnected-(P2-Pad9)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad9)",
+      "code": "45"
+    },
+    {
+      "id": "net:46:unconnected-(P2-Pad10)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad10)",
+      "code": "46"
+    },
+    {
+      "id": "net:47:unconnected-(P2-Pad11)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad11)",
+      "code": "47"
+    },
+    {
+      "id": "net:48:unconnected-(P2-Pad12)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad12)",
+      "code": "48"
+    },
+    {
+      "id": "net:49:unconnected-(P2-Pad13)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad13)",
+      "code": "49"
+    },
+    {
+      "id": "net:50:unconnected-(P2-Pad14)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad14)",
+      "code": "50"
+    },
+    {
+      "id": "net:51:unconnected-(P2-Pad15)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad15)",
+      "code": "51"
+    },
+    {
+      "id": "net:52:unconnected-(P2-Pad16)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad16)",
+      "code": "52"
+    },
+    {
+      "id": "net:53:unconnected-(P2-Pad17)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad17)",
+      "code": "53"
+    },
+    {
+      "id": "net:54:unconnected-(P2-Pad18)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad18)",
+      "code": "54"
+    },
+    {
+      "id": "net:55:unconnected-(P2-Pad21)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad21)",
+      "code": "55"
+    },
+    {
+      "id": "net:56:unconnected-(P2-Pad22)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad22)",
+      "code": "56"
+    },
+    {
+      "id": "net:57:unconnected-(P2-Pad23)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad23)",
+      "code": "57"
+    },
+    {
+      "id": "net:58:unconnected-(P2-Pad24)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad24)",
+      "code": "58"
+    },
+    {
+      "id": "net:59:unconnected-(P2-Pad25)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad25)",
+      "code": "59"
+    },
+    {
+      "id": "net:60:unconnected-(P2-Pad26)",
+      "type": "net",
+      "name": "unconnected-(P2-Pad26)",
+      "code": "60"
+    },
+    {
+      "id": "net:61:unconnected-(P3-Pad2)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad2)",
+      "code": "61"
+    },
+    {
+      "id": "net:62:unconnected-(P3-Pad3)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad3)",
+      "code": "62"
+    },
+    {
+      "id": "net:63:unconnected-(P3-Pad4)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad4)",
+      "code": "63"
+    },
+    {
+      "id": "net:64:unconnected-(P3-Pad5)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad5)",
+      "code": "64"
+    },
+    {
+      "id": "net:65:unconnected-(P3-Pad6)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad6)",
+      "code": "65"
+    },
+    {
+      "id": "net:66:unconnected-(P3-Pad7)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad7)",
+      "code": "66"
+    },
+    {
+      "id": "net:67:unconnected-(P3-Pad9)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad9)",
+      "code": "67"
+    },
+    {
+      "id": "net:68:unconnected-(P3-Pad10)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad10)",
+      "code": "68"
+    },
+    {
+      "id": "net:69:unconnected-(P3-Pad13)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad13)",
+      "code": "69"
+    },
+    {
+      "id": "net:70:unconnected-(P3-Pad14)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad14)",
+      "code": "70"
+    },
+    {
+      "id": "net:71:unconnected-(P3-Pad15)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad15)",
+      "code": "71"
+    },
+    {
+      "id": "net:72:unconnected-(P3-Pad16)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad16)",
+      "code": "72"
+    },
+    {
+      "id": "net:73:unconnected-(P3-Pad17)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad17)",
+      "code": "73"
+    },
+    {
+      "id": "net:74:unconnected-(P3-Pad18)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad18)",
+      "code": "74"
+    },
+    {
+      "id": "net:75:unconnected-(P3-Pad19)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad19)",
+      "code": "75"
+    },
+    {
+      "id": "net:76:unconnected-(P3-Pad20)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad20)",
+      "code": "76"
+    },
+    {
+      "id": "net:77:unconnected-(P3-Pad21)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad21)",
+      "code": "77"
+    },
+    {
+      "id": "net:78:unconnected-(P3-Pad22)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad22)",
+      "code": "78"
+    },
+    {
+      "id": "net:79:unconnected-(P3-Pad23)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad23)",
+      "code": "79"
+    },
+    {
+      "id": "net:80:unconnected-(P3-Pad24)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad24)",
+      "code": "80"
+    },
+    {
+      "id": "net:81:unconnected-(P3-Pad25)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad25)",
+      "code": "81"
+    },
+    {
+      "id": "net:82:unconnected-(P3-Pad26)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad26)",
+      "code": "82"
+    },
+    {
+      "id": "net:83:unconnected-(P3-Pad27)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad27)",
+      "code": "83"
+    },
+    {
+      "id": "net:84:unconnected-(P3-Pad28)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad28)",
+      "code": "84"
+    },
+    {
+      "id": "net:85:unconnected-(P3-Pad29)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad29)",
+      "code": "85"
+    },
+    {
+      "id": "net:86:unconnected-(P3-Pad30)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad30)",
+      "code": "86"
+    },
+    {
+      "id": "net:87:unconnected-(P3-Pad33)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad33)",
+      "code": "87"
+    },
+    {
+      "id": "net:88:unconnected-(P3-Pad34)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad34)",
+      "code": "88"
+    },
+    {
+      "id": "net:89:unconnected-(P3-Pad35)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad35)",
+      "code": "89"
+    },
+    {
+      "id": "net:90:unconnected-(P3-Pad36)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad36)",
+      "code": "90"
+    },
+    {
+      "id": "net:91:unconnected-(P3-Pad37)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad37)",
+      "code": "91"
+    },
+    {
+      "id": "net:92:unconnected-(P3-Pad38)",
+      "type": "net",
+      "name": "unconnected-(P3-Pad38)",
+      "code": "92"
+    },
+    {
+      "id": "net:93:unconnected-(U1-WP-Pad7)",
+      "type": "net",
+      "name": "unconnected-(U1-WP-Pad7)",
+      "code": "93"
+    },
+    {
+      "id": "net:94:unconnected-(U4-FB--Pad3)",
+      "type": "net",
+      "name": "unconnected-(U4-FB--Pad3)",
+      "code": "94"
+    },
+    {
+      "id": "net:95:unconnected-(U4-S/S-Pad4)",
+      "type": "net",
+      "name": "unconnected-(U4-S/S-Pad4)",
+      "code": "95"
+    },
+    {
+      "id": "net:96:unconnected-(U5-OSC1/CLKI-Pad16)",
+      "type": "net",
+      "name": "unconnected-(U5-OSC1/CLKI-Pad16)",
+      "code": "96"
+    },
+    {
+      "id": "net:97:unconnected-(U5-OSC2/CLKO-Pad15)",
+      "type": "net",
+      "name": "unconnected-(U5-OSC2/CLKO-Pad15)",
+      "code": "97"
+    },
+    {
+      "id": "net:98:unconnected-(U5-RA0-Pad17)",
+      "type": "net",
+      "name": "unconnected-(U5-RA0-Pad17)",
+      "code": "98"
+    },
+    {
+      "id": "net:99:unconnected-(U5-RA1-Pad18)",
+      "type": "net",
+      "name": "unconnected-(U5-RA1-Pad18)",
+      "code": "99"
+    },
+    {
+      "id": "net:100:unconnected-(U5-RA2-Pad1)",
+      "type": "net",
+      "name": "unconnected-(U5-RA2-Pad1)",
+      "code": "100"
+    },
+    {
+      "id": "net:101:unconnected-(U5-RA3-Pad2)",
+      "type": "net",
+      "name": "unconnected-(U5-RA3-Pad2)",
+      "code": "101"
+    },
+    {
+      "id": "net:102:unconnected-(U5-RB0-Pad6)",
+      "type": "net",
+      "name": "unconnected-(U5-RB0-Pad6)",
+      "code": "102"
+    },
+    {
+      "id": "net:103:unconnected-(U5-RB1-Pad7)",
+      "type": "net",
+      "name": "unconnected-(U5-RB1-Pad7)",
+      "code": "103"
+    },
+    {
+      "id": "net:104:unconnected-(U5-RB2-Pad8)",
+      "type": "net",
+      "name": "unconnected-(U5-RB2-Pad8)",
+      "code": "104"
+    },
+    {
+      "id": "net:105:unconnected-(U5-RB3-Pad9)",
+      "type": "net",
+      "name": "unconnected-(U5-RB3-Pad9)",
+      "code": "105"
+    },
+    {
+      "id": "net:106:unconnected-(U5-RB4-Pad10)",
+      "type": "net",
+      "name": "unconnected-(U5-RB4-Pad10)",
+      "code": "106"
+    },
+    {
+      "id": "net:107:unconnected-(U5-RB5-Pad11)",
+      "type": "net",
+      "name": "unconnected-(U5-RB5-Pad11)",
+      "code": "107"
+    },
+    {
+      "id": "net:108:unconnected-(U5-T0ckl-Pad3)",
+      "type": "net",
+      "name": "unconnected-(U5-T0ckl-Pad3)",
+      "code": "108"
+    },
+    {
+      "id": "net:109:unconnected-(U6-GP2-Pad5)",
+      "type": "net",
+      "name": "unconnected-(U6-GP2-Pad5)",
+      "code": "109"
+    },
+    {
+      "id": "net:110:unconnected-(U6-GP4/OSC2-Pad3)",
+      "type": "net",
+      "name": "unconnected-(U6-GP4/OSC2-Pad3)",
+      "code": "110"
+    },
+    {
+      "id": "net:111:unconnected-(U6-GP5/OSC1-Pad2)",
+      "type": "net",
+      "name": "unconnected-(U6-GP5/OSC1-Pad2)",
+      "code": "111"
+    },
+    {
+      "id": "block:NEEDS_REVIEW",
+      "type": "block",
+      "name": "NEEDS_REVIEW"
+    },
+    {
+      "id": "block:CONNECTOR",
+      "type": "block",
+      "name": "CONNECTOR"
+    },
+    {
+      "id": "block:MCU",
+      "type": "block",
+      "name": "MCU"
+    },
+    {
+      "id": "block:POWER",
+      "type": "block",
+      "name": "POWER"
+    }
+  ],
+  "edges": [
+    {
+      "source": "component:C1",
+      "target": "pin:C1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C1",
+      "target": "pin:C1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C2",
+      "target": "pin:C2:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C2",
+      "target": "pin:C2:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C3",
+      "target": "pin:C3:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C3",
+      "target": "pin:C3:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C4",
+      "target": "pin:C4:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C4",
+      "target": "pin:C4:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C5",
+      "target": "pin:C5:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C5",
+      "target": "pin:C5:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C9",
+      "target": "pin:C9:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C9",
+      "target": "pin:C9:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D1",
+      "target": "pin:D1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D1",
+      "target": "pin:D1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D2",
+      "target": "pin:D2:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D2",
+      "target": "pin:D2:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D3",
+      "target": "pin:D3:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D3",
+      "target": "pin:D3:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D4",
+      "target": "pin:D4:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D4",
+      "target": "pin:D4:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D5",
+      "target": "pin:D5:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D5",
+      "target": "pin:D5:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D6",
+      "target": "pin:D6:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D6",
+      "target": "pin:D6:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D7",
+      "target": "pin:D7:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D7",
+      "target": "pin:D7:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D8",
+      "target": "pin:D8:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D8",
+      "target": "pin:D8:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D9",
+      "target": "pin:D9:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D9",
+      "target": "pin:D9:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D10",
+      "target": "pin:D10:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D10",
+      "target": "pin:D10:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D11",
+      "target": "pin:D11:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D11",
+      "target": "pin:D11:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D12",
+      "target": "pin:D12:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:D12",
+      "target": "pin:D12:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:J1",
+      "target": "pin:J1:9",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:JP1",
+      "target": "pin:JP1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:JP1",
+      "target": "pin:JP1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:L1",
+      "target": "pin:L1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:L1",
+      "target": "pin:L1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P1",
+      "target": "pin:P1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P1",
+      "target": "pin:P1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q1",
+      "target": "pin:Q1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q1",
+      "target": "pin:Q1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q1",
+      "target": "pin:Q1:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q2",
+      "target": "pin:Q2:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q2",
+      "target": "pin:Q2:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q2",
+      "target": "pin:Q2:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q3",
+      "target": "pin:Q3:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q3",
+      "target": "pin:Q3:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:Q3",
+      "target": "pin:Q3:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R1",
+      "target": "pin:R1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R1",
+      "target": "pin:R1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R2",
+      "target": "pin:R2:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R2",
+      "target": "pin:R2:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R3",
+      "target": "pin:R3:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R3",
+      "target": "pin:R3:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R4",
+      "target": "pin:R4:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R4",
+      "target": "pin:R4:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R5",
+      "target": "pin:R5:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R5",
+      "target": "pin:R5:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R6",
+      "target": "pin:R6:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R6",
+      "target": "pin:R6:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R7",
+      "target": "pin:R7:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R7",
+      "target": "pin:R7:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R8",
+      "target": "pin:R8:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R8",
+      "target": "pin:R8:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R9",
+      "target": "pin:R9:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R9",
+      "target": "pin:R9:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R10",
+      "target": "pin:R10:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R10",
+      "target": "pin:R10:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R11",
+      "target": "pin:R11:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R11",
+      "target": "pin:R11:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R12",
+      "target": "pin:R12:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R12",
+      "target": "pin:R12:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R13",
+      "target": "pin:R13:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R13",
+      "target": "pin:R13:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R14",
+      "target": "pin:R14:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R14",
+      "target": "pin:R14:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R15",
+      "target": "pin:R15:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R15",
+      "target": "pin:R15:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R16",
+      "target": "pin:R16:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R16",
+      "target": "pin:R16:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R17",
+      "target": "pin:R17:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R17",
+      "target": "pin:R17:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R18",
+      "target": "pin:R18:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R18",
+      "target": "pin:R18:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R19",
+      "target": "pin:R19:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R19",
+      "target": "pin:R19:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R20",
+      "target": "pin:R20:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R20",
+      "target": "pin:R20:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R21",
+      "target": "pin:R21:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:R21",
+      "target": "pin:R21:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:RV1",
+      "target": "pin:RV1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:RV1",
+      "target": "pin:RV1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:RV1",
+      "target": "pin:RV1:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:9",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:10",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:11",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:12",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:13",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U2",
+      "target": "pin:U2:14",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U3",
+      "target": "pin:U3:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U3",
+      "target": "pin:U3:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U3",
+      "target": "pin:U3:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U4",
+      "target": "pin:U4:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C6",
+      "target": "pin:C6:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C6",
+      "target": "pin:C6:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C7",
+      "target": "pin:C7:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:C7",
+      "target": "pin:C7:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:9",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:10",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:11",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:12",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:13",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:14",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:15",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:16",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:17",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:18",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:19",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:20",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:21",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:22",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:23",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:24",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:25",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:26",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:27",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P2",
+      "target": "pin:P2:28",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:9",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:10",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:11",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:12",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:13",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:14",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:15",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:16",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:17",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:18",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:19",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:20",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:21",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:22",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:23",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:24",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:25",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:26",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:27",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:28",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:29",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:30",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:31",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:32",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:33",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:34",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:35",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:36",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:37",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:38",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:39",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:P3",
+      "target": "pin:P3:40",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U1",
+      "target": "pin:U1:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:9",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:10",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:11",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:12",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:13",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:14",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:15",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:16",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:17",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U5",
+      "target": "pin:U5:18",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:1",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:2",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:3",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:4",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:5",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:6",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:7",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "component:U6",
+      "target": "pin:U6:8",
+      "type": "HAS_PIN"
+    },
+    {
+      "source": "pin:P2:27",
+      "target": "net:1:/CLOCK-RB6",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:39",
+      "target": "net:1:/CLOCK-RB6",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R13:2",
+      "target": "net:1:/CLOCK-RB6",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:6",
+      "target": "net:1:/CLOCK-RB6",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:12",
+      "target": "net:1:/CLOCK-RB6",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:6",
+      "target": "net:1:/CLOCK-RB6",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:28",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:40",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R12:2",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:5",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:12",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:13",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:7",
+      "target": "net:2:/DATA-RB7",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:7",
+      "target": "net:3:/PC-CLOCK-OUT",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R5:1",
+      "target": "net:3:/PC-CLOCK-OUT",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R6:1",
+      "target": "net:3:/PC-CLOCK-OUT",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:8",
+      "target": "net:4:/PC-DATA-IN",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:11",
+      "target": "net:4:/PC-DATA-IN",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:4",
+      "target": "net:5:/PC-DATA-OUT",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R3:1",
+      "target": "net:5:/PC-DATA-OUT",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R4:1",
+      "target": "net:5:/PC-DATA-OUT",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:1",
+      "target": "net:6:/VPP/MCLR",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:1",
+      "target": "net:6:/VPP/MCLR",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R18:2",
+      "target": "net:6:/VPP/MCLR",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:4",
+      "target": "net:6:/VPP/MCLR",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:4",
+      "target": "net:6:/VPP/MCLR",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:3",
+      "target": "net:7:/VPP_ON",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R1:1",
+      "target": "net:7:/VPP_ON",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R2:1",
+      "target": "net:7:/VPP_ON",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C6:1",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C7:1",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:JP1:2",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:20",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:11",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:32",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q3:1",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R21:2",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:8",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:14",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:1",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C1:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C2:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C3:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C4:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C5:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C6:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C7:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D12:1",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D3:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D5:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D7:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D8:1",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D9:1",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:5",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P1:1",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:19",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:8",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:12",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:31",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:8",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q1:3",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R15:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R17:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R2:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R4:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R6:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:1",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:3",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:4",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:1",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:10",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:13",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:4",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:7",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U3:2",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:6",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:7",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:5",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:8",
+      "target": "net:9:GND",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C5:1",
+      "target": "net:10:Net-(C5-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R10:2",
+      "target": "net:10:Net-(C5-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D1:2",
+      "target": "net:11:Net-(D1-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P1:2",
+      "target": "net:11:Net-(D1-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C2:1",
+      "target": "net:12:Net-(D1-K)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D1:1",
+      "target": "net:12:Net-(D1-K)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U3:1",
+      "target": "net:12:Net-(D1-K)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D2:2",
+      "target": "net:13:Net-(D2-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D3:1",
+      "target": "net:13:Net-(D2-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R1:2",
+      "target": "net:13:Net-(D2-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:2",
+      "target": "net:13:Net-(D2-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D4:2",
+      "target": "net:14:Net-(D4-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D5:1",
+      "target": "net:14:Net-(D4-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R3:2",
+      "target": "net:14:Net-(D4-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:5",
+      "target": "net:14:Net-(D4-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D6:2",
+      "target": "net:15:Net-(D6-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D7:1",
+      "target": "net:15:Net-(D6-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R5:2",
+      "target": "net:15:Net-(D6-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:9",
+      "target": "net:15:Net-(D6-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D8:2",
+      "target": "net:16:Net-(D8-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R9:2",
+      "target": "net:16:Net-(D8-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D9:2",
+      "target": "net:17:Net-(D9-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R14:2",
+      "target": "net:17:Net-(D9-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D10:2",
+      "target": "net:18:Net-(D10-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:L1:1",
+      "target": "net:18:Net-(D10-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:8",
+      "target": "net:18:Net-(D10-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D11:2",
+      "target": "net:19:Net-(D11-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R19:1",
+      "target": "net:19:Net-(D11-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D11:1",
+      "target": "net:20:Net-(D11-K)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q1:1",
+      "target": "net:20:Net-(D11-K)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R11:1",
+      "target": "net:20:Net-(D11-K)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D12:2",
+      "target": "net:21:Net-(D12-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R21:1",
+      "target": "net:21:Net-(D12-A)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q1:2",
+      "target": "net:22:Net-(Q1-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R8:2",
+      "target": "net:22:Net-(Q1-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C9:2",
+      "target": "net:23:Net-(Q2-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q2:2",
+      "target": "net:23:Net-(Q2-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R11:2",
+      "target": "net:23:Net-(Q2-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R7:2",
+      "target": "net:23:Net-(Q2-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q2:1",
+      "target": "net:24:Net-(Q2-C)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R17:1",
+      "target": "net:24:Net-(Q2-C)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R18:1",
+      "target": "net:24:Net-(Q2-C)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R9:1",
+      "target": "net:24:Net-(Q2-C)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q3:2",
+      "target": "net:25:Net-(Q3-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R19:2",
+      "target": "net:25:Net-(Q3-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R20:2",
+      "target": "net:25:Net-(Q3-B)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R8:1",
+      "target": "net:26:Net-(R8-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:3",
+      "target": "net:26:Net-(R8-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R12:1",
+      "target": "net:27:Net-(R12-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:6",
+      "target": "net:27:Net-(R12-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R13:1",
+      "target": "net:28:Net-(R13-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:8",
+      "target": "net:28:Net-(R13-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R15:1",
+      "target": "net:29:Net-(R15-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:RV1:1",
+      "target": "net:29:Net-(R15-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R16:1",
+      "target": "net:30:Net-(R16-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:RV1:3",
+      "target": "net:30:Net-(R16-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:RV1:2",
+      "target": "net:31:Net-(U4-FB+)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:2",
+      "target": "net:31:Net-(U4-FB+)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C4:1",
+      "target": "net:32:Net-(U4-Vc)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R10:1",
+      "target": "net:32:Net-(U4-Vc)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:1",
+      "target": "net:32:Net-(U4-Vc)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C1:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D2:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D4:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D6:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:JP1:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:L1:2",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q3:3",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R14:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R20:1",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U2:14",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U3:3",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:5",
+      "target": "net:33:VCC",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C3:1",
+      "target": "net:34:VPP",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:C9:1",
+      "target": "net:34:VPP",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:D10:1",
+      "target": "net:34:VPP",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:Q2:3",
+      "target": "net:34:VPP",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R16:2",
+      "target": "net:34:VPP",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:R7:1",
+      "target": "net:34:VPP",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:6",
+      "target": "net:35:unconnected-(J1-P6-Pad6)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:9",
+      "target": "net:36:unconnected-(J1-P9-Pad9)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:1",
+      "target": "net:37:unconnected-(J1-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:J1:2",
+      "target": "net:38:unconnected-(J1-Pad2)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:2",
+      "target": "net:39:unconnected-(P2-Pad2)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:3",
+      "target": "net:40:unconnected-(P2-Pad3)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:4",
+      "target": "net:41:unconnected-(P2-Pad4)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:5",
+      "target": "net:42:unconnected-(P2-Pad5)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:6",
+      "target": "net:43:unconnected-(P2-Pad6)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:7",
+      "target": "net:44:unconnected-(P2-Pad7)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:9",
+      "target": "net:45:unconnected-(P2-Pad9)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:10",
+      "target": "net:46:unconnected-(P2-Pad10)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:11",
+      "target": "net:47:unconnected-(P2-Pad11)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:12",
+      "target": "net:48:unconnected-(P2-Pad12)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:13",
+      "target": "net:49:unconnected-(P2-Pad13)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:14",
+      "target": "net:50:unconnected-(P2-Pad14)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:15",
+      "target": "net:51:unconnected-(P2-Pad15)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:16",
+      "target": "net:52:unconnected-(P2-Pad16)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:17",
+      "target": "net:53:unconnected-(P2-Pad17)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:18",
+      "target": "net:54:unconnected-(P2-Pad18)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:21",
+      "target": "net:55:unconnected-(P2-Pad21)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:22",
+      "target": "net:56:unconnected-(P2-Pad22)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:23",
+      "target": "net:57:unconnected-(P2-Pad23)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:24",
+      "target": "net:58:unconnected-(P2-Pad24)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:25",
+      "target": "net:59:unconnected-(P2-Pad25)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P2:26",
+      "target": "net:60:unconnected-(P2-Pad26)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:2",
+      "target": "net:61:unconnected-(P3-Pad2)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:3",
+      "target": "net:62:unconnected-(P3-Pad3)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:4",
+      "target": "net:63:unconnected-(P3-Pad4)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:5",
+      "target": "net:64:unconnected-(P3-Pad5)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:6",
+      "target": "net:65:unconnected-(P3-Pad6)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:7",
+      "target": "net:66:unconnected-(P3-Pad7)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:9",
+      "target": "net:67:unconnected-(P3-Pad9)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:10",
+      "target": "net:68:unconnected-(P3-Pad10)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:13",
+      "target": "net:69:unconnected-(P3-Pad13)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:14",
+      "target": "net:70:unconnected-(P3-Pad14)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:15",
+      "target": "net:71:unconnected-(P3-Pad15)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:16",
+      "target": "net:72:unconnected-(P3-Pad16)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:17",
+      "target": "net:73:unconnected-(P3-Pad17)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:18",
+      "target": "net:74:unconnected-(P3-Pad18)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:19",
+      "target": "net:75:unconnected-(P3-Pad19)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:20",
+      "target": "net:76:unconnected-(P3-Pad20)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:21",
+      "target": "net:77:unconnected-(P3-Pad21)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:22",
+      "target": "net:78:unconnected-(P3-Pad22)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:23",
+      "target": "net:79:unconnected-(P3-Pad23)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:24",
+      "target": "net:80:unconnected-(P3-Pad24)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:25",
+      "target": "net:81:unconnected-(P3-Pad25)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:26",
+      "target": "net:82:unconnected-(P3-Pad26)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:27",
+      "target": "net:83:unconnected-(P3-Pad27)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:28",
+      "target": "net:84:unconnected-(P3-Pad28)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:29",
+      "target": "net:85:unconnected-(P3-Pad29)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:30",
+      "target": "net:86:unconnected-(P3-Pad30)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:33",
+      "target": "net:87:unconnected-(P3-Pad33)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:34",
+      "target": "net:88:unconnected-(P3-Pad34)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:35",
+      "target": "net:89:unconnected-(P3-Pad35)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:36",
+      "target": "net:90:unconnected-(P3-Pad36)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:37",
+      "target": "net:91:unconnected-(P3-Pad37)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:P3:38",
+      "target": "net:92:unconnected-(P3-Pad38)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U1:7",
+      "target": "net:93:unconnected-(U1-WP-Pad7)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:3",
+      "target": "net:94:unconnected-(U4-FB--Pad3)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U4:4",
+      "target": "net:95:unconnected-(U4-S/S-Pad4)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:16",
+      "target": "net:96:unconnected-(U5-OSC1/CLKI-Pad16)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:15",
+      "target": "net:97:unconnected-(U5-OSC2/CLKO-Pad15)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:17",
+      "target": "net:98:unconnected-(U5-RA0-Pad17)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:18",
+      "target": "net:99:unconnected-(U5-RA1-Pad18)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:1",
+      "target": "net:100:unconnected-(U5-RA2-Pad1)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:2",
+      "target": "net:101:unconnected-(U5-RA3-Pad2)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:6",
+      "target": "net:102:unconnected-(U5-RB0-Pad6)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:7",
+      "target": "net:103:unconnected-(U5-RB1-Pad7)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:8",
+      "target": "net:104:unconnected-(U5-RB2-Pad8)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:9",
+      "target": "net:105:unconnected-(U5-RB3-Pad9)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:10",
+      "target": "net:106:unconnected-(U5-RB4-Pad10)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:11",
+      "target": "net:107:unconnected-(U5-RB5-Pad11)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U5:3",
+      "target": "net:108:unconnected-(U5-T0ckl-Pad3)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:5",
+      "target": "net:109:unconnected-(U6-GP2-Pad5)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:3",
+      "target": "net:110:unconnected-(U6-GP4/OSC2-Pad3)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "pin:U6:2",
+      "target": "net:111:unconnected-(U6-GP5/OSC1-Pad2)",
+      "type": "CONNECTED_TO"
+    },
+    {
+      "source": "component:C1",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:C2",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:C3",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:C4",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:C5",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:C9",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D1",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D2",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D3",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D4",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D5",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D6",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D7",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D8",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D9",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D10",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D11",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:D12",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:J1",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:JP1",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:L1",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:P1",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P101",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P102",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P103",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P104",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P105",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P106",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:Q1",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:Q2",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:Q3",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R1",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R2",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R3",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R4",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R5",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R6",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R7",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R8",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R9",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R10",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R11",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R12",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R13",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R14",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R15",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R16",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R17",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R18",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R19",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R20",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:R21",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:RV1",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:U2",
+      "target": "block:MCU",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-MCU-001",
+        "Known microcontroller family/name pattern."
+      ]
+    },
+    {
+      "source": "component:U3",
+      "target": "block:POWER",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-PWR-001",
+        "Power-conversion or regulator naming pattern."
+      ]
+    },
+    {
+      "source": "component:U4",
+      "target": "block:MCU",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-MCU-001",
+        "Known microcontroller family/name pattern."
+      ]
+    },
+    {
+      "source": "component:C6",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:C7",
+      "target": "block:NEEDS_REVIEW",
+      "type": "BELONGS_TO",
+      "confidence": 0.0,
+      "evidence": [
+        "No configured classification rule matched"
+      ]
+    },
+    {
+      "source": "component:P2",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:P3",
+      "target": "block:CONNECTOR",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-CONN-001",
+        "Reference designator indicates connector."
+      ]
+    },
+    {
+      "source": "component:U1",
+      "target": "block:MCU",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-MCU-001",
+        "Known microcontroller family/name pattern."
+      ]
+    },
+    {
+      "source": "component:U5",
+      "target": "block:MCU",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-MCU-001",
+        "Known microcontroller family/name pattern."
+      ]
+    },
+    {
+      "source": "component:U6",
+      "target": "block:MCU",
+      "type": "BELONGS_TO",
+      "confidence": 0.75,
+      "evidence": [
+        "FB-MCU-001",
+        "Known microcontroller family/name pattern."
+      ]
+    },
+    {
+      "source": "component:U2",
+      "target": "net:33:VCC",
+      "type": "POWERED_BY",
+      "pin": "14"
+    },
+    {
+      "source": "component:U4",
+      "target": "net:33:VCC",
+      "type": "POWERED_BY",
+      "pin": "5"
+    },
+    {
+      "source": "component:U1",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "POWERED_BY",
+      "pin": "8"
+    },
+    {
+      "source": "component:U5",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "POWERED_BY",
+      "pin": "14"
+    },
+    {
+      "source": "component:U6",
+      "target": "net:8:/pic_sockets/VCC_PIC",
+      "type": "POWERED_BY",
+      "pin": "1"
+    }
+  ],
+  "node_count": 414,
+  "edge_count": 540
+}

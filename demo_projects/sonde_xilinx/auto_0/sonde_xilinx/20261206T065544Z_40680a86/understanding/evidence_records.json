@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "record_count": 67,
+  "records": [
+    {
+      "evidence_id": "EV-LIBRARY-C1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C1",
+      "description": "Component C1 (1uF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:CP",
+        "footprint": "Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C2",
+      "description": "Component C2 (100pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:C",
+        "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C3",
+      "description": "Component C3 (100pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:C",
+        "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C4",
+      "description": "Component C4 (100pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:C",
+        "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C5",
+      "description": "Component C5 (100pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:C",
+        "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-D1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "D1",
+      "description": "Component D1 (BAT46) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:DIODESCH",
+        "footprint": "Diode_THT:D_A-405_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-D2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "D2",
+      "description": "Component D2 (BAT46) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:DIODESCH",
+        "footprint": "Diode_THT:D_A-405_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J1",
+      "description": "Component J1 (DB25MALE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:DB25",
+        "footprint": "Connector_Dsub:DSUB-25_Male_EdgeMount_P2.77mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J2",
+      "description": "Component J2 (DB9MALE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:DB9",
+        "footprint": "Connector_Dsub:DSUB-9_Male_EdgeMount_P2.77mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P1",
+      "description": "Component P1 (CONN_6) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:CONN_6",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R1",
+      "description": "Component R1 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R2",
+      "description": "Component R2 (5,1K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R4",
+      "description": "Component R4 (47) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R5",
+      "description": "Component R5 (1K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R6",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R6",
+      "description": "Component R6 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R7",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R7",
+      "description": "Component R7 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R8",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R8",
+      "description": "Component R8 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R9",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R9",
+      "description": "Component R9 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R10",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R10",
+      "description": "Component R10 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R11",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R11",
+      "description": "Component R11 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R12",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R12",
+      "description": "Component R12 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R13",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R13",
+      "description": "Component R13 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R14",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R14",
+      "description": "Component R14 (100) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "sonde_xilinx:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U1",
+      "description": "Component U1 (74LS125) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "74LS125_1",
+        "footprint": "Package_DIP:DIP-14_W7.62mm_LongPads"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U2",
+      "description": "Component U2 (74LS125) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "74LS125_2",
+        "footprint": "Package_DIP:DIP-14_W7.62mm_LongPads"
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R11-C2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R11-C2",
+      "description": "RC_FILTER: R11 and C2 share signal net Net-(U1B-O); C2 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R11",
+          "C2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R14-C3",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R14-C3",
+      "description": "RC_FILTER: R14 and C3 share signal net Net-(U1A-O); C3 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R14",
+          "C3"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R2-C3",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R2-C3",
+      "description": "RC_FILTER: R2 and C3 share signal net Net-(U1A-O); C3 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R2",
+          "C3"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R13-C4",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R13-C4",
+      "description": "RC_FILTER: R13 and C4 share signal net Net-(U1D-O); C4 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R13",
+          "C4"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R12-C5",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R12-C5",
+      "description": "RC_FILTER: R12 and C5 share signal net Net-(U1C-O); C5 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R12",
+          "C5"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-DIST-VCC",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-DIST-VCC",
+      "description": "POWER_DISTRIBUTION: Power net VCC feeds 7 component(s): C1, D1, D2, R2, R5, U1, U2",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_DISTRIBUTION",
+        "components": [
+          "C1",
+          "D1",
+          "D2",
+          "R2",
+          "R5",
+          "U1",
+          "U2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-CAP-C1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-CAP-C1",
+      "description": "POWER_CAPACITOR: C1 is a capacitor between power and ground; Power net(s): VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_CAPACITOR",
+        "components": [
+          "C1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-REVPOL-D1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-REVPOL-D1",
+      "description": "REVERSE_POLARITY: D1 is a diode in series between power nets; Nets: Net-(D1-K), VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.6,
+      "requires_review": true,
+      "data": {
+        "kind": "REVERSE_POLARITY",
+        "components": [
+          "D1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-REVPOL-D2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-REVPOL-D2",
+      "description": "REVERSE_POLARITY: D2 is a diode in series between power nets; Nets: /PWR_3,3-5V, VCC",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.6,
+      "requires_review": true,
+      "data": {
+        "kind": "REVERSE_POLARITY",
+        "components": [
+          "D2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U1.14",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U1.14",
+      "description": "U1 pin 14 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U2.14",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U2.14",
+      "description": "U2 pin 14 (VCC) is power_in on VCC",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "VCC"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-GND",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "GND",
+      "description": "Ground net GND shared by 11 components",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "net": "GND",
+        "components": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "J1",
+          "J2",
+          "P1",
+          "R5",
+          "U1",
+          "U2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R11",
+          "C2"
+        ],
+        "nets": [
+          "Net-(U1B-O)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER-2",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R12",
+          "C5"
+        ],
+        "nets": [
+          "Net-(U1C-O)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER-3",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R13",
+          "C4"
+        ],
+        "nets": [
+          "Net-(U1D-O)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER-4",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R14",
+          "R2",
+          "C3"
+        ],
+        "nets": [
+          "Net-(U1A-O)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "C1"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-2",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "C2"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-3",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "C3"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-4",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "C4"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-5",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "C5"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-6",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "D1"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-7",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "D2"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-8",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "J1"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-9",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "J2"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-10",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "P1"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-11",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R1"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-12",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R10"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-13",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R11"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-14",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R12"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-15",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R13"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-16",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R14"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-17",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R2"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-18",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R4"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-19",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R5"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-20",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R6"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-21",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R7"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-22",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R8"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LIN_TRANSCEIVER-23",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LIN_TRANSCEIVER",
+      "description": "Topology LIN Transceiver matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "R9"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-REVERSE_POLARITY_PROTECTION",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "REVERSE_POLARITY_PROTECTION",
+      "description": "Topology Reverse Polarity Protection matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.6,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "D1"
+        ],
+        "nets": [
+          "Net-(D1-K)",
+          "VCC"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-REVERSE_POLARITY_PROTECTION-2",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "REVERSE_POLARITY_PROTECTION",
+      "description": "Topology Reverse Polarity Protection matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.6,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "D2"
+        ],
+        "nets": [
+          "/PWR_3,3-5V",
+          "VCC"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-VOLTAGE_DIVIDER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "VOLTAGE_DIVIDER",
+      "description": "Topology Voltage Divider matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R2",
+          "R5"
+        ],
+        "nets": [
+          "VCC"
+        ]
+      }
+    }
+  ]
+}

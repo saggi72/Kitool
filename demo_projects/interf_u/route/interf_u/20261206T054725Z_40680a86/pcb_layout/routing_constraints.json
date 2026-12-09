@@ -1,0 +1,5435 @@
+{
+  "schema_version": 1,
+  "net_classes": [
+    {
+      "net": "/8MH-OUT",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/ACK",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/AUTOFD-",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT0",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT1",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT2",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.F12 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT5",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BIT7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/BUST+",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/CLKLCA",
+      "classification": "CLOCK",
+      "evidence": [
+        "clock naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/CS1-",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D0",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.N2 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D1",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D2",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D5",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/D7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/DIR",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/DONE",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.L11 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/ENBBUF",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/ERROR-",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/INIT-",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/LED1",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.M3 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/LED2",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.F13 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA0",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA1",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA2",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA5",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.C13 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA8",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA9",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA10",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA11",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA12",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA13",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA14",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA15",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MA16",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MATCHL",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U2.19 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD0",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD1",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD2",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD5",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/MD7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/OE-",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A0",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A1",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A2",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A5",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A8",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A9",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A10",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-A11",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-AEN",
+      "classification": "DIGITAL",
+      "evidence": [
+        "BUS1.42 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB0",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB1",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB2",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB5",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-DB7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-IOR",
+      "classification": "DIGITAL",
+      "evidence": [
+        "BUS1.14 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-IOW",
+      "classification": "DIGITAL",
+      "evidence": [
+        "BUS1.13 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-RD",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-RST",
+      "classification": "DIGITAL",
+      "evidence": [
+        "BUS1.2 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PC-WR",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PE+",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PROG-",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF5",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF6",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF7",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF8",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF9",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF10",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/REF11",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RSTL",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/SEL_LPT",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/SLCT+",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/SLCTIN-",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/STROBE",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/WR-",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U9.A13 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/WR_REG",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "GND",
+      "classification": "GROUND",
+      "evidence": [
+        "ground net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "Net-(C3-Pad1)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(D1-A)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(D2-A)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U3-Y0)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U3-Y1)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U3-Y2)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U3-Y3)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U5-CS2)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U9-P/A3)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "VCC",
+      "classification": "POWER",
+      "evidence": [
+        "power net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "unconnected-(BUS1-+12V-Pad9)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1--5V-Pad5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1--12V-Pad7)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-ALE-Pad28)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA12-Pad50)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA13-Pad49)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA14-Pad48)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA15-Pad47)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA16-Pad46)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA17-Pad45)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA18-Pad44)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-BA19-Pad43)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-CLK-Pad20)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK0-Pad19)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK1-Pad17)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK2-Pad26)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK3-Pad15)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DRQ1-Pad18)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DRQ2-Pad6)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-DRQ3-Pad16)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-GND-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-INQ2-Pad4)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IO-Pad32)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IO_READY-Pad41)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ3-Pad25)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ4-Pad24)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ5-Pad23)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ6-Pad22)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ7-Pad21)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-MEM-Pad11)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-MEM-Pad12)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-OSC-Pad30)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-TC-Pad27)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(BUS1-UNUSED-Pad8)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(RR1-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U3-Y7-Pad11)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U8-I/O8-Pad8)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U8-I/O9-Pad9)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U8-I/O10-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadA1)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadA2)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadA3)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadB1)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadB10)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadB13)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadE2)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadE3)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadE11)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadJ3)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadJ11)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadK12)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadL5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadL9)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadM1)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadN12)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-P-PadN5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-P/D2-PadL6)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-P/RCLK/BSY/RDY-PadN3)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-PGCK4/A1-PadN1)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-TCK-PadB4)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-TDI-PadC5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-TDO-PadM2)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U9-TMS-PadB5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    }
+  ],
+  "requirements": [
+    {
+      "net": "/8MH-OUT",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/ACK",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/AUTOFD-",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT0",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT1",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT2",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT3",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT5",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BIT7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/BUST+",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/CLKLCA",
+      "classification": "CLOCK",
+      "priority": 5,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/CS1-",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D0",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D1",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D2",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D3",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D5",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/D7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/DIR",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/DONE",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/ENBBUF",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/ERROR-",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/INIT-",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/LED1",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/LED2",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA0",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA1",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA2",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA3",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA5",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA8",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA9",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA10",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA11",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA12",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA13",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA14",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA15",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MA16",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MATCHL",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD0",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD1",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD2",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD3",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD5",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/MD7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/OE-",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A0",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A1",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A2",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A3",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A5",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A8",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A9",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A10",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-A11",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-AEN",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB0",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB1",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB2",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB3",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB5",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-DB7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-IOR",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-IOW",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-RD",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-RST",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PC-WR",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PE+",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/PROG-",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF4",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF5",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF6",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF7",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF8",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF9",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF10",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/REF11",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/RSTL",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/SEL_LPT",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/SLCT+",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/SLCTIN-",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/STROBE",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/WR-",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/WR_REG",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "GND",
+      "classification": "GROUND",
+      "priority": 9,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(C3-Pad1)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(D1-A)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(D2-A)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(U3-Y0)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(U3-Y1)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(U3-Y2)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(U3-Y3)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(U5-CS2)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "Net-(U9-P/A3)",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "VCC",
+      "classification": "POWER",
+      "priority": 3,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-+12V-Pad9)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1--5V-Pad5)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1--12V-Pad7)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-ALE-Pad28)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA12-Pad50)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA13-Pad49)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA14-Pad48)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA15-Pad47)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA16-Pad46)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA17-Pad45)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA18-Pad44)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-BA19-Pad43)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-CLK-Pad20)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK0-Pad19)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK1-Pad17)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK2-Pad26)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DACK3-Pad15)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DRQ1-Pad18)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DRQ2-Pad6)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-DRQ3-Pad16)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-GND-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-INQ2-Pad4)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IO-Pad32)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IO_READY-Pad41)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ3-Pad25)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ4-Pad24)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ5-Pad23)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ6-Pad22)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-IRQ7-Pad21)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-MEM-Pad11)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-MEM-Pad12)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-OSC-Pad30)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-TC-Pad27)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(BUS1-UNUSED-Pad8)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(RR1-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U3-Y7-Pad11)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U8-I/O8-Pad8)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U8-I/O9-Pad9)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U8-I/O10-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadA1)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadA2)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadA3)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadB1)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadB10)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadB13)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadE2)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadE3)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadE11)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadJ3)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadJ11)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadK12)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadL5)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadL9)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadM1)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-NC-PadN12)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-P-PadN5)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-P/D2-PadL6)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-P/RCLK/BSY/RDY-PadN3)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-PGCK4/A1-PadN1)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-TCK-PadB4)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-TDI-PadC5)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-TDO-PadM2)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U9-TMS-PadB5)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.4,
+      "preferred_width_mm": 0.4,
+      "max_width_mm": null,
+      "clearance_mm": 0.254,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    }
+  ],
+  "relationships": [
+    {
+      "net": "/8MH-OUT",
+      "source_component": "R2",
+      "source_pin": "1",
+      "target_component": "U9",
+      "target_pin": "K1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/ACK",
+      "source_component": "P1",
+      "source_pin": "10",
+      "target_component": "U9",
+      "target_pin": "K13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/AUTOFD-",
+      "source_component": "P1",
+      "source_pin": "14",
+      "target_component": "U9",
+      "target_pin": "C12",
+      "priority": 4,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT0",
+      "source_component": "P1",
+      "source_pin": "2",
+      "target_component": "U9",
+      "target_pin": "D12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT1",
+      "source_component": "P1",
+      "source_pin": "3",
+      "target_component": "U9",
+      "target_pin": "E13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT2",
+      "source_component": "P1",
+      "source_pin": "4",
+      "target_component": "U9",
+      "target_pin": "F12",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT3",
+      "source_component": "P1",
+      "source_pin": "5",
+      "target_component": "U9",
+      "target_pin": "G13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT4",
+      "source_component": "P1",
+      "source_pin": "6",
+      "target_component": "U9",
+      "target_pin": "H13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT5",
+      "source_component": "P1",
+      "source_pin": "7",
+      "target_component": "U9",
+      "target_pin": "H12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT6",
+      "source_component": "P1",
+      "source_pin": "8",
+      "target_component": "U9",
+      "target_pin": "J13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BIT7",
+      "source_component": "P1",
+      "source_pin": "9",
+      "target_component": "U9",
+      "target_pin": "H11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/BUST+",
+      "source_component": "P1",
+      "source_pin": "11",
+      "target_component": "U9",
+      "target_pin": "J12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/CLKLCA",
+      "source_component": "U8",
+      "source_pin": "16",
+      "target_component": "U9",
+      "target_pin": "L4",
+      "priority": 5,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/CS1-",
+      "source_component": "U5",
+      "source_pin": "22",
+      "target_component": "U9",
+      "target_pin": "A10",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D0",
+      "source_component": "U1",
+      "source_pin": "18",
+      "target_component": "U8",
+      "target_pin": "21",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D1",
+      "source_component": "U1",
+      "source_pin": "17",
+      "target_component": "U9",
+      "target_pin": "N8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D2",
+      "source_component": "U1",
+      "source_pin": "16",
+      "target_component": "U9",
+      "target_pin": "N9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D3",
+      "source_component": "U1",
+      "source_pin": "15",
+      "target_component": "U9",
+      "target_pin": "M9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D4",
+      "source_component": "U1",
+      "source_pin": "14",
+      "target_component": "U9",
+      "target_pin": "M10",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D5",
+      "source_component": "U1",
+      "source_pin": "13",
+      "target_component": "U9",
+      "target_pin": "N11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D6",
+      "source_component": "U1",
+      "source_pin": "12",
+      "target_component": "U9",
+      "target_pin": "M11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/D7",
+      "source_component": "U1",
+      "source_pin": "11",
+      "target_component": "U9",
+      "target_pin": "L12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/DIR",
+      "source_component": "U1",
+      "source_pin": "1",
+      "target_component": "U8",
+      "target_pin": "17",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/DONE",
+      "source_component": "U8",
+      "source_pin": "20",
+      "target_component": "U9",
+      "target_pin": "L11",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/ENBBUF",
+      "source_component": "U1",
+      "source_pin": "19",
+      "target_component": "U8",
+      "target_pin": "22",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/ERROR-",
+      "source_component": "P1",
+      "source_pin": "15",
+      "target_component": "U9",
+      "target_pin": "D13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/INIT-",
+      "source_component": "P1",
+      "source_pin": "16",
+      "target_component": "U9",
+      "target_pin": "E12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/LED1",
+      "source_component": "R4",
+      "source_pin": "2",
+      "target_component": "U9",
+      "target_pin": "M3",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/LED2",
+      "source_component": "R5",
+      "source_pin": "2",
+      "target_component": "U9",
+      "target_pin": "F13",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA0",
+      "source_component": "U5",
+      "source_pin": "12",
+      "target_component": "U9",
+      "target_pin": "A11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA1",
+      "source_component": "U5",
+      "source_pin": "11",
+      "target_component": "U9",
+      "target_pin": "B2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA2",
+      "source_component": "U5",
+      "source_pin": "10",
+      "target_component": "U9",
+      "target_pin": "D3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA3",
+      "source_component": "U5",
+      "source_pin": "9",
+      "target_component": "U9",
+      "target_pin": "C2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA4",
+      "source_component": "U5",
+      "source_pin": "8",
+      "target_component": "U9",
+      "target_pin": "E1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA5",
+      "source_component": "U5",
+      "source_pin": "7",
+      "target_component": "U9",
+      "target_pin": "C13",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA6",
+      "source_component": "U5",
+      "source_pin": "6",
+      "target_component": "U9",
+      "target_pin": "F2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA7",
+      "source_component": "U5",
+      "source_pin": "5",
+      "target_component": "U9",
+      "target_pin": "B3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA8",
+      "source_component": "U5",
+      "source_pin": "27",
+      "target_component": "U9",
+      "target_pin": "G1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA9",
+      "source_component": "U5",
+      "source_pin": "26",
+      "target_component": "U9",
+      "target_pin": "A4",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA10",
+      "source_component": "U5",
+      "source_pin": "23",
+      "target_component": "U9",
+      "target_pin": "C9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA11",
+      "source_component": "U5",
+      "source_pin": "25",
+      "target_component": "U9",
+      "target_pin": "D2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA12",
+      "source_component": "U5",
+      "source_pin": "4",
+      "target_component": "U9",
+      "target_pin": "F3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA13",
+      "source_component": "U5",
+      "source_pin": "28",
+      "target_component": "U9",
+      "target_pin": "C1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA14",
+      "source_component": "U5",
+      "source_pin": "3",
+      "target_component": "U9",
+      "target_pin": "D1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA15",
+      "source_component": "U5",
+      "source_pin": "31",
+      "target_component": "U9",
+      "target_pin": "F1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MA16",
+      "source_component": "U5",
+      "source_pin": "2",
+      "target_component": "U9",
+      "target_pin": "C8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MATCHL",
+      "source_component": "U2",
+      "source_pin": "19",
+      "target_component": "U8",
+      "target_pin": "2",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD0",
+      "source_component": "U5",
+      "source_pin": "13",
+      "target_component": "U9",
+      "target_pin": "C6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD1",
+      "source_component": "U5",
+      "source_pin": "14",
+      "target_component": "U9",
+      "target_pin": "A5",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD2",
+      "source_component": "U5",
+      "source_pin": "15",
+      "target_component": "U9",
+      "target_pin": "B6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD3",
+      "source_component": "U5",
+      "source_pin": "17",
+      "target_component": "U9",
+      "target_pin": "A6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD4",
+      "source_component": "U5",
+      "source_pin": "18",
+      "target_component": "U9",
+      "target_pin": "A7",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD5",
+      "source_component": "U5",
+      "source_pin": "19",
+      "target_component": "U9",
+      "target_pin": "A8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD6",
+      "source_component": "U5",
+      "source_pin": "20",
+      "target_component": "U9",
+      "target_pin": "A9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/MD7",
+      "source_component": "U5",
+      "source_pin": "21",
+      "target_component": "U9",
+      "target_pin": "B8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/OE-",
+      "source_component": "U5",
+      "source_pin": "24",
+      "target_component": "U9",
+      "target_pin": "B9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A0",
+      "source_component": "BUS1",
+      "source_pin": "62",
+      "target_component": "U3",
+      "target_pin": "3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A1",
+      "source_component": "BUS1",
+      "source_pin": "61",
+      "target_component": "U3",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A2",
+      "source_component": "BUS1",
+      "source_pin": "60",
+      "target_component": "U3",
+      "target_pin": "4",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A3",
+      "source_component": "BUS1",
+      "source_pin": "59",
+      "target_component": "U3",
+      "target_pin": "5",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A4",
+      "source_component": "BUS1",
+      "source_pin": "58",
+      "target_component": "U2",
+      "target_pin": "17",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A5",
+      "source_component": "BUS1",
+      "source_pin": "57",
+      "target_component": "U2",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A6",
+      "source_component": "BUS1",
+      "source_pin": "56",
+      "target_component": "U2",
+      "target_pin": "15",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A7",
+      "source_component": "BUS1",
+      "source_pin": "55",
+      "target_component": "U2",
+      "target_pin": "13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A8",
+      "source_component": "BUS1",
+      "source_pin": "54",
+      "target_component": "U2",
+      "target_pin": "4",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A9",
+      "source_component": "BUS1",
+      "source_pin": "53",
+      "target_component": "U2",
+      "target_pin": "6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A10",
+      "source_component": "BUS1",
+      "source_pin": "52",
+      "target_component": "U2",
+      "target_pin": "11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-A11",
+      "source_component": "BUS1",
+      "source_pin": "51",
+      "target_component": "U2",
+      "target_pin": "8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-AEN",
+      "source_component": "BUS1",
+      "source_pin": "42",
+      "target_component": "U2",
+      "target_pin": "1",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB0",
+      "source_component": "BUS1",
+      "source_pin": "40",
+      "target_component": "U1",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB1",
+      "source_component": "BUS1",
+      "source_pin": "39",
+      "target_component": "U1",
+      "target_pin": "3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB2",
+      "source_component": "BUS1",
+      "source_pin": "38",
+      "target_component": "U1",
+      "target_pin": "4",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB3",
+      "source_component": "BUS1",
+      "source_pin": "37",
+      "target_component": "U1",
+      "target_pin": "5",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB4",
+      "source_component": "BUS1",
+      "source_pin": "36",
+      "target_component": "U1",
+      "target_pin": "6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB5",
+      "source_component": "BUS1",
+      "source_pin": "35",
+      "target_component": "U1",
+      "target_pin": "7",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB6",
+      "source_component": "BUS1",
+      "source_pin": "34",
+      "target_component": "U1",
+      "target_pin": "8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-DB7",
+      "source_component": "BUS1",
+      "source_pin": "33",
+      "target_component": "U1",
+      "target_pin": "9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-IOR",
+      "source_component": "BUS1",
+      "source_pin": "14",
+      "target_component": "U3",
+      "target_pin": "7",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-IOW",
+      "source_component": "BUS1",
+      "source_pin": "13",
+      "target_component": "U3",
+      "target_pin": "6",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-RD",
+      "source_component": "U3",
+      "source_pin": "13",
+      "target_component": "U8",
+      "target_pin": "14",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-RST",
+      "source_component": "BUS1",
+      "source_pin": "2",
+      "target_component": "U3",
+      "target_pin": "8",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PC-WR",
+      "source_component": "U3",
+      "source_pin": "14",
+      "target_component": "U8",
+      "target_pin": "7",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PE+",
+      "source_component": "P1",
+      "source_pin": "12",
+      "target_component": "U9",
+      "target_pin": "L13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/PROG-",
+      "source_component": "U8",
+      "source_pin": "19",
+      "target_component": "U9",
+      "target_pin": "M12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF4",
+      "source_component": "JP1",
+      "source_pin": "14",
+      "target_component": "RR1",
+      "target_pin": "3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF5",
+      "source_component": "JP1",
+      "source_pin": "16",
+      "target_component": "RR1",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF6",
+      "source_component": "JP1",
+      "source_pin": "10",
+      "target_component": "RR1",
+      "target_pin": "5",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF7",
+      "source_component": "JP1",
+      "source_pin": "6",
+      "target_component": "RR1",
+      "target_pin": "7",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF8",
+      "source_component": "JP1",
+      "source_pin": "12",
+      "target_component": "RR1",
+      "target_pin": "4",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF9",
+      "source_component": "JP1",
+      "source_pin": "8",
+      "target_component": "RR1",
+      "target_pin": "6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF10",
+      "source_component": "JP1",
+      "source_pin": "2",
+      "target_component": "RR1",
+      "target_pin": "9",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/REF11",
+      "source_component": "JP1",
+      "source_pin": "4",
+      "target_component": "RR1",
+      "target_pin": "8",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/RSTL",
+      "source_component": "U3",
+      "source_pin": "12",
+      "target_component": "U8",
+      "target_pin": "11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/SEL_LPT",
+      "source_component": "U8",
+      "source_pin": "18",
+      "target_component": "U9",
+      "target_pin": "L2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/SLCT+",
+      "source_component": "P1",
+      "source_pin": "13",
+      "target_component": "U9",
+      "target_pin": "N13",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/SLCTIN-",
+      "source_component": "P1",
+      "source_pin": "17",
+      "target_component": "U9",
+      "target_pin": "F11",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/STROBE",
+      "source_component": "P1",
+      "source_pin": "1",
+      "target_component": "U9",
+      "target_pin": "A12",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/WR-",
+      "source_component": "U5",
+      "source_pin": "29",
+      "target_component": "U9",
+      "target_pin": "A13",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/WR_REG",
+      "source_component": "U8",
+      "source_pin": "13",
+      "target_component": "U8",
+      "target_pin": "15",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "GND",
+      "source_component": "BUS1",
+      "source_pin": "1",
+      "target_component": "BUS1",
+      "target_pin": "31",
+      "priority": 9,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(C3-Pad1)",
+      "source_component": "C3",
+      "source_pin": "1",
+      "target_component": "R1",
+      "target_pin": "1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(D1-A)",
+      "source_component": "D1",
+      "source_pin": "2",
+      "target_component": "R4",
+      "target_pin": "1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(D2-A)",
+      "source_component": "D2",
+      "source_pin": "2",
+      "target_component": "R5",
+      "target_pin": "1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(U3-Y0)",
+      "source_component": "U3",
+      "source_pin": "18",
+      "target_component": "U8",
+      "target_pin": "3",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(U3-Y1)",
+      "source_component": "U3",
+      "source_pin": "17",
+      "target_component": "U8",
+      "target_pin": "4",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(U3-Y2)",
+      "source_component": "U3",
+      "source_pin": "16",
+      "target_component": "U8",
+      "target_pin": "5",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(U3-Y3)",
+      "source_component": "U3",
+      "source_pin": "15",
+      "target_component": "U8",
+      "target_pin": "6",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(U5-CS2)",
+      "source_component": "R3",
+      "source_pin": "1",
+      "target_component": "U5",
+      "target_pin": "30",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "Net-(U9-P/A3)",
+      "source_component": "C2",
+      "source_pin": "1",
+      "target_component": "R1",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "VCC",
+      "source_component": "BUS1",
+      "source_pin": "29",
+      "target_component": "BUS1",
+      "target_pin": "3",
+      "priority": 3,
+      "preferred_corridor": "",
+      "zones": []
+    }
+  ],
+  "undefined_count": 0
+}

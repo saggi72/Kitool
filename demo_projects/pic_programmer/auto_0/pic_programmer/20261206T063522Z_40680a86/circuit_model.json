@@ -1,0 +1,7566 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "pic_programmer",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\pic_programmer\\pic_programmer.kicad_sch",
+    "schematic_sha256": "e5464cb02c5a045d8faea8568ad21a68f89e803c07d0901a41114d30bce60618",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T06:29:48.609488+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "100µF",
+      "footprint": "Capacitor_THT:CP_Axial_L18.0mm_D6.5mm_P25.00mm_Horizontal",
+      "library_id": "pic_programmer:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "CP* Elko* TantalC* C*elec c_elec* SMD*_Pol"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "220uF",
+      "footprint": "Capacitor_THT:CP_Axial_L18.0mm_D6.5mm_P25.00mm_Horizontal",
+      "library_id": "pic_programmer:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "CP* Elko* TantalC* C*elec c_elec* SMD*_Pol"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "22uF/25V",
+      "footprint": "Capacitor_THT:C_Axial_L12.0mm_D6.5mm_P20.00mm_Horizontal",
+      "library_id": "pic_programmer:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "CP* Elko* TantalC* C*elec c_elec* SMD*_Pol"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "0",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U4-Vc)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "10nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(C5-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "220nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "1N4004",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P12.70mm_Horizontal",
+      "library_id": "pic_programmer:D",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "Diode_* D-Pak_TO252AA *SingleDiode *_Diode_* *SingleDiode*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D1-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D4",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D5",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D6",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D7",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D8",
+      "value": "RED-LED",
+      "footprint": "LED_THT:LED_D5.0mm",
+      "library_id": "pic_programmer:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "LED-3MM LED-5MM LED-10MM LED-0603 LED-0805 LED-1206 LEDV"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D8-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D9",
+      "value": "GREEN-LED",
+      "footprint": "LED_THT:LED_D5.0mm",
+      "library_id": "pic_programmer:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "LED-3MM LED-5MM LED-10MM LED-0603 LED-0805 LED-1206 LEDV"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D9-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D10",
+      "value": "SCHOTTKY",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P12.70mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D10-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D11",
+      "value": "BAT43",
+      "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "library_id": "pic_programmer:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "D-Pak_TO252AA Diode_* *SingleDiode *SingleDiode* *_Diode_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(D11-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D11-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D12",
+      "value": "YELLOW-LED",
+      "footprint": "LED_THT:LED_D5.0mm",
+      "library_id": "pic_programmer:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "LED-3MM LED-5MM LED-10MM LED-0603 LED-0805 LED-1206 LEDV"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(D12-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "DB9-FEMAL",
+      "footprint": "Connector_Dsub:DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm",
+      "library_id": "pic_programmer:DB9",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "DB9*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "/VPP_ON",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "P6",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "P7",
+          "electrical_type": "passive",
+          "net": "/PC-CLOCK-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "P8",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-IN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "P9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "JP1",
+      "value": "JUMPER",
+      "footprint": "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm",
+      "library_id": "pic_programmer:JUMPER",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "L1",
+      "value": "22uH",
+      "footprint": "Inductor_THT:L_Radial_D7.8mm_P5.00mm_Fastron_07HCP",
+      "library_id": "pic_programmer:INDUCTOR",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(D10-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "CONN_2",
+      "footprint": "TerminalBlock_Altech:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "pic_programmer:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "Net-(D1-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P101",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P102",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P103",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P104",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P105",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P106",
+      "value": "CONN_1",
+      "footprint": "MountingHole:MountingHole_4.3mm_M4",
+      "library_id": "pic_programmer:MOUNTING_HOLE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "exclude_from_bom": "",
+        "ki_fp_filters": "*Hole*"
+      },
+      "pins": [],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "Q1",
+      "value": "BC237",
+      "footprint": "footprints:TO-92",
+      "library_id": "pic_programmer:BC237",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "Net-(D11-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "Net-(Q1-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "Q2",
+      "value": "BC307",
+      "footprint": "footprints:TO-92",
+      "library_id": "pic_programmer:BC307",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "Q3",
+      "value": "BC307",
+      "footprint": "footprints:TO-92",
+      "library_id": "pic_programmer:BC307",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "Net-(Q3-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VPP_ON",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VPP_ON",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-DATA-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-CLOCK-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/PC-CLOCK-OUT",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R7",
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R8",
+      "value": "1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R8-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q1-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R9",
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D8-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R10",
+      "value": "5,1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U4-Vc)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(C5-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R11",
+      "value": "22K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D11-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R12",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R12-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R13",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R13-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R14",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D9-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R15",
+      "value": "6.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R15-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R16",
+      "value": "62K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(R16-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VPP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R17",
+      "value": "22K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R18",
+      "value": "220",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q2-C)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R19",
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D11-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q3-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R20",
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(Q3-B)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R21",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "pic_programmer:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(D12-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "RV1",
+      "value": "1K",
+      "footprint": "footprints:RV2X4",
+      "library_id": "pic_programmer:POT",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "Net-(R15-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "Net-(U4-FB+)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": "Net-(R16-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "74HC125",
+      "footprint": "Package_DIP:DIP-14_W7.62mm_LongPads",
+      "library_id": "pic_programmer:74LS125",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch",
+        "ki_fp_filters": "DIP?14*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "input",
+          "net": "Net-(D2-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "Net-(R8-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "",
+          "electrical_type": "input",
+          "net": "Net-(D4-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "Net-(R12-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "Net-(R13-Pad1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "",
+          "electrical_type": "input",
+          "net": "Net-(D6-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "",
+          "electrical_type": "tri_state",
+          "net": "/PC-DATA-IN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "",
+          "electrical_type": "input",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U3",
+      "value": "7805",
+      "footprint": "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown",
+      "library_id": "pic_programmer:7805",
+      "datasheet": "www.st.com/resource/en/datasheet/l78.pdf",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VI",
+          "electrical_type": "input",
+          "net": "Net-(D1-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "VO",
+          "electrical_type": "power_out",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_CONVERSION"
+      ],
+      "functional_blocks": [
+        "DC_DC_CONVERTER"
+      ]
+    },
+    {
+      "reference": "U4",
+      "value": "LT1373",
+      "footprint": "Package_DIP:DIP-8_W7.62mm_LongPads",
+      "library_id": "pic_programmer:LT1373",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_programmer",
+        "Sheetfile": "pic_programmer.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Vc",
+          "electrical_type": "input",
+          "net": "Net-(U4-Vc)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "FB+",
+          "electrical_type": "input",
+          "net": "Net-(U4-FB+)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "FB-",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "S/S",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "Vin",
+          "electrical_type": "power_in",
+          "net": "VCC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "GND_S",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "Vsw",
+          "electrical_type": "input",
+          "net": "Net-(D10-A)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C6",
+      "value": "100nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "100nF",
+      "footprint": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "pic_programmer:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "P2",
+      "value": "SUPP28",
+      "footprint": "Package_DIP:DIP-28_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:SUPP28",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "13",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "14",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "15",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "16",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "17",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "18",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "19",
+          "name": "19",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "20",
+          "name": "20",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "21",
+          "name": "21",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "22",
+          "name": "22",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "23",
+          "name": "23",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "24",
+          "name": "24",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "25",
+          "name": "25",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "26",
+          "name": "26",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "27",
+          "name": "27",
+          "electrical_type": "passive",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "28",
+          "name": "28",
+          "electrical_type": "passive",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "P3",
+      "value": "SUPP40",
+      "footprint": "footprints:40tex-Ell600",
+      "library_id": "pic_programmer:SUPP40",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "13",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "14",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "15",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "16",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "17",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "18",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "19",
+          "name": "19",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "20",
+          "name": "20",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "21",
+          "name": "21",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "22",
+          "name": "22",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "23",
+          "name": "23",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "24",
+          "name": "24",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "25",
+          "name": "25",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "26",
+          "name": "26",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "27",
+          "name": "27",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "28",
+          "name": "28",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "29",
+          "name": "29",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "30",
+          "name": "30",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "31",
+          "name": "31",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "32",
+          "name": "32",
+          "electrical_type": "passive",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "33",
+          "name": "33",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "34",
+          "name": "34",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "35",
+          "name": "35",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "36",
+          "name": "36",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "37",
+          "name": "37",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "38",
+          "name": "38",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "39",
+          "name": "39",
+          "electrical_type": "passive",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "40",
+          "name": "40",
+          "electrical_type": "passive",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "24Cxx",
+      "footprint": "Package_DIP:DIP-8_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:24C16",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A0",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A1",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "A2",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "SDA",
+          "electrical_type": "bidirectional",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "SCL",
+          "electrical_type": "input",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "WP",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U5",
+      "value": "PIC_18_PINS",
+      "footprint": "Package_DIP:DIP-18_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:PIC16F54",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "RA2",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "RA3",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "T0ckl",
+          "electrical_type": "output",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "MCLR",
+          "electrical_type": "input",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "VSS",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "RB0",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "RB1",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "RB2",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "RB3",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "10",
+          "name": "RB4",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "11",
+          "name": "RB5",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "12",
+          "name": "ICSPC/RB6",
+          "electrical_type": "bidirectional",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "13",
+          "name": "ICSPD/RB7",
+          "electrical_type": "bidirectional",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "14",
+          "name": "VDD",
+          "electrical_type": "power_in",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "15",
+          "name": "OSC2/CLKO",
+          "electrical_type": "output",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "16",
+          "name": "OSC1/CLKI",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "17",
+          "name": "RA0",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "18",
+          "name": "RA1",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "MCU",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "MCU",
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "U6",
+      "value": "PIC_8_PINS",
+      "footprint": "Package_DIP:DIP-8_W7.62mm_Socket_LongPads",
+      "library_id": "pic_programmer:PIC12C508A",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "pic_sockets",
+        "Sheetfile": "pic_sockets.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VDD",
+          "electrical_type": "power_in",
+          "net": "/pic_sockets/VCC_PIC",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "GP5/OSC1",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "GP4/OSC2",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "GP3/MCLR",
+          "electrical_type": "input",
+          "net": "/VPP/MCLR",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "GP2",
+          "electrical_type": "input",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "GP1",
+          "electrical_type": "input",
+          "net": "/CLOCK-RB6",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "GP0",
+          "electrical_type": "input",
+          "net": "/DATA-RB7",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "VSS",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    }
+  ],
+  "connectivity": {
+    "nets": [
+      {
+        "name": "/CLOCK-RB6",
+        "code": "1",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "27",
+            "pinfunction": "27_27",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "39",
+            "pinfunction": "39_39",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R13",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "6",
+            "pinfunction": "SCL_6",
+            "pintype": "input"
+          },
+          {
+            "reference": "U5",
+            "pin": "12",
+            "pinfunction": "ICSPC/RB6_12",
+            "pintype": "bidirectional"
+          },
+          {
+            "reference": "U6",
+            "pin": "6",
+            "pinfunction": "GP1_6",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "/DATA-RB7",
+        "code": "2",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "28",
+            "pinfunction": "28_28",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "40",
+            "pinfunction": "40_40",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R12",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "5",
+            "pinfunction": "SDA_5",
+            "pintype": "bidirectional"
+          },
+          {
+            "reference": "U2",
+            "pin": "12",
+            "pinfunction": "",
+            "pintype": "input"
+          },
+          {
+            "reference": "U5",
+            "pin": "13",
+            "pinfunction": "ICSPD/RB7_13",
+            "pintype": "bidirectional"
+          },
+          {
+            "reference": "U6",
+            "pin": "7",
+            "pinfunction": "GP0_7",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "/PC-CLOCK-OUT",
+        "code": "3",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "7",
+            "pinfunction": "P7_7",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R5",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R6",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/PC-DATA-IN",
+        "code": "4",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "8",
+            "pinfunction": "P8_8",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "11",
+            "pinfunction": "",
+            "pintype": "tri_state"
+          }
+        ]
+      },
+      {
+        "name": "/PC-DATA-OUT",
+        "code": "5",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "4",
+            "pinfunction": "4_4",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R3",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R4",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/VPP/MCLR",
+        "code": "6",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R18",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U5",
+            "pin": "4",
+            "pinfunction": "MCLR_4",
+            "pintype": "input"
+          },
+          {
+            "reference": "U6",
+            "pin": "4",
+            "pinfunction": "GP3/MCLR_4",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "/VPP_ON",
+        "code": "7",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "3",
+            "pinfunction": "3_3",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/pic_sockets/VCC_PIC",
+        "code": "8",
+        "nodes": [
+          {
+            "reference": "C6",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C7",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "JP1",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P2",
+            "pin": "20",
+            "pinfunction": "20_20",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "11",
+            "pinfunction": "11_11",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "32",
+            "pinfunction": "32_32",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q3",
+            "pin": "1",
+            "pinfunction": "C_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R21",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "8",
+            "pinfunction": "VCC_8",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U5",
+            "pin": "14",
+            "pinfunction": "VDD_14",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U6",
+            "pin": "1",
+            "pinfunction": "VDD_1",
+            "pintype": "power_in"
+          }
+        ]
+      },
+      {
+        "name": "GND",
+        "code": "9",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C3",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C4",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C5",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C6",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C7",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D12",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D3",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D5",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D7",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D8",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D9",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J1",
+            "pin": "5",
+            "pinfunction": "5_5",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P1",
+            "pin": "1",
+            "pinfunction": "P1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P2",
+            "pin": "19",
+            "pinfunction": "19_19",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P2",
+            "pin": "8",
+            "pinfunction": "8_8",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "12",
+            "pinfunction": "12_12",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "31",
+            "pinfunction": "31_31",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "8",
+            "pinfunction": "8_8",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q1",
+            "pin": "3",
+            "pinfunction": "E_3",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R15",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R17",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R4",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R6",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "1",
+            "pinfunction": "A0_1",
+            "pintype": "input"
+          },
+          {
+            "reference": "U1",
+            "pin": "2",
+            "pinfunction": "A1_2",
+            "pintype": "input"
+          },
+          {
+            "reference": "U1",
+            "pin": "3",
+            "pinfunction": "A2_3",
+            "pintype": "input"
+          },
+          {
+            "reference": "U1",
+            "pin": "4",
+            "pinfunction": "GND_4",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "input"
+          },
+          {
+            "reference": "U2",
+            "pin": "10",
+            "pinfunction": "",
+            "pintype": "input"
+          },
+          {
+            "reference": "U2",
+            "pin": "13",
+            "pinfunction": "",
+            "pintype": "input"
+          },
+          {
+            "reference": "U2",
+            "pin": "4",
+            "pinfunction": "",
+            "pintype": "input"
+          },
+          {
+            "reference": "U2",
+            "pin": "7",
+            "pinfunction": "GND_7",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U3",
+            "pin": "2",
+            "pinfunction": "GND_2",
+            "pintype": "input"
+          },
+          {
+            "reference": "U4",
+            "pin": "6",
+            "pinfunction": "GND_S_6",
+            "pintype": "input"
+          },
+          {
+            "reference": "U4",
+            "pin": "7",
+            "pinfunction": "GND_7",
+            "pintype": "input"
+          },
+          {
+            "reference": "U5",
+            "pin": "5",
+            "pinfunction": "VSS_5",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U6",
+            "pin": "8",
+            "pinfunction": "VSS_8",
+            "pintype": "power_in"
+          }
+        ]
+      },
+      {
+        "name": "Net-(C5-Pad1)",
+        "code": "10",
+        "nodes": [
+          {
+            "reference": "C5",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R10",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D1-A)",
+        "code": "11",
+        "nodes": [
+          {
+            "reference": "D1",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P1",
+            "pin": "2",
+            "pinfunction": "PM_2",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D1-K)",
+        "code": "12",
+        "nodes": [
+          {
+            "reference": "C2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D1",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U3",
+            "pin": "1",
+            "pinfunction": "VI_1",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D2-A)",
+        "code": "13",
+        "nodes": [
+          {
+            "reference": "D2",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D3",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D4-A)",
+        "code": "14",
+        "nodes": [
+          {
+            "reference": "D4",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D5",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R3",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "5",
+            "pinfunction": "",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D6-A)",
+        "code": "15",
+        "nodes": [
+          {
+            "reference": "D6",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D7",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R5",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "9",
+            "pinfunction": "",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D8-A)",
+        "code": "16",
+        "nodes": [
+          {
+            "reference": "D8",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R9",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D9-A)",
+        "code": "17",
+        "nodes": [
+          {
+            "reference": "D9",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R14",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D10-A)",
+        "code": "18",
+        "nodes": [
+          {
+            "reference": "D10",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "L1",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U4",
+            "pin": "8",
+            "pinfunction": "Vsw_8",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D11-A)",
+        "code": "19",
+        "nodes": [
+          {
+            "reference": "D11",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R19",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D11-K)",
+        "code": "20",
+        "nodes": [
+          {
+            "reference": "D11",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q1",
+            "pin": "1",
+            "pinfunction": "C_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R11",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(D12-A)",
+        "code": "21",
+        "nodes": [
+          {
+            "reference": "D12",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R21",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(Q1-B)",
+        "code": "22",
+        "nodes": [
+          {
+            "reference": "Q1",
+            "pin": "2",
+            "pinfunction": "B_2",
+            "pintype": "input"
+          },
+          {
+            "reference": "R8",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(Q2-B)",
+        "code": "23",
+        "nodes": [
+          {
+            "reference": "C9",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q2",
+            "pin": "2",
+            "pinfunction": "B_2",
+            "pintype": "input"
+          },
+          {
+            "reference": "R11",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R7",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(Q2-C)",
+        "code": "24",
+        "nodes": [
+          {
+            "reference": "Q2",
+            "pin": "1",
+            "pinfunction": "C_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R17",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R18",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R9",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(Q3-B)",
+        "code": "25",
+        "nodes": [
+          {
+            "reference": "Q3",
+            "pin": "2",
+            "pinfunction": "B_2",
+            "pintype": "input"
+          },
+          {
+            "reference": "R19",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R20",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(R8-Pad1)",
+        "code": "26",
+        "nodes": [
+          {
+            "reference": "R8",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "3",
+            "pinfunction": "",
+            "pintype": "tri_state"
+          }
+        ]
+      },
+      {
+        "name": "Net-(R12-Pad1)",
+        "code": "27",
+        "nodes": [
+          {
+            "reference": "R12",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "6",
+            "pinfunction": "",
+            "pintype": "tri_state"
+          }
+        ]
+      },
+      {
+        "name": "Net-(R13-Pad1)",
+        "code": "28",
+        "nodes": [
+          {
+            "reference": "R13",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "8",
+            "pinfunction": "",
+            "pintype": "tri_state"
+          }
+        ]
+      },
+      {
+        "name": "Net-(R15-Pad1)",
+        "code": "29",
+        "nodes": [
+          {
+            "reference": "R15",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "RV1",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(R16-Pad1)",
+        "code": "30",
+        "nodes": [
+          {
+            "reference": "R16",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "RV1",
+            "pin": "3",
+            "pinfunction": "3_3",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(U4-FB+)",
+        "code": "31",
+        "nodes": [
+          {
+            "reference": "RV1",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U4",
+            "pin": "2",
+            "pinfunction": "FB+_2",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(U4-Vc)",
+        "code": "32",
+        "nodes": [
+          {
+            "reference": "C4",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R10",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U4",
+            "pin": "1",
+            "pinfunction": "Vc_1",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "VCC",
+        "code": "33",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D2",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D4",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D6",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "JP1",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "L1",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q3",
+            "pin": "3",
+            "pinfunction": "E_3",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R14",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R20",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U2",
+            "pin": "14",
+            "pinfunction": "VCC_14",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U3",
+            "pin": "3",
+            "pinfunction": "VO_3",
+            "pintype": "power_out"
+          },
+          {
+            "reference": "U4",
+            "pin": "5",
+            "pinfunction": "Vin_5",
+            "pintype": "power_in"
+          }
+        ]
+      },
+      {
+        "name": "VPP",
+        "code": "34",
+        "nodes": [
+          {
+            "reference": "C3",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C9",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D10",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q2",
+            "pin": "3",
+            "pinfunction": "E_3",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R16",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R7",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(J1-P6-Pad6)",
+        "code": "35",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "6",
+            "pinfunction": "P6_6",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(J1-P9-Pad9)",
+        "code": "36",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "9",
+            "pinfunction": "P9_9",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(J1-Pad1)",
+        "code": "37",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(J1-Pad2)",
+        "code": "38",
+        "nodes": [
+          {
+            "reference": "J1",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad2)",
+        "code": "39",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad3)",
+        "code": "40",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "3",
+            "pinfunction": "3_3",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad4)",
+        "code": "41",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "4",
+            "pinfunction": "4_4",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad5)",
+        "code": "42",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "5",
+            "pinfunction": "5_5",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad6)",
+        "code": "43",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "6",
+            "pinfunction": "6_6",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad7)",
+        "code": "44",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "7",
+            "pinfunction": "7_7",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad9)",
+        "code": "45",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "9",
+            "pinfunction": "9_9",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad10)",
+        "code": "46",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "10",
+            "pinfunction": "10_10",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad11)",
+        "code": "47",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "11",
+            "pinfunction": "11_11",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad12)",
+        "code": "48",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "12",
+            "pinfunction": "12_12",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad13)",
+        "code": "49",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "13",
+            "pinfunction": "13_13",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad14)",
+        "code": "50",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "14",
+            "pinfunction": "14_14",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad15)",
+        "code": "51",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "15",
+            "pinfunction": "15_15",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad16)",
+        "code": "52",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "16",
+            "pinfunction": "16_16",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad17)",
+        "code": "53",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "17",
+            "pinfunction": "17_17",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad18)",
+        "code": "54",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "18",
+            "pinfunction": "18_18",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad21)",
+        "code": "55",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "21",
+            "pinfunction": "21_21",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad22)",
+        "code": "56",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "22",
+            "pinfunction": "22_22",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad23)",
+        "code": "57",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "23",
+            "pinfunction": "23_23",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad24)",
+        "code": "58",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "24",
+            "pinfunction": "24_24",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad25)",
+        "code": "59",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "25",
+            "pinfunction": "25_25",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P2-Pad26)",
+        "code": "60",
+        "nodes": [
+          {
+            "reference": "P2",
+            "pin": "26",
+            "pinfunction": "26_26",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad2)",
+        "code": "61",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad3)",
+        "code": "62",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "3",
+            "pinfunction": "3_3",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad4)",
+        "code": "63",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "4",
+            "pinfunction": "4_4",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad5)",
+        "code": "64",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "5",
+            "pinfunction": "5_5",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad6)",
+        "code": "65",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "6",
+            "pinfunction": "6_6",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad7)",
+        "code": "66",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "7",
+            "pinfunction": "7_7",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad9)",
+        "code": "67",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "9",
+            "pinfunction": "9_9",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad10)",
+        "code": "68",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "10",
+            "pinfunction": "10_10",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad13)",
+        "code": "69",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "13",
+            "pinfunction": "13_13",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad14)",
+        "code": "70",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "14",
+            "pinfunction": "14_14",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad15)",
+        "code": "71",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "15",
+            "pinfunction": "15_15",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad16)",
+        "code": "72",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "16",
+            "pinfunction": "16_16",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad17)",
+        "code": "73",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "17",
+            "pinfunction": "17_17",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad18)",
+        "code": "74",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "18",
+            "pinfunction": "18_18",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad19)",
+        "code": "75",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "19",
+            "pinfunction": "19_19",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad20)",
+        "code": "76",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "20",
+            "pinfunction": "20_20",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad21)",
+        "code": "77",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "21",
+            "pinfunction": "21_21",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad22)",
+        "code": "78",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "22",
+            "pinfunction": "22_22",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad23)",
+        "code": "79",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "23",
+            "pinfunction": "23_23",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad24)",
+        "code": "80",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "24",
+            "pinfunction": "24_24",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad25)",
+        "code": "81",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "25",
+            "pinfunction": "25_25",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad26)",
+        "code": "82",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "26",
+            "pinfunction": "26_26",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad27)",
+        "code": "83",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "27",
+            "pinfunction": "27_27",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad28)",
+        "code": "84",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "28",
+            "pinfunction": "28_28",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad29)",
+        "code": "85",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "29",
+            "pinfunction": "29_29",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad30)",
+        "code": "86",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "30",
+            "pinfunction": "30_30",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad33)",
+        "code": "87",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "33",
+            "pinfunction": "33_33",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad34)",
+        "code": "88",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "34",
+            "pinfunction": "34_34",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad35)",
+        "code": "89",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "35",
+            "pinfunction": "35_35",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad36)",
+        "code": "90",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "36",
+            "pinfunction": "36_36",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad37)",
+        "code": "91",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "37",
+            "pinfunction": "37_37",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P3-Pad38)",
+        "code": "92",
+        "nodes": [
+          {
+            "reference": "P3",
+            "pin": "38",
+            "pinfunction": "38_38",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U1-WP-Pad7)",
+        "code": "93",
+        "nodes": [
+          {
+            "reference": "U1",
+            "pin": "7",
+            "pinfunction": "WP_7",
+            "pintype": "input+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U4-FB--Pad3)",
+        "code": "94",
+        "nodes": [
+          {
+            "reference": "U4",
+            "pin": "3",
+            "pinfunction": "FB-_3",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U4-S/S-Pad4)",
+        "code": "95",
+        "nodes": [
+          {
+            "reference": "U4",
+            "pin": "4",
+            "pinfunction": "S/S_4",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-OSC1/CLKI-Pad16)",
+        "code": "96",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "16",
+            "pinfunction": "OSC1/CLKI_16",
+            "pintype": "input+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-OSC2/CLKO-Pad15)",
+        "code": "97",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "15",
+            "pinfunction": "OSC2/CLKO_15",
+            "pintype": "output+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RA0-Pad17)",
+        "code": "98",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "17",
+            "pinfunction": "RA0_17",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RA1-Pad18)",
+        "code": "99",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "18",
+            "pinfunction": "RA1_18",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RA2-Pad1)",
+        "code": "100",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "1",
+            "pinfunction": "RA2_1",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RA3-Pad2)",
+        "code": "101",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "2",
+            "pinfunction": "RA3_2",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RB0-Pad6)",
+        "code": "102",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "6",
+            "pinfunction": "RB0_6",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RB1-Pad7)",
+        "code": "103",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "7",
+            "pinfunction": "RB1_7",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RB2-Pad8)",
+        "code": "104",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "8",
+            "pinfunction": "RB2_8",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RB3-Pad9)",
+        "code": "105",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "9",
+            "pinfunction": "RB3_9",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RB4-Pad10)",
+        "code": "106",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "10",
+            "pinfunction": "RB4_10",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-RB5-Pad11)",
+        "code": "107",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "11",
+            "pinfunction": "RB5_11",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U5-T0ckl-Pad3)",
+        "code": "108",
+        "nodes": [
+          {
+            "reference": "U5",
+            "pin": "3",
+            "pinfunction": "T0ckl_3",
+            "pintype": "output+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U6-GP2-Pad5)",
+        "code": "109",
+        "nodes": [
+          {
+            "reference": "U6",
+            "pin": "5",
+            "pinfunction": "GP2_5",
+            "pintype": "input+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U6-GP4/OSC2-Pad3)",
+        "code": "110",
+        "nodes": [
+          {
+            "reference": "U6",
+            "pin": "3",
+            "pinfunction": "GP4/OSC2_3",
+            "pintype": "input+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U6-GP5/OSC1-Pad2)",
+        "code": "111",
+        "nodes": [
+          {
+            "reference": "U6",
+            "pin": "2",
+            "pinfunction": "GP5/OSC1_2",
+            "pintype": "input+no_connect"
+          }
+        ]
+      }
+    ],
+    "relationships": [],
+    "power_relationships": [],
+    "signal_relationships": [],
+    "unconnected_pins": [
+      {
+        "reference": "J1",
+        "pin": "1",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "J1",
+        "pin": "2",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "J1",
+        "pin": "6",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "J1",
+        "pin": "9",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U4",
+        "pin": "3",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U4",
+        "pin": "4",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "2",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "3",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "4",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "5",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "6",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "7",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "9",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "10",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "11",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "12",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "13",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "14",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "15",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "16",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "17",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "18",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "21",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "22",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "23",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "24",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "25",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P2",
+        "pin": "26",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "2",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "3",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "4",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "5",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "6",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "7",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "9",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "10",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "13",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "14",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "15",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "16",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "17",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "18",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "19",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "20",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "21",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "22",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "23",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "24",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "25",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "26",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "27",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "28",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "29",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "30",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "33",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "34",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "35",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "36",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "37",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P3",
+        "pin": "38",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U1",
+        "pin": "7",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "1",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "2",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "3",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "6",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "7",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "8",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "9",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "10",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "11",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "15",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "16",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "17",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U5",
+        "pin": "18",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U6",
+        "pin": "2",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U6",
+        "pin": "3",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U6",
+        "pin": "5",
+        "basis": "UNCONNECTED_NET_MARKER"
+      }
+    ],
+    "unknown_pins": []
+  },
+  "functional_blocks": [
+    {
+      "block_id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "parent": null,
+      "components": [
+        "D10",
+        "D11",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "input_nets": [
+        "/pic_sockets/VCC_PIC",
+        "Net-(D10-A)",
+        "Net-(D11-A)",
+        "Net-(D11-K)",
+        "Net-(D2-A)",
+        "Net-(D4-A)",
+        "Net-(D6-A)",
+        "Net-(Q1-B)",
+        "Net-(Q2-B)",
+        "Net-(Q2-C)",
+        "Net-(Q3-B)",
+        "VCC",
+        "VPP"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "D2: DRV-FLYBACK-D2: D2 is a Schottky diode near a switching load",
+        "D3: DRV-FLYBACK-D3: D3 is a Schottky diode near a switching load",
+        "D4: DRV-FLYBACK-D4: D4 is a Schottky diode near a switching load",
+        "D5: DRV-FLYBACK-D5: D5 is a Schottky diode near a switching load",
+        "D6: DRV-FLYBACK-D6: D6 is a Schottky diode near a switching load",
+        "D7: DRV-FLYBACK-D7: D7 is a Schottky diode near a switching load",
+        "D10: DRV-FLYBACK-D10: D10 is a Schottky diode near a switching load",
+        "D11: DRV-FLYBACK-D11: D11 is a Schottky diode near a switching load",
+        "Q1: DRV-BJT-Q1: Q1 has B/C/E pin structure",
+        "Q2: DRV-BJT-Q2: Q2 has B/C/E pin structure",
+        "Q3: DRV-BJT-Q3: Q3 has B/C/E pin structure"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "DC_DC_CONVERTER",
+      "name": "DC/DC Converter",
+      "parent": "POWER",
+      "components": [
+        "U3"
+      ],
+      "input_nets": [
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "U3: PWR-CONV-U3: U3 has output pin(s) on net(s): VCC",
+        "U3: PWR-CONV-U3: No switching pin detected"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "MCU",
+      "name": "MCU Control",
+      "parent": "CONTROL",
+      "components": [
+        "U5"
+      ],
+      "input_nets": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "/VPP/MCLR",
+        "/pic_sockets/VCC_PIC"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(U5-OSC1/CLKI-Pad16)",
+        "unconnected-(U5-OSC2/CLKO-Pad15)",
+        "unconnected-(U5-RA0-Pad17)",
+        "unconnected-(U5-RA1-Pad18)",
+        "unconnected-(U5-RA2-Pad1)",
+        "unconnected-(U5-RA3-Pad2)",
+        "unconnected-(U5-RB0-Pad6)",
+        "unconnected-(U5-RB1-Pad7)",
+        "unconnected-(U5-RB2-Pad8)",
+        "unconnected-(U5-RB3-Pad9)",
+        "unconnected-(U5-RB4-Pad10)",
+        "unconnected-(U5-RB5-Pad11)",
+        "unconnected-(U5-T0ckl-Pad3)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "U5: MCU-U5: U5 identified as MCU by value/library text or pin structure",
+        "U5: MCU-U5: Pin count: 18"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "C2",
+        "C9",
+        "D1",
+        "D12",
+        "D8",
+        "D9",
+        "JP1",
+        "L1",
+        "P101",
+        "P102",
+        "P103",
+        "P104",
+        "P105",
+        "P106",
+        "R1",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R2",
+        "R20",
+        "R21",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R8",
+        "R9",
+        "RV1",
+        "U1",
+        "U2",
+        "U4",
+        "U6"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "J1",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "input_nets": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "/PC-CLOCK-OUT",
+        "/PC-DATA-IN",
+        "/PC-DATA-OUT",
+        "/VPP/MCLR",
+        "/VPP_ON",
+        "/pic_sockets/VCC_PIC",
+        "Net-(D1-A)"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(J1-P6-Pad6)",
+        "unconnected-(J1-P9-Pad9)",
+        "unconnected-(J1-Pad1)",
+        "unconnected-(J1-Pad2)",
+        "unconnected-(P2-Pad10)",
+        "unconnected-(P2-Pad11)",
+        "unconnected-(P2-Pad12)",
+        "unconnected-(P2-Pad13)",
+        "unconnected-(P2-Pad14)",
+        "unconnected-(P2-Pad15)",
+        "unconnected-(P2-Pad16)",
+        "unconnected-(P2-Pad17)",
+        "unconnected-(P2-Pad18)",
+        "unconnected-(P2-Pad2)",
+        "unconnected-(P2-Pad21)",
+        "unconnected-(P2-Pad22)",
+        "unconnected-(P2-Pad23)",
+        "unconnected-(P2-Pad24)",
+        "unconnected-(P2-Pad25)",
+        "unconnected-(P2-Pad26)",
+        "unconnected-(P2-Pad3)",
+        "unconnected-(P2-Pad4)",
+        "unconnected-(P2-Pad5)",
+        "unconnected-(P2-Pad6)",
+        "unconnected-(P2-Pad7)",
+        "unconnected-(P2-Pad9)",
+        "unconnected-(P3-Pad10)",
+        "unconnected-(P3-Pad13)",
+        "unconnected-(P3-Pad14)",
+        "unconnected-(P3-Pad15)",
+        "unconnected-(P3-Pad16)",
+        "unconnected-(P3-Pad17)",
+        "unconnected-(P3-Pad18)",
+        "unconnected-(P3-Pad19)",
+        "unconnected-(P3-Pad2)",
+        "unconnected-(P3-Pad20)",
+        "unconnected-(P3-Pad21)",
+        "unconnected-(P3-Pad22)",
+        "unconnected-(P3-Pad23)",
+        "unconnected-(P3-Pad24)",
+        "unconnected-(P3-Pad25)",
+        "unconnected-(P3-Pad26)",
+        "unconnected-(P3-Pad27)",
+        "unconnected-(P3-Pad28)",
+        "unconnected-(P3-Pad29)",
+        "unconnected-(P3-Pad3)",
+        "unconnected-(P3-Pad30)",
+        "unconnected-(P3-Pad33)",
+        "unconnected-(P3-Pad34)",
+        "unconnected-(P3-Pad35)",
+        "unconnected-(P3-Pad36)",
+        "unconnected-(P3-Pad37)",
+        "unconnected-(P3-Pad38)",
+        "unconnected-(P3-Pad4)",
+        "unconnected-(P3-Pad5)",
+        "unconnected-(P3-Pad6)",
+        "unconnected-(P3-Pad7)",
+        "unconnected-(P3-Pad9)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "J1: CONN-J1: J1 is a passive connector",
+        "J1: CONN-J1: Signal net(s): /PC-CLOCK-OUT, /PC-DATA-IN, /PC-DATA-OUT, /VPP_ON, unconnected-(J1-P6-Pad6), unconnected-(J1-P9-Pad9), unconnected-(J1-Pad1), unconnected-(J1-Pad2)",
+        "P1: CONN-P1: P1 is a passive connector",
+        "P1: CONN-P1: Signal net(s): Net-(D1-A)",
+        "P2: PWR-INPUT-P2: P2 is a passive connector",
+        "P2: PWR-INPUT-P2: Connects to power net(s): /pic_sockets/VCC_PIC",
+        "P3: PWR-INPUT-P3: P3 is a passive connector",
+        "P3: PWR-INPUT-P3: Connects to power net(s): /pic_sockets/VCC_PIC"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "parent": "POWER",
+      "components": [
+        "C1",
+        "C6",
+        "C7",
+        "U5"
+      ],
+      "input_nets": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "/VPP/MCLR",
+        "/pic_sockets/VCC_PIC",
+        "VCC"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(U5-OSC1/CLKI-Pad16)",
+        "unconnected-(U5-OSC2/CLKO-Pad15)",
+        "unconnected-(U5-RA0-Pad17)",
+        "unconnected-(U5-RA1-Pad18)",
+        "unconnected-(U5-RA2-Pad1)",
+        "unconnected-(U5-RA3-Pad2)",
+        "unconnected-(U5-RB0-Pad6)",
+        "unconnected-(U5-RB1-Pad7)",
+        "unconnected-(U5-RB2-Pad8)",
+        "unconnected-(U5-RB3-Pad9)",
+        "unconnected-(U5-RB4-Pad10)",
+        "unconnected-(U5-RB5-Pad11)",
+        "unconnected-(U5-T0ckl-Pad3)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "DC_DC_CONVERTER",
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "C1: PWR-CAP-C1: C1 is a capacitor between power and ground",
+        "C1: PWR-CAP-C1: Power net(s): VCC",
+        "C6: PWR-CAP-C6: C6 is a capacitor between power and ground",
+        "C6: PWR-CAP-C6: Power net(s): /pic_sockets/VCC_PIC",
+        "C7: PWR-CAP-C7: C7 is a capacitor between power and ground",
+        "C7: PWR-CAP-C7: Power net(s): /pic_sockets/VCC_PIC",
+        "U5: MCU-U5: U5 identified as MCU by value/library text or pin structure",
+        "U5: MCU-U5: Pin count: 18"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_INPUT",
+      "name": "Power Input",
+      "parent": "POWER",
+      "components": [
+        "P2",
+        "P3"
+      ],
+      "input_nets": [
+        "/CLOCK-RB6",
+        "/DATA-RB7",
+        "/VPP/MCLR",
+        "/pic_sockets/VCC_PIC"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(P2-Pad10)",
+        "unconnected-(P2-Pad11)",
+        "unconnected-(P2-Pad12)",
+        "unconnected-(P2-Pad13)",
+        "unconnected-(P2-Pad14)",
+        "unconnected-(P2-Pad15)",
+        "unconnected-(P2-Pad16)",
+        "unconnected-(P2-Pad17)",
+        "unconnected-(P2-Pad18)",
+        "unconnected-(P2-Pad2)",
+        "unconnected-(P2-Pad21)",
+        "unconnected-(P2-Pad22)",
+        "unconnected-(P2-Pad23)",
+        "unconnected-(P2-Pad24)",
+        "unconnected-(P2-Pad25)",
+        "unconnected-(P2-Pad26)",
+        "unconnected-(P2-Pad3)",
+        "unconnected-(P2-Pad4)",
+        "unconnected-(P2-Pad5)",
+        "unconnected-(P2-Pad6)",
+        "unconnected-(P2-Pad7)",
+        "unconnected-(P2-Pad9)",
+        "unconnected-(P3-Pad10)",
+        "unconnected-(P3-Pad13)",
+        "unconnected-(P3-Pad14)",
+        "unconnected-(P3-Pad15)",
+        "unconnected-(P3-Pad16)",
+        "unconnected-(P3-Pad17)",
+        "unconnected-(P3-Pad18)",
+        "unconnected-(P3-Pad19)",
+        "unconnected-(P3-Pad2)",
+        "unconnected-(P3-Pad20)",
+        "unconnected-(P3-Pad21)",
+        "unconnected-(P3-Pad22)",
+        "unconnected-(P3-Pad23)",
+        "unconnected-(P3-Pad24)",
+        "unconnected-(P3-Pad25)",
+        "unconnected-(P3-Pad26)",
+        "unconnected-(P3-Pad27)",
+        "unconnected-(P3-Pad28)",
+        "unconnected-(P3-Pad29)",
+        "unconnected-(P3-Pad3)",
+        "unconnected-(P3-Pad30)",
+        "unconnected-(P3-Pad33)",
+        "unconnected-(P3-Pad34)",
+        "unconnected-(P3-Pad35)",
+        "unconnected-(P3-Pad36)",
+        "unconnected-(P3-Pad37)",
+        "unconnected-(P3-Pad38)",
+        "unconnected-(P3-Pad4)",
+        "unconnected-(P3-Pad5)",
+        "unconnected-(P3-Pad6)",
+        "unconnected-(P3-Pad7)",
+        "unconnected-(P3-Pad9)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "P2: PWR-INPUT-P2: P2 is a passive connector",
+        "P2: PWR-INPUT-P2: Connects to power net(s): /pic_sockets/VCC_PIC",
+        "P3: PWR-INPUT-P3: P3 is a passive connector",
+        "P3: PWR-INPUT-P3: Connects to power net(s): /pic_sockets/VCC_PIC"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C3",
+        "C4",
+        "C5",
+        "R10",
+        "R16",
+        "R7"
+      ],
+      "input_nets": [
+        "Net-(Q2-B)",
+        "Net-(R16-Pad1)",
+        "Net-(U4-Vc)",
+        "VPP"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "Net-(C5-Pad1)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C3: COND-RC-R16-C3: R16 and C3 share signal net VPP",
+        "C3: COND-RC-R16-C3: C3 returns to ground",
+        "C4: COND-RC-R10-C4: R10 and C4 share signal net Net-(U4-Vc)",
+        "C4: COND-RC-R10-C4: C4 returns to ground",
+        "C5: COND-RC-R10-C5: R10 and C5 share signal net Net-(C5-Pad1)",
+        "C5: COND-RC-R10-C5: C5 returns to ground",
+        "R7: COND-RC-R7-C3: R7 and C3 share signal net VPP",
+        "R7: COND-RC-R7-C3: C3 returns to ground",
+        "R10: COND-RC-R10-C4: R10 and C4 share signal net Net-(U4-Vc)",
+        "R10: COND-RC-R10-C4: C4 returns to ground",
+        "R16: COND-RC-R16-C3: R16 and C3 share signal net VPP",
+        "R16: COND-RC-R16-C3: C3 returns to ground"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "validation": [
+    {
+      "rule_id": "INP-013",
+      "severity": "INFO",
+      "message": "Pin definition is not complete for this component.",
+      "subject": "P101",
+      "evidence": {
+        "reference": "P101",
+        "pin_definition_status": "PARTIAL"
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Check the symbol library for missing pin definitions.",
+      "related_components": [
+        "P101"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-013",
+      "severity": "INFO",
+      "message": "Pin definition is not complete for this component.",
+      "subject": "P102",
+      "evidence": {
+        "reference": "P102",
+        "pin_definition_status": "PARTIAL"
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Check the symbol library for missing pin definitions.",
+      "related_components": [
+        "P102"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-013",
+      "severity": "INFO",
+      "message": "Pin definition is not complete for this component.",
+      "subject": "P103",
+      "evidence": {
+        "reference": "P103",
+        "pin_definition_status": "PARTIAL"
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Check the symbol library for missing pin definitions.",
+      "related_components": [
+        "P103"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-013",
+      "severity": "INFO",
+      "message": "Pin definition is not complete for this component.",
+      "subject": "P104",
+      "evidence": {
+        "reference": "P104",
+        "pin_definition_status": "PARTIAL"
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Check the symbol library for missing pin definitions.",
+      "related_components": [
+        "P104"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-013",
+      "severity": "INFO",
+      "message": "Pin definition is not complete for this component.",
+      "subject": "P105",
+      "evidence": {
+        "reference": "P105",
+        "pin_definition_status": "PARTIAL"
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Check the symbol library for missing pin definitions.",
+      "related_components": [
+        "P105"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-013",
+      "severity": "INFO",
+      "message": "Pin definition is not complete for this component.",
+      "subject": "P106",
+      "evidence": {
+        "reference": "P106",
+        "pin_definition_status": "PARTIAL"
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Check the symbol library for missing pin definitions.",
+      "related_components": [
+        "P106"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "J1",
+      "evidence": {
+        "reference": "J1",
+        "pins": [
+          "1",
+          "2",
+          "6",
+          "9"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "J1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U4",
+      "evidence": {
+        "reference": "U4",
+        "pins": [
+          "3",
+          "4"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "P2",
+      "evidence": {
+        "reference": "P2",
+        "pins": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "P2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "P3",
+      "evidence": {
+        "reference": "P3",
+        "pins": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "9",
+          "10",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "P3"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "pins": [
+          "7"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U5",
+      "evidence": {
+        "reference": "U5",
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "15",
+          "16",
+          "17",
+          "18"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U6",
+      "evidence": {
+        "reference": "U6",
+        "pins": [
+          "2",
+          "3",
+          "5"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "C2",
+      "evidence": {
+        "reference": "C2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "C2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "C9",
+      "evidence": {
+        "reference": "C9",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "C9"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D1",
+      "evidence": {
+        "reference": "D1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D2",
+      "evidence": {
+        "reference": "D2",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D3",
+      "evidence": {
+        "reference": "D3",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D3"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D4",
+      "evidence": {
+        "reference": "D4",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D5",
+      "evidence": {
+        "reference": "D5",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D6",
+      "evidence": {
+        "reference": "D6",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D7",
+      "evidence": {
+        "reference": "D7",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D7"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D8",
+      "evidence": {
+        "reference": "D8",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D8"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D9",
+      "evidence": {
+        "reference": "D9",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D9"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D10",
+      "evidence": {
+        "reference": "D10",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D10"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D11",
+      "evidence": {
+        "reference": "D11",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D11"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D12",
+      "evidence": {
+        "reference": "D12",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D12"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "JP1",
+      "evidence": {
+        "reference": "JP1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "JP1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "L1",
+      "evidence": {
+        "reference": "L1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "L1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "P101",
+      "evidence": {
+        "reference": "P101",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "P101"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "P102",
+      "evidence": {
+        "reference": "P102",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "P102"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "P103",
+      "evidence": {
+        "reference": "P103",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "P103"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "P104",
+      "evidence": {
+        "reference": "P104",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "P104"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "P105",
+      "evidence": {
+        "reference": "P105",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "P105"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "P106",
+      "evidence": {
+        "reference": "P106",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "P106"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R1",
+      "evidence": {
+        "reference": "R1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R2",
+      "evidence": {
+        "reference": "R2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R3",
+      "evidence": {
+        "reference": "R3",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R3"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R4",
+      "evidence": {
+        "reference": "R4",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R5",
+      "evidence": {
+        "reference": "R5",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R6",
+      "evidence": {
+        "reference": "R6",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R8",
+      "evidence": {
+        "reference": "R8",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R8"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R9",
+      "evidence": {
+        "reference": "R9",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R9"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R11",
+      "evidence": {
+        "reference": "R11",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R11"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R12",
+      "evidence": {
+        "reference": "R12",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R12"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R13",
+      "evidence": {
+        "reference": "R13",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R13"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R14",
+      "evidence": {
+        "reference": "R14",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R14"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R15",
+      "evidence": {
+        "reference": "R15",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R15"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R17",
+      "evidence": {
+        "reference": "R17",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R17"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R18",
+      "evidence": {
+        "reference": "R18",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R18"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R19",
+      "evidence": {
+        "reference": "R19",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R19"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R20",
+      "evidence": {
+        "reference": "R20",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R20"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R21",
+      "evidence": {
+        "reference": "R21",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R21"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "RV1",
+      "evidence": {
+        "reference": "RV1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "RV1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U2",
+      "evidence": {
+        "reference": "U2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U4",
+      "evidence": {
+        "reference": "U4",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U6",
+      "evidence": {
+        "reference": "U6",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D2",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D2"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D3",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D3"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D3"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D4",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D4"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D5",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D5"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D6",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D6"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D7",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D7"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D7"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D10",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D10"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D10"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D11",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D11"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D11"
+      ],
+      "related_nets": []
+    }
+  ]
+}

@@ -1,0 +1,1326 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 88,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-FND-ELC-001-U9.C13",
+      "finding_id": "FND-ELC-001-U9.C13",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver U9.C13 on net /MA5: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-001-U2.19",
+      "finding_id": "FND-ELC-001-U2.19",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver U2.19 on net /MATCHL: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-001-BUS1.42",
+      "finding_id": "FND-ELC-001-BUS1.42",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver BUS1.42 on net /PC-AEN: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-001-BUS1.14",
+      "finding_id": "FND-ELC-001-BUS1.14",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver BUS1.14 on net /PC-IOR: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-001-BUS1.13",
+      "finding_id": "FND-ELC-001-BUS1.13",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver BUS1.13 on net /PC-IOW: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-001-BUS1.2",
+      "finding_id": "FND-ELC-001-BUS1.2",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver BUS1.2 on net /PC-RST: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-001-U9.A13",
+      "finding_id": "FND-ELC-001-U9.A13",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver U9.A13 on net /WR-: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-006-C1",
+      "finding_id": "FND-ELC-006-C1",
+      "proposed_action": "Provide the capacitor voltage rating.",
+      "technical_reason": "C1 (47uF) on VCC: voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-006-C4",
+      "finding_id": "FND-ELC-006-C4",
+      "proposed_action": "Provide the capacitor voltage rating.",
+      "technical_reason": "C4 (47uF) on VCC: voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-006-C5",
+      "finding_id": "FND-ELC-006-C5",
+      "proposed_action": "Provide the capacitor voltage rating.",
+      "technical_reason": "C5 (47uF) on VCC: voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-006-C6",
+      "finding_id": "FND-ELC-006-C6",
+      "proposed_action": "Provide the capacitor voltage rating.",
+      "technical_reason": "C6 (47uF) on VCC: voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-010-D1",
+      "finding_id": "FND-ELC-010-D1",
+      "proposed_action": "Provide the diode reverse voltage rating.",
+      "technical_reason": "D1 (LED): reverse voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-010-D2",
+      "finding_id": "FND-ELC-010-D2",
+      "proposed_action": "Provide the diode reverse voltage rating.",
+      "technical_reason": "D2 (LED): reverse voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R1",
+      "finding_id": "FND-ELC-008-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (100K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R2",
+      "finding_id": "FND-ELC-008-R2",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R2 (1K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R3",
+      "finding_id": "FND-ELC-008-R3",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R3 (10K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R4",
+      "finding_id": "FND-ELC-008-R4",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R4 (330): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R5",
+      "finding_id": "FND-ELC-008-R5",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R5 (330): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PWR-010-VCC",
+      "finding_id": "FND-PWR-010-VCC",
+      "proposed_action": "Confirm the power source for this domain.",
+      "technical_reason": "Power net VCC feeds BUS1, C1, C4, C5, C6, R3, RR1, U1, U2, U3, U5, U8, U9 but no regulator output or connector was identified as its source.",
+      "expected_benefit": "Improves power path robustness and regulation margin.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/CLKLCA",
+      "finding_id": "FND-SIG-010-/CLKLCA",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /CLKLCA has input(s) U9.L4 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/CS1-",
+      "finding_id": "FND-SIG-010-/CS1-",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /CS1- has input(s) U5.22 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/DIR",
+      "finding_id": "FND-SIG-010-/DIR",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /DIR has input(s) U1.1 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/ENBBUF",
+      "finding_id": "FND-SIG-010-/ENBBUF",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /ENBBUF has input(s) U1.19 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA0",
+      "finding_id": "FND-SIG-010-/MA0",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA0 has input(s) U5.12 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA1",
+      "finding_id": "FND-SIG-010-/MA1",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA1 has input(s) U5.11 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA10",
+      "finding_id": "FND-SIG-010-/MA10",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA10 has input(s) U5.23 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA11",
+      "finding_id": "FND-SIG-010-/MA11",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA11 has input(s) U5.25 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA12",
+      "finding_id": "FND-SIG-010-/MA12",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA12 has input(s) U5.4 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA13",
+      "finding_id": "FND-SIG-010-/MA13",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA13 has input(s) U5.28 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA14",
+      "finding_id": "FND-SIG-010-/MA14",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA14 has input(s) U5.3 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA15",
+      "finding_id": "FND-SIG-010-/MA15",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA15 has input(s) U5.31 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA16",
+      "finding_id": "FND-SIG-010-/MA16",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA16 has input(s) U5.2 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA2",
+      "finding_id": "FND-SIG-010-/MA2",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA2 has input(s) U5.10 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA3",
+      "finding_id": "FND-SIG-010-/MA3",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA3 has input(s) U5.9 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA4",
+      "finding_id": "FND-SIG-010-/MA4",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA4 has input(s) U5.8 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA6",
+      "finding_id": "FND-SIG-010-/MA6",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA6 has input(s) U5.6 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA7",
+      "finding_id": "FND-SIG-010-/MA7",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA7 has input(s) U5.5 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA8",
+      "finding_id": "FND-SIG-010-/MA8",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA8 has input(s) U5.27 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/MA9",
+      "finding_id": "FND-SIG-010-/MA9",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /MA9 has input(s) U5.26 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/OE-",
+      "finding_id": "FND-SIG-010-/OE-",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /OE- has input(s) U5.24 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A0",
+      "finding_id": "FND-SIG-010-/PC-A0",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A0 has input(s) U3.3 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A1",
+      "finding_id": "FND-SIG-010-/PC-A1",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A1 has input(s) U3.2 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A10",
+      "finding_id": "FND-SIG-010-/PC-A10",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A10 has input(s) U2.11 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A11",
+      "finding_id": "FND-SIG-010-/PC-A11",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A11 has input(s) U2.8 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A2",
+      "finding_id": "FND-SIG-010-/PC-A2",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A2 has input(s) U3.4 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A3",
+      "finding_id": "FND-SIG-010-/PC-A3",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A3 has input(s) U3.5 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A4",
+      "finding_id": "FND-SIG-010-/PC-A4",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A4 has input(s) U2.17 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A5",
+      "finding_id": "FND-SIG-010-/PC-A5",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A5 has input(s) U2.2 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A6",
+      "finding_id": "FND-SIG-010-/PC-A6",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A6 has input(s) U2.15 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A7",
+      "finding_id": "FND-SIG-010-/PC-A7",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A7 has input(s) U2.13 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A8",
+      "finding_id": "FND-SIG-010-/PC-A8",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A8 has input(s) U2.4 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-A9",
+      "finding_id": "FND-SIG-010-/PC-A9",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-A9 has input(s) U2.6 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PC-RD",
+      "finding_id": "FND-SIG-010-/PC-RD",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PC-RD has input(s) U8.14 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/PROG-",
+      "finding_id": "FND-SIG-010-/PROG-",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /PROG- has input(s) U9.M12 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF10",
+      "finding_id": "FND-SIG-010-/REF10",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF10 has input(s) U2.12 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF11",
+      "finding_id": "FND-SIG-010-/REF11",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF11 has input(s) U2.9 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF4",
+      "finding_id": "FND-SIG-010-/REF4",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF4 has input(s) U2.18 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF5",
+      "finding_id": "FND-SIG-010-/REF5",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF5 has input(s) U2.3 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF6",
+      "finding_id": "FND-SIG-010-/REF6",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF6 has input(s) U2.16 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF7",
+      "finding_id": "FND-SIG-010-/REF7",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF7 has input(s) U2.14 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF8",
+      "finding_id": "FND-SIG-010-/REF8",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF8 has input(s) U2.5 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/REF9",
+      "finding_id": "FND-SIG-010-/REF9",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /REF9 has input(s) U2.7 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/RSTL",
+      "finding_id": "FND-SIG-010-/RSTL",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /RSTL has input(s) U8.11 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/WR_REG",
+      "finding_id": "FND-SIG-010-/WR_REG",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /WR_REG has input(s) U8.13 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-GND",
+      "finding_id": "FND-SIG-010-GND",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net GND has input(s) U3.1, U3.19, U8.1 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-Net-(U5-CS2)",
+      "finding_id": "FND-SIG-010-Net-(U5-CS2)",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net Net-(U5-CS2) has input(s) U5.30 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-VCC",
+      "finding_id": "FND-SIG-010-VCC",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net VCC has input(s) U8.23, U9.B11, U9.B12, U9.C11 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-002-VCC",
+      "finding_id": "FND-PRT-002-VCC",
+      "proposed_action": "Add a TVS diode if the net is exposed to transients.",
+      "technical_reason": "Power net VCC has no TVS diode.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P1",
+      "finding_id": "FND-PRT-004-P1",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P1 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-008-project",
+      "finding_id": "FND-PRT-008-project",
+      "proposed_action": "Declare the surge requirement if the product needs it.",
+      "technical_reason": "No surge requirement was provided; surge protection is not evaluated.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R1",
+      "finding_id": "FND-THM-001-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (100K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R2",
+      "finding_id": "FND-THM-001-R2",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R2 (1K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R3",
+      "finding_id": "FND-THM-001-R3",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R3 (10K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R4",
+      "finding_id": "FND-THM-001-R4",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R4 (330): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R5",
+      "finding_id": "FND-THM-001-R5",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R5 (330): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R1",
+      "finding_id": "FND-DFM-007-R1",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R1 (100K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R2",
+      "finding_id": "FND-DFM-007-R2",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R2 (1K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R3",
+      "finding_id": "FND-DFM-007-R3",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R3 (10K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R4",
+      "finding_id": "FND-DFM-007-R4",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R4 (330) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R5",
+      "finding_id": "FND-DFM-007-R5",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R5 (330) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-RR1",
+      "finding_id": "FND-DFM-007-RR1",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "RR1 (9x1K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U1",
+      "finding_id": "FND-DFM-007-U1",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U1 (74LS245) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U2",
+      "finding_id": "FND-DFM-007-U2",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U2 (74LS688) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U3",
+      "finding_id": "FND-DFM-007-U3",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U3 (74LS541) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U5",
+      "finding_id": "FND-DFM-007-U5",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U5 (628128) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U8",
+      "finding_id": "FND-DFM-007-U8",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U8 (EP600) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U9",
+      "finding_id": "FND-DFM-007-U9",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U9 (4003APG120) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFT-006-VCC",
+      "finding_id": "FND-DFT-006-VCC",
+      "proposed_action": "Add a test point if production measurement is required.",
+      "technical_reason": "Power net VCC does not reach a connector or test point.",
+      "expected_benefit": "Improves production testability and debug access.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    }
+  ]
+}

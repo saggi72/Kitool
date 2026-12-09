@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "group_count": 6,
+  "groups": [
+    {
+      "group_id": "GRP-DECOUPLING-U1",
+      "components": [
+        "C1",
+        "U1"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U1 supply pins on VCC",
+        "Decoupling capacitors: C1"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U2",
+      "components": [
+        "C1",
+        "U2"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U2 supply pins on VCC",
+        "Decoupling capacitors: C1"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-FUNC-INPUT_PROTECTION",
+      "components": [
+        "D1",
+        "D2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block INPUT_PROTECTION",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-NEEDS_REVIEW",
+      "components": [
+        "R1",
+        "R10",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "U1",
+        "U2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block NEEDS_REVIEW",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-OUTPUT_CONNECTOR",
+      "components": [
+        "J1",
+        "J2",
+        "P1"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block OUTPUT_CONNECTOR",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-SIGNAL_CONDITIONING",
+      "components": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block SIGNAL_CONDITIONING",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    }
+  ]
+}

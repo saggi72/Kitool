@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "status": "WARNING",
+  "hard_conflicts": 0,
+  "can_handoff": true,
+  "finding_count": 47,
+  "findings": [
+    {
+      "rule_id": "LAY-004",
+      "severity": "WARNING",
+      "message": "PCB pad nets not present in the schematic component.",
+      "subject": "U1",
+      "evidence": {
+        "nets": [
+          "unconnected-(U1-TEST#2{slash}DNC-Pad44)",
+          "unconnected-(U1-TEST#{slash}SDA-Pad2)"
+        ]
+      },
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "C28",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D15",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D16",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D17",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D18",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D19",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D20",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D21",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "H1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "J9",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "JP1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "LOGO1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "LOGO2",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "LOGO3",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "LOGO4",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R3",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R4",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R5",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R6",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R7",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R8",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R9",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R10",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R11",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R12",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R13",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "U2",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "Y1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U1D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U1D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U2D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U2D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U3D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U3D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U4D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U4D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U5D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U5D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U6D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U6D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U7D+",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "/U7D-",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(U1-TEST#/SDA-Pad2)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(U1-TEST#2/DNC-Pad44)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

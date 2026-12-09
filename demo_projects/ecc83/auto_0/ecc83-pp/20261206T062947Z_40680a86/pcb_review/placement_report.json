@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "category": "PLACEMENT",
+  "finding_count": 3,
+  "findings": [
+    {
+      "finding_id": "PCB-PLC-002-P4",
+      "rule_id": "PLC-002",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Footprint P4 lies outside the board outline.",
+      "component": "P4",
+      "net": "",
+      "footprint": "Altech_AK300_1x02_P5.00mm_45-Degree",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.542,
+        "y_mm": 131.191
+      },
+      "evidence": [
+        "Board 121.22,90.11 to 173.42,136.59 mm"
+      ],
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "recommended_action": "Move the footprint inside the board.",
+      "confidence": 0.95,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-003-C2/U1",
+      "rule_id": "PLC-003",
+      "category": "PLACEMENT",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Courtyard overlap between C2 and U1.",
+      "component": "C2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "C2 courtyard (135.615, 119.0, 3.09, 7.19)",
+        "U1 courtyard (138.582514, 103.067487, 21.287485, 21.295025)"
+      ],
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "recommended_action": "Separate the two footprints.",
+      "confidence": 0.9,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-P4",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "P4 is -1.40 mm from the board edge (required 0.01 mm).",
+      "component": "P4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.542,
+        "y_mm": 131.191
+      },
+      "evidence": [
+        "margin -1.397 mm",
+        "required 0.010 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

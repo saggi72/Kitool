@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "net_classes": [
+    {
+      "net": "/CLK-D1",
+      "classification": "CLOCK",
+      "evidence": [
+        "clock naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/CTRL-D3",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/DONE-SELECT*",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/PWR_3,3-5V",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TCK-CCLK",
+      "classification": "CLOCK",
+      "evidence": [
+        "clock naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TD0-DONE",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TD0-PROG-D4",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TDI-DIN",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TDI-DIN-D0",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TMS-PROG",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/TMS-PROG-D2",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/VCC_SENSE-ERROR*",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "GND",
+      "classification": "GROUND",
+      "evidence": [
+        "ground net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "Net-(D1-K)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(J1-Pad11)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1A-E)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1A-O)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1B-D)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1B-E)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1B-O)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1C-D)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1C-O)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1D-D)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U1D-O)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "Net-(U2A-O)",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "VCC",
+      "classification": "POWER",
+      "evidence": [
+        "power net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "unconnected-(J1-P14-Pad14)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P16-Pad16)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P17-Pad17)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P18-Pad18)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P19-Pad19)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P21-Pad21)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P22-Pad22)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P23-Pad23)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-P24-Pad24)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-Pad1)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-Pad7)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-Pad9)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(J1-Pad10)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U2B-O-Pad6)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U2C-O-Pad8)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U2D-O-Pad11)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    }
+  ]
+}

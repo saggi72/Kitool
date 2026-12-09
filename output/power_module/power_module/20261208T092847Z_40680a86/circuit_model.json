@@ -1,0 +1,1068 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "power_module",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\generated\\power_module.kicad_sch",
+    "schematic_sha256": "572a082365f534e9ccdffdb71387ad79d85d0e8b7d50b25da73d243795d83c9d",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-08T09:28:47.084166+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "470uF/25V",
+      "footprint": "Capacitor_SMD:CP_Elec_6.3x7.7",
+      "library_id": "Device:C_Polarized",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "220uF/10V",
+      "footprint": "Capacitor_SMD:CP_Elec_6.3x7.7",
+      "library_id": "Device:C_Polarized",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "library_id": "Device:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "SMAJ15A",
+      "footprint": "Diode_SMD:D_SMA",
+      "library_id": "Device:D_TVS",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "SS34",
+      "footprint": "Diode_SMD:D_SMA",
+      "library_id": "Device:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "/SW",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "PWR",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "library_id": "Device:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "/LED_A",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "F1",
+      "value": "2A",
+      "footprint": "Fuse:Fuse_1206_3216Metric",
+      "library_id": "Device:Fuse",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VIN_FUSED",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_FUSE"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "12V_IN",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "/VIN_FUSED",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "5V_OUT",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "L1",
+      "value": "33uH",
+      "footprint": "Inductor_SMD:L_12x12mm_H8mm",
+      "library_id": "Device:L",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/SW",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED_A",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "LM2596S-5",
+      "footprint": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+      "library_id": "Regulator_Switching:LM2596S-5",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VIN",
+          "electrical_type": "power_in",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "OUT",
+          "electrical_type": "output",
+          "net": "/SW",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "FB",
+          "electrical_type": "input",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "~{ON}/OFF",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_CONVERSION"
+      ],
+      "functional_blocks": [
+        "DC_DC_CONVERTER"
+      ]
+    }
+  ],
+  "connectivity": {
+    "nets": [
+      {
+        "name": "/+5V",
+        "code": "1",
+        "nodes": [
+          {
+            "reference": "C2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C3",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J2",
+            "pin": "1",
+            "pinfunction": "Pin_1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "L1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "4",
+            "pinfunction": "FB_4",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "/LED_A",
+        "code": "2",
+        "nodes": [
+          {
+            "reference": "D3",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/SW",
+        "code": "3",
+        "nodes": [
+          {
+            "reference": "D2",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "L1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "2",
+            "pinfunction": "OUT_2",
+            "pintype": "output"
+          }
+        ]
+      },
+      {
+        "name": "/VIN",
+        "code": "4",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D1",
+            "pin": "1",
+            "pinfunction": "A1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "F1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "1",
+            "pinfunction": "VIN_1",
+            "pintype": "power_in"
+          }
+        ]
+      },
+      {
+        "name": "/VIN_FUSED",
+        "code": "5",
+        "nodes": [
+          {
+            "reference": "F1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J1",
+            "pin": "1",
+            "pinfunction": "Pin_1_1",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "GND",
+        "code": "6",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C3",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D1",
+            "pin": "2",
+            "pinfunction": "A2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D2",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D3",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J1",
+            "pin": "2",
+            "pinfunction": "Pin_2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J2",
+            "pin": "2",
+            "pinfunction": "Pin_2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "3",
+            "pinfunction": "GND_3",
+            "pintype": "power_in"
+          },
+          {
+            "reference": "U1",
+            "pin": "5",
+            "pinfunction": "~{ON}/OFF_5",
+            "pintype": "input"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "source": "U1",
+        "target": "R1",
+        "kind": "FEEDBACK",
+        "via_net": "/+5V",
+        "confidence": 0.8,
+        "evidence": [
+          "U1 feedback pin on /+5V",
+          "R1 in feedback network"
+        ]
+      },
+      {
+        "source": "D1",
+        "target": "C1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN",
+        "confidence": 0.65,
+        "evidence": [
+          "D1 protection device on power net /VIN",
+          "C1 shares protected net /VIN"
+        ]
+      },
+      {
+        "source": "D1",
+        "target": "F1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN",
+        "confidence": 0.65,
+        "evidence": [
+          "D1 protection device on power net /VIN",
+          "F1 shares protected net /VIN"
+        ]
+      },
+      {
+        "source": "D1",
+        "target": "U1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN",
+        "confidence": 0.65,
+        "evidence": [
+          "D1 protection device on power net /VIN",
+          "U1 shares protected net /VIN"
+        ]
+      },
+      {
+        "source": "F1",
+        "target": "C1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN",
+        "confidence": 0.65,
+        "evidence": [
+          "F1 protection device on power net /VIN",
+          "C1 shares protected net /VIN"
+        ]
+      },
+      {
+        "source": "F1",
+        "target": "U1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN",
+        "confidence": 0.65,
+        "evidence": [
+          "F1 protection device on power net /VIN",
+          "U1 shares protected net /VIN"
+        ]
+      },
+      {
+        "source": "F1",
+        "target": "D1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN",
+        "confidence": 0.65,
+        "evidence": [
+          "F1 protection device on power net /VIN",
+          "D1 shares protected net /VIN"
+        ]
+      }
+    ],
+    "power_relationships": [
+      {
+        "source": "U1",
+        "target": "R1",
+        "kind": "FEEDBACK",
+        "via_net": "/+5V"
+      },
+      {
+        "source": "D1",
+        "target": "C1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN"
+      },
+      {
+        "source": "D1",
+        "target": "F1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN"
+      },
+      {
+        "source": "D1",
+        "target": "U1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN"
+      },
+      {
+        "source": "F1",
+        "target": "C1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN"
+      },
+      {
+        "source": "F1",
+        "target": "U1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN"
+      },
+      {
+        "source": "F1",
+        "target": "D1",
+        "kind": "PROTECTS",
+        "via_net": "/VIN"
+      }
+    ],
+    "signal_relationships": [],
+    "unconnected_pins": [],
+    "unknown_pins": []
+  },
+  "functional_blocks": [
+    {
+      "block_id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "parent": null,
+      "components": [
+        "D2"
+      ],
+      "input_nets": [
+        "/SW"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER"
+      ],
+      "confidence": 0.6,
+      "evidence": [
+        "D2: DRV-FLYBACK-D2: D2 is a Schottky diode near a switching load"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "DC_DC_CONVERTER",
+      "name": "DC/DC Converter",
+      "parent": "POWER",
+      "components": [
+        "U1"
+      ],
+      "input_nets": [
+        "/+5V",
+        "/VIN"
+      ],
+      "output_nets": [
+        "/SW"
+      ],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "INPUT_PROTECTION",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "U1: PWR-CONV-U1: U1 has output pin(s) on net(s): /SW",
+        "U1: PWR-CONV-U1: No switching pin detected"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "parent": "POWER",
+      "components": [
+        "D1",
+        "F1"
+      ],
+      "input_nets": [
+        "/VIN",
+        "/VIN_FUSED"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "D1: PWR-TVS-D1: D1 is a diode with TVS/ESD marking",
+        "D1: PWR-TVS-D1: Ground connection: yes",
+        "F1: PWR-FUSE-F1: F1 is a two-pin passive fuse",
+        "F1: PWR-FUSE-F1: Placed in series on net(s): /VIN, /VIN_FUSED"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "D3",
+        "L1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "J1",
+        "J2"
+      ],
+      "input_nets": [
+        "/+5V",
+        "/VIN_FUSED"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "INPUT_PROTECTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "J1: CONN-J1: J1 is a passive connector",
+        "J1: CONN-J1: Signal net(s): /VIN_FUSED",
+        "J2: CONN-J2: J2 is a passive connector",
+        "J2: CONN-J2: Signal net(s): /+5V"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "parent": "POWER",
+      "components": [
+        "C1"
+      ],
+      "input_nets": [
+        "/VIN"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "INPUT_PROTECTION"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C1: PWR-CAP-C1: C1 is a capacitor between power and ground",
+        "C1: PWR-CAP-C1: Power net(s): /VIN"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C2",
+        "C3",
+        "R1"
+      ],
+      "input_nets": [
+        "/+5V",
+        "/LED_A"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "OUTPUT_CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C2: COND-RC-R1-C2: R1 and C2 share signal net /+5V",
+        "C2: COND-RC-R1-C2: C2 returns to ground",
+        "C3: COND-RC-R1-C3: R1 and C3 share signal net /+5V",
+        "C3: COND-RC-R1-C3: C3 returns to ground",
+        "R1: COND-RC-R1-C2: R1 and C2 share signal net /+5V",
+        "R1: COND-RC-R1-C2: C2 returns to ground"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "validation": [
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D2",
+      "evidence": {
+        "reference": "D2",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D3",
+      "evidence": {
+        "reference": "D3",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D3"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "L1",
+      "evidence": {
+        "reference": "L1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "L1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D2",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D2"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D2"
+      ],
+      "related_nets": []
+    }
+  ]
+}

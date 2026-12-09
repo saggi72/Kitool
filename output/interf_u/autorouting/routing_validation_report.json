@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "violation_count": 28,
+  "unconnected_count": 0,
+  "baseline_violation_count": 28,
+  "new_violation_count": 0,
+  "new_violations": [],
+  "error": "",
+  "drc": {
+    "schema_version": 1,
+    "kicad_version": "10.0.7",
+    "source": "routed_board.kicad_pcb",
+    "violation_count": 28,
+    "unconnected_count": 0,
+    "parity_count": 0,
+    "violations": [
+      {
+        "type": "copper_edge_clearance",
+        "severity": "error",
+        "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0005 mm)",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "x_mm": 90.805,
+            "y_mm": 133.35,
+            "uuid": "e8599bea-2038-4dc6-ae86-2c5bdb883801"
+          },
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 193.675,
+            "y_mm": 133.35,
+            "uuid": "00000000-0000-0000-0000-00004cdec22b"
+          }
+        ]
+      },
+      {
+        "type": "starved_thermal",
+        "severity": "error",
+        "description": "Thermal relief connection to zone incomplete (layer bottom_copper; zone min spoke count 2; actual 1)",
+        "items": [
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 193.675,
+            "y_mm": 133.35,
+            "uuid": "00000000-0000-0000-0000-00004cdec22b"
+          },
+          {
+            "description": "PTH pad 16 [GND] of U5",
+            "x_mm": 125.095,
+            "y_mm": 76.2,
+            "uuid": "363a9f9a-0b01-4ef4-a972-9e6d1eab7c5a"
+          }
+        ]
+      },
+      {
+        "type": "starved_thermal",
+        "severity": "error",
+        "description": "Thermal relief connection to zone incomplete (layer bottom_copper; 1 spokes connected to isolated island)",
+        "items": [
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 193.675,
+            "y_mm": 133.35,
+            "uuid": "00000000-0000-0000-0000-00004cdec22b"
+          },
+          {
+            "description": "PTH pad G2 [GND] of U9",
+            "x_mm": 145.415,
+            "y_mm": 82.55,
+            "uuid": "7cc25ef2-8581-477e-8ad4-e0906ba743c8"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R5",
+            "x_mm": 171.958,
+            "y_mm": 42.037,
+            "uuid": "00000000-0000-0000-0000-0000322d32a0"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C6",
+            "x_mm": 159.385,
+            "y_mm": 111.76,
+            "uuid": "00000000-0000-0000-0000-000032307dc0"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C5",
+            "x_mm": 86.995,
+            "y_mm": 113.03,
+            "uuid": "00000000-0000-0000-0000-000032307dca"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C4",
+            "x_mm": 170.688,
+            "y_mm": 52.197,
+            "uuid": "00000000-0000-0000-0000-000032307dcf"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C1",
+            "x_mm": 83.185,
+            "y_mm": 83.82,
+            "uuid": "00000000-0000-0000-0000-000032307de2"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C2",
+            "x_mm": 121.305,
+            "y_mm": 91.44,
+            "uuid": "00000000-0000-0000-0000-000032307ecf"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C3",
+            "x_mm": 121.305,
+            "y_mm": 99.06,
+            "uuid": "00000000-0000-0000-0000-000032307ed4"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint JP1",
+            "x_mm": 116.205,
+            "y_mm": 105.41,
+            "uuid": "00000000-0000-0000-0000-000032568d1e"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U1",
+            "x_mm": 151.765,
+            "y_mm": 124.46,
+            "uuid": "00000000-0000-0000-0000-00005214e8d1"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U2",
+            "x_mm": 95.885,
+            "y_mm": 124.46,
+            "uuid": "00000000-0000-0000-0000-00005214e8ef"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U3",
+            "x_mm": 123.825,
+            "y_mm": 124.46,
+            "uuid": "00000000-0000-0000-0000-00005214e90d"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U5",
+            "x_mm": 86.995,
+            "y_mm": 76.2,
+            "uuid": "00000000-0000-0000-0000-00005a0cae55"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U8",
+            "x_mm": 123.825,
+            "y_mm": 112.903,
+            "uuid": "00000000-0000-0000-0000-00005a0cae87"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint X1",
+            "x_mm": 113.665,
+            "y_mm": 92.71,
+            "uuid": "00000000-0000-0000-0000-00005a0caeb1"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R4",
+            "x_mm": 151.765,
+            "y_mm": 41.91,
+            "uuid": "00000000-0000-0000-0000-00005a43d0ce"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint D1",
+            "x_mm": 155.58,
+            "y_mm": 38.06,
+            "uuid": "00000000-0000-0000-0000-00005a43d2ea"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint D2",
+            "x_mm": 165.71,
+            "y_mm": 38.08,
+            "uuid": "00000000-0000-0000-0000-00005a43d2fb"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint P1",
+            "x_mm": 182.1,
+            "y_mm": 72.4,
+            "uuid": "00000000-0000-0000-0000-00005a4472d7"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint RR1",
+            "x_mm": 95.885,
+            "y_mm": 113.03,
+            "uuid": "00000000-0000-0000-0000-00005a44c66d"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U9",
+            "x_mm": 158.115,
+            "y_mm": 82.55,
+            "uuid": "00000000-0000-0000-0000-00005a44ec28"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint BUS1",
+            "x_mm": 131.445,
+            "y_mm": 138.43,
+            "uuid": "00000000-0000-0000-0000-00005a44ecac"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R3",
+            "x_mm": 92.075,
+            "y_mm": 57.15,
+            "uuid": "00000000-0000-0000-0000-00005a59c08c"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R2",
+            "x_mm": 127.635,
+            "y_mm": 91.44,
+            "uuid": "00000000-0000-0000-0000-00005a59c0a2"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R1",
+            "x_mm": 117.475,
+            "y_mm": 99.06,
+            "uuid": "00000000-0000-0000-0000-00005a59c0b8"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint G1",
+            "x_mm": 134.0,
+            "y_mm": 47.0,
+            "uuid": "70adcd04-61ea-44da-8fca-883f0bdbed28"
+          }
+        ]
+      }
+    ],
+    "unconnected_items": [],
+    "schematic_parity": [],
+    "ignored_checks": [
+      {
+        "description": "Footprint has no courtyard defined",
+        "key": "missing_courtyard"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      },
+      {
+        "description": "Footprint component type doesn't match footprint pads",
+        "key": "footprint_type_mismatch"
+      }
+    ]
+  },
+  "baseline_drc": {
+    "schema_version": 1,
+    "kicad_version": "10.0.7",
+    "source": "routing_baseline.kicad_pcb",
+    "violation_count": 28,
+    "unconnected_count": 0,
+    "parity_count": 0,
+    "violations": [
+      {
+        "type": "copper_edge_clearance",
+        "severity": "error",
+        "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "x_mm": 90.805,
+            "y_mm": 133.35,
+            "uuid": "e8599bea-2038-4dc6-ae86-2c5bdb883801"
+          },
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 193.675,
+            "y_mm": 133.35,
+            "uuid": "00000000-0000-0000-0000-00004cdec22b"
+          }
+        ]
+      },
+      {
+        "type": "starved_thermal",
+        "severity": "error",
+        "description": "Thermal relief connection to zone incomplete (layer bottom_copper; zone min spoke count 2; actual 1)",
+        "items": [
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 193.675,
+            "y_mm": 133.35,
+            "uuid": "00000000-0000-0000-0000-00004cdec22b"
+          },
+          {
+            "description": "PTH pad 16 [GND] of U5",
+            "x_mm": 125.095,
+            "y_mm": 76.2,
+            "uuid": "363a9f9a-0b01-4ef4-a972-9e6d1eab7c5a"
+          }
+        ]
+      },
+      {
+        "type": "starved_thermal",
+        "severity": "error",
+        "description": "Thermal relief connection to zone incomplete (layer bottom_copper; 1 spokes connected to isolated island)",
+        "items": [
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 193.675,
+            "y_mm": 133.35,
+            "uuid": "00000000-0000-0000-0000-00004cdec22b"
+          },
+          {
+            "description": "PTH pad G2 [GND] of U9",
+            "x_mm": 145.415,
+            "y_mm": 82.55,
+            "uuid": "7cc25ef2-8581-477e-8ad4-e0906ba743c8"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R5",
+            "x_mm": 171.958,
+            "y_mm": 42.037,
+            "uuid": "00000000-0000-0000-0000-0000322d32a0"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C6",
+            "x_mm": 159.385,
+            "y_mm": 111.76,
+            "uuid": "00000000-0000-0000-0000-000032307dc0"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C5",
+            "x_mm": 86.995,
+            "y_mm": 113.03,
+            "uuid": "00000000-0000-0000-0000-000032307dca"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C4",
+            "x_mm": 170.688,
+            "y_mm": 52.197,
+            "uuid": "00000000-0000-0000-0000-000032307dcf"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C1",
+            "x_mm": 83.185,
+            "y_mm": 83.82,
+            "uuid": "00000000-0000-0000-0000-000032307de2"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C2",
+            "x_mm": 121.305,
+            "y_mm": 91.44,
+            "uuid": "00000000-0000-0000-0000-000032307ecf"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint C3",
+            "x_mm": 121.305,
+            "y_mm": 99.06,
+            "uuid": "00000000-0000-0000-0000-000032307ed4"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint JP1",
+            "x_mm": 116.205,
+            "y_mm": 105.41,
+            "uuid": "00000000-0000-0000-0000-000032568d1e"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U1",
+            "x_mm": 151.765,
+            "y_mm": 124.46,
+            "uuid": "00000000-0000-0000-0000-00005214e8d1"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U2",
+            "x_mm": 95.885,
+            "y_mm": 124.46,
+            "uuid": "00000000-0000-0000-0000-00005214e8ef"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U3",
+            "x_mm": 123.825,
+            "y_mm": 124.46,
+            "uuid": "00000000-0000-0000-0000-00005214e90d"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U5",
+            "x_mm": 86.995,
+            "y_mm": 76.2,
+            "uuid": "00000000-0000-0000-0000-00005a0cae55"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U8",
+            "x_mm": 123.825,
+            "y_mm": 112.903,
+            "uuid": "00000000-0000-0000-0000-00005a0cae87"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint X1",
+            "x_mm": 113.665,
+            "y_mm": 92.71,
+            "uuid": "00000000-0000-0000-0000-00005a0caeb1"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R4",
+            "x_mm": 151.765,
+            "y_mm": 41.91,
+            "uuid": "00000000-0000-0000-0000-00005a43d0ce"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint D1",
+            "x_mm": 155.58,
+            "y_mm": 38.06,
+            "uuid": "00000000-0000-0000-0000-00005a43d2ea"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint D2",
+            "x_mm": 165.71,
+            "y_mm": 38.08,
+            "uuid": "00000000-0000-0000-0000-00005a43d2fb"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint P1",
+            "x_mm": 182.1,
+            "y_mm": 72.4,
+            "uuid": "00000000-0000-0000-0000-00005a4472d7"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint RR1",
+            "x_mm": 95.885,
+            "y_mm": 113.03,
+            "uuid": "00000000-0000-0000-0000-00005a44c66d"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint U9",
+            "x_mm": 158.115,
+            "y_mm": 82.55,
+            "uuid": "00000000-0000-0000-0000-00005a44ec28"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint BUS1",
+            "x_mm": 131.445,
+            "y_mm": 138.43,
+            "uuid": "00000000-0000-0000-0000-00005a44ecac"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R3",
+            "x_mm": 92.075,
+            "y_mm": 57.15,
+            "uuid": "00000000-0000-0000-0000-00005a59c08c"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R2",
+            "x_mm": 127.635,
+            "y_mm": 91.44,
+            "uuid": "00000000-0000-0000-0000-00005a59c0a2"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint R1",
+            "x_mm": 117.475,
+            "y_mm": 99.06,
+            "uuid": "00000000-0000-0000-0000-00005a59c0b8"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'interf_u'",
+        "items": [
+          {
+            "description": "Footprint G1",
+            "x_mm": 134.0,
+            "y_mm": 47.0,
+            "uuid": "70adcd04-61ea-44da-8fca-883f0bdbed28"
+          }
+        ]
+      }
+    ],
+    "unconnected_items": [],
+    "schematic_parity": [],
+    "ignored_checks": [
+      {
+        "description": "Footprint has no courtyard defined",
+        "key": "missing_courtyard"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      },
+      {
+        "description": "Footprint component type doesn't match footprint pads",
+        "key": "footprint_type_mismatch"
+      }
+    ]
+  }
+}

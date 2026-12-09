@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "zone_count": 4,
+  "zones": [
+    {
+      "zone_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "priority": 3,
+      "components": [
+        "C1",
+        "C1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "PROTECTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C1: functional block POWER_DISTRIBUTION",
+        "C1: circuit role POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "ANALOG_SENSOR",
+      "name": "Analog / Sensor",
+      "priority": 6,
+      "components": [
+        "C2",
+        "C2",
+        "C3",
+        "C3",
+        "C4",
+        "C4",
+        "C5",
+        "C5",
+        "R11",
+        "R11",
+        "R12",
+        "R12",
+        "R13",
+        "R13",
+        "R14",
+        "R14",
+        "R2",
+        "R2"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "CONNECTOR_INTERFACE",
+        "POWER_DISTRIBUTION",
+        "PROTECTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C2: functional block SIGNAL_CONDITIONING",
+        "C2: circuit role SIGNAL_CONDITIONING",
+        "C3: functional block SIGNAL_CONDITIONING",
+        "C3: circuit role SIGNAL_CONDITIONING",
+        "C4: functional block SIGNAL_CONDITIONING",
+        "C4: circuit role SIGNAL_CONDITIONING",
+        "C5: functional block SIGNAL_CONDITIONING",
+        "C5: circuit role SIGNAL_CONDITIONING",
+        "R2: functional block SIGNAL_CONDITIONING",
+        "R2: circuit role SIGNAL_CONDITIONING",
+        "R11: functional block SIGNAL_CONDITIONING",
+        "R11: circuit role SIGNAL_CONDITIONING",
+        "R12: functional block SIGNAL_CONDITIONING",
+        "R12: circuit role SIGNAL_CONDITIONING",
+        "R13: functional block SIGNAL_CONDITIONING",
+        "R13: circuit role SIGNAL_CONDITIONING",
+        "R14: functional block SIGNAL_CONDITIONING",
+        "R14: circuit role SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "PROTECTION",
+      "name": "Protection",
+      "priority": 8,
+      "components": [
+        "D1",
+        "D1",
+        "D2",
+        "D2"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "CONNECTOR_INTERFACE",
+        "POWER_DISTRIBUTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "D1: functional block INPUT_PROTECTION",
+        "D1: circuit role PROTECTION_REVERSE_POLARITY",
+        "D2: functional block INPUT_PROTECTION",
+        "D2: circuit role PROTECTION_REVERSE_POLARITY"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "CONNECTOR_INTERFACE",
+      "name": "Connector / Interface",
+      "priority": 10,
+      "components": [
+        "J1",
+        "J1",
+        "J2",
+        "J2",
+        "P1",
+        "P1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "PROTECTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "J1: functional block OUTPUT_CONNECTOR",
+        "J1: circuit role CONNECTOR",
+        "J2: functional block OUTPUT_CONNECTOR",
+        "J2: circuit role CONNECTOR",
+        "P1: functional block OUTPUT_CONNECTOR",
+        "P1: circuit role CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    }
+  ]
+}

@@ -1,0 +1,2818 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETED",
+  "reason": "",
+  "result": {
+    "schema_version": 1,
+    "status": "COMPLETED",
+    "routed_nets": [
+      "/+5V",
+      "/LED_A",
+      "/SW",
+      "/VIN",
+      "/VIN_FUSED",
+      "GND"
+    ],
+    "unrouted_nets": [],
+    "routed_count": 6,
+    "unrouted_count": 0,
+    "completion_pct": 100.0,
+    "total_length_mm": 280.397,
+    "total_vias": 15,
+    "elapsed_s": 0.485,
+    "created_utc": "2026-12-09T05:39:40.143123+00:00",
+    "provenance": "m15",
+    "candidates": [
+      {
+        "net": "GND",
+        "status": "ROUTED",
+        "segment_count": 78,
+        "via_count": 2,
+        "length_mm": 83.981,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.5475,
+            "start_y_mm": 40.915,
+            "end_x_mm": 35.485,
+            "end_y_mm": 40.915,
+            "width_mm": 0.8,
+            "length_mm": 0.0625
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.485,
+            "start_y_mm": 40.915,
+            "end_x_mm": 35.45,
+            "end_y_mm": 40.95,
+            "width_mm": 0.8,
+            "length_mm": 0.0495
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.45,
+            "start_y_mm": 40.95,
+            "end_x_mm": 35.45,
+            "end_y_mm": 40.7,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.45,
+            "start_y_mm": 40.7,
+            "end_x_mm": 36.7,
+            "end_y_mm": 39.45,
+            "width_mm": 0.8,
+            "length_mm": 1.7678
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 36.7,
+            "start_y_mm": 39.45,
+            "end_x_mm": 36.7,
+            "end_y_mm": 38.95,
+            "width_mm": 0.8,
+            "length_mm": 0.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 36.7,
+            "start_y_mm": 38.95,
+            "end_x_mm": 37.95,
+            "end_y_mm": 37.7,
+            "width_mm": 0.8,
+            "length_mm": 1.7678
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 37.95,
+            "start_y_mm": 37.7,
+            "end_x_mm": 37.95,
+            "end_y_mm": 36.2,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 37.95,
+            "start_y_mm": 36.2,
+            "end_x_mm": 38.45,
+            "end_y_mm": 35.7,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 38.45,
+            "start_y_mm": 35.7,
+            "end_x_mm": 38.385,
+            "end_y_mm": 35.61,
+            "width_mm": 0.8,
+            "length_mm": 0.111
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.5475,
+            "start_y_mm": 40.915,
+            "end_x_mm": 35.485,
+            "end_y_mm": 40.915,
+            "width_mm": 0.8,
+            "length_mm": 0.0625
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.485,
+            "start_y_mm": 40.915,
+            "end_x_mm": 35.45,
+            "end_y_mm": 40.95,
+            "width_mm": 0.8,
+            "length_mm": 0.0495
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.45,
+            "start_y_mm": 40.95,
+            "end_x_mm": 35.45,
+            "end_y_mm": 40.7,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.45,
+            "start_y_mm": 40.7,
+            "end_x_mm": 33.95,
+            "end_y_mm": 39.2,
+            "width_mm": 0.8,
+            "length_mm": 2.1213
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 33.95,
+            "start_y_mm": 39.2,
+            "end_x_mm": 33.95,
+            "end_y_mm": 38.7,
+            "width_mm": 0.8,
+            "length_mm": 0.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 33.95,
+            "start_y_mm": 38.7,
+            "end_x_mm": 32.95,
+            "end_y_mm": 37.7,
+            "width_mm": 0.8,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 32.95,
+            "start_y_mm": 37.7,
+            "end_x_mm": 32.95,
+            "end_y_mm": 36.95,
+            "width_mm": 0.8,
+            "length_mm": 0.75
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 32.95,
+            "start_y_mm": 36.95,
+            "end_x_mm": 31.7,
+            "end_y_mm": 35.7,
+            "width_mm": 0.8,
+            "length_mm": 1.7678
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 31.7,
+            "start_y_mm": 35.7,
+            "end_x_mm": 31.795,
+            "end_y_mm": 35.61,
+            "width_mm": 0.8,
+            "length_mm": 0.1309
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.5475,
+            "start_y_mm": 40.915,
+            "end_x_mm": 35.485,
+            "end_y_mm": 40.915,
+            "width_mm": 0.8,
+            "length_mm": 0.0625
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.485,
+            "start_y_mm": 40.915,
+            "end_x_mm": 35.45,
+            "end_y_mm": 40.95,
+            "width_mm": 0.8,
+            "length_mm": 0.0495
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.45,
+            "start_y_mm": 40.95,
+            "end_x_mm": 35.7,
+            "end_y_mm": 41.2,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.7,
+            "start_y_mm": 41.2,
+            "end_x_mm": 35.7,
+            "end_y_mm": 41.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 35.7,
+            "start_y_mm": 41.45,
+            "end_x_mm": 37.45,
+            "end_y_mm": 43.2,
+            "width_mm": 0.8,
+            "length_mm": 2.4749
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 37.45,
+            "start_y_mm": 43.2,
+            "end_x_mm": 37.45,
+            "end_y_mm": 44.7,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 37.45,
+            "start_y_mm": 44.7,
+            "end_x_mm": 40.7,
+            "end_y_mm": 44.7,
+            "width_mm": 0.8,
+            "length_mm": 3.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 44.7,
+            "end_x_mm": 40.795,
+            "end_y_mm": 44.815,
+            "width_mm": 0.8,
+            "length_mm": 0.1492
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.795,
+            "start_y_mm": 44.815,
+            "end_x_mm": 40.795,
+            "end_y_mm": 44.795,
+            "width_mm": 0.8,
+            "length_mm": 0.02
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.795,
+            "start_y_mm": 44.795,
+            "end_x_mm": 40.7,
+            "end_y_mm": 44.7,
+            "width_mm": 0.8,
+            "length_mm": 0.1344
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 44.7,
+            "end_x_mm": 40.7,
+            "end_y_mm": 44.95,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "B.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 44.95,
+            "end_x_mm": 40.7,
+            "end_y_mm": 48.2,
+            "width_mm": 0.8,
+            "length_mm": 3.25
+          },
+          {
+            "net": "GND",
+            "layer": "B.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 48.2,
+            "end_x_mm": 40.795,
+            "end_y_mm": 48.215,
+            "width_mm": 0.8,
+            "length_mm": 0.0962
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.795,
+            "start_y_mm": 48.215,
+            "end_x_mm": 40.715,
+            "end_y_mm": 48.215,
+            "width_mm": 0.8,
+            "length_mm": 0.08
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.715,
+            "start_y_mm": 48.215,
+            "end_x_mm": 40.7,
+            "end_y_mm": 48.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0212
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 48.2,
+            "end_x_mm": 40.7,
+            "end_y_mm": 48.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 48.45,
+            "end_x_mm": 41.2,
+            "end_y_mm": 48.95,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 41.2,
+            "start_y_mm": 48.95,
+            "end_x_mm": 41.2,
+            "end_y_mm": 49.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 41.2,
+            "start_y_mm": 49.2,
+            "end_x_mm": 44.7,
+            "end_y_mm": 52.7,
+            "width_mm": 0.8,
+            "length_mm": 4.9497
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 52.7,
+            "end_x_mm": 44.7,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 54.2,
+            "end_x_mm": 44.73,
+            "end_y_mm": 54.245,
+            "width_mm": 0.8,
+            "length_mm": 0.0541
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.73,
+            "start_y_mm": 54.245,
+            "end_x_mm": 44.73,
+            "end_y_mm": 54.23,
+            "width_mm": 0.8,
+            "length_mm": 0.015
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.73,
+            "start_y_mm": 54.23,
+            "end_x_mm": 44.7,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0424
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 54.2,
+            "end_x_mm": 44.7,
+            "end_y_mm": 55.95,
+            "width_mm": 0.8,
+            "length_mm": 1.75
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 55.95,
+            "end_x_mm": 42.95,
+            "end_y_mm": 55.95,
+            "width_mm": 0.8,
+            "length_mm": 1.75
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 42.95,
+            "start_y_mm": 55.95,
+            "end_x_mm": 42.45,
+            "end_y_mm": 56.45,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 42.45,
+            "start_y_mm": 56.45,
+            "end_x_mm": 38.7,
+            "end_y_mm": 56.45,
+            "width_mm": 0.8,
+            "length_mm": 3.75
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 38.7,
+            "start_y_mm": 56.45,
+            "end_x_mm": 38.45,
+            "end_y_mm": 56.7,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 38.45,
+            "start_y_mm": 56.7,
+            "end_x_mm": 37.7,
+            "end_y_mm": 56.7,
+            "width_mm": 0.8,
+            "length_mm": 0.75
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 37.7,
+            "start_y_mm": 56.7,
+            "end_x_mm": 37.45,
+            "end_y_mm": 56.95,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 37.45,
+            "start_y_mm": 56.95,
+            "end_x_mm": 37.425,
+            "end_y_mm": 57.065,
+            "width_mm": 0.8,
+            "length_mm": 0.1177
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.73,
+            "start_y_mm": 54.245,
+            "end_x_mm": 44.73,
+            "end_y_mm": 54.23,
+            "width_mm": 0.8,
+            "length_mm": 0.015
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.73,
+            "start_y_mm": 54.23,
+            "end_x_mm": 44.7,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0424
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 54.2,
+            "end_x_mm": 46.7,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 2.0
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 46.7,
+            "start_y_mm": 54.2,
+            "end_x_mm": 47.7,
+            "end_y_mm": 53.2,
+            "width_mm": 0.8,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 47.7,
+            "start_y_mm": 53.2,
+            "end_x_mm": 52.45,
+            "end_y_mm": 53.2,
+            "width_mm": 0.8,
+            "length_mm": 4.75
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 52.45,
+            "start_y_mm": 53.2,
+            "end_x_mm": 52.45,
+            "end_y_mm": 53.7,
+            "width_mm": 0.8,
+            "length_mm": 0.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 52.45,
+            "start_y_mm": 53.7,
+            "end_x_mm": 53.95,
+            "end_y_mm": 55.2,
+            "width_mm": 0.8,
+            "length_mm": 2.1213
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 53.95,
+            "start_y_mm": 55.2,
+            "end_x_mm": 54.0075,
+            "end_y_mm": 55.265,
+            "width_mm": 0.8,
+            "length_mm": 0.0868
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.73,
+            "start_y_mm": 54.245,
+            "end_x_mm": 44.73,
+            "end_y_mm": 54.23,
+            "width_mm": 0.8,
+            "length_mm": 0.015
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.73,
+            "start_y_mm": 54.23,
+            "end_x_mm": 44.7,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0424
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 54.2,
+            "end_x_mm": 44.7,
+            "end_y_mm": 54.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 44.7,
+            "start_y_mm": 54.45,
+            "end_x_mm": 46.45,
+            "end_y_mm": 56.2,
+            "width_mm": 0.8,
+            "length_mm": 2.4749
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 46.45,
+            "start_y_mm": 56.2,
+            "end_x_mm": 46.45,
+            "end_y_mm": 56.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 46.45,
+            "start_y_mm": 56.45,
+            "end_x_mm": 46.95,
+            "end_y_mm": 56.95,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 46.95,
+            "start_y_mm": 56.95,
+            "end_x_mm": 46.95,
+            "end_y_mm": 57.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 46.95,
+            "start_y_mm": 57.2,
+            "end_x_mm": 47.2,
+            "end_y_mm": 57.45,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 47.2,
+            "start_y_mm": 57.45,
+            "end_x_mm": 47.2,
+            "end_y_mm": 60.95,
+            "width_mm": 0.8,
+            "length_mm": 3.5
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 47.2,
+            "start_y_mm": 60.95,
+            "end_x_mm": 47.45,
+            "end_y_mm": 61.2,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 47.45,
+            "start_y_mm": 61.2,
+            "end_x_mm": 47.45,
+            "end_y_mm": 64.45,
+            "width_mm": 0.8,
+            "length_mm": 3.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 47.45,
+            "start_y_mm": 64.45,
+            "end_x_mm": 47.5075,
+            "end_y_mm": 64.435,
+            "width_mm": 0.8,
+            "length_mm": 0.0594
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 54.0075,
+            "start_y_mm": 55.265,
+            "end_x_mm": 54.0075,
+            "end_y_mm": 55.2575,
+            "width_mm": 0.8,
+            "length_mm": 0.0075
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 54.0075,
+            "start_y_mm": 55.2575,
+            "end_x_mm": 53.95,
+            "end_y_mm": 55.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0813
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 53.95,
+            "start_y_mm": 55.2,
+            "end_x_mm": 54.2,
+            "end_y_mm": 55.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 54.2,
+            "start_y_mm": 55.2,
+            "end_x_mm": 56.2,
+            "end_y_mm": 53.2,
+            "width_mm": 0.8,
+            "length_mm": 2.8284
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 56.2,
+            "start_y_mm": 53.2,
+            "end_x_mm": 56.45,
+            "end_y_mm": 53.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 56.45,
+            "start_y_mm": 53.2,
+            "end_x_mm": 65.45,
+            "end_y_mm": 44.2,
+            "width_mm": 0.8,
+            "length_mm": 12.7279
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 65.45,
+            "start_y_mm": 44.2,
+            "end_x_mm": 65.7,
+            "end_y_mm": 44.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 65.7,
+            "start_y_mm": 44.2,
+            "end_x_mm": 67.2,
+            "end_y_mm": 42.7,
+            "width_mm": 0.8,
+            "length_mm": 2.1213
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 67.2,
+            "start_y_mm": 42.7,
+            "end_x_mm": 67.22,
+            "end_y_mm": 42.715,
+            "width_mm": 0.8,
+            "length_mm": 0.025
+          }
+        ],
+        "vias": [
+          {
+            "net": "GND",
+            "x_mm": 40.7,
+            "y_mm": 44.95,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "GND",
+            "x_mm": 40.7,
+            "y_mm": 48.2,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          }
+        ]
+      },
+      {
+        "net": "/+5V",
+        "status": "ROUTED",
+        "segment_count": 44,
+        "via_count": 5,
+        "length_mm": 68.899,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.5,
+            "start_y_mm": 64.395,
+            "end_x_mm": 53.5,
+            "end_y_mm": 64.4,
+            "width_mm": 0.8,
+            "length_mm": 0.005
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.5,
+            "start_y_mm": 64.4,
+            "end_x_mm": 53.45,
+            "end_y_mm": 64.45,
+            "width_mm": 0.8,
+            "length_mm": 0.0707
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.45,
+            "start_y_mm": 64.45,
+            "end_x_mm": 53.2,
+            "end_y_mm": 64.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.2,
+            "start_y_mm": 64.45,
+            "end_x_mm": 52.45,
+            "end_y_mm": 65.2,
+            "width_mm": 0.8,
+            "length_mm": 1.0607
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 52.45,
+            "start_y_mm": 65.2,
+            "end_x_mm": 52.2,
+            "end_y_mm": 65.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 52.2,
+            "start_y_mm": 65.2,
+            "end_x_mm": 51.95,
+            "end_y_mm": 65.45,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 51.95,
+            "start_y_mm": 65.45,
+            "end_x_mm": 51.7,
+            "end_y_mm": 65.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 51.7,
+            "start_y_mm": 65.45,
+            "end_x_mm": 50.2,
+            "end_y_mm": 66.95,
+            "width_mm": 0.8,
+            "length_mm": 2.1213
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 50.2,
+            "start_y_mm": 66.95,
+            "end_x_mm": 46.7,
+            "end_y_mm": 66.95,
+            "width_mm": 0.8,
+            "length_mm": 3.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 46.7,
+            "start_y_mm": 66.95,
+            "end_x_mm": 46.45,
+            "end_y_mm": 67.2,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 46.45,
+            "start_y_mm": 67.2,
+            "end_x_mm": 44.95,
+            "end_y_mm": 67.2,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 44.95,
+            "start_y_mm": 67.2,
+            "end_x_mm": 41.95,
+            "end_y_mm": 70.2,
+            "width_mm": 0.8,
+            "length_mm": 4.2426
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 41.95,
+            "start_y_mm": 70.2,
+            "end_x_mm": 41.835,
+            "end_y_mm": 70.265,
+            "width_mm": 0.8,
+            "length_mm": 0.1321
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.5,
+            "start_y_mm": 64.395,
+            "end_x_mm": 53.5,
+            "end_y_mm": 64.4,
+            "width_mm": 0.8,
+            "length_mm": 0.005
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.5,
+            "start_y_mm": 64.4,
+            "end_x_mm": 53.45,
+            "end_y_mm": 64.45,
+            "width_mm": 0.8,
+            "length_mm": 0.0707
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 53.45,
+            "start_y_mm": 64.45,
+            "end_x_mm": 49.45,
+            "end_y_mm": 60.45,
+            "width_mm": 0.8,
+            "length_mm": 5.6569
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 49.45,
+            "start_y_mm": 60.45,
+            "end_x_mm": 43.2,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 8.8388
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 43.2,
+            "start_y_mm": 54.2,
+            "end_x_mm": 43.18,
+            "end_y_mm": 54.245,
+            "width_mm": 0.8,
+            "length_mm": 0.0492
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 43.18,
+            "start_y_mm": 54.245,
+            "end_x_mm": 43.18,
+            "end_y_mm": 54.22,
+            "width_mm": 0.8,
+            "length_mm": 0.025
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 43.18,
+            "start_y_mm": 54.22,
+            "end_x_mm": 43.2,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0283
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 43.2,
+            "start_y_mm": 54.2,
+            "end_x_mm": 42.45,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 0.75
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 42.45,
+            "start_y_mm": 54.2,
+            "end_x_mm": 42.45,
+            "end_y_mm": 48.2,
+            "width_mm": 0.8,
+            "length_mm": 6.0
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 42.45,
+            "start_y_mm": 48.2,
+            "end_x_mm": 42.2,
+            "end_y_mm": 47.95,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 42.2,
+            "start_y_mm": 47.95,
+            "end_x_mm": 42.2,
+            "end_y_mm": 46.45,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 42.2,
+            "start_y_mm": 46.45,
+            "end_x_mm": 40.7,
+            "end_y_mm": 46.45,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 46.45,
+            "end_x_mm": 40.795,
+            "end_y_mm": 46.515,
+            "width_mm": 0.8,
+            "length_mm": 0.1151
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 43.18,
+            "start_y_mm": 54.245,
+            "end_x_mm": 43.18,
+            "end_y_mm": 54.22,
+            "width_mm": 0.8,
+            "length_mm": 0.025
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 43.18,
+            "start_y_mm": 54.22,
+            "end_x_mm": 43.2,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0283
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 43.2,
+            "start_y_mm": 54.2,
+            "end_x_mm": 39.7,
+            "end_y_mm": 54.2,
+            "width_mm": 0.8,
+            "length_mm": 3.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 39.7,
+            "start_y_mm": 54.2,
+            "end_x_mm": 39.2,
+            "end_y_mm": 54.7,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 39.2,
+            "start_y_mm": 54.7,
+            "end_x_mm": 35.45,
+            "end_y_mm": 54.7,
+            "width_mm": 0.8,
+            "length_mm": 3.75
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 35.45,
+            "start_y_mm": 54.7,
+            "end_x_mm": 35.2,
+            "end_y_mm": 54.95,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 35.2,
+            "start_y_mm": 54.95,
+            "end_x_mm": 33.95,
+            "end_y_mm": 54.95,
+            "width_mm": 0.8,
+            "length_mm": 1.25
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 33.95,
+            "start_y_mm": 54.95,
+            "end_x_mm": 31.95,
+            "end_y_mm": 56.95,
+            "width_mm": 0.8,
+            "length_mm": 2.8284
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 31.95,
+            "start_y_mm": 56.95,
+            "end_x_mm": 32.025,
+            "end_y_mm": 57.065,
+            "width_mm": 0.8,
+            "length_mm": 0.1373
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 40.795,
+            "start_y_mm": 46.515,
+            "end_x_mm": 40.765,
+            "end_y_mm": 46.515,
+            "width_mm": 0.8,
+            "length_mm": 0.03
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 40.765,
+            "start_y_mm": 46.515,
+            "end_x_mm": 40.7,
+            "end_y_mm": 46.45,
+            "width_mm": 0.8,
+            "length_mm": 0.0919
+          },
+          {
+            "net": "/+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 46.45,
+            "end_x_mm": 39.2,
+            "end_y_mm": 46.45,
+            "width_mm": 0.8,
+            "length_mm": 1.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 39.2,
+            "start_y_mm": 46.45,
+            "end_x_mm": 39.2,
+            "end_y_mm": 38.95,
+            "width_mm": 0.8,
+            "length_mm": 7.5
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 39.2,
+            "start_y_mm": 38.95,
+            "end_x_mm": 40.45,
+            "end_y_mm": 37.7,
+            "width_mm": 0.8,
+            "length_mm": 1.7678
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 40.45,
+            "start_y_mm": 37.7,
+            "end_x_mm": 40.45,
+            "end_y_mm": 33.7,
+            "width_mm": 0.8,
+            "length_mm": 4.0
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 40.45,
+            "start_y_mm": 33.7,
+            "end_x_mm": 39.2,
+            "end_y_mm": 33.7,
+            "width_mm": 0.8,
+            "length_mm": 1.25
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 39.2,
+            "start_y_mm": 33.7,
+            "end_x_mm": 38.45,
+            "end_y_mm": 32.95,
+            "width_mm": 0.8,
+            "length_mm": 1.0607
+          },
+          {
+            "net": "/+5V",
+            "layer": "B.Cu",
+            "start_x_mm": 38.45,
+            "start_y_mm": 32.95,
+            "end_x_mm": 38.385,
+            "end_y_mm": 33.07,
+            "width_mm": 0.8,
+            "length_mm": 0.1365
+          }
+        ],
+        "vias": [
+          {
+            "net": "/+5V",
+            "x_mm": 49.45,
+            "y_mm": 60.45,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "/+5V",
+            "x_mm": 43.2,
+            "y_mm": 54.2,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          },
+          {
+            "net": "/+5V",
+            "x_mm": 42.45,
+            "y_mm": 54.2,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "/+5V",
+            "x_mm": 42.2,
+            "y_mm": 46.45,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          },
+          {
+            "net": "/+5V",
+            "x_mm": 39.2,
+            "y_mm": 46.45,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          }
+        ]
+      },
+      {
+        "net": "/VIN",
+        "status": "ROUTED",
+        "segment_count": 29,
+        "via_count": 2,
+        "length_mm": 59.133,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 31.5475,
+            "start_y_mm": 40.915,
+            "end_x_mm": 31.485,
+            "end_y_mm": 40.915,
+            "width_mm": 0.8,
+            "length_mm": 0.0625
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 31.485,
+            "start_y_mm": 40.915,
+            "end_x_mm": 31.45,
+            "end_y_mm": 40.95,
+            "width_mm": 0.8,
+            "length_mm": 0.0495
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 31.45,
+            "start_y_mm": 40.95,
+            "end_x_mm": 31.95,
+            "end_y_mm": 40.45,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "/VIN",
+            "layer": "B.Cu",
+            "start_x_mm": 31.95,
+            "start_y_mm": 40.45,
+            "end_x_mm": 33.7,
+            "end_y_mm": 38.7,
+            "width_mm": 0.8,
+            "length_mm": 2.4749
+          },
+          {
+            "net": "/VIN",
+            "layer": "B.Cu",
+            "start_x_mm": 33.7,
+            "start_y_mm": 38.7,
+            "end_x_mm": 33.7,
+            "end_y_mm": 33.95,
+            "width_mm": 0.8,
+            "length_mm": 4.75
+          },
+          {
+            "net": "/VIN",
+            "layer": "B.Cu",
+            "start_x_mm": 33.7,
+            "start_y_mm": 33.95,
+            "end_x_mm": 36.45,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 3.8891
+          },
+          {
+            "net": "/VIN",
+            "layer": "B.Cu",
+            "start_x_mm": 36.45,
+            "start_y_mm": 31.2,
+            "end_x_mm": 40.45,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 4.0
+          },
+          {
+            "net": "/VIN",
+            "layer": "B.Cu",
+            "start_x_mm": 40.45,
+            "start_y_mm": 31.2,
+            "end_x_mm": 40.45,
+            "end_y_mm": 31.45,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.45,
+            "start_y_mm": 31.45,
+            "end_x_mm": 40.45,
+            "end_y_mm": 41.2,
+            "width_mm": 0.8,
+            "length_mm": 9.75
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.45,
+            "start_y_mm": 41.2,
+            "end_x_mm": 40.7,
+            "end_y_mm": 41.45,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 41.45,
+            "end_x_mm": 40.795,
+            "end_y_mm": 41.415,
+            "width_mm": 0.8,
+            "length_mm": 0.1012
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.795,
+            "start_y_mm": 41.415,
+            "end_x_mm": 40.735,
+            "end_y_mm": 41.415,
+            "width_mm": 0.8,
+            "length_mm": 0.06
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.735,
+            "start_y_mm": 41.415,
+            "end_x_mm": 40.7,
+            "end_y_mm": 41.45,
+            "width_mm": 0.8,
+            "length_mm": 0.0495
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 41.45,
+            "end_x_mm": 40.7,
+            "end_y_mm": 41.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 41.2,
+            "end_x_mm": 43.2,
+            "end_y_mm": 38.7,
+            "width_mm": 0.8,
+            "length_mm": 3.5355
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 43.2,
+            "start_y_mm": 38.7,
+            "end_x_mm": 43.2,
+            "end_y_mm": 35.95,
+            "width_mm": 0.8,
+            "length_mm": 2.75
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 43.2,
+            "start_y_mm": 35.95,
+            "end_x_mm": 45.95,
+            "end_y_mm": 33.2,
+            "width_mm": 0.8,
+            "length_mm": 3.8891
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 45.95,
+            "start_y_mm": 33.2,
+            "end_x_mm": 45.95,
+            "end_y_mm": 32.2,
+            "width_mm": 0.8,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 45.95,
+            "start_y_mm": 32.2,
+            "end_x_mm": 46.95,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 46.95,
+            "start_y_mm": 31.2,
+            "end_x_mm": 46.885,
+            "end_y_mm": 31.155,
+            "width_mm": 0.8,
+            "length_mm": 0.0791
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 46.885,
+            "start_y_mm": 31.155,
+            "end_x_mm": 46.905,
+            "end_y_mm": 31.155,
+            "width_mm": 0.8,
+            "length_mm": 0.02
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 46.905,
+            "start_y_mm": 31.155,
+            "end_x_mm": 46.95,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0636
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 46.95,
+            "start_y_mm": 31.2,
+            "end_x_mm": 47.2,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 0.25
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 47.2,
+            "start_y_mm": 31.2,
+            "end_x_mm": 49.95,
+            "end_y_mm": 33.95,
+            "width_mm": 0.8,
+            "length_mm": 3.8891
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 49.95,
+            "start_y_mm": 33.95,
+            "end_x_mm": 51.95,
+            "end_y_mm": 33.95,
+            "width_mm": 0.8,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 51.95,
+            "start_y_mm": 33.95,
+            "end_x_mm": 58.95,
+            "end_y_mm": 40.95,
+            "width_mm": 0.8,
+            "length_mm": 9.8995
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 58.95,
+            "start_y_mm": 40.95,
+            "end_x_mm": 59.95,
+            "end_y_mm": 40.95,
+            "width_mm": 0.8,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 59.95,
+            "start_y_mm": 40.95,
+            "end_x_mm": 61.7,
+            "end_y_mm": 42.7,
+            "width_mm": 0.8,
+            "length_mm": 2.4749
+          },
+          {
+            "net": "/VIN",
+            "layer": "F.Cu",
+            "start_x_mm": 61.7,
+            "start_y_mm": 42.7,
+            "end_x_mm": 61.82,
+            "end_y_mm": 42.715,
+            "width_mm": 0.8,
+            "length_mm": 0.1209
+          }
+        ],
+        "vias": [
+          {
+            "net": "/VIN",
+            "x_mm": 31.95,
+            "y_mm": 40.45,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "/VIN",
+            "x_mm": 40.45,
+            "y_mm": 31.45,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          }
+        ]
+      },
+      {
+        "net": "/SW",
+        "status": "ROUTED",
+        "segment_count": 24,
+        "via_count": 4,
+        "length_mm": 47.639,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 40.795,
+            "start_y_mm": 43.115,
+            "end_x_mm": 40.785,
+            "end_y_mm": 43.115,
+            "width_mm": 0.8,
+            "length_mm": 0.01
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 40.785,
+            "start_y_mm": 43.115,
+            "end_x_mm": 40.7,
+            "end_y_mm": 43.2,
+            "width_mm": 0.8,
+            "length_mm": 0.1202
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 40.7,
+            "start_y_mm": 43.2,
+            "end_x_mm": 40.95,
+            "end_y_mm": 43.45,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 40.95,
+            "start_y_mm": 43.45,
+            "end_x_mm": 42.2,
+            "end_y_mm": 43.45,
+            "width_mm": 0.8,
+            "length_mm": 1.25
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 42.2,
+            "start_y_mm": 43.45,
+            "end_x_mm": 43.7,
+            "end_y_mm": 44.95,
+            "width_mm": 0.8,
+            "length_mm": 2.1213
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 43.7,
+            "start_y_mm": 44.95,
+            "end_x_mm": 43.7,
+            "end_y_mm": 45.45,
+            "width_mm": 0.8,
+            "length_mm": 0.5
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 43.7,
+            "start_y_mm": 45.45,
+            "end_x_mm": 50.95,
+            "end_y_mm": 52.7,
+            "width_mm": 0.8,
+            "length_mm": 10.253
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 50.95,
+            "start_y_mm": 52.7,
+            "end_x_mm": 50.95,
+            "end_y_mm": 54.7,
+            "width_mm": 0.8,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 50.95,
+            "start_y_mm": 54.7,
+            "end_x_mm": 50.45,
+            "end_y_mm": 54.7,
+            "width_mm": 0.8,
+            "length_mm": 0.5
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 50.45,
+            "start_y_mm": 54.7,
+            "end_x_mm": 49.95,
+            "end_y_mm": 55.2,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 49.95,
+            "start_y_mm": 55.2,
+            "end_x_mm": 50.0075,
+            "end_y_mm": 55.265,
+            "width_mm": 0.8,
+            "length_mm": 0.0868
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 50.0075,
+            "start_y_mm": 55.265,
+            "end_x_mm": 50.0075,
+            "end_y_mm": 55.2575,
+            "width_mm": 0.8,
+            "length_mm": 0.0075
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 50.0075,
+            "start_y_mm": 55.2575,
+            "end_x_mm": 49.95,
+            "end_y_mm": 55.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0813
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 49.95,
+            "start_y_mm": 55.2,
+            "end_x_mm": 49.95,
+            "end_y_mm": 57.95,
+            "width_mm": 0.8,
+            "length_mm": 2.75
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 49.95,
+            "start_y_mm": 57.95,
+            "end_x_mm": 50.95,
+            "end_y_mm": 58.95,
+            "width_mm": 0.8,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 50.95,
+            "start_y_mm": 58.95,
+            "end_x_mm": 50.95,
+            "end_y_mm": 61.95,
+            "width_mm": 0.8,
+            "length_mm": 3.0
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 50.95,
+            "start_y_mm": 61.95,
+            "end_x_mm": 44.45,
+            "end_y_mm": 61.95,
+            "width_mm": 0.8,
+            "length_mm": 6.5
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 44.45,
+            "start_y_mm": 61.95,
+            "end_x_mm": 44.2,
+            "end_y_mm": 62.2,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 44.2,
+            "start_y_mm": 62.2,
+            "end_x_mm": 40.45,
+            "end_y_mm": 62.2,
+            "width_mm": 0.8,
+            "length_mm": 3.75
+          },
+          {
+            "net": "/SW",
+            "layer": "B.Cu",
+            "start_x_mm": 40.45,
+            "start_y_mm": 62.2,
+            "end_x_mm": 33.2,
+            "end_y_mm": 69.45,
+            "width_mm": 0.8,
+            "length_mm": 10.253
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 33.2,
+            "start_y_mm": 69.45,
+            "end_x_mm": 32.7,
+            "end_y_mm": 69.95,
+            "width_mm": 0.8,
+            "length_mm": 0.7071
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 32.7,
+            "start_y_mm": 69.95,
+            "end_x_mm": 32.2,
+            "end_y_mm": 69.95,
+            "width_mm": 0.8,
+            "length_mm": 0.5
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 32.2,
+            "start_y_mm": 69.95,
+            "end_x_mm": 31.95,
+            "end_y_mm": 70.2,
+            "width_mm": 0.8,
+            "length_mm": 0.3536
+          },
+          {
+            "net": "/SW",
+            "layer": "F.Cu",
+            "start_x_mm": 31.95,
+            "start_y_mm": 70.2,
+            "end_x_mm": 31.935,
+            "end_y_mm": 70.265,
+            "width_mm": 0.8,
+            "length_mm": 0.0667
+          }
+        ],
+        "vias": [
+          {
+            "net": "/SW",
+            "x_mm": 40.7,
+            "y_mm": 43.2,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "/SW",
+            "x_mm": 50.95,
+            "y_mm": 54.7,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          },
+          {
+            "net": "/SW",
+            "x_mm": 50.95,
+            "y_mm": 58.95,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "/SW",
+            "x_mm": 33.2,
+            "y_mm": 69.45,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          }
+        ]
+      },
+      {
+        "net": "/VIN_FUSED",
+        "status": "ROUTED",
+        "segment_count": 7,
+        "via_count": 0,
+        "length_mm": 14.547,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 44.085,
+            "start_y_mm": 31.155,
+            "end_x_mm": 44.155,
+            "end_y_mm": 31.155,
+            "width_mm": 0.8,
+            "length_mm": 0.07
+          },
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 44.155,
+            "start_y_mm": 31.155,
+            "end_x_mm": 44.2,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 0.0636
+          },
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 44.2,
+            "start_y_mm": 31.2,
+            "end_x_mm": 43.2,
+            "end_y_mm": 31.2,
+            "width_mm": 0.8,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 43.2,
+            "start_y_mm": 31.2,
+            "end_x_mm": 41.95,
+            "end_y_mm": 29.95,
+            "width_mm": 0.8,
+            "length_mm": 1.7678
+          },
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 41.95,
+            "start_y_mm": 29.95,
+            "end_x_mm": 34.7,
+            "end_y_mm": 29.95,
+            "width_mm": 0.8,
+            "length_mm": 7.25
+          },
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 34.7,
+            "start_y_mm": 29.95,
+            "end_x_mm": 31.7,
+            "end_y_mm": 32.95,
+            "width_mm": 0.8,
+            "length_mm": 4.2426
+          },
+          {
+            "net": "/VIN_FUSED",
+            "layer": "F.Cu",
+            "start_x_mm": 31.7,
+            "start_y_mm": 32.95,
+            "end_x_mm": 31.795,
+            "end_y_mm": 33.07,
+            "width_mm": 0.8,
+            "length_mm": 0.1531
+          }
+        ],
+        "vias": []
+      },
+      {
+        "net": "/LED_A",
+        "status": "ROUTED",
+        "segment_count": 4,
+        "via_count": 2,
+        "length_mm": 6.198,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/LED_A",
+            "layer": "F.Cu",
+            "start_x_mm": 49.0825,
+            "start_y_mm": 64.435,
+            "end_x_mm": 49.185,
+            "end_y_mm": 64.435,
+            "width_mm": 0.25,
+            "length_mm": 0.1025
+          },
+          {
+            "net": "/LED_A",
+            "layer": "F.Cu",
+            "start_x_mm": 49.185,
+            "start_y_mm": 64.435,
+            "end_x_mm": 49.2,
+            "end_y_mm": 64.45,
+            "width_mm": 0.25,
+            "length_mm": 0.0212
+          },
+          {
+            "net": "/LED_A",
+            "layer": "B.Cu",
+            "start_x_mm": 49.2,
+            "start_y_mm": 64.45,
+            "end_x_mm": 55.2,
+            "end_y_mm": 64.45,
+            "width_mm": 0.25,
+            "length_mm": 6.0
+          },
+          {
+            "net": "/LED_A",
+            "layer": "B.Cu",
+            "start_x_mm": 55.2,
+            "start_y_mm": 64.45,
+            "end_x_mm": 55.15,
+            "end_y_mm": 64.395,
+            "width_mm": 0.25,
+            "length_mm": 0.0743
+          }
+        ],
+        "vias": [
+          {
+            "net": "/LED_A",
+            "x_mm": 49.2,
+            "y_mm": 64.45,
+            "diameter_mm": 0.6,
+            "drill_mm": 0.3,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "/LED_A",
+            "x_mm": 55.2,
+            "y_mm": 64.45,
+            "diameter_mm": 0.6,
+            "drill_mm": 0.3,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          }
+        ]
+      }
+    ]
+  },
+  "connectivity": {
+    "schema_version": 1,
+    "net_count": 6,
+    "unconnected_count": 21,
+    "nets_needing_routing": [
+      "/+5V",
+      "/LED_A",
+      "/SW",
+      "/VIN",
+      "/VIN_FUSED",
+      "GND"
+    ],
+    "islands": {
+      "/+5V": 6,
+      "/LED_A": 2,
+      "/SW": 3,
+      "/VIN": 4,
+      "/VIN_FUSED": 2,
+      "GND": 10
+    },
+    "invalid_nets": [],
+    "unconnected": [
+      {
+        "net": "/+5V",
+        "reference_a": "R1",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "4",
+        "distance_mm": 21.934
+      },
+      {
+        "net": "/+5V",
+        "reference_a": "U1",
+        "pin_a": "4",
+        "reference_b": "L1",
+        "pin_b": "2",
+        "distance_mm": 23.773
+      },
+      {
+        "net": "/+5V",
+        "reference_a": "L1",
+        "pin_a": "2",
+        "reference_b": "C2",
+        "pin_b": "1",
+        "distance_mm": 16.446
+      },
+      {
+        "net": "/+5V",
+        "reference_a": "C2",
+        "pin_a": "1",
+        "reference_b": "J2",
+        "pin_b": "1",
+        "distance_mm": 24.824
+      },
+      {
+        "net": "/+5V",
+        "reference_a": "J2",
+        "pin_a": "1",
+        "reference_b": "C3",
+        "pin_b": "1",
+        "distance_mm": 21.711
+      },
+      {
+        "net": "/LED_A",
+        "reference_a": "D3",
+        "pin_a": "2",
+        "reference_b": "R1",
+        "pin_b": "2",
+        "distance_mm": 6.068
+      },
+      {
+        "net": "/SW",
+        "reference_a": "U1",
+        "pin_a": "2",
+        "reference_b": "L1",
+        "pin_b": "1",
+        "distance_mm": 28.559
+      },
+      {
+        "net": "/SW",
+        "reference_a": "L1",
+        "pin_a": "1",
+        "reference_b": "D2",
+        "pin_b": "1",
+        "distance_mm": 23.486
+      },
+      {
+        "net": "/VIN",
+        "reference_a": "D1",
+        "pin_a": "1",
+        "reference_b": "C1",
+        "pin_b": "1",
+        "distance_mm": 30.326
+      },
+      {
+        "net": "/VIN",
+        "reference_a": "C1",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "1",
+        "distance_mm": 21.065
+      },
+      {
+        "net": "/VIN",
+        "reference_a": "U1",
+        "pin_a": "1",
+        "reference_b": "F1",
+        "pin_b": "2",
+        "distance_mm": 11.931
+      },
+      {
+        "net": "/VIN_FUSED",
+        "reference_a": "F1",
+        "pin_a": "1",
+        "reference_b": "J1",
+        "pin_b": "1",
+        "distance_mm": 12.438
+      },
+      {
+        "net": "GND",
+        "reference_a": "D1",
+        "pin_a": "2",
+        "reference_b": "C1",
+        "pin_b": "2",
+        "distance_mm": 31.724
+      },
+      {
+        "net": "GND",
+        "reference_a": "C1",
+        "pin_a": "2",
+        "reference_b": "D3",
+        "pin_b": "1",
+        "distance_mm": 29.332
+      },
+      {
+        "net": "GND",
+        "reference_a": "D3",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "3",
+        "distance_mm": 20.736
+      },
+      {
+        "net": "GND",
+        "reference_a": "U1",
+        "pin_a": "3",
+        "reference_b": "U1",
+        "pin_b": "5",
+        "distance_mm": 3.4
+      },
+      {
+        "net": "GND",
+        "reference_a": "U1",
+        "pin_a": "5",
+        "reference_b": "D2",
+        "pin_b": "2",
+        "distance_mm": 14.976
+      },
+      {
+        "net": "GND",
+        "reference_a": "D2",
+        "pin_a": "2",
+        "reference_b": "J1",
+        "pin_b": "2",
+        "distance_mm": 29.66
+      },
+      {
+        "net": "GND",
+        "reference_a": "J1",
+        "pin_a": "2",
+        "reference_b": "C2",
+        "pin_b": "2",
+        "distance_mm": 22.181
+      },
+      {
+        "net": "GND",
+        "reference_a": "C2",
+        "pin_a": "2",
+        "reference_b": "J2",
+        "pin_b": "2",
+        "distance_mm": 21.476
+      },
+      {
+        "net": "GND",
+        "reference_a": "J2",
+        "pin_a": "2",
+        "reference_b": "C3",
+        "pin_b": "2",
+        "distance_mm": 19.686
+      }
+    ]
+  },
+  "export": {
+    "schema_version": 1,
+    "status": "COMPLETED",
+    "output_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\output\\power_module-pcb\\routed_board.kicad_pcb",
+    "applied_segments": 186,
+    "applied_vias": 15,
+    "skipped": [],
+    "output_tracks": 201,
+    "unconnected": 1,
+    "error": ""
+  },
+  "validation": {
+    "schema_version": 1,
+    "status": "PASS",
+    "violation_count": 0,
+    "unconnected_count": 1,
+    "baseline_violation_count": 0,
+    "new_violation_count": 0,
+    "new_violations": [],
+    "error": "",
+    "drc": {
+      "schema_version": 1,
+      "kicad_version": "10.0.7",
+      "source": "routed_board.kicad_pcb",
+      "violation_count": 0,
+      "unconnected_count": 1,
+      "parity_count": 0,
+      "violations": [],
+      "unconnected_items": [
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 3 [GND] of U1 on F.Cu",
+              "x_mm": 49.945,
+              "y_mm": 44.815,
+              "uuid": "d39bcfb4-7d7f-4761-8f43-859d557a6c2f"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 1.4142 mm",
+              "x_mm": 46.7,
+              "y_mm": 54.2,
+              "uuid": "afebf7da-4322-4b2d-b4e9-42f0e183c0c5"
+            }
+          ]
+        }
+      ],
+      "schematic_parity": [],
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ]
+    },
+    "baseline_drc": {
+      "schema_version": 1,
+      "kicad_version": "10.0.7",
+      "source": "routing_baseline.kicad_pcb",
+      "violation_count": 0,
+      "unconnected_count": 22,
+      "parity_count": 0,
+      "violations": [],
+      "unconnected_items": [
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/VIN] of D1 on F.Cu",
+              "x_mm": 31.5475,
+              "y_mm": 40.915,
+              "uuid": "51450e28-50d0-4a6e-89d3-46f1060fe091"
+            },
+            {
+              "description": "Pad 1 [/VIN] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 41.415,
+              "uuid": "b204ba0d-c6a4-4fa3-a825-46250fc8c900"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/VIN] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 41.415,
+              "uuid": "b204ba0d-c6a4-4fa3-a825-46250fc8c900"
+            },
+            {
+              "description": "Pad 2 [/VIN] of F1 on F.Cu",
+              "x_mm": 46.885,
+              "y_mm": 31.155,
+              "uuid": "aed0d4a1-a471-4809-9fb1-bccef2d4eb23"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/VIN] of C1 on F.Cu",
+              "x_mm": 61.819999,
+              "y_mm": 42.715,
+              "uuid": "3b94eb22-7d22-4f29-a269-b13bcf588220"
+            },
+            {
+              "description": "Pad 2 [/VIN] of F1 on F.Cu",
+              "x_mm": 46.885,
+              "y_mm": 31.155,
+              "uuid": "aed0d4a1-a471-4809-9fb1-bccef2d4eb23"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J1",
+              "x_mm": 31.795,
+              "y_mm": 35.61,
+              "uuid": "589dc729-e78c-43a9-b8e4-27e08fd8f687"
+            },
+            {
+              "description": "Pad 2 [GND] of D1 on F.Cu",
+              "x_mm": 35.5475,
+              "y_mm": 40.915,
+              "uuid": "66eef77e-5870-48ba-b38c-0e291c8b0214"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of D1 on F.Cu",
+              "x_mm": 35.5475,
+              "y_mm": 40.915,
+              "uuid": "66eef77e-5870-48ba-b38c-0e291c8b0214"
+            },
+            {
+              "description": "PTH pad 2 [GND] of J2",
+              "x_mm": 38.385,
+              "y_mm": 35.61,
+              "uuid": "b000278e-6e79-44c8-bd41-d6402ec612d9"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of D1 on F.Cu",
+              "x_mm": 35.5475,
+              "y_mm": 40.915,
+              "uuid": "66eef77e-5870-48ba-b38c-0e291c8b0214"
+            },
+            {
+              "description": "Pad 3 [GND] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 44.815,
+              "uuid": "7d63974e-d0b2-463b-86ba-28810b6659c8"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 3 [GND] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 44.815,
+              "uuid": "7d63974e-d0b2-463b-86ba-28810b6659c8"
+            },
+            {
+              "description": "Pad 5 [GND] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 48.215,
+              "uuid": "2a5e7f64-7891-43e8-b4e1-90ca79610fd0"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 5 [GND] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 48.215,
+              "uuid": "2a5e7f64-7891-43e8-b4e1-90ca79610fd0"
+            },
+            {
+              "description": "Pad 2 [GND] of C3 on F.Cu",
+              "x_mm": 44.73,
+              "y_mm": 54.245,
+              "uuid": "3ab9613e-cb52-4df1-81d5-b987a899a95e"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of C3 on F.Cu",
+              "x_mm": 44.73,
+              "y_mm": 54.245,
+              "uuid": "3ab9613e-cb52-4df1-81d5-b987a899a95e"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 37.425,
+              "y_mm": 57.065,
+              "uuid": "79ea8301-1f84-4a76-9ca8-18f943946ed3"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [GND] of D3 on F.Cu",
+              "x_mm": 47.507499,
+              "y_mm": 64.435,
+              "uuid": "e9708ccd-348f-47a3-aa19-1d6cc5f19718"
+            },
+            {
+              "description": "Pad 2 [GND] of C3 on F.Cu",
+              "x_mm": 44.73,
+              "y_mm": 54.245,
+              "uuid": "3ab9613e-cb52-4df1-81d5-b987a899a95e"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 3 [GND] of U1 on F.Cu",
+              "x_mm": 49.945,
+              "y_mm": 44.815,
+              "uuid": "d39bcfb4-7d7f-4761-8f43-859d557a6c2f"
+            },
+            {
+              "description": "Pad 3 [GND] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 44.815,
+              "uuid": "7d63974e-d0b2-463b-86ba-28810b6659c8"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of D2 on F.Cu",
+              "x_mm": 54.0075,
+              "y_mm": 55.265,
+              "uuid": "1d8085c1-b6bb-4fb9-a0cd-b7b951d7e7e1"
+            },
+            {
+              "description": "Pad 2 [GND] of C3 on F.Cu",
+              "x_mm": 44.73,
+              "y_mm": 54.245,
+              "uuid": "3ab9613e-cb52-4df1-81d5-b987a899a95e"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of C1 on F.Cu",
+              "x_mm": 67.219999,
+              "y_mm": 42.715,
+              "uuid": "4b57021f-aa29-4661-a0fe-69ba10e7fee1"
+            },
+            {
+              "description": "Pad 3 [GND] of U1 on F.Cu",
+              "x_mm": 49.945,
+              "y_mm": 44.815,
+              "uuid": "d39bcfb4-7d7f-4761-8f43-859d557a6c2f"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [/LED_A] of D3 on F.Cu",
+              "x_mm": 49.082499,
+              "y_mm": 64.435,
+              "uuid": "0226d9be-7214-4179-8add-2cb52f8f7a70"
+            },
+            {
+              "description": "Pad 2 [/LED_A] of R1 on F.Cu",
+              "x_mm": 55.149999,
+              "y_mm": 64.394999,
+              "uuid": "e9063970-641c-46a3-99eb-39953087a632"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/+5V] of C2 on F.Cu",
+              "x_mm": 32.025,
+              "y_mm": 57.065,
+              "uuid": "89e45a98-6566-43be-9993-db8169ae32ca"
+            },
+            {
+              "description": "Pad 1 [/+5V] of C3 on F.Cu",
+              "x_mm": 43.18,
+              "y_mm": 54.245,
+              "uuid": "7fba6443-e822-480c-a55d-33a0e8c12f48"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [/+5V] of J2",
+              "x_mm": 38.385,
+              "y_mm": 33.07,
+              "uuid": "69c77edd-f463-4729-ac2b-612db99642e4"
+            },
+            {
+              "description": "Pad 4 [/+5V] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 46.515,
+              "uuid": "752e8859-ddbf-417a-bd15-6c5ae04ddeb4"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [/+5V] of L1 on F.Cu",
+              "x_mm": 41.835,
+              "y_mm": 70.265,
+              "uuid": "133c58c7-b63e-4d2b-8c7f-c3b56fc95fdf"
+            },
+            {
+              "description": "Pad 1 [/+5V] of R1 on F.Cu",
+              "x_mm": 53.499999,
+              "y_mm": 64.394999,
+              "uuid": "42e5c729-0bde-4059-b7c0-4929ad212c7a"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/+5V] of C3 on F.Cu",
+              "x_mm": 43.18,
+              "y_mm": 54.245,
+              "uuid": "7fba6443-e822-480c-a55d-33a0e8c12f48"
+            },
+            {
+              "description": "Pad 4 [/+5V] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 46.515,
+              "uuid": "752e8859-ddbf-417a-bd15-6c5ae04ddeb4"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/+5V] of R1 on F.Cu",
+              "x_mm": 53.499999,
+              "y_mm": 64.394999,
+              "uuid": "42e5c729-0bde-4059-b7c0-4929ad212c7a"
+            },
+            {
+              "description": "Pad 1 [/+5V] of C3 on F.Cu",
+              "x_mm": 43.18,
+              "y_mm": 54.245,
+              "uuid": "7fba6443-e822-480c-a55d-33a0e8c12f48"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/SW] of L1 on F.Cu",
+              "x_mm": 31.935,
+              "y_mm": 70.265,
+              "uuid": "bd36add7-f22e-45e0-88f9-d18b0b56c3ef"
+            },
+            {
+              "description": "Pad 1 [/SW] of D2 on F.Cu",
+              "x_mm": 50.0075,
+              "y_mm": 55.265,
+              "uuid": "ee31075f-9904-48d2-9496-551e25c0f6dc"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/SW] of D2 on F.Cu",
+              "x_mm": 50.0075,
+              "y_mm": 55.265,
+              "uuid": "ee31075f-9904-48d2-9496-551e25c0f6dc"
+            },
+            {
+              "description": "Pad 2 [/SW] of U1 on F.Cu",
+              "x_mm": 40.795,
+              "y_mm": 43.115,
+              "uuid": "9a27315a-9225-4174-b58f-6bb79c2fa28e"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [/VIN_FUSED] of J1",
+              "x_mm": 31.795,
+              "y_mm": 33.07,
+              "uuid": "bfa9000c-0aac-497d-b818-ee7f7d873401"
+            },
+            {
+              "description": "Pad 1 [/VIN_FUSED] of F1 on F.Cu",
+              "x_mm": 44.085,
+              "y_mm": 31.155,
+              "uuid": "ed1e12db-5769-4f13-83ab-4c2a5b382bca"
+            }
+          ]
+        }
+      ],
+      "schematic_parity": [],
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ]
+    }
+  }
+}

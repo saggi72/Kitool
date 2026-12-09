@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "zone_count": 3,
+  "zones": [
+    {
+      "zone_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "priority": 3,
+      "components": [
+        "C1",
+        "C1",
+        "C4",
+        "C4",
+        "C5",
+        "C5",
+        "C6",
+        "C6"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C1: functional block POWER_DISTRIBUTION",
+        "C1: circuit role POWER_DISTRIBUTION",
+        "C4: functional block POWER_DISTRIBUTION",
+        "C4: circuit role POWER_DISTRIBUTION",
+        "C5: functional block POWER_DISTRIBUTION",
+        "C5: circuit role POWER_DISTRIBUTION",
+        "C6: functional block POWER_DISTRIBUTION",
+        "C6: circuit role POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "ANALOG_SENSOR",
+      "name": "Analog / Sensor",
+      "priority": 6,
+      "components": [
+        "C2",
+        "C2",
+        "C3",
+        "C3",
+        "R1",
+        "R1",
+        "R2",
+        "R2"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C2: functional block SIGNAL_CONDITIONING",
+        "C2: circuit role SIGNAL_CONDITIONING",
+        "C3: functional block SIGNAL_CONDITIONING",
+        "C3: circuit role SIGNAL_CONDITIONING",
+        "R1: functional block SIGNAL_CONDITIONING",
+        "R1: circuit role SIGNAL_CONDITIONING",
+        "R2: functional block SIGNAL_CONDITIONING",
+        "R2: circuit role SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "CONNECTOR_INTERFACE",
+      "name": "Connector / Interface",
+      "priority": 10,
+      "components": [
+        "P1",
+        "P1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "P1: functional block OUTPUT_CONNECTOR",
+        "P1: circuit role CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    }
+  ]
+}

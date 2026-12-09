@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "nets": {
+    "/pic_sockets/VCC_PIC": [
+      {
+        "component": "U1",
+        "pin": "8"
+      },
+      {
+        "component": "U5",
+        "pin": "14"
+      },
+      {
+        "component": "U6",
+        "pin": "1"
+      }
+    ],
+    "VCC": [
+      {
+        "component": "U2",
+        "pin": "14"
+      },
+      {
+        "component": "U4",
+        "pin": "5"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1631 @@
+{
+  "schema_version": 1,
+  "category": "ELECTRICAL",
+  "finding_count": 70,
+  "findings": [
+    {
+      "finding_id": "FND-ELC-001-U1.25",
+      "rule_id": "ELC-001",
+      "category": "ELECTRICAL",
+      "title": "Logic level compatibility not verified",
+      "description": "Driver U1.25 on net +1V8: supply voltage not available from datasheet.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [
+        "U1.25"
+      ],
+      "related_nets": [
+        "+1V8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the driver supply voltage from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-001-U1.9",
+      "rule_id": "ELC-001",
+      "category": "ELECTRICAL",
+      "title": "Logic level compatibility not verified",
+      "description": "Driver U1.9 on net +3.3V: supply voltage not available from datasheet.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [
+        "U1.9"
+      ],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the driver supply voltage from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-001-U2.5",
+      "rule_id": "ELC-001",
+      "category": "ELECTRICAL",
+      "title": "Logic level compatibility not verified",
+      "description": "Driver U2.5 on net +5V: supply voltage not available from datasheet.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U2"
+      ],
+      "related_pins": [
+        "U2.5"
+      ],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the driver supply voltage from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C1",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C1 (1uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C3",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C3 (10uF 6.3V) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C3"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C4",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C4 (10uF 6.3V) on +1V8: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C4"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+1V8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C5",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C5 (0.1uF) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C5"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C6",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C6 (0.1uF) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C6"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C7",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C7 (0.1uF) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C7"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C8",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C8 (0.1uF) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C8"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C9",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C9 (0.1uF) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C9"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C10",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C10 (0.1uF) on +3.3V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C10"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C11",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C11 (0.1uF) on +1V8: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C11"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+1V8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C12",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C12 (0.1uF) on +1V8: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C12"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+1V8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C13",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C13 (0.1uF) on +1V8: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C13"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+1V8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C14",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C14 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C14"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C15",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C15 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C15"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C16",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C16 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C16"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C17",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C17 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C17"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C18",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C18 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C18"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C19",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C19 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C19"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C20",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C20 (0.1uF 100V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C20"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C21",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C21 (0.1uF 100V) on VIN: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C21"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "VIN"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C22",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C22 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C22"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C23",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C23 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C23"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C24",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C24 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C24"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C25",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C25 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C25"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C26",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C26 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C26"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C27",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C27 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C27"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C29",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C29 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C29"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C30",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C30 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C30"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C31",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C31 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C31"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C32",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C32 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C32"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C33",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C33 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C33"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C34",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C34 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C34"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C35",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C35 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C35"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C36",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C36 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C36"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C37",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C37 (22uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C37"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-006-C38",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C38 (330uF 10V) on +5V: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C38"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D1",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D1 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D2",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D2 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D3",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D3 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D3"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D4",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D4 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D4"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D5",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D5 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D5"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D6",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D6 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D6"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D7",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D7 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D7"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D8",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D8 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D8"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D9",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D9 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D9"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D10",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D10 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D10"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D11",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D11 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D11"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D12",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D12 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D12"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D13",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D13 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D13"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D14",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D14 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D14"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D22",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D22 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D22"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D23",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D23 (TVS): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D23"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D24",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D24 (5V): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D24"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D25",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D25 (5V): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D25"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R1",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (10k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R2",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R2 (100k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R3",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R3 (100k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R3"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R4",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R4 (100k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R4"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R5",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R5 (100k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R5"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R6",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R6 (2.7k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R6"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R7",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R7 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R7"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R8",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R8 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R8"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R9",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R9 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R9"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R10",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R10 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R10"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R11",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R11 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R11"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R12",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R12 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R12"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R13",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R13 (470): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R13"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    }
+  ]
+}

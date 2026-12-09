@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Phase 1 Analysis Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1200px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+.status-PASS{color:#1a7f37}.status-WARNING{color:#9a6700}.status-FAIL{color:#cf222e}
+.status-NEEDS_REVIEW{color:#8250df}.status-REJECTED{color:#cf222e}
+.status-ACCEPTED{color:#1a7f37}.status-NOT_VERIFIED{color:#57606a}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+</style></head><body>
+<h1>Phase 1 — Circuit Intelligence Report</h1>
+
+<h2>1. Project overview</h2>
+<pre>{
+  &quot;project&quot;: &quot;interf_u&quot;,
+  &quot;analysis_id&quot;: &quot;20261206T071006Z_40680a86&quot;,
+  &quot;engine_version&quot;: &quot;0.7.0&quot;,
+  &quot;kicad_version&quot;: &quot;10.0.7&quot;,
+  &quot;created_utc&quot;: &quot;2026-12-06T07:10:06.628326+00:00&quot;,
+  &quot;input_sha256&quot;: &quot;81b2f7b4db7fe17db5681406dc7f3a3bb9bc885595a80f94c1bd4cdc32271b72&quot;,
+  &quot;configuration_sha256&quot;: &quot;40680a86fa180173d67b93b1f4817c6d968d8c0dac8cfc6dd8ed3d168e1e0acd&quot;
+}</pre>
+
+<h2>2. Circuit summary</h2>
+<div class="metric">Components: <b>24</b></div>
+<div class="metric">Nets: <b>173</b></div>
+<div class="metric">Multi-node nets: <b>110</b></div>
+<div class="metric">Circuit insights: <b>9</b></div>
+<div class="metric">Validation: <b class="status-WARNING">WARNING</b></div>
+<div class="metric">AI: <b>DISABLED</b></div>
+<pre>{
+  &quot;CONNECTED&quot;: 310,
+  &quot;UNCONNECTED&quot;: 63
+}</pre>
+
+<h2>3. Component inventory</h2>
+<pre>{
+  &quot;NEEDS_REVIEW&quot;: 22,
+  &quot;CONNECTOR&quot;: 2
+}</pre>
+
+<h2>4. Functional block overview</h2>
+<table><tr><th>Block</th><th>Components</th><th>Input nets</th><th>Output nets</th><th>Dependencies</th><th>Review</th></tr><tr><td>NEEDS_REVIEW</td><td>BUS1, D1, D2, JP1, R3, R4, R5, RR1, U1, U2, U3, U5, U8, U9, X1</td><td></td><td></td><td></td><td>NEEDS_REVIEW</td></tr><tr><td>OUTPUT_CONNECTOR</td><td>P1</td><td>/ACK, /AUTOFD-, /BIT0, /BIT1, /BIT2, /BIT3, /BIT4, /BIT5, /BIT6, /BIT7, /BUST+, /ERROR-, /INIT-, /PE+, /SLCT+, /SLCTIN-, /STROBE</td><td></td><td></td><td>SUGGESTED</td></tr><tr><td>POWER_DISTRIBUTION</td><td>C1, C4, C5, C6</td><td>VCC</td><td></td><td></td><td>SUGGESTED</td></tr><tr><td>SIGNAL_CONDITIONING</td><td>C2, C3, R1, R2</td><td>/8MH-OUT, Net-(C3-Pad1), Net-(U9-P/A3)</td><td></td><td></td><td>SUGGESTED</td></tr></table>
+
+<h2>5. Power architecture</h2>
+<table><tr><th>Power net</th><th>Powered pins</th></tr><tr><td>VCC</td><td>U1.20, U2.20, U3.20, U5.32, U8.24, U9.C3, U9.D11, U9.G12, U9.L10, U9.L3, U9.M7</td></tr></table>
+
+<h2>6. Signal connectivity</h2>
+<p>INSUFFICIENT_DATA: No circuit relationships detected from the available data.</p>
+<p>No circuit insights.</p>
+
+<h2>7. Validation results</h2>
+<table><tr><th>Severity</th><th>Rule</th><th>Subject</th><th>Message</th><th>Status</th></tr><tr><td class='status-INFO'>INFO</td><td>INP-005</td><td>BUS1</td><td>Component has unconnected pin(s).</td><td>INFO</td></tr><tr><td class='status-INFO'>INFO</td><td>INP-005</td><td>RR1</td><td>Component has unconnected pin(s).</td><td>INFO</td></tr><tr><td class='status-INFO'>INFO</td><td>INP-005</td><td>U3</td><td>Component has unconnected pin(s).</td><td>INFO</td></tr><tr><td class='status-INFO'>INFO</td><td>INP-005</td><td>U8</td><td>Component has unconnected pin(s).</td><td>INFO</td></tr><tr><td class='status-INFO'>INFO</td><td>INP-005</td><td>U9</td><td>Component has unconnected pin(s).</td><td>INFO</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>BUS1</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>D1</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>D2</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>JP1</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>R3</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>R4</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>R5</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>RR1</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>U1</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>U2</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>U3</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>U5</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>U8</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>U9</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr><tr><td class='status-NEEDS_REVIEW'>WARNING</td><td>CIR-001</td><td>X1</td><td>Component circuit role needs review.</td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>8. AI suggestions</h2>
+<p>AI status: <b>DISABLED</b>. No AI suggestions.</p>
+
+<h2>9. Conflicts and review items</h2>
+<p>No conflicts recorded.</p>
+<p>Consistency: <b>PASS</b></p>
+
+<h2>10. Analysis limitations</h2>
+<p>Structural analysis only. This report is not an ERC/DRC, simulation,
+safety or EMC certification. Pin connection status is limited by the data
+exported by KiCad; unknown states are reported as UNKNOWN, never guessed.</p>
+
+<h2>Pipeline log</h2>
+<p>Pipeline status: <b>COMPLETED</b></p><table><tr><th>Stage</th><th>Status</th><th>Duration</th><th>Error</th></tr><tr><td>config</td><td>COMPLETED</td><td>62.6 ms</td><td></td></tr><tr><td>export</td><td>COMPLETED</td><td>619.5 ms</td><td></td></tr><tr><td>parse</td><td>COMPLETED</td><td>17.2 ms</td><td></td></tr><tr><td>pin_logic</td><td>COMPLETED</td><td>0.0 ms</td><td></td></tr><tr><td>classify</td><td>COMPLETED</td><td>1.9 ms</td><td></td></tr><tr><td>topology</td><td>COMPLETED</td><td>29.8 ms</td><td></td></tr><tr><td>blocks</td><td>COMPLETED</td><td>16.0 ms</td><td></td></tr><tr><td>ai</td><td>COMPLETED</td><td>0.0 ms</td><td></td></tr><tr><td>validation</td><td>COMPLETED</td><td>1.5 ms</td><td></td></tr><tr><td>graph</td><td>COMPLETED</td><td>6.6 ms</td><td></td></tr><tr><td>consistency</td><td>COMPLETED</td><td>0.8 ms</td><td></td></tr><tr><td>unified_model</td><td>COMPLETED</td><td>3.7 ms</td><td></td></tr><tr><td>knowledge</td><td>COMPLETED</td><td>7.5 ms</td><td></td></tr><tr><td>knowledge_rules</td><td>COMPLETED</td><td>40.9 ms</td><td></td></tr><tr><td>topology_understanding</td><td>COMPLETED</td><td>35.9 ms</td><td></td></tr><tr><td>knowledge_graph</td><td>COMPLETED</td><td>0.7 ms</td><td></td></tr><tr><td>ai_reasoning</td><td>COMPLETED</td><td>0.3 ms</td><td></td></tr><tr><td>design_review</td><td>COMPLETED</td><td>66.0 ms</td><td></td></tr><tr><td>layout_preparation</td><td>COMPLETED</td><td>804.5 ms</td><td></td></tr><tr><td>pcb_review</td><td>COMPLETED</td><td>2947.9 ms</td><td></td></tr><tr><td>autolayout</td><td>SKIPPED</td><td>0.0 ms</td><td></td></tr><tr><td>autorouting</td><td>COMPLETED</td><td>618206.7 ms</td><td></td></tr></table>
+</body></html>

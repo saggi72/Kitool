@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "category": "ELECTRICAL",
+  "finding_count": 16,
+  "findings": [
+    {
+      "finding_id": "FND-ELC-006-C1",
+      "rule_id": "ELC-006",
+      "category": "ELECTRICAL",
+      "title": "Capacitor voltage rating not verified",
+      "description": "C1 (1uF) on VCC: voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "VCC"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the capacitor voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D1",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D1 (BAT46): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D2",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D2 (BAT46): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R1",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R2",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R2 (5,1K): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R4",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R4 (47): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R4"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R5",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R5 (1K): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R5"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R6",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R6 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R6"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R7",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R7 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R7"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R8",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R8 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R8"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R9",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R9 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R9"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R10",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R10 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R10"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R11",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R11 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R11"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R12",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R12 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R12"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R13",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R13 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R13"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R14",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R14 (100): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R14"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    }
+  ]
+}

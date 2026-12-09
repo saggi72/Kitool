@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "category": "SIGNAL",
+  "finding_count": 4,
+  "findings": [
+    {
+      "finding_id": "FND-SIG-010-Net-(P1-PM)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(P1-PM) has input(s) U1.2 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.2"
+      ],
+      "related_nets": [
+        "Net-(P1-PM)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(P4-P1)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(P4-P1) has input(s) U1.9 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.9"
+      ],
+      "related_nets": [
+        "Net-(P4-P1)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(P4-PM)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(P4-PM) has input(s) U1.4, U1.5 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.4",
+        "U1.5"
+      ],
+      "related_nets": [
+        "Net-(P4-PM)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1A-G)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1A-G) has input(s) U1.7 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.7"
+      ],
+      "related_nets": [
+        "Net-(U1A-G)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    }
+  ]
+}

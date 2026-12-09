@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "finding_count": 19,
+  "severity_counts": {
+    "INFO": 10,
+    "MEDIUM": 6,
+    "LOW": 3
+  },
+  "findings": [
+    {
+      "finding_id": "FND-ELC-001-U1.8",
+      "rule_id": "ELC-001",
+      "category": "ELECTRICAL",
+      "title": "Logic level compatibility not verified",
+      "description": "Driver U1.8 on net /OP2_FOLLOWER: supply voltage not available from datasheet.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [
+        "U1.8"
+      ],
+      "related_nets": [
+        "/OP2_FOLLOWER"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the driver supply voltage from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R1",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (10k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R2",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R2 (10k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R3",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R3 (100k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R3"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R4",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R4 (1k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R4"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J1",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J1 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-002-J1",
+      "rule_id": "PWR-002",
+      "category": "POWER",
+      "title": "Input power has no TVS protection",
+      "description": "Input connector J1 has no TVS/ESD diode on the power net.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a TVS diode across the input supply.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/FB_NODE",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /FB_NODE has input(s) U1.2 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.2"
+      ],
+      "related_nets": [
+        "/FB_NODE"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/SENSOR_FILTERED",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /SENSOR_FILTERED has input(s) U1.3 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.3"
+      ],
+      "related_nets": [
+        "/SENSOR_FILTERED"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-001-J1",
+      "rule_id": "PRT-001",
+      "category": "PROTECTION",
+      "title": "No reverse polarity protection",
+      "description": "Input connector J1 has no series diode or protection device.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Add a series diode or ideal-diode controller.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-002-+5V",
+      "rule_id": "PRT-002",
+      "category": "PROTECTION",
+      "title": "Power net has no overvoltage clamp",
+      "description": "Power net +5V has no TVS diode.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "J1",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add a TVS diode if the net is exposed to transients.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-003-J1",
+      "rule_id": "PRT-003",
+      "category": "PROTECTION",
+      "title": "No overcurrent protection",
+      "description": "Input connector J1 has no fuse or current limiter.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse or current-limiting device.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-004-J1",
+      "rule_id": "PRT-004",
+      "category": "PROTECTION",
+      "title": "Connector has no ESD protection",
+      "description": "Connector J1 has no ESD/TVS diode on its signal nets.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V",
+        "/SENSOR_RAW",
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add ESD protection on externally accessible signals.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-004-J2",
+      "rule_id": "PRT-004",
+      "category": "PROTECTION",
+      "title": "Connector has no ESD protection",
+      "description": "Connector J2 has no ESD/TVS diode on its signal nets.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "J2"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/ADC_FILTERED",
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add ESD protection on externally accessible signals.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-008-project",
+      "rule_id": "PRT-008",
+      "category": "PROTECTION",
+      "title": "Surge protection requirement not declared",
+      "description": "No surge requirement was provided; surge protection is not evaluated.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Declare the surge requirement if the product needs it.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R1",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (10k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R2",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R2 (10k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R3",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R3 (100k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R3"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R4",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R4 (1k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R4"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    }
+  ]
+}

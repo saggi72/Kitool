@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "ecc83-pp",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\ecc83\\ecc83-pp.kicad_sch",
+    "schematic_sha256": "a10616bf2f96e889f6293b485329271f91607fd1e70ba9f1478855db44d96c21",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T06:29:34.558970+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "functions": [],
+  "relationships": [
+    {
+      "source": "C1",
+      "target": "P1",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "C1",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "P2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P1",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "P3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P2",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R2",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "P3",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "R3",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R2",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    },
+    {
+      "source": "R3",
+      "target": "R4",
+      "kind": "SHARES_REFERENCE_GROUND",
+      "via_net": "GND",
+      "evidence_ids": [
+        "EV-PARSER-GND"
+      ],
+      "confidence": 0.85,
+      "status": "SUGGESTED"
+    }
+  ],
+  "topology_count": 0,
+  "confirmed_topologies": [],
+  "partial_topologies": [],
+  "ai_reasoning_status": "DISABLED"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "ecc83-pp",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\ecc83\\ecc83-pp.kicad_sch",
+    "schematic_sha256": "a10616bf2f96e889f6293b485329271f91607fd1e70ba9f1478855db44d96c21",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T10:22:04.550730+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "finding_count": 35,
+  "severity_counts": {
+    "INFO": 23,
+    "MEDIUM": 4,
+    "LOW": 8
+  },
+  "overall_risk": "HIGH",
+  "module_findings": {
+    "electrical": 4,
+    "power": 0,
+    "signal": 4,
+    "protection": 9,
+    "thermal": 4,
+    "dfm": 14,
+    "dft": 0
+  },
+  "recommendation_count": 35,
+  "ai_review_status": "DISABLED"
+}

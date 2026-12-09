@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "category": "ROUTING",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "PCB-RTG-005-impedance",
+      "rule_id": "RTG-005",
+      "category": "ROUTING",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Impedance not verified: no PCB stackup provided.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Impedance needs stackup and material data.",
+      "recommended_action": "Provide the stackup to verify impedance.",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "m13"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "powered_components": {
+    "component:+1V8": [
+      "U1"
+    ],
+    "component:+3.3V": [
+      "U1"
+    ],
+    "component:+5V": [
+      "U1"
+    ],
+    "component:VIN": [
+      "U2"
+    ]
+  },
+  "power_topologies": [
+    {
+      "topology_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "domain": "POWER",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D22",
+        "D23",
+        "D24",
+        "D25"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "+5V",
+        "VIN"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "fuse"
+      ],
+      "evidence": [
+        "Fuse(s): none",
+        "TVS/ESD diode(s): D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D22, D23, D24, D25"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "VOLTAGE_DIVIDER",
+      "name": "Voltage Divider",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "R2"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "inputs": [],
+      "outputs": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and R2 form a divider via Net-(U1-VBUS_SENSE)"
+      ],
+      "confidence": 0.85
+    }
+  ]
+}

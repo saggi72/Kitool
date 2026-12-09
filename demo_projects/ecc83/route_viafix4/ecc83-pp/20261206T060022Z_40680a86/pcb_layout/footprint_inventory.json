@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "footprints": [
+    {
+      "reference": "C1",
+      "footprint_id": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+      "footprint": {
+        "fpid": "CP_Radial_D10.0mm_P5.00mm",
+        "library": "Footprints",
+        "width_mm": 10.585004,
+        "height_mm": 10.587501,
+        "courtyard_w_mm": 10.585004,
+        "courtyard_h_mm": 10.587501,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 0.0012485000000024972,
+        "fab_w_mm": 10.587501,
+        "fab_h_mm": 10.585004,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P3-P1)",
+            "x_mm": 141.605,
+            "y_mm": 99.695,
+            "w_mm": 2.0,
+            "h_mm": 2.0,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 141.605,
+            "y_mm": 94.695,
+            "w_mm": 2.0,
+            "h_mm": 2.0,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C2",
+      "footprint_id": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "footprint": {
+        "fpid": "C_Disc_D4.7mm_W2.5mm_P5.00mm",
+        "library": "Footprints",
+        "width_mm": 7.19,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 7.19,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": -1.5308084989341916e-16,
+        "fab_w_mm": 3.09,
+        "fab_h_mm": 7.19,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P2-P1)",
+            "x_mm": 137.16,
+            "y_mm": 125.095,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1A-K)",
+            "x_mm": 137.16,
+            "y_mm": 120.095,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P1",
+      "footprint_id": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "footprint": {
+        "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+        "library": "Footprints",
+        "width_mm": 10.59,
+        "height_mm": 13.09,
+        "courtyard_w_mm": 10.59,
+        "courtyard_h_mm": 13.09,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 0.2499999999999714,
+        "fab_w_mm": 13.09,
+        "fab_h_mm": 10.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 166.37,
+            "y_mm": 105.41,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "Net-(P1-PM)",
+            "x_mm": 166.37,
+            "y_mm": 100.41,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P2",
+      "footprint_id": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "footprint": {
+        "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+        "library": "Footprints",
+        "width_mm": 10.59,
+        "height_mm": 13.09,
+        "courtyard_w_mm": 10.59,
+        "courtyard_h_mm": 13.09,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 0.2500000000000286,
+        "fab_w_mm": 13.09,
+        "fab_h_mm": 10.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P2-P1)",
+            "x_mm": 128.27,
+            "y_mm": 112.776,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 128.27,
+            "y_mm": 117.776,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P3",
+      "footprint_id": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "footprint": {
+        "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+        "library": "Footprints",
+        "width_mm": 10.59,
+        "height_mm": 13.09,
+        "courtyard_w_mm": 10.59,
+        "courtyard_h_mm": 13.09,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 0.2500000000000286,
+        "fab_w_mm": 13.09,
+        "fab_h_mm": 10.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P3-P1)",
+            "x_mm": 128.27,
+            "y_mm": 100.711,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 128.27,
+            "y_mm": 105.711,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P4",
+      "footprint_id": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "footprint": {
+        "fpid": "Altech_AK300_1x02_P5.00mm_45-Degree",
+        "library": "Footprints",
+        "width_mm": 10.59,
+        "height_mm": 13.09,
+        "courtyard_w_mm": 10.59,
+        "courtyard_h_mm": 13.09,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 0.25,
+        "fab_w_mm": 10.59,
+        "fab_h_mm": 13.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P4-P1)",
+            "x_mm": 145.542,
+            "y_mm": 131.191,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "Net-(P4-PM)",
+            "x_mm": 150.542,
+            "y_mm": 131.191,
+            "w_mm": 3.0,
+            "h_mm": 3.0,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P5",
+      "footprint_id": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "footprint": {
+        "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+        "library": "Footprints",
+        "width_mm": 6.192482,
+        "height_mm": 6.192479,
+        "courtyard_w_mm": 6.192482,
+        "courtyard_h_mm": 6.192479,
+        "courtyard_offset_x_mm": -0.0012419999999906395,
+        "courtyard_offset_y_mm": -5.000000129484761e-07,
+        "fab_w_mm": 6.192482,
+        "fab_h_mm": 6.192479,
+        "pads": [
+          {
+            "number": "1",
+            "net": "unconnected-(P5-Pad1)",
+            "x_mm": 125.095,
+            "y_mm": 93.98,
+            "w_mm": 5.6,
+            "h_mm": 5.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P6",
+      "footprint_id": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "footprint": {
+        "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+        "library": "Footprints",
+        "width_mm": 6.192482,
+        "height_mm": 6.192479,
+        "courtyard_w_mm": 6.192482,
+        "courtyard_h_mm": 6.192479,
+        "courtyard_offset_x_mm": -0.0012419999999906395,
+        "courtyard_offset_y_mm": -5.000000129484761e-07,
+        "fab_w_mm": 6.192482,
+        "fab_h_mm": 6.192479,
+        "pads": [
+          {
+            "number": "1",
+            "net": "unconnected-(P6-Pad1)",
+            "x_mm": 169.545,
+            "y_mm": 93.98,
+            "w_mm": 5.6,
+            "h_mm": 5.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P7",
+      "footprint_id": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "footprint": {
+        "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+        "library": "Footprints",
+        "width_mm": 6.192482,
+        "height_mm": 6.192479,
+        "courtyard_w_mm": 6.192482,
+        "courtyard_h_mm": 6.192479,
+        "courtyard_offset_x_mm": -0.0012419999999906395,
+        "courtyard_offset_y_mm": -4.999999987376214e-07,
+        "fab_w_mm": 6.192482,
+        "fab_h_mm": 6.192479,
+        "pads": [
+          {
+            "number": "1",
+            "net": "unconnected-(P7-Pad1)",
+            "x_mm": 169.545,
+            "y_mm": 132.715,
+            "w_mm": 5.6,
+            "h_mm": 5.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "P8",
+      "footprint_id": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "footprint": {
+        "fpid": "MountingHole_3.2mm_M3_DIN965_Pad",
+        "library": "Footprints",
+        "width_mm": 6.192482,
+        "height_mm": 6.192479,
+        "courtyard_w_mm": 6.192482,
+        "courtyard_h_mm": 6.192479,
+        "courtyard_offset_x_mm": -0.0012419999999906395,
+        "courtyard_offset_y_mm": -4.999999987376214e-07,
+        "fab_w_mm": 6.192482,
+        "fab_h_mm": 6.192479,
+        "pads": [
+          {
+            "number": "1",
+            "net": "unconnected-(P8-Pad1)",
+            "x_mm": 125.095,
+            "y_mm": 132.715,
+            "w_mm": 5.6,
+            "h_mm": 5.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R1",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+        "library": "Footprints",
+        "width_mm": 9.81,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 9.81,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 3.8100000000000023,
+        "courtyard_offset_y_mm": 2.332952152375709e-16,
+        "fab_w_mm": 3.09,
+        "fab_h_mm": 9.81,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1A-G)",
+            "x_mm": 136.271,
+            "y_mm": 107.95,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1A-K)",
+            "x_mm": 136.271,
+            "y_mm": 115.57,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R2",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+        "library": "Footprints",
+        "width_mm": 9.81,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 9.81,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 3.8100000000000023,
+        "courtyard_offset_y_mm": -4.665904304751418e-16,
+        "fab_w_mm": 9.81,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1B-K)",
+            "x_mm": 156.21,
+            "y_mm": 95.885,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 148.59,
+            "y_mm": 95.885,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R3",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+        "library": "Footprints",
+        "width_mm": 9.81,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 9.81,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 3.8100000000000307,
+        "courtyard_offset_y_mm": -4.665904304751453e-16,
+        "fab_w_mm": 9.81,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P2-P1)",
+            "x_mm": 133.985,
+            "y_mm": 125.095,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 126.365,
+            "y_mm": 125.095,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R4",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+        "library": "Footprints",
+        "width_mm": 9.81,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 9.81,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 3.8100000000000023,
+        "courtyard_offset_y_mm": 2.865500464564158e-14,
+        "fab_w_mm": 3.09,
+        "fab_h_mm": 9.81,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(P1-PM)",
+            "x_mm": 164.465,
+            "y_mm": 117.475,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 164.465,
+            "y_mm": 125.095,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "U1",
+      "footprint_id": "Footprints:Valve_ECC-83-1",
+      "footprint": {
+        "fpid": "Valve_ECC-83-1",
+        "library": "Footprints",
+        "width_mm": 21.287485,
+        "height_mm": 21.295025,
+        "courtyard_w_mm": 21.287485,
+        "courtyard_h_mm": 21.295025,
+        "courtyard_offset_x_mm": 0.001256500000010874,
+        "courtyard_offset_y_mm": 0.04999949999999842,
+        "fab_w_mm": 21.287485,
+        "fab_h_mm": 21.295025,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1A-G)",
+            "x_mm": 152.675,
+            "y_mm": 118.465,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(P1-PM)",
+            "x_mm": 154.825,
+            "y_mm": 115.535,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "3",
+            "net": "Net-(U1B-K)",
+            "x_mm": 154.825,
+            "y_mm": 111.885,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "4",
+            "net": "Net-(P4-PM)",
+            "x_mm": 152.675,
+            "y_mm": 108.955,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "5",
+            "net": "Net-(P4-PM)",
+            "x_mm": 149.225,
+            "y_mm": 107.815,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "6",
+            "net": "Net-(P3-P1)",
+            "x_mm": 145.765,
+            "y_mm": 108.955,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "7",
+            "net": "Net-(U1A-G)",
+            "x_mm": 143.615,
+            "y_mm": 111.885,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "8",
+            "net": "Net-(U1A-K)",
+            "x_mm": 143.615,
+            "y_mm": 115.495,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "9",
+            "net": "Net-(P4-P1)",
+            "x_mm": 145.765,
+            "y_mm": 118.465,
+            "w_mm": 2.03,
+            "h_mm": 2.03,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    }
+  ]
+}

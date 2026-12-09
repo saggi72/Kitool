@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "target_close_ratio": 0.078,
+  "demos": {
+    "power_module": {
+      "best_variant": "power_module_v3.0_3.kicad_pcb",
+      "close_pair_ratio": 0.137,
+      "matches_reference": true,
+      "routed_nets": 6,
+      "completion_pct": 100.0,
+      "new_drc_violations": 0
+    },
+    "control_module": {
+      "best_variant": "control_module_v3.0_3.kicad_pcb",
+      "close_pair_ratio": 0.222,
+      "matches_reference": true,
+      "routed_nets": 8,
+      "completion_pct": 100.0,
+      "new_drc_violations": 0
+    },
+    "signal_module": {
+      "best_variant": "signal_module_v5.0_3.kicad_pcb",
+      "close_pair_ratio": 0.214,
+      "matches_reference": true,
+      "routed_nets": 8,
+      "completion_pct": 100.0,
+      "new_drc_violations": 0
+    }
+  }
+}

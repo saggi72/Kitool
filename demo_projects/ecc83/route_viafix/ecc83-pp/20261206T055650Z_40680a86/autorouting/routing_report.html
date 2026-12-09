@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Auto-Routing Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1300px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+</style></head><body>
+<h1>PCB Auto-Routing Report (M15)</h1>
+
+<h2>1. Overview</h2>
+<div class="metric">Status: <b>COMPLETED</b></div>
+<div class="metric">Routed: <b>8</b></div>
+<div class="metric">Unrouted: <b>0</b></div>
+<div class="metric">Completion: <b>100.0%</b></div>
+<div class="metric">Length: <b>199.3 mm</b></div>
+<div class="metric">Vias: <b>6</b></div>
+<div class="metric">Elapsed: <b>0.27s</b></div>
+
+<h2>2. DRC validation</h2>
+<p>Status: <b>FAIL</b> | Violations: <b>28</b> | Unconnected: <b>0</b></p><p>Baseline violations (source board): <b>17</b> | New violations from routing: <b>11</b></p>
+
+<h2>3. Candidates</h2>
+<table><tr><th>Net</th><th>Status</th><th>Segments</th><th>Vias</th><th>Length (mm)</th></tr>
+<tr><td>Net-(P1-PM)</td><td>ROUTED</td><td>8</td><td>0</td><td>31.0</td></tr><tr><td>Net-(P2-P1)</td><td>ROUTED</td><td>5</td><td>0</td><td>31.2</td></tr><tr><td>Net-(P3-P1)</td><td>ROUTED</td><td>6</td><td>0</td><td>34.9</td></tr><tr><td>Net-(P4-PM)</td><td>ROUTED</td><td>5</td><td>0</td><td>26.9</td></tr><tr><td>Net-(U1A-G)</td><td>ROUTED</td><td>10</td><td>4</td><td>33.7</td></tr><tr><td>Net-(U1A-K)</td><td>ROUTED</td><td>3</td><td>2</td><td>12.4</td></tr><tr><td>Net-(P4-P1)</td><td>ROUTED</td><td>1</td><td>0</td><td>12.5</td></tr><tr><td>Net-(U1B-K)</td><td>ROUTED</td><td>2</td><td>0</td><td>16.6</td></tr></table>
+
+<h2>4. Limitations</h2>
+<p>Routing uses A* on a uniform grid with layer transitions. Track width
+always comes from the net class and is never reduced. Impedance, crosstalk and
+differential pair matching are not verified. The source PCB is never modified;
+the routed board is a separate file. DRC PASS is only reported when KiCad DRC
+actually ran.</p>
+</body></html>

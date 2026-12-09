@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "record_count": 22,
+  "records": [
+    {
+      "evidence_id": "EV-LIBRARY-C1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C1",
+      "description": "Component C1 (100nF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C2",
+      "description": "Component C2 (10pF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C3",
+      "description": "Component C3 (10nF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J1",
+      "description": "Component J1 (SENSOR_IN) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Connector_Generic:Conn_01x03",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J2",
+      "description": "Component J2 (ADC_OUT) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Connector_Generic:Conn_01x02",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R1",
+      "description": "Component R1 (10k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R2",
+      "description": "Component R2 (10k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R3",
+      "description": "Component R3 (100k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R4",
+      "description": "Component R4 (1k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U1",
+      "description": "Component U1 (LM358) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Amplifier_Operational:LM358",
+        "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-ADC-J2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-ADC-J2",
+      "description": "ADC: J2 has ADC input pin(s): ",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.8,
+      "requires_review": false,
+      "data": {
+        "kind": "ADC",
+        "components": [
+          "J2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-OPAMP-U1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-OPAMP-U1",
+      "description": "OPAMP: U1 has +, - and output pins",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.8,
+      "requires_review": false,
+      "data": {
+        "kind": "OPAMP",
+        "components": [
+          "U1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R1-C1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R1-C1",
+      "description": "RC_FILTER: R1 and C1 share signal net /SENSOR_FILTERED; C1 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R1",
+          "C1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R4-C3",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R4-C3",
+      "description": "RC_FILTER: R4 and C3 share signal net /ADC_FILTERED; C3 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R4",
+          "C3"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-INPUT-J1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-INPUT-J1",
+      "description": "POWER_INPUT: J1 is a passive connector; Connects to power net(s): +5V",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.8,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_INPUT",
+        "components": [
+          "J1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-SENS-J1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "SENS-J1",
+      "description": "SENSOR: J1 identified as sensor by value/library text: SENSOR_IN CONNECTOR_GENERIC:CONN_01X03 GENERIC CONNECTOR, SINGLE ROW, 01X03",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "kind": "SENSOR",
+        "components": [
+          "J1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U1.7",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U1.7",
+      "description": "U1 pin 7 (V+) is power_in on +5V",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "+5V"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-GND",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "GND",
+      "description": "Ground net GND shared by 6 components",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "net": "GND",
+        "components": [
+          "C1",
+          "C3",
+          "J1",
+          "J2",
+          "R2",
+          "U1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-INVERTING_AMPLIFIER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "INVERTING_AMPLIFIER",
+      "description": "Topology Inverting Amplifier matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "U1"
+        ],
+        "nets": [
+          "/FB_NODE",
+          "/OP2_FOLLOWER",
+          "/SENSOR_FILTERED"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R1",
+          "C1"
+        ],
+        "nets": [
+          "/SENSOR_FILTERED"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER-2",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R4",
+          "C3"
+        ],
+        "nets": [
+          "/ADC_FILTERED"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-SENSOR_SIGNAL_CONDITIONING",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "SENSOR_SIGNAL_CONDITIONING",
+      "description": "Topology Sensor Signal Conditioning matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "J1",
+          "J2",
+          "U1"
+        ],
+        "nets": [
+          "+5V",
+          "/SENSOR_RAW",
+          "GND"
+        ]
+      }
+    }
+  ]
+}

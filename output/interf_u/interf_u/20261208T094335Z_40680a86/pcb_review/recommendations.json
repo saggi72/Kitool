@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 61,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-PCB-CON-001-U5.1",
+      "finding_id": "PCB-CON-001-U5.1",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-P1.0",
+      "finding_id": "PCB-CON-001-P1.0",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-P1.0-2",
+      "finding_id": "PCB-CON-001-P1.0-2",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-U9.C7",
+      "finding_id": "PCB-CON-001-U9.C7",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-U9.G3",
+      "finding_id": "PCB-CON-001-U9.G3",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-001-U9.M13",
+      "finding_id": "PCB-CON-001-U9.M13",
+      "action": "Assign the pad to a net or confirm it is mechanical.",
+      "rationale": "A copper pad without a net is not connected to any circuit.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-C2",
+      "finding_id": "PCB-CON-004-C2",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-U3",
+      "finding_id": "PCB-CON-004-U3",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-U8",
+      "finding_id": "PCB-CON-004-U8",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-X1",
+      "finding_id": "PCB-CON-004-X1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-RR1",
+      "finding_id": "PCB-CON-004-RR1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-U9",
+      "finding_id": "PCB-CON-004-U9",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-BUS1",
+      "finding_id": "PCB-CON-004-BUS1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-R1",
+      "finding_id": "PCB-CON-004-R1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-003-G1",
+      "finding_id": "PCB-CON-003-G1",
+      "action": "Confirm the footprint belongs to this project.",
+      "rationale": "The footprint is not present in the schematic.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-P1",
+      "finding_id": "PCB-PLC-002-P1",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-BUS1",
+      "finding_id": "PCB-PLC-002-BUS1",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-G1",
+      "finding_id": "PCB-PLC-002-G1",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-006-locked",
+      "finding_id": "PCB-PLC-006-locked",
+      "action": "Keep locked footprints in place.",
+      "rationale": "Locked footprints are fixed by the designer.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R5",
+      "finding_id": "PCB-ZON-002-R5",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-JP1",
+      "finding_id": "PCB-ZON-002-JP1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U1",
+      "finding_id": "PCB-ZON-002-U1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U2",
+      "finding_id": "PCB-ZON-002-U2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U3",
+      "finding_id": "PCB-ZON-002-U3",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U5",
+      "finding_id": "PCB-ZON-002-U5",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U8",
+      "finding_id": "PCB-ZON-002-U8",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-X1",
+      "finding_id": "PCB-ZON-002-X1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R4",
+      "finding_id": "PCB-ZON-002-R4",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-D1",
+      "finding_id": "PCB-ZON-002-D1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-D2",
+      "finding_id": "PCB-ZON-002-D2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-RR1",
+      "finding_id": "PCB-ZON-002-RR1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U9",
+      "finding_id": "PCB-ZON-002-U9",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-BUS1",
+      "finding_id": "PCB-ZON-002-BUS1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R3",
+      "finding_id": "PCB-ZON-002-R3",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-G1",
+      "finding_id": "PCB-ZON-002-G1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U1",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U1",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U2",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U2",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U3",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U3",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U5",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U5",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U8",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U8",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U9",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U9",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/LED2:0b664664-f50d-4ac3-acb3-551a7c778420",
+      "finding_id": "PCB-PWR-002-/LED2:0b664664-f50d-4ac3-acb3-551a7c778420",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/LED2:b9a01cc5-1fec-40e2-8b4f-d3a55ac9ba49",
+      "finding_id": "PCB-PWR-002-/LED2:b9a01cc5-1fec-40e2-8b4f-d3a55ac9ba49",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/PC-A6:d8f7838a-1872-4ae1-aa6e-0b28e735fdac",
+      "finding_id": "PCB-PWR-002-/PC-A6:d8f7838a-1872-4ae1-aa6e-0b28e735fdac",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/PC-A7:3de4d977-3cae-4335-9ca5-4c616b718793",
+      "finding_id": "PCB-PWR-002-/PC-A7:3de4d977-3cae-4335-9ca5-4c616b718793",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/PC-A7:76f2317d-6b41-4c34-aeb5-47fa3d9517db",
+      "finding_id": "PCB-PWR-002-/PC-A7:76f2317d-6b41-4c34-aeb5-47fa3d9517db",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/PC-A7:e99367d1-9103-4b49-8809-c92ce3ecd04d",
+      "finding_id": "PCB-PWR-002-/PC-A7:e99367d1-9103-4b49-8809-c92ce3ecd04d",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-/PC-A8:8a196ecb-dfde-4800-9f5f-0494bc04f2bb",
+      "finding_id": "PCB-PWR-002-/PC-A8:8a196ecb-dfde-4800-9f5f-0494bc04f2bb",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-GND:2effbe4b-43b6-4e41-941d-e36f75344cfc",
+      "finding_id": "PCB-PWR-002-GND:2effbe4b-43b6-4e41-941d-e36f75344cfc",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-GND:772f766a-471f-493d-a849-ba32c9445e02",
+      "finding_id": "PCB-PWR-002-GND:772f766a-471f-493d-a849-ba32c9445e02",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-GND:8f6edf35-527d-4581-89d0-f848c591587e",
+      "finding_id": "PCB-PWR-002-GND:8f6edf35-527d-4581-89d0-f848c591587e",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-GND:db33c1cd-62bd-4af1-a339-bb35413d4dcb",
+      "finding_id": "PCB-PWR-002-GND:db33c1cd-62bd-4af1-a339-bb35413d4dcb",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-Net-(D2-A):23556f3c-80ca-4141-acbc-475859f671f3",
+      "finding_id": "PCB-PWR-002-Net-(D2-A):23556f3c-80ca-4141-acbc-475859f671f3",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-002-Net-(D2-A):dc3614ea-6854-4290-aaa8-a6dee49943c1",
+      "finding_id": "PCB-PWR-002-Net-(D2-A):dc3614ea-6854-4290-aaa8-a6dee49943c1",
+      "action": "Widen the track or confirm the net class.",
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-006-current",
+      "finding_id": "PCB-PWR-006-current",
+      "action": "Provide net currents to verify capacity.",
+      "rationale": "Current values were not provided.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-002-density",
+      "finding_id": "PCB-THM-002-density",
+      "action": "Confirm thermal performance with a simulation.",
+      "rationale": "Geometric thermal density indicator.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-005-junction",
+      "finding_id": "PCB-THM-005-junction",
+      "action": "Run a thermal simulation for junction temperature.",
+      "rationale": "A thermal model and boundary conditions are required.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-RTG-001-GND",
+      "finding_id": "PCB-RTG-001-GND",
+      "action": "Confirm the length is acceptable for the signal.",
+      "rationale": "Long nets add delay and are more exposed to noise.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-RTG-001-VCC",
+      "finding_id": "PCB-RTG-001-VCC",
+      "action": "Confirm the length is acceptable for the signal.",
+      "rationale": "Long nets add delay and are more exposed to noise.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-RTG-005-impedance",
+      "finding_id": "PCB-RTG-005-impedance",
+      "action": "Provide the stackup to verify impedance.",
+      "rationale": "Impedance needs stackup and material data.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-SIG-004-crosstalk",
+      "finding_id": "PCB-SIG-004-crosstalk",
+      "action": "Run an SI simulation for crosstalk.",
+      "rationale": "Crosstalk depends on stackup, spacing and signal edges.",
+      "severity": "INFO",
+      "human_approval_required": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "category": "POWER",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "FND-PWR-010-VCC",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net VCC feeds C1, D1, D2, R2, R5, U1, U2 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "C1",
+        "D1",
+        "D2",
+        "R2",
+        "R5",
+        "U1",
+        "U2"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "VCC"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    }
+  ]
+}

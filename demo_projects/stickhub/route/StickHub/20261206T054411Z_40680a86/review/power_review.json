@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "category": "POWER",
+  "finding_count": 10,
+  "findings": [
+    {
+      "finding_id": "FND-PWR-001-J2",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J2 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J2"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J3",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J3 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J3"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J4",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J4 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J4"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J5",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J5 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J5"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J6",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J6 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J6"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J7",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J7 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J7"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-001-J8",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J8 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J8"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-010-+1V8",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net +1V8 feeds C11, C12, C13, C4, U1 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "C11",
+        "C12",
+        "C13",
+        "C4",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+1V8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-010-+3.3V",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net +3.3V feeds C10, C3, C5, C6, C7, C8, C9, R3, R4, R5, U1 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "C10",
+        "C3",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "R3",
+        "R4",
+        "R5",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+3.3V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-010-VIN",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net VIN feeds C21, D24, JP1, U2 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "C21",
+        "D24",
+        "JP1",
+        "U2"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "VIN"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    }
+  ]
+}

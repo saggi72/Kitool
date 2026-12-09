@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "record_count": 16,
+  "records": [
+    {
+      "evidence_id": "EV-LIBRARY-C1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C1",
+      "description": "Component C1 (10uF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CP",
+        "footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C2",
+      "description": "Component C2 (680nF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:C",
+        "footprint": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P1",
+      "description": "Component P1 (IN) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_2",
+        "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P2",
+      "description": "Component P2 (OUT) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_2",
+        "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P3",
+      "description": "Component P3 (POWER) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_2",
+        "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P4",
+      "description": "Component P4 (CONN_2) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_2",
+        "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P5",
+      "description": "Component P5 (MOUNTING_HOLE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_1",
+        "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P6",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P6",
+      "description": "Component P6 (MOUNTING_HOLE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_1",
+        "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P7",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P7",
+      "description": "Component P7 (MOUNTING_HOLE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_1",
+        "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-P8",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "P8",
+      "description": "Component P8 (MOUNTING_HOLE) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:CONN_1",
+        "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R1",
+      "description": "Component R1 (1.5K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R2",
+      "description": "Component R2 (1.5K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R3",
+      "description": "Component R3 (100K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R4",
+      "description": "Component R4 (47K) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:R",
+        "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U1",
+      "description": "Component U1 (ECC83) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "ecc83-pp:ECC83",
+        "footprint": "Footprints:Valve_ECC-83-1"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-GND",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "GND",
+      "description": "Ground net GND shared by 7 components",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "net": "GND",
+        "components": [
+          "C1",
+          "P1",
+          "P2",
+          "P3",
+          "R2",
+          "R3",
+          "R4"
+        ]
+      }
+    }
+  ]
+}

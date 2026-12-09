@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "NEEDS_REVIEW",
+  "rule_status_counts": {
+    "PASS": 2
+  },
+  "rule_findings": [],
+  "partial_topologies": [
+    {
+      "topology_id": "MCU_MINIMUM_SYSTEM",
+      "name": "MCU Minimum System",
+      "domain": "CONTROL",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "+5V"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "clock",
+        "reset",
+        "debug"
+      ],
+      "evidence": [
+        "U1 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no"
+      ],
+      "confidence": 0.6
+    }
+  ]
+}

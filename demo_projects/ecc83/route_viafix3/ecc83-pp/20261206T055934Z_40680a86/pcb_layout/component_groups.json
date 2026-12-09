@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "group_count": 2,
+  "groups": [
+    {
+      "group_id": "GRP-FUNC-NEEDS_REVIEW",
+      "components": [
+        "C1",
+        "C2",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "U1"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block NEEDS_REVIEW",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-OUTPUT_CONNECTOR",
+      "components": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block OUTPUT_CONNECTOR",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Circuit Understanding Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1200px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+</style></head><body>
+<h1>Circuit Understanding Report (M09)</h1>
+
+<h2>1. Circuit overview</h2>
+<pre>{
+  &quot;name&quot;: &quot;interf_u&quot;,
+  &quot;kicad_version&quot;: &quot;10.0.7&quot;,
+  &quot;schematic_path&quot;: &quot;C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\interf_u\\interf_u.kicad_sch&quot;,
+  &quot;schematic_sha256&quot;: &quot;81b2f7b4db7fe17db5681406dc7f3a3bb9bc885595a80f94c1bd4cdc32271b72&quot;,
+  &quot;project_uuid&quot;: &quot;&quot;,
+  &quot;analysis_timestamp&quot;: &quot;2026-12-06T06:59:44.501006+00:00&quot;,
+  &quot;parser_version&quot;: &quot;1.0.0&quot;,
+  &quot;engine_version&quot;: &quot;0.7.0&quot;
+}</pre>
+<div class="metric">Components: <b>0</b></div>
+<div class="metric">Functions: <b>2</b></div>
+<div class="metric">Topologies: <b>4</b></div>
+
+<h2>2. Functional blocks and functions</h2>
+<pre>[
+  {
+    &quot;function_id&quot;: &quot;ANALOG_CONDITIONING&quot;,
+    &quot;function_name&quot;: &quot;Analog Signal Conditioning&quot;,
+    &quot;category&quot;: &quot;ANALOG&quot;,
+    &quot;inputs&quot;: [
+      &quot;Net-(C3-Pad1)&quot;,
+      &quot;Net-(U9-P/A3)&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;C2&quot;,
+      &quot;C3&quot;,
+      &quot;R1&quot;,
+      &quot;R2&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-COND-RC-R1-C2&quot;,
+      &quot;EV-RULE-COND-RC-R2-C3&quot;,
+      &quot;EV-RULE-COND-RC-R1-C3&quot;
+    ],
+    &quot;confidence&quot;: 0.7,
+    &quot;review_status&quot;: &quot;SUGGESTED&quot;
+  },
+  {
+    &quot;function_id&quot;: &quot;POWER_SUPPLY&quot;,
+    &quot;function_name&quot;: &quot;Power Supply&quot;,
+    &quot;category&quot;: &quot;POWER&quot;,
+    &quot;inputs&quot;: [
+      &quot;GND&quot;,
+      &quot;VCC&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;BUS1&quot;,
+      &quot;C1&quot;,
+      &quot;C4&quot;,
+      &quot;C5&quot;,
+      &quot;C6&quot;,
+      &quot;R3&quot;,
+      &quot;RR1&quot;,
+      &quot;U1&quot;,
+      &quot;U2&quot;,
+      &quot;U3&quot;,
+      &quot;U5&quot;,
+      &quot;U8&quot;,
+      &quot;U9&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-PWR-DIST-VCC&quot;,
+      &quot;EV-RULE-PWR-CAP-C1&quot;,
+      &quot;EV-RULE-PWR-CAP-C4&quot;,
+      &quot;EV-RULE-PWR-CAP-C5&quot;,
+      &quot;EV-RULE-PWR-CAP-C6&quot;
+    ],
+    &quot;confidence&quot;: 0.7,
+    &quot;review_status&quot;: &quot;SUGGESTED&quot;
+  }
+]</pre>
+
+<h2>3. Topology analysis</h2>
+<table><tr><th>Topology</th><th>Domain</th><th>Status</th><th>Components</th><th>Confidence</th></tr>
+<tr><td>RC Filter</td><td>ANALOG</td><td>CONFIRMED</td><td>R1, C2</td><td>0.75</td></tr><tr><td>RC Filter</td><td>ANALOG</td><td>CONFIRMED</td><td>R2, R1, C3</td><td>0.75</td></tr><tr><td>LED Driver</td><td>DRIVER</td><td>CONFIRMED</td><td>D1</td><td>0.70</td></tr><tr><td>LED Driver</td><td>DRIVER</td><td>CONFIRMED</td><td>D2</td><td>0.70</td></tr></table>
+
+<h2>4. Operating principles</h2>
+<table><tr><th>Subject</th><th>Purpose</th><th>Processing</th><th>Status</th></tr>
+<tr><td>RC Filter</td><td>Implement the RC Filter function.</td><td>The resistor and capacitor form a low-pass filter that attenuates high frequencies.</td><td>NEEDS_REVIEW</td></tr><tr><td>RC Filter</td><td>Implement the RC Filter function.</td><td>The resistor and capacitor form a low-pass filter that attenuates high frequencies.</td><td>NEEDS_REVIEW</td></tr><tr><td>LED Driver</td><td>Implement the LED Driver function.</td><td>A resistor or driver sets the current through the LED.</td><td>NEEDS_REVIEW</td></tr><tr><td>LED Driver</td><td>Implement the LED Driver function.</td><td>A resistor or driver sets the current through the LED.</td><td>NEEDS_REVIEW</td></tr><tr><td>Analog Signal Conditioning</td><td>Implement the Analog Signal Conditioning function.</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td>Power Supply</td><td>Implement the Power Supply function.</td><td></td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>5. Power flow</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;status&quot;: &quot;SUGGESTED&quot;,
+  &quot;powered_components&quot;: {
+    &quot;component:VCC&quot;: [
+      &quot;U1&quot;,
+      &quot;U2&quot;,
+      &quot;U3&quot;,
+      &quot;U5&quot;,
+      &quot;U8&quot;,
+      &quot;U9&quot;
+    ]
+  },
+  &quot;power_topologies&quot;: []
+}</pre>
+
+<h2>6. Signal flow</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;status&quot;: &quot;SUGGESTED&quot;,
+  &quot;signal_edges&quot;: [],
+  &quot;signal_topologies&quot;: [
+    {
+      &quot;topology_id&quot;: &quot;RC_FILTER&quot;,
+      &quot;name&quot;: &quot;RC Filter&quot;,
+      &quot;domain&quot;: &quot;ANALOG&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;R1&quot;,
+        &quot;C2&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;Net-(U9-P/A3)&quot;
+      ],
+      &quot;inputs&quot;: [
+        &quot;Net-(U9-P/A3)&quot;
+      ],
+      &quot;outputs&quot;: [
+        &quot;Net-(U9-P/A3)&quot;
+      ],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;R1 and C2 form an RC filter on Net-(U9-P/A3)&quot;
+      ],
+      &quot;confidence&quot;: 0.75
+    },
+    {
+      &quot;topology_id&quot;: &quot;RC_FILTER&quot;,
+      &quot;name&quot;: &quot;RC Filter&quot;,
+      &quot;domain&quot;: &quot;ANALOG&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;R2&quot;,
+        &quot;R1&quot;,
+        &quot;C3&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;Net-(C3-Pad1)&quot;
+      ],
+      &quot;inputs&quot;: [
+        &quot;Net-(C3-Pad1)&quot;
+      ],
+      &quot;outputs&quot;: [
+        &quot;Net-(C3-Pad1)&quot;
+      ],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;R2, R1 and C3 form an RC filter on Net-(C3-Pad1)&quot;
+      ],
+      &quot;confidence&quot;: 0.75
+    },
+    {
+      &quot;topology_id&quot;: &quot;LED_DRIVER&quot;,
+      &quot;name&quot;: &quot;LED Driver&quot;,
+      &quot;domain&quot;: &quot;DRIVER&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;D1&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;GND&quot;,
+        &quot;Net-(D1-A)&quot;
+      ],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;D1 identified as LED&quot;
+      ],
+      &quot;confidence&quot;: 0.7
+    },
+    {
+      &quot;topology_id&quot;: &quot;LED_DRIVER&quot;,
+      &quot;name&quot;: &quot;LED Driver&quot;,
+      &quot;domain&quot;: &quot;DRIVER&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;D2&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;GND&quot;,
+        &quot;Net-(D2-A)&quot;
+      ],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;D2 identified as LED&quot;
+      ],
+      &quot;confidence&quot;: 0.7
+    }
+  ]
+}</pre>
+
+<h2>7. Component knowledge</h2>
+<table><tr><th>Reference</th><th>Value</th><th>Category</th><th>Provenance</th></tr>
+<tr><td>BUS1</td><td>BUSPC</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C1</td><td>47uF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C2</td><td>47pF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C3</td><td>47pF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C4</td><td>47uF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C5</td><td>47uF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C6</td><td>47uF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>D1</td><td>LED</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>D2</td><td>LED</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>JP1</td><td>CONN_8X2</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>P1</td><td>DB25FEMELLE</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R1</td><td>100K</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R2</td><td>1K</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R3</td><td>10K</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R4</td><td>330</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R5</td><td>330</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>RR1</td><td>9x1K</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U1</td><td>74LS245</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U2</td><td>74LS688</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U3</td><td>74LS541</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U5</td><td>628128</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U8</td><td>EP600</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U9</td><td>4003APG120</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>X1</td><td>8MHz</td><td>-</td><td>LIBRARY_DERIVED</td></tr></table>
+
+<h2>8. Datasheet coverage</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;component_count&quot;: 24,
+  &quot;datasheet_verified&quot;: 0,
+  &quot;user_defined&quot;: 0,
+  &quot;without_datasheet&quot;: 24
+}</pre>
+
+<h2>9. Engineering review</h2>
+<table><tr><th>Rule</th><th>Subject</th><th>Status</th><th>Message</th></tr>
+</table>
+
+<h2>10. AI reasoning and open items</h2>
+<p>AI reasoning disabled or not available.</p>
+<pre>{
+  &quot;missing_information&quot;: [],
+  &quot;recommended_review_actions&quot;: []
+}</pre>
+
+<p>Structural analysis only. Not ERC/DRC, simulation, safety or EMC certification.
+Datasheet values are only reported when a source provides them.</p>
+</body></html>

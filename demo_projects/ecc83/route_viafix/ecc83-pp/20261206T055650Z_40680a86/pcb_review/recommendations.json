@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 27,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-PCB-CON-004-P5",
+      "finding_id": "PCB-CON-004-P5",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-P6",
+      "finding_id": "PCB-CON-004-P6",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-P7",
+      "finding_id": "PCB-CON-004-P7",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-004-P8",
+      "finding_id": "PCB-CON-004-P8",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(P1-PM)",
+      "finding_id": "PCB-CON-005-Net-(P1-PM)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(P2-P1)",
+      "finding_id": "PCB-CON-005-Net-(P2-P1)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(P3-P1)",
+      "finding_id": "PCB-CON-005-Net-(P3-P1)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(P4-P1)",
+      "finding_id": "PCB-CON-005-Net-(P4-P1)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(P4-PM)",
+      "finding_id": "PCB-CON-005-Net-(P4-PM)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U1A-G)",
+      "finding_id": "PCB-CON-005-Net-(U1A-G)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U1A-K)",
+      "finding_id": "PCB-CON-005-Net-(U1A-K)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-Net-(U1B-K)",
+      "finding_id": "PCB-CON-005-Net-(U1B-K)",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-002-P4",
+      "finding_id": "PCB-PLC-002-P4",
+      "action": "Move the footprint inside the board.",
+      "rationale": "A footprint outside the outline cannot be manufactured.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-003-C2/U1",
+      "finding_id": "PCB-PLC-003-C2/U1",
+      "action": "Separate the two footprints.",
+      "rationale": "Overlapping courtyards mean the parts cannot be placed.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-005-P4",
+      "finding_id": "PCB-PLC-005-P4",
+      "action": "Move the footprint away from the edge.",
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-C1",
+      "finding_id": "PCB-ZON-002-C1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-C2",
+      "finding_id": "PCB-ZON-002-C2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R1",
+      "finding_id": "PCB-ZON-002-R1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R2",
+      "finding_id": "PCB-ZON-002-R2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R4",
+      "finding_id": "PCB-ZON-002-R4",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R3",
+      "finding_id": "PCB-ZON-002-R3",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-U1",
+      "finding_id": "PCB-ZON-002-U1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-006-current",
+      "finding_id": "PCB-PWR-006-current",
+      "action": "Provide net currents to verify capacity.",
+      "rationale": "Current values were not provided.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-002-density",
+      "finding_id": "PCB-THM-002-density",
+      "action": "Confirm thermal performance with a simulation.",
+      "rationale": "Geometric thermal density indicator.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-005-junction",
+      "finding_id": "PCB-THM-005-junction",
+      "action": "Run a thermal simulation for junction temperature.",
+      "rationale": "A thermal model and boundary conditions are required.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-RTG-005-impedance",
+      "finding_id": "PCB-RTG-005-impedance",
+      "action": "Provide the stackup to verify impedance.",
+      "rationale": "Impedance needs stackup and material data.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-SIG-004-crosstalk",
+      "finding_id": "PCB-SIG-004-crosstalk",
+      "action": "Run an SI simulation for crosstalk.",
+      "rationale": "Crosstalk depends on stackup, spacing and signal edges.",
+      "severity": "INFO",
+      "human_approval_required": true
+    }
+  ]
+}

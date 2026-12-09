@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "priorities": [
+    {
+      "reference": "JP1",
+      "score": 101,
+      "category": "CONNECTOR",
+      "evidence": [
+        "Reference indicates a connector"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "BUS1",
+      "score": 97,
+      "category": "FIXED",
+      "evidence": [
+        "Footprint is locked"
+      ],
+      "predecessors": [
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P1",
+      "score": 97,
+      "category": "FIXED",
+      "evidence": [
+        "Footprint is locked"
+      ],
+      "predecessors": [],
+      "dependencies": []
+    },
+    {
+      "reference": "C2",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R1",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R2",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C1",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Supporting power role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-DECOUPLING-U2",
+        "GRP-DECOUPLING-U3",
+        "GRP-DECOUPLING-U5",
+        "GRP-DECOUPLING-U8",
+        "GRP-DECOUPLING-U9",
+        "GRP-FUNC-POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C4",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Supporting power role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-DECOUPLING-U2",
+        "GRP-DECOUPLING-U3",
+        "GRP-DECOUPLING-U5",
+        "GRP-DECOUPLING-U8",
+        "GRP-DECOUPLING-U9",
+        "GRP-FUNC-POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C5",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Supporting power role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-DECOUPLING-U2",
+        "GRP-DECOUPLING-U3",
+        "GRP-DECOUPLING-U5",
+        "GRP-DECOUPLING-U8",
+        "GRP-DECOUPLING-U9",
+        "GRP-FUNC-POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C6",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Supporting power role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-DECOUPLING-U2",
+        "GRP-DECOUPLING-U3",
+        "GRP-DECOUPLING-U5",
+        "GRP-DECOUPLING-U8",
+        "GRP-DECOUPLING-U9",
+        "GRP-FUNC-POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "U1",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U2",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U2",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U3",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U3",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U5",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U5",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U8",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U8",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U9",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1",
+        "C4",
+        "C5",
+        "C6",
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U9",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "RR1",
+      "score": 21,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D1",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D2",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R3",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R5",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "X1",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "BUS1",
+        "JP1"
+      ],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "category": "PROTECTION",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "FND-PRT-008-project",
+      "rule_id": "PRT-008",
+      "category": "PROTECTION",
+      "title": "Surge protection requirement not declared",
+      "description": "No surge requirement was provided; surge protection is not evaluated.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Declare the surge requirement if the product needs it.",
+      "source": ""
+    }
+  ]
+}

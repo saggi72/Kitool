@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "category": "DFT",
+  "finding_count": 3,
+  "findings": [
+    {
+      "finding_id": "FND-DFT-001-U1",
+      "rule_id": "DFT-001",
+      "category": "DFT",
+      "title": "MCU has no debug interface",
+      "description": "U1 has no SWD/JTAG pin connected.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Expose SWD/JTAG on a programming header.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-DFT-003-U1",
+      "rule_id": "DFT-003",
+      "category": "DFT",
+      "title": "MCU reset not identified",
+      "description": "U1 has no reset pin connected.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Confirm the reset wiring.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-DFT-006-+5V",
+      "rule_id": "DFT-006",
+      "category": "DFT",
+      "title": "Power rail has no measurement access",
+      "description": "Power net +5V does not reach a connector or test point.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C1",
+        "D2",
+        "R1",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Add a test point if production measurement is required.",
+      "source": ""
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "block_id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "parent": null,
+      "components": [
+        "D2"
+      ],
+      "input_nets": [
+        "/SW"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER"
+      ],
+      "confidence": 0.6,
+      "evidence": [
+        "D2: DRV-FLYBACK-D2: D2 is a Schottky diode near a switching load"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "DC_DC_CONVERTER",
+      "name": "DC/DC Converter",
+      "parent": "POWER",
+      "components": [
+        "U1"
+      ],
+      "input_nets": [
+        "/+5V",
+        "/VIN"
+      ],
+      "output_nets": [
+        "/SW"
+      ],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "INPUT_PROTECTION",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "U1: PWR-CONV-U1: U1 has output pin(s) on net(s): /SW",
+        "U1: PWR-CONV-U1: No switching pin detected"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "parent": "POWER",
+      "components": [
+        "D1",
+        "F1"
+      ],
+      "input_nets": [
+        "/VIN",
+        "/VIN_FUSED"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "D1: PWR-TVS-D1: D1 is a diode with TVS/ESD marking",
+        "D1: PWR-TVS-D1: Ground connection: yes",
+        "F1: PWR-FUSE-F1: F1 is a two-pin passive fuse",
+        "F1: PWR-FUSE-F1: Placed in series on net(s): /VIN, /VIN_FUSED"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "D3",
+        "L1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "J1",
+        "J2"
+      ],
+      "input_nets": [
+        "/+5V",
+        "/VIN_FUSED"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "INPUT_PROTECTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "J1: CONN-J1: J1 is a passive connector",
+        "J1: CONN-J1: Signal net(s): /VIN_FUSED",
+        "J2: CONN-J2: J2 is a passive connector",
+        "J2: CONN-J2: Signal net(s): /+5V"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "parent": "POWER",
+      "components": [
+        "C1"
+      ],
+      "input_nets": [
+        "/VIN"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "INPUT_PROTECTION"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C1: PWR-CAP-C1: C1 is a capacitor between power and ground",
+        "C1: PWR-CAP-C1: Power net(s): /VIN"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C2",
+        "C3",
+        "R1"
+      ],
+      "input_nets": [
+        "/+5V",
+        "/LED_A"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "DC_DC_CONVERTER",
+        "OUTPUT_CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C2: COND-RC-R1-C2: R1 and C2 share signal net /+5V",
+        "C2: COND-RC-R1-C2: C2 returns to ground",
+        "C3: COND-RC-R1-C3: R1 and C3 share signal net /+5V",
+        "C3: COND-RC-R1-C3: C3 returns to ground",
+        "R1: COND-RC-R1-C2: R1 and C2 share signal net /+5V",
+        "R1: COND-RC-R1-C2: C2 returns to ground"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "children": []
+    },
+    {
+      "id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "children": []
+    },
+    {
+      "id": "POWER",
+      "name": "Power",
+      "children": [
+        {
+          "id": "DC_DC_CONVERTER",
+          "name": "DC/DC Converter",
+          "children": []
+        },
+        {
+          "id": "INPUT_PROTECTION",
+          "name": "Input Protection",
+          "children": []
+        },
+        {
+          "id": "OUTPUT_CONNECTOR",
+          "name": "Output Connector",
+          "children": []
+        },
+        {
+          "id": "POWER_DISTRIBUTION",
+          "name": "Power Distribution",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "children": []
+    }
+  ]
+}

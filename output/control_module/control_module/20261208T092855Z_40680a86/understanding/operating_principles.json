@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "GPIO_INTERFACE",
+      "subject_name": "GPIO Interface",
+      "purpose": "Implement the GPIO Interface function.",
+      "input": [],
+      "processing": "Bidirectional GPIO pins carry digital signals between the MCU and other devices.",
+      "output": [],
+      "power": [
+        "/LED_CTRL",
+        "/RELAY_CTRL",
+        "/RESET",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)",
+        "unconnected-(U1-XTAL2/PB4-Pad3)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-GPIO_INTERFACE"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_MINIMUM_SYSTEM",
+      "subject_name": "MCU Minimum System",
+      "purpose": "Implement the MCU Minimum System function.",
+      "input": [],
+      "processing": "The MCU runs from its supply rails with a clock source, reset network, boot configuration and debug interface.",
+      "output": [],
+      "power": [
+        "+5V"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: clock, reset, debug",
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU_MINIMUM_SYSTEM"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LED_A",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_CONTROL",
+      "subject_name": "MCU Control",
+      "purpose": "Implement the MCU Control function.",
+      "input": [
+        "+5V",
+        "/LED_CTRL",
+        "/RELAY_CTRL",
+        "/RESET",
+        "GND",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)",
+        "unconnected-(U1-XTAL2/PB4-Pad3)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MOSFET_DRIVER",
+      "subject_name": "MOSFET Driver",
+      "purpose": "Implement the MOSFET Driver function.",
+      "input": [
+        "+5V",
+        "/Q1_BASE",
+        "/RELAY_COIL",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for Q1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-DRV-FLYBACK-D2",
+        "EV-RULE-DRV-BJT-Q1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "+5V",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for R1.",
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-DIST-+5V",
+        "EV-RULE-PWR-CAP-C1",
+        "EV-RULE-DEC-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

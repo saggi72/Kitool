@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "category": "PROTECTION",
+  "finding_count": 5,
+  "findings": [
+    {
+      "finding_id": "FND-PRT-002-VCC",
+      "rule_id": "PRT-002",
+      "category": "PROTECTION",
+      "title": "Power net has no overvoltage clamp",
+      "description": "Power net VCC has no TVS diode.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "C1",
+        "D1",
+        "D2",
+        "R2",
+        "R5",
+        "U1",
+        "U2"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "VCC"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add a TVS diode if the net is exposed to transients.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-004-J1",
+      "rule_id": "PRT-004",
+      "category": "PROTECTION",
+      "title": "Connector has no ESD protection",
+      "description": "Connector J1 has no ESD/TVS diode on its signal nets.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/CLK-D1",
+        "/CTRL-D3",
+        "/DONE-SELECT*",
+        "/TD0-PROG-D4",
+        "/TDI-DIN-D0",
+        "/TMS-PROG-D2",
+        "/VCC_SENSE-ERROR*",
+        "GND",
+        "Net-(J1-Pad11)",
+        "unconnected-(J1-P14-Pad14)",
+        "unconnected-(J1-P16-Pad16)",
+        "unconnected-(J1-P17-Pad17)",
+        "unconnected-(J1-P18-Pad18)",
+        "unconnected-(J1-P19-Pad19)",
+        "unconnected-(J1-P21-Pad21)",
+        "unconnected-(J1-P22-Pad22)",
+        "unconnected-(J1-P23-Pad23)",
+        "unconnected-(J1-P24-Pad24)",
+        "unconnected-(J1-Pad1)",
+        "unconnected-(J1-Pad10)",
+        "unconnected-(J1-Pad7)",
+        "unconnected-(J1-Pad9)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add ESD protection on externally accessible signals.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-004-J2",
+      "rule_id": "PRT-004",
+      "category": "PROTECTION",
+      "title": "Connector has no ESD protection",
+      "description": "Connector J2 has no ESD/TVS diode on its signal nets.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "J2"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/PWR_3,3-5V",
+        "/TCK-CCLK",
+        "/TD0-DONE",
+        "/TDI-DIN",
+        "/TMS-PROG",
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add ESD protection on externally accessible signals.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-004-P1",
+      "rule_id": "PRT-004",
+      "category": "PROTECTION",
+      "title": "Connector has no ESD protection",
+      "description": "Connector P1 has no ESD/TVS diode on its signal nets.",
+      "severity": "LOW",
+      "risk_level": "",
+      "related_components": [
+        "P1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/PWR_3,3-5V",
+        "/TCK-CCLK",
+        "/TD0-DONE",
+        "/TDI-DIN",
+        "/TMS-PROG",
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.5,
+      "review_status": "OPEN",
+      "suggested_action": "Add ESD protection on externally accessible signals.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-008-project",
+      "rule_id": "PRT-008",
+      "category": "PROTECTION",
+      "title": "Surge protection requirement not declared",
+      "description": "No surge requirement was provided; surge protection is not evaluated.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Declare the surge requirement if the product needs it.",
+      "source": ""
+    }
+  ]
+}

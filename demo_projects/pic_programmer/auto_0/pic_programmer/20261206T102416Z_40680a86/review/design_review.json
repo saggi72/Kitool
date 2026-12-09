@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "pic_programmer",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\pic_programmer\\pic_programmer.kicad_sch",
+    "schematic_sha256": "e5464cb02c5a045d8faea8568ad21a68f89e803c07d0901a41114d30bce60618",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T10:22:16.639272+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "finding_count": 171,
+  "severity_counts": {
+    "INFO": 130,
+    "MEDIUM": 29,
+    "LOW": 12
+  },
+  "overall_risk": "HIGH",
+  "module_findings": {
+    "electrical": 39,
+    "power": 5,
+    "signal": 15,
+    "protection": 17,
+    "thermal": 23,
+    "dfm": 69,
+    "dft": 3
+  },
+  "recommendation_count": 171,
+  "ai_review_status": "DISABLED"
+}

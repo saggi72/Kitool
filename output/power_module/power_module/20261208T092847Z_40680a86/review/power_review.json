@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "category": "POWER",
+  "finding_count": 3,
+  "findings": [
+    {
+      "finding_id": "FND-PWR-008-U1",
+      "rule_id": "PWR-008",
+      "category": "POWER",
+      "title": "LDO dropout not verified",
+      "description": "U1: dropout voltage not available; headroom cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the LDO dropout voltage from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-009-U1",
+      "rule_id": "PWR-009",
+      "category": "POWER",
+      "title": "LDO output has no capacitor",
+      "description": "U1 output net /SW has no output capacitor.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/SW"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add the output capacitor required for stability.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-010-/VIN",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net /VIN feeds C1, D1, F1, U1 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "C1",
+        "D1",
+        "F1",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/VIN"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    }
+  ]
+}

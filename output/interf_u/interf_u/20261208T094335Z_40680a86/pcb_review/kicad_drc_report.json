@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "kicad_version": "10.0.7",
+  "source": "interf_u.kicad_pcb",
+  "violation_count": 3,
+  "unconnected_count": 0,
+  "parity_count": 22,
+  "violations": [
+    {
+      "type": "copper_edge_clearance",
+      "severity": "error",
+      "description": "Board edge clearance violation",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "x_mm": 172.085,
+          "y_mm": 133.35,
+          "uuid": "3e0555e0-ae15-4e48-a306-a6017fe9ae33"
+        },
+        {
+          "description": "Zone [GND] on bottom_copper, priority 0",
+          "x_mm": 193.675,
+          "y_mm": 133.35,
+          "uuid": "00000000-0000-0000-0000-00004cdec22b"
+        }
+      ]
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "description": "Thermal relief connection to zone incomplete (layer bottom_copper; zone min spoke count 2; actual 1)",
+      "items": [
+        {
+          "description": "Zone [GND] on bottom_copper, priority 0",
+          "x_mm": 193.675,
+          "y_mm": 133.35,
+          "uuid": "00000000-0000-0000-0000-00004cdec22b"
+        },
+        {
+          "description": "PTH pad 16 [GND] of U5",
+          "x_mm": 125.095,
+          "y_mm": 76.2,
+          "uuid": "363a9f9a-0b01-4ef4-a972-9e6d1eab7c5a"
+        }
+      ]
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "description": "Thermal relief connection to zone incomplete (layer bottom_copper; 1 spokes connected to isolated island)",
+      "items": [
+        {
+          "description": "Zone [GND] on bottom_copper, priority 0",
+          "x_mm": 193.675,
+          "y_mm": 133.35,
+          "uuid": "00000000-0000-0000-0000-00004cdec22b"
+        },
+        {
+          "description": "PTH pad G2 [GND] of U9",
+          "x_mm": 145.415,
+          "y_mm": 82.55,
+          "uuid": "7cc25ef2-8581-477e-8ad4-e0906ba743c8"
+        }
+      ]
+    }
+  ],
+  "unconnected_items": [],
+  "schematic_parity": [
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal doesn't match footprint given by symbol (Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint C1",
+          "x_mm": 83.185,
+          "y_mm": 83.82,
+          "uuid": "00000000-0000-0000-0000-000032307de2"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:C_Disc_D3.0mm_W2.0mm_P2.50mm doesn't match footprint given by symbol (Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm)",
+      "items": [
+        {
+          "description": "Footprint C2",
+          "x_mm": 121.305,
+          "y_mm": 91.44,
+          "uuid": "00000000-0000-0000-0000-000032307ecf"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:C_Disc_D3.0mm_W2.0mm_P2.50mm doesn't match footprint given by symbol (Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm)",
+      "items": [
+        {
+          "description": "Footprint C3",
+          "x_mm": 121.305,
+          "y_mm": 99.06,
+          "uuid": "00000000-0000-0000-0000-000032307ed4"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal doesn't match footprint given by symbol (Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint C4",
+          "x_mm": 170.688,
+          "y_mm": 52.197,
+          "uuid": "00000000-0000-0000-0000-000032307dcf"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal doesn't match footprint given by symbol (Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint C5",
+          "x_mm": 86.995,
+          "y_mm": 113.03,
+          "uuid": "00000000-0000-0000-0000-000032307dca"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal doesn't match footprint given by symbol (Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint C6",
+          "x_mm": 159.385,
+          "y_mm": 111.76,
+          "uuid": "00000000-0000-0000-0000-000032307dc0"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:LED_D5.0mm doesn't match footprint given by symbol (LED_THT:LED_D5.0mm)",
+      "items": [
+        {
+          "description": "Footprint D1",
+          "x_mm": 155.58,
+          "y_mm": 38.06,
+          "uuid": "00000000-0000-0000-0000-00005a43d2ea"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:LED_D5.0mm doesn't match footprint given by symbol (LED_THT:LED_D5.0mm)",
+      "items": [
+        {
+          "description": "Footprint D2",
+          "x_mm": 165.71,
+          "y_mm": 38.08,
+          "uuid": "00000000-0000-0000-0000-00005a43d2fb"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:PinHeader_2x08_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical)",
+      "items": [
+        {
+          "description": "Footprint JP1",
+          "x_mm": 116.205,
+          "y_mm": 105.41,
+          "uuid": "00000000-0000-0000-0000-000032568d1e"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm doesn't match footprint given by symbol (Connector_Dsub:DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm)",
+      "items": [
+        {
+          "description": "Footprint P1",
+          "x_mm": 182.1,
+          "y_mm": 72.4,
+          "uuid": "00000000-0000-0000-0000-00005a4472d7"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint R1",
+          "x_mm": 117.475,
+          "y_mm": 99.06,
+          "uuid": "00000000-0000-0000-0000-00005a59c0b8"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint R2",
+          "x_mm": 127.635,
+          "y_mm": 91.44,
+          "uuid": "00000000-0000-0000-0000-00005a59c0a2"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint R3",
+          "x_mm": 92.075,
+          "y_mm": 57.15,
+          "uuid": "00000000-0000-0000-0000-00005a59c08c"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint R4",
+          "x_mm": 151.765,
+          "y_mm": 41.91,
+          "uuid": "00000000-0000-0000-0000-00005a43d0ce"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint R5",
+          "x_mm": 171.958,
+          "y_mm": 42.037,
+          "uuid": "00000000-0000-0000-0000-0000322d32a0"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:R_Array_SIP10 doesn't match footprint given by symbol (Resistor_THT:R_Array_SIP10)",
+      "items": [
+        {
+          "description": "Footprint RR1",
+          "x_mm": 95.885,
+          "y_mm": 113.03,
+          "uuid": "00000000-0000-0000-0000-00005a44c66d"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:DIP-20_W7.62mm doesn't match footprint given by symbol (Package_DIP:DIP-20_W7.62mm)",
+      "items": [
+        {
+          "description": "Footprint U1",
+          "x_mm": 151.765,
+          "y_mm": 124.46,
+          "uuid": "00000000-0000-0000-0000-00005214e8d1"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:DIP-20_W7.62mm doesn't match footprint given by symbol (Package_DIP:DIP-20_W7.62mm)",
+      "items": [
+        {
+          "description": "Footprint U2",
+          "x_mm": 95.885,
+          "y_mm": 124.46,
+          "uuid": "00000000-0000-0000-0000-00005214e8ef"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:DIP-20_W7.62mm doesn't match footprint given by symbol (Package_DIP:DIP-20_W7.62mm)",
+      "items": [
+        {
+          "description": "Footprint U3",
+          "x_mm": 123.825,
+          "y_mm": 124.46,
+          "uuid": "00000000-0000-0000-0000-00005214e90d"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:DIP-32_W15.24mm doesn't match footprint given by symbol (Package_DIP:DIP-32_W15.24mm)",
+      "items": [
+        {
+          "description": "Footprint U5",
+          "x_mm": 86.995,
+          "y_mm": 76.2,
+          "uuid": "00000000-0000-0000-0000-00005a0cae55"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:DIP-24_W7.62mm doesn't match footprint given by symbol (Package_DIP:DIP-24_W7.62mm)",
+      "items": [
+        {
+          "description": "Footprint U8",
+          "x_mm": 123.825,
+          "y_mm": 112.903,
+          "uuid": "00000000-0000-0000-0000-00005a0cae87"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "interf_u:Crystal_HC18-U_Horizontal doesn't match footprint given by symbol (Crystal:Crystal_HC18-U_Horizontal)",
+      "items": [
+        {
+          "description": "Footprint X1",
+          "x_mm": 113.665,
+          "y_mm": 92.71,
+          "uuid": "00000000-0000-0000-0000-00005a0caeb1"
+        }
+      ]
+    }
+  ],
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Copper connection too narrow",
+      "key": "connection_width"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "PTH inside courtyard",
+      "key": "pth_inside_courtyard"
+    },
+    {
+      "description": "NPTH inside courtyard",
+      "key": "npth_inside_courtyard"
+    }
+  ]
+}

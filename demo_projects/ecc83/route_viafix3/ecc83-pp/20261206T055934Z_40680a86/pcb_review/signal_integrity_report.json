@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "category": "SIGNAL_INTEGRITY",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "PCB-SIG-004-crosstalk",
+      "rule_id": "SIG-004",
+      "category": "SIGNAL_INTEGRITY",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Crosstalk not verified: requires field simulation.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Crosstalk depends on stackup, spacing and signal edges.",
+      "recommended_action": "Run an SI simulation for crosstalk.",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "m13"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kicad_version": "10.0.7",
+  "source": "interf_u.kicad_sch",
+  "date": "2026-12-08T16:43:28",
+  "ignored_checks": [
+    {
+      "description": "Unconnected wire endpoint",
+      "key": "unconnected_wire_endpoint"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "error_count": 0,
+  "warning_count": 1,
+  "exclusion_count": 0,
+  "violation_count": 1,
+  "violations": [
+    {
+      "type": "footprint_link_issues",
+      "severity": "warning",
+      "description": "Footprint 'DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm' not found in library 'Connector_Dsub'",
+      "sheet_path": "/",
+      "items": [
+        {
+          "description": "Symbol P1 [DB25_Female]",
+          "x_mm": 382.27,
+          "y_mm": 182.88,
+          "uuid": "00000000-0000-0000-0000-00003256759c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "signal_module",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\generated\\signal_module.kicad_sch",
+    "schematic_sha256": "2c704530c716ab74768bb90cdc2ecb9b57954683bd938881dd162bbd8920f84d",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-08T09:29:00.289004+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "finding_count": 19,
+  "severity_counts": {
+    "INFO": 10,
+    "MEDIUM": 6,
+    "LOW": 3
+  },
+  "overall_risk": "HIGH",
+  "module_findings": {
+    "electrical": 5,
+    "power": 2,
+    "signal": 2,
+    "protection": 6,
+    "thermal": 4,
+    "dfm": 0,
+    "dft": 0
+  },
+  "recommendation_count": 19,
+  "ai_review_status": "DISABLED"
+}

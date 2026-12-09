@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "status": "WARNING",
+  "counts": {
+    "INFO": 4,
+    "WARNING": 12,
+    "status:INFO": 2,
+    "status:NEEDS_REVIEW": 14,
+    "waived": 0
+  },
+  "findings": [
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "J1",
+      "evidence": {
+        "reference": "J1",
+        "pins": [
+          "1",
+          "7",
+          "9",
+          "10",
+          "14",
+          "16",
+          "17",
+          "18",
+          "19",
+          "21",
+          "22",
+          "23",
+          "24"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "J1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U2",
+      "evidence": {
+        "reference": "U2",
+        "pins": [
+          "6",
+          "8",
+          "11"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D1",
+      "evidence": {
+        "reference": "D1",
+        "roles": [
+          "PROTECTION_REVERSE_POLARITY"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D2",
+      "evidence": {
+        "reference": "D2",
+        "roles": [
+          "PROTECTION_REVERSE_POLARITY"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R1",
+      "evidence": {
+        "reference": "R1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R4",
+      "evidence": {
+        "reference": "R4",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R5",
+      "evidence": {
+        "reference": "R5",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R6",
+      "evidence": {
+        "reference": "R6",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R7",
+      "evidence": {
+        "reference": "R7",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R7"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R8",
+      "evidence": {
+        "reference": "R8",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R8"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R9",
+      "evidence": {
+        "reference": "R9",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R9"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R10",
+      "evidence": {
+        "reference": "R10",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R10"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U2",
+      "evidence": {
+        "reference": "U2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "PWR-REVPOL-D1",
+      "evidence": {
+        "kind": "REVERSE_POLARITY",
+        "components": [
+          "D1"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "PWR-REVPOL-D1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "PWR-REVPOL-D2",
+      "evidence": {
+        "kind": "REVERSE_POLARITY",
+        "components": [
+          "D2"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "PWR-REVPOL-D2"
+      ],
+      "related_nets": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "powered_components": {
+    "component:/VIN": [
+      "U1"
+    ]
+  },
+  "power_topologies": [
+    {
+      "topology_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "F1",
+        "D1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "/VIN"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "Fuse(s): F1",
+        "TVS/ESD diode(s): D1"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "topology_id": "LDO",
+      "name": "LDO",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/SW"
+      ],
+      "inputs": [],
+      "outputs": [
+        "/SW"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "U1 has output pin(s) on /SW and no switching pin"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "topology_id": "OVERCURRENT_PROTECTION",
+      "name": "Overcurrent Protection",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "F1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "Fuse(s): F1",
+        "Shunt(s): none"
+      ],
+      "confidence": 0.8
+    }
+  ]
+}

@@ -1,0 +1,1164 @@
+{
+  "schema_version": 1,
+  "category": "SIGNAL",
+  "finding_count": 48,
+  "findings": [
+    {
+      "finding_id": "FND-SIG-010-/CLKLCA",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /CLKLCA has input(s) U9.L4 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U9.L4"
+      ],
+      "related_nets": [
+        "/CLKLCA"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/CS1-",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /CS1- has input(s) U5.22 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.22"
+      ],
+      "related_nets": [
+        "/CS1-"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/DIR",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /DIR has input(s) U1.1 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.1"
+      ],
+      "related_nets": [
+        "/DIR"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/ENBBUF",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /ENBBUF has input(s) U1.19 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.19"
+      ],
+      "related_nets": [
+        "/ENBBUF"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA0",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA0 has input(s) U5.12 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.12"
+      ],
+      "related_nets": [
+        "/MA0"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA1",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA1 has input(s) U5.11 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.11"
+      ],
+      "related_nets": [
+        "/MA1"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA10",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA10 has input(s) U5.23 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.23"
+      ],
+      "related_nets": [
+        "/MA10"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA11",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA11 has input(s) U5.25 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.25"
+      ],
+      "related_nets": [
+        "/MA11"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA12",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA12 has input(s) U5.4 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.4"
+      ],
+      "related_nets": [
+        "/MA12"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA13",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA13 has input(s) U5.28 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.28"
+      ],
+      "related_nets": [
+        "/MA13"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA14",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA14 has input(s) U5.3 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.3"
+      ],
+      "related_nets": [
+        "/MA14"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA15",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA15 has input(s) U5.31 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.31"
+      ],
+      "related_nets": [
+        "/MA15"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA16",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA16 has input(s) U5.2 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.2"
+      ],
+      "related_nets": [
+        "/MA16"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA2",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA2 has input(s) U5.10 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.10"
+      ],
+      "related_nets": [
+        "/MA2"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA3",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA3 has input(s) U5.9 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.9"
+      ],
+      "related_nets": [
+        "/MA3"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA4",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA4 has input(s) U5.8 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.8"
+      ],
+      "related_nets": [
+        "/MA4"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA6",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA6 has input(s) U5.6 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.6"
+      ],
+      "related_nets": [
+        "/MA6"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA7",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA7 has input(s) U5.5 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.5"
+      ],
+      "related_nets": [
+        "/MA7"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA8",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA8 has input(s) U5.27 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.27"
+      ],
+      "related_nets": [
+        "/MA8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/MA9",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /MA9 has input(s) U5.26 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.26"
+      ],
+      "related_nets": [
+        "/MA9"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/OE-",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /OE- has input(s) U5.24 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.24"
+      ],
+      "related_nets": [
+        "/OE-"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A0",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A0 has input(s) U3.3 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U3.3"
+      ],
+      "related_nets": [
+        "/PC-A0"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A1",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A1 has input(s) U3.2 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U3.2"
+      ],
+      "related_nets": [
+        "/PC-A1"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A10",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A10 has input(s) U2.11 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.11"
+      ],
+      "related_nets": [
+        "/PC-A10"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A11",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A11 has input(s) U2.8 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.8"
+      ],
+      "related_nets": [
+        "/PC-A11"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A2",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A2 has input(s) U3.4 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U3.4"
+      ],
+      "related_nets": [
+        "/PC-A2"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A3",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A3 has input(s) U3.5 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U3.5"
+      ],
+      "related_nets": [
+        "/PC-A3"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A4",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A4 has input(s) U2.17 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.17"
+      ],
+      "related_nets": [
+        "/PC-A4"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A5",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A5 has input(s) U2.2 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.2"
+      ],
+      "related_nets": [
+        "/PC-A5"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A6",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A6 has input(s) U2.15 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.15"
+      ],
+      "related_nets": [
+        "/PC-A6"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A7",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A7 has input(s) U2.13 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.13"
+      ],
+      "related_nets": [
+        "/PC-A7"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A8",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A8 has input(s) U2.4 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.4"
+      ],
+      "related_nets": [
+        "/PC-A8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-A9",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-A9 has input(s) U2.6 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.6"
+      ],
+      "related_nets": [
+        "/PC-A9"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PC-RD",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PC-RD has input(s) U8.14 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U8.14"
+      ],
+      "related_nets": [
+        "/PC-RD"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/PROG-",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /PROG- has input(s) U9.M12 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U9.M12"
+      ],
+      "related_nets": [
+        "/PROG-"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF10",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF10 has input(s) U2.12 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.12"
+      ],
+      "related_nets": [
+        "/REF10"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF11",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF11 has input(s) U2.9 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.9"
+      ],
+      "related_nets": [
+        "/REF11"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF4",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF4 has input(s) U2.18 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.18"
+      ],
+      "related_nets": [
+        "/REF4"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF5",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF5 has input(s) U2.3 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.3"
+      ],
+      "related_nets": [
+        "/REF5"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF6",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF6 has input(s) U2.16 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.16"
+      ],
+      "related_nets": [
+        "/REF6"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF7",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF7 has input(s) U2.14 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.14"
+      ],
+      "related_nets": [
+        "/REF7"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF8",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF8 has input(s) U2.5 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.5"
+      ],
+      "related_nets": [
+        "/REF8"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/REF9",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /REF9 has input(s) U2.7 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.7"
+      ],
+      "related_nets": [
+        "/REF9"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/RSTL",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /RSTL has input(s) U8.11 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U8.11"
+      ],
+      "related_nets": [
+        "/RSTL"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/WR_REG",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /WR_REG has input(s) U8.13 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U8.13"
+      ],
+      "related_nets": [
+        "/WR_REG"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-GND",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net GND has input(s) U3.1, U3.19, U8.1 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U3.1",
+        "U3.19",
+        "U8.1"
+      ],
+      "related_nets": [
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U5-CS2)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U5-CS2) has input(s) U5.30 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U5.30"
+      ],
+      "related_nets": [
+        "Net-(U5-CS2)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-VCC",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net VCC has input(s) U8.23, U9.B11, U9.B12, U9.C11 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U8.23",
+        "U9.B11",
+        "U9.B12",
+        "U9.C11"
+      ],
+      "related_nets": [
+        "VCC"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    }
+  ]
+}

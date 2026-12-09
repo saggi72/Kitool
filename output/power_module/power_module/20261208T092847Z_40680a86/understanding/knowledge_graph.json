@@ -1,0 +1,1766 @@
+{
+  "schema_version": 1,
+  "electrical_graph": {
+    "node_count": 48,
+    "edge_count": 54,
+    "nodes": [
+      {
+        "id": "component:C1",
+        "type": "component",
+        "reference": "C1",
+        "value": "470uF/25V",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:C1:1",
+        "type": "pin",
+        "reference": "C1",
+        "number": "1",
+        "name": "",
+        "net": "/VIN",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:C1:2",
+        "type": "pin",
+        "reference": "C1",
+        "number": "2",
+        "name": "",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:C2",
+        "type": "component",
+        "reference": "C2",
+        "value": "220uF/10V",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:C2:1",
+        "type": "pin",
+        "reference": "C2",
+        "number": "1",
+        "name": "",
+        "net": "/+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:C2:2",
+        "type": "pin",
+        "reference": "C2",
+        "number": "2",
+        "name": "",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:C3",
+        "type": "component",
+        "reference": "C3",
+        "value": "100nF",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:C3:1",
+        "type": "pin",
+        "reference": "C3",
+        "number": "1",
+        "name": "",
+        "net": "/+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:C3:2",
+        "type": "pin",
+        "reference": "C3",
+        "number": "2",
+        "name": "",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:D1",
+        "type": "component",
+        "reference": "D1",
+        "value": "SMAJ15A",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:D1:1",
+        "type": "pin",
+        "reference": "D1",
+        "number": "1",
+        "name": "A1",
+        "net": "/VIN",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:D1:2",
+        "type": "pin",
+        "reference": "D1",
+        "number": "2",
+        "name": "A2",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:D2",
+        "type": "component",
+        "reference": "D2",
+        "value": "SS34",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:D2:1",
+        "type": "pin",
+        "reference": "D2",
+        "number": "1",
+        "name": "K",
+        "net": "/SW",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:D2:2",
+        "type": "pin",
+        "reference": "D2",
+        "number": "2",
+        "name": "A",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:D3",
+        "type": "component",
+        "reference": "D3",
+        "value": "PWR",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:D3:1",
+        "type": "pin",
+        "reference": "D3",
+        "number": "1",
+        "name": "K",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:D3:2",
+        "type": "pin",
+        "reference": "D3",
+        "number": "2",
+        "name": "A",
+        "net": "/LED_A",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:F1",
+        "type": "component",
+        "reference": "F1",
+        "value": "2A",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:F1:1",
+        "type": "pin",
+        "reference": "F1",
+        "number": "1",
+        "name": "",
+        "net": "/VIN_FUSED",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:F1:2",
+        "type": "pin",
+        "reference": "F1",
+        "number": "2",
+        "name": "",
+        "net": "/VIN",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:J1",
+        "type": "component",
+        "reference": "J1",
+        "value": "12V_IN",
+        "block": "CONNECTOR"
+      },
+      {
+        "id": "pin:J1:1",
+        "type": "pin",
+        "reference": "J1",
+        "number": "1",
+        "name": "Pin_1",
+        "net": "/VIN_FUSED",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:J1:2",
+        "type": "pin",
+        "reference": "J1",
+        "number": "2",
+        "name": "Pin_2",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:J2",
+        "type": "component",
+        "reference": "J2",
+        "value": "5V_OUT",
+        "block": "CONNECTOR"
+      },
+      {
+        "id": "pin:J2:1",
+        "type": "pin",
+        "reference": "J2",
+        "number": "1",
+        "name": "Pin_1",
+        "net": "/+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:J2:2",
+        "type": "pin",
+        "reference": "J2",
+        "number": "2",
+        "name": "Pin_2",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:L1",
+        "type": "component",
+        "reference": "L1",
+        "value": "33uH",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:L1:1",
+        "type": "pin",
+        "reference": "L1",
+        "number": "1",
+        "name": "",
+        "net": "/SW",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:L1:2",
+        "type": "pin",
+        "reference": "L1",
+        "number": "2",
+        "name": "",
+        "net": "/+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:R1",
+        "type": "component",
+        "reference": "R1",
+        "value": "1k",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:R1:1",
+        "type": "pin",
+        "reference": "R1",
+        "number": "1",
+        "name": "",
+        "net": "/+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:R1:2",
+        "type": "pin",
+        "reference": "R1",
+        "number": "2",
+        "name": "",
+        "net": "/LED_A",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:U1",
+        "type": "component",
+        "reference": "U1",
+        "value": "LM2596S-5",
+        "block": "POWER"
+      },
+      {
+        "id": "pin:U1:1",
+        "type": "pin",
+        "reference": "U1",
+        "number": "1",
+        "name": "VIN",
+        "net": "/VIN",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:2",
+        "type": "pin",
+        "reference": "U1",
+        "number": "2",
+        "name": "OUT",
+        "net": "/SW",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:3",
+        "type": "pin",
+        "reference": "U1",
+        "number": "3",
+        "name": "GND",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:4",
+        "type": "pin",
+        "reference": "U1",
+        "number": "4",
+        "name": "FB",
+        "net": "/+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:5",
+        "type": "pin",
+        "reference": "U1",
+        "number": "5",
+        "name": "~{ON}/OFF",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "net:1:/+5V",
+        "type": "net",
+        "name": "/+5V",
+        "code": "1"
+      },
+      {
+        "id": "net:2:/LED_A",
+        "type": "net",
+        "name": "/LED_A",
+        "code": "2"
+      },
+      {
+        "id": "net:3:/SW",
+        "type": "net",
+        "name": "/SW",
+        "code": "3"
+      },
+      {
+        "id": "net:4:/VIN",
+        "type": "net",
+        "name": "/VIN",
+        "code": "4"
+      },
+      {
+        "id": "net:5:/VIN_FUSED",
+        "type": "net",
+        "name": "/VIN_FUSED",
+        "code": "5"
+      },
+      {
+        "id": "net:6:GND",
+        "type": "net",
+        "name": "GND",
+        "code": "6"
+      },
+      {
+        "id": "block:NEEDS_REVIEW",
+        "type": "block",
+        "name": "NEEDS_REVIEW"
+      },
+      {
+        "id": "block:CONNECTOR",
+        "type": "block",
+        "name": "CONNECTOR"
+      },
+      {
+        "id": "block:POWER",
+        "type": "block",
+        "name": "POWER"
+      }
+    ],
+    "edges": [
+      {
+        "source": "component:C1",
+        "target": "pin:C1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:C1",
+        "target": "pin:C1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:C2",
+        "target": "pin:C2:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:C2",
+        "target": "pin:C2:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:C3",
+        "target": "pin:C3:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:C3",
+        "target": "pin:C3:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D1",
+        "target": "pin:D1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D1",
+        "target": "pin:D1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D2",
+        "target": "pin:D2:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D2",
+        "target": "pin:D2:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D3",
+        "target": "pin:D3:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D3",
+        "target": "pin:D3:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:F1",
+        "target": "pin:F1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:F1",
+        "target": "pin:F1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:J1",
+        "target": "pin:J1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:J1",
+        "target": "pin:J1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:J2",
+        "target": "pin:J2:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:J2",
+        "target": "pin:J2:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:L1",
+        "target": "pin:L1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:L1",
+        "target": "pin:L1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R1",
+        "target": "pin:R1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R1",
+        "target": "pin:R1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:3",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:4",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:5",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "pin:C2:1",
+        "target": "net:1:/+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:C3:1",
+        "target": "net:1:/+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:J2:1",
+        "target": "net:1:/+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:L1:2",
+        "target": "net:1:/+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R1:1",
+        "target": "net:1:/+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:4",
+        "target": "net:1:/+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D3:2",
+        "target": "net:2:/LED_A",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R1:2",
+        "target": "net:2:/LED_A",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D2:1",
+        "target": "net:3:/SW",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:L1:1",
+        "target": "net:3:/SW",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:2",
+        "target": "net:3:/SW",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:C1:1",
+        "target": "net:4:/VIN",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D1:1",
+        "target": "net:4:/VIN",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:F1:2",
+        "target": "net:4:/VIN",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:1",
+        "target": "net:4:/VIN",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:F1:1",
+        "target": "net:5:/VIN_FUSED",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:J1:1",
+        "target": "net:5:/VIN_FUSED",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:C1:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:C2:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:C3:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D1:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D2:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D3:1",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:J1:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:J2:2",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:3",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:5",
+        "target": "net:6:GND",
+        "type": "CONNECTED_TO"
+      }
+    ]
+  },
+  "knowledge_graph": {
+    "node_count": 42,
+    "edge_count": 57,
+    "node_types": [
+      "circuit_function",
+      "engineering_rule",
+      "evidence"
+    ],
+    "edge_types": [
+      "BELONGS_TO",
+      "EVALUATED_BY",
+      "FEEDBACK_TO",
+      "POWERED_BY",
+      "PROTECTS",
+      "SHARES_REFERENCE_GROUND"
+    ],
+    "nodes": [
+      {
+        "id": "function:ANALOG_CONDITIONING",
+        "type": "circuit_function",
+        "function_id": "ANALOG_CONDITIONING",
+        "name": "Analog Signal Conditioning",
+        "category": "ANALOG",
+        "review_status": "SUGGESTED"
+      },
+      {
+        "id": "function:LINEAR_REGULATOR",
+        "type": "circuit_function",
+        "function_id": "LINEAR_REGULATOR",
+        "name": "Linear Regulator",
+        "category": "POWER",
+        "review_status": "SUGGESTED"
+      },
+      {
+        "id": "function:MOSFET_DRIVER",
+        "type": "circuit_function",
+        "function_id": "MOSFET_DRIVER",
+        "name": "MOSFET Driver",
+        "category": "DRIVER",
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "id": "function:POWER_SUPPLY",
+        "type": "circuit_function",
+        "function_id": "POWER_SUPPLY",
+        "name": "Power Supply",
+        "category": "POWER",
+        "review_status": "SUGGESTED"
+      },
+      {
+        "id": "function:PROTECTION",
+        "type": "circuit_function",
+        "function_id": "PROTECTION",
+        "name": "Protection Circuit",
+        "category": "PROTECTION",
+        "review_status": "SUGGESTED"
+      },
+      {
+        "id": "rule:KN-PWR-001",
+        "type": "engineering_rule",
+        "rule_id": "KN-PWR-001",
+        "category": "POWER",
+        "severity": "WARNING"
+      },
+      {
+        "id": "rule:KN-PWR-002",
+        "type": "engineering_rule",
+        "rule_id": "KN-PWR-002",
+        "category": "POWER",
+        "severity": "WARNING"
+      },
+      {
+        "id": "evidence:EV-LIBRARY-C1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component C1 (470uF/25V) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-C2",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component C2 (220uF/10V) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-C3",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component C3 (100nF) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-D1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component D1 (SMAJ15A) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-D2",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component D2 (SS34) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-D3",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component D3 (PWR) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-F1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component F1 (2A) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-J1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component J1 (12V_IN) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-J2",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component J2 (5V_OUT) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-L1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component L1 (33uH) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-R1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component R1 (1k) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-U1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component U1 (LM2596S-5) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-RULE-COND-RC-R1-C2",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "RC_FILTER: R1 and C2 share signal net /+5V; C2 returns to ground"
+      },
+      {
+        "id": "evidence:EV-RULE-COND-RC-R1-C3",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "RC_FILTER: R1 and C3 share signal net /+5V; C3 returns to ground"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-CONV-U1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "LDO: U1 has output pin(s) on net(s): /SW; No switching pin detected"
+      },
+      {
+        "id": "evidence:EV-RULE-DRV-FLYBACK-D2",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "FLYBACK_DIODE: D2 is a Schottky diode near a switching load"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-DIST-/VIN",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "POWER_DISTRIBUTION: Power net /VIN feeds 4 component(s): C1, D1, F1, U1"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-CAP-C1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "POWER_CAPACITOR: C1 is a capacitor between power and ground; Power net(s): /VIN"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-FUSE-F1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "FUSE: F1 is a two-pin passive fuse; Placed in series on net(s): /VIN, /VIN_FUSED"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-TVS-D1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "TVS_PROTECTION: D1 is a diode with TVS/ESD marking; Ground connection: yes"
+      },
+      {
+        "id": "evidence:EV-RULE-U1->R1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "FEEDBACK via /+5V: U1 feedback pin on /+5V; R1 in feedback network"
+      },
+      {
+        "id": "evidence:EV-RULE-D1->C1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "PROTECTS via /VIN: D1 protection device on power net /VIN; C1 shares protected net /VIN"
+      },
+      {
+        "id": "evidence:EV-RULE-D1->F1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "PROTECTS via /VIN: D1 protection device on power net /VIN; F1 shares protected net /VIN"
+      },
+      {
+        "id": "evidence:EV-RULE-D1->U1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "PROTECTS via /VIN: D1 protection device on power net /VIN; U1 shares protected net /VIN"
+      },
+      {
+        "id": "evidence:EV-RULE-F1->C1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "PROTECTS via /VIN: F1 protection device on power net /VIN; C1 shares protected net /VIN"
+      },
+      {
+        "id": "evidence:EV-RULE-F1->U1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "PROTECTS via /VIN: F1 protection device on power net /VIN; U1 shares protected net /VIN"
+      },
+      {
+        "id": "evidence:EV-RULE-F1->D1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "PROTECTS via /VIN: F1 protection device on power net /VIN; D1 shares protected net /VIN"
+      },
+      {
+        "id": "evidence:EV-PARSER-U1.1",
+        "type": "evidence",
+        "kind": "PARSER",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "U1 pin 1 (VIN) is power_in on /VIN"
+      },
+      {
+        "id": "evidence:EV-PARSER-GND",
+        "type": "evidence",
+        "kind": "PARSER",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Ground net GND shared by 9 components"
+      },
+      {
+        "id": "evidence:EV-RULE-RC_FILTER",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology RC Filter matched with status CONFIRMED"
+      },
+      {
+        "id": "evidence:EV-RULE-RC_FILTER-2",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology RC Filter matched with status CONFIRMED"
+      },
+      {
+        "id": "evidence:EV-RULE-LED_DRIVER",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology LED Driver matched with status CONFIRMED"
+      },
+      {
+        "id": "evidence:EV-RULE-INPUT_PROTECTION",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology Input Protection matched with status CONFIRMED"
+      },
+      {
+        "id": "evidence:EV-RULE-LDO",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology LDO matched with status CONFIRMED"
+      },
+      {
+        "id": "evidence:EV-RULE-OVERCURRENT_PROTECTION",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology Overcurrent Protection matched with status CONFIRMED"
+      }
+    ],
+    "edges": [
+      {
+        "source": "component:C2",
+        "target": "function:ANALOG_CONDITIONING",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-COND-RC-R1-C2",
+          "EV-RULE-COND-RC-R1-C3"
+        ]
+      },
+      {
+        "source": "component:C3",
+        "target": "function:ANALOG_CONDITIONING",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-COND-RC-R1-C2",
+          "EV-RULE-COND-RC-R1-C3"
+        ]
+      },
+      {
+        "source": "component:R1",
+        "target": "function:ANALOG_CONDITIONING",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-COND-RC-R1-C2",
+          "EV-RULE-COND-RC-R1-C3"
+        ]
+      },
+      {
+        "source": "component:U1",
+        "target": "function:LINEAR_REGULATOR",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-CONV-U1"
+        ]
+      },
+      {
+        "source": "component:D2",
+        "target": "function:MOSFET_DRIVER",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-DRV-FLYBACK-D2"
+        ]
+      },
+      {
+        "source": "component:C1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-/VIN",
+          "EV-RULE-PWR-CAP-C1"
+        ]
+      },
+      {
+        "source": "component:D1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-/VIN",
+          "EV-RULE-PWR-CAP-C1"
+        ]
+      },
+      {
+        "source": "component:F1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-/VIN",
+          "EV-RULE-PWR-CAP-C1"
+        ]
+      },
+      {
+        "source": "component:U1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-/VIN",
+          "EV-RULE-PWR-CAP-C1"
+        ]
+      },
+      {
+        "source": "component:D1",
+        "target": "function:PROTECTION",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-FUSE-F1",
+          "EV-RULE-PWR-TVS-D1"
+        ]
+      },
+      {
+        "source": "component:F1",
+        "target": "function:PROTECTION",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-FUSE-F1",
+          "EV-RULE-PWR-TVS-D1"
+        ]
+      },
+      {
+        "source": "component:U1",
+        "target": "component:R1",
+        "type": "FEEDBACK_TO",
+        "via_net": "/+5V",
+        "evidence_ids": [
+          "EV-RULE-U1->R1"
+        ],
+        "confidence": 0.8,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:C1",
+        "type": "PROTECTS",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-RULE-D1->C1"
+        ],
+        "confidence": 0.65,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:F1",
+        "type": "PROTECTS",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-RULE-D1->F1"
+        ],
+        "confidence": 0.65,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:U1",
+        "type": "PROTECTS",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-RULE-D1->U1"
+        ],
+        "confidence": 0.65,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:F1",
+        "target": "component:C1",
+        "type": "PROTECTS",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-RULE-F1->C1"
+        ],
+        "confidence": 0.65,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:F1",
+        "target": "component:U1",
+        "type": "PROTECTS",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-RULE-F1->U1"
+        ],
+        "confidence": 0.65,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:F1",
+        "target": "component:D1",
+        "type": "PROTECTS",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-RULE-F1->D1"
+        ],
+        "confidence": 0.65,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:U1",
+        "target": "component:/VIN",
+        "type": "POWERED_BY",
+        "via_net": "/VIN",
+        "evidence_ids": [
+          "EV-PARSER-U1.1"
+        ],
+        "confidence": 0.9,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:C2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:C3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:D1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:D2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:D3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:C3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:D1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:D2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:D3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C2",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C3",
+        "target": "component:D1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C3",
+        "target": "component:D2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C3",
+        "target": "component:D3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C3",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C3",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C3",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:D2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:D3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D2",
+        "target": "component:D3",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D2",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D2",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D2",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D3",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D3",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D3",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:J1",
+        "target": "component:J2",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:J1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:J2",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:U1",
+        "target": "rule:KN-PWR-001",
+        "type": "EVALUATED_BY",
+        "status": "PASS",
+        "message": "Decoupling capacitor present on the supply net."
+      },
+      {
+        "source": "component:U1",
+        "target": "rule:KN-PWR-002",
+        "type": "EVALUATED_BY",
+        "status": "NEEDS_REVIEW",
+        "message": "Only one resistor on feedback net /+5V; divider may be incomplete."
+      }
+    ]
+  },
+  "topology_matches": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "/+5V"
+      ],
+      "inputs": [
+        "/+5V"
+      ],
+      "outputs": [
+        "/+5V"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C2 form an RC filter on /+5V"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "/+5V"
+      ],
+      "inputs": [
+        "/+5V"
+      ],
+      "outputs": [
+        "/+5V"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C3 form an RC filter on /+5V"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D3"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_A",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D3 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "F1",
+        "D1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "/VIN"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "Fuse(s): F1",
+        "TVS/ESD diode(s): D1"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "topology_id": "LDO",
+      "name": "LDO",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/SW"
+      ],
+      "inputs": [],
+      "outputs": [
+        "/SW"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "U1 has output pin(s) on /SW and no switching pin"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "topology_id": "OVERCURRENT_PROTECTION",
+      "name": "Overcurrent Protection",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "F1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "Fuse(s): F1",
+        "Shunt(s): none"
+      ],
+      "confidence": 0.8
+    }
+  ]
+}

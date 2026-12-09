@@ -1,0 +1,2984 @@
+{
+  "schema_version": 1,
+  "status": "FAIL",
+  "violation_count": 47,
+  "unconnected_count": 27,
+  "baseline_violation_count": 25,
+  "new_violation_count": 22,
+  "new_violations": [
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "description": "Items shorting two nets (nets <no net> and Net-(U1A-O))",
+      "items": [
+        {
+          "description": "PCB text 'TDO-DONE' on top_copper",
+          "x_mm": 158.115,
+          "y_mm": 86.36,
+          "uuid": "2be32b3c-9123-4383-9cf1-02617616cbbd"
+        },
+        {
+          "description": "Track [Net-(U1A-O)] on top_copper, length 5.5000 mm",
+          "x_mm": 152.2,
+          "y_mm": 88.71,
+          "uuid": "8ee06cf6-beda-4a1f-8a8d-8e3cadaf6880"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+          "x_mm": 127.2,
+          "y_mm": 87.71,
+          "uuid": "2a07a9f5-5fd3-4461-b098-ad7804ca4813"
+        },
+        {
+          "description": "PTH pad 3 [Net-(U1A-O)] of U1",
+          "x_mm": 127.0,
+          "y_mm": 87.63,
+          "uuid": "8865c04e-1de2-484d-807f-92aa9bf849d6"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+          "x_mm": 141.2,
+          "y_mm": 85.21,
+          "uuid": "ac8a02fa-55dd-4e61-a9c2-f4a7fc02082d"
+        },
+        {
+          "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+          "x_mm": 140.97,
+          "y_mm": 85.09,
+          "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 2 [Net-(U1A-O)] of R2",
+          "x_mm": 147.32,
+          "y_mm": 72.39,
+          "uuid": "7e170c02-a1dd-437b-a508-4a6ee05b0f3e"
+        },
+        {
+          "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+          "x_mm": 147.2,
+          "y_mm": 72.21,
+          "uuid": "e9a2a430-2c94-4e46-8228-5e270f513ad6"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 3 [Net-(U2A-O)] of U2",
+          "x_mm": 140.97,
+          "y_mm": 87.63,
+          "uuid": "0356a0f5-8f42-447f-996a-4e7c6443a6a3"
+        },
+        {
+          "description": "Via [Net-(U2A-O)] on top_copper - bottom_copper",
+          "x_mm": 141.2,
+          "y_mm": 87.71,
+          "uuid": "31ff651d-b995-495d-a0de-595b6cac4b25"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+          "x_mm": 134.7,
+          "y_mm": 90.21,
+          "uuid": "16c9aa09-ae5b-4d3e-93b2-90c4d6f186ff"
+        },
+        {
+          "description": "PTH pad 11 [Net-(U1D-O)] of U1",
+          "x_mm": 134.62,
+          "y_mm": 90.17,
+          "uuid": "fb829f29-3714-42a3-9de3-1a85cef818e4"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+          "x_mm": 149.2,
+          "y_mm": 102.71,
+          "uuid": "63c6d414-d302-4a26-b86c-c8d2636bcc4c"
+        },
+        {
+          "description": "PTH pad 1 [Net-(U1D-O)] of C4",
+          "x_mm": 149.0,
+          "y_mm": 102.87,
+          "uuid": "d73fd411-04f7-4175-89dd-08b8a688920a"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 145.2,
+          "y_mm": 102.71,
+          "uuid": "2967b272-d56c-41ed-826c-a790c439ae34"
+        },
+        {
+          "description": "PTH pad 1 [Net-(U1C-O)] of C5",
+          "x_mm": 145.0,
+          "y_mm": 102.87,
+          "uuid": "c90a2607-754a-4f50-a72c-157232733302"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0721 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 135.2,
+          "y_mm": 98.21,
+          "uuid": "72b9929d-f5aa-476b-b1f1-fb5cfcd8f435"
+        },
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 134.7,
+          "y_mm": 97.71,
+          "uuid": "9aec9dcb-1e51-48dd-b2a6-cd09bb94498f"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+          "x_mm": 134.62,
+          "y_mm": 97.79,
+          "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+        },
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 135.2,
+          "y_mm": 98.21,
+          "uuid": "72b9929d-f5aa-476b-b1f1-fb5cfcd8f435"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+          "x_mm": 134.62,
+          "y_mm": 97.79,
+          "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+        },
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 134.7,
+          "y_mm": 97.71,
+          "uuid": "9aec9dcb-1e51-48dd-b2a6-cd09bb94498f"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 152.2,
+          "y_mm": 99.21,
+          "uuid": "a8646722-8eda-44c3-bf27-d84ea2396192"
+        },
+        {
+          "description": "PTH pad 2 [Net-(U1C-O)] of R12",
+          "x_mm": 152.4,
+          "y_mm": 99.06,
+          "uuid": "b30ee46f-774a-4171-b36f-05bede0be75b"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 152.2,
+          "y_mm": 99.21,
+          "uuid": "a8646722-8eda-44c3-bf27-d84ea2396192"
+        },
+        {
+          "description": "PTH pad 2 [Net-(U1C-O)] of R12",
+          "x_mm": 152.4,
+          "y_mm": 99.06,
+          "uuid": "b30ee46f-774a-4171-b36f-05bede0be75b"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 2 [Net-(U1A-O)] of R2",
+          "x_mm": 147.32,
+          "y_mm": 72.39,
+          "uuid": "7e170c02-a1dd-437b-a508-4a6ee05b0f3e"
+        },
+        {
+          "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+          "x_mm": 147.2,
+          "y_mm": 72.21,
+          "uuid": "e9a2a430-2c94-4e46-8228-5e270f513ad6"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+          "x_mm": 141.2,
+          "y_mm": 85.21,
+          "uuid": "ac8a02fa-55dd-4e61-a9c2-f4a7fc02082d"
+        },
+        {
+          "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+          "x_mm": 140.97,
+          "y_mm": 85.09,
+          "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 3 [Net-(U2A-O)] of U2",
+          "x_mm": 140.97,
+          "y_mm": 87.63,
+          "uuid": "0356a0f5-8f42-447f-996a-4e7c6443a6a3"
+        },
+        {
+          "description": "Via [Net-(U2A-O)] on top_copper - bottom_copper",
+          "x_mm": 141.2,
+          "y_mm": 87.71,
+          "uuid": "31ff651d-b995-495d-a0de-595b6cac4b25"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+          "x_mm": 127.2,
+          "y_mm": 87.71,
+          "uuid": "2a07a9f5-5fd3-4461-b098-ad7804ca4813"
+        },
+        {
+          "description": "PTH pad 3 [Net-(U1A-O)] of U1",
+          "x_mm": 127.0,
+          "y_mm": 87.63,
+          "uuid": "8865c04e-1de2-484d-807f-92aa9bf849d6"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+          "x_mm": 134.62,
+          "y_mm": 97.79,
+          "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+        },
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 135.2,
+          "y_mm": 98.21,
+          "uuid": "72b9929d-f5aa-476b-b1f1-fb5cfcd8f435"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+          "x_mm": 134.62,
+          "y_mm": 97.79,
+          "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+        },
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 134.7,
+          "y_mm": 97.71,
+          "uuid": "9aec9dcb-1e51-48dd-b2a6-cd09bb94498f"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+          "x_mm": 134.7,
+          "y_mm": 90.21,
+          "uuid": "16c9aa09-ae5b-4d3e-93b2-90c4d6f186ff"
+        },
+        {
+          "description": "PTH pad 11 [Net-(U1D-O)] of U1",
+          "x_mm": 134.62,
+          "y_mm": 90.17,
+          "uuid": "fb829f29-3714-42a3-9de3-1a85cef818e4"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+          "x_mm": 145.2,
+          "y_mm": 102.71,
+          "uuid": "2967b272-d56c-41ed-826c-a790c439ae34"
+        },
+        {
+          "description": "PTH pad 1 [Net-(U1C-O)] of C5",
+          "x_mm": 145.0,
+          "y_mm": 102.87,
+          "uuid": "c90a2607-754a-4f50-a72c-157232733302"
+        }
+      ]
+    },
+    {
+      "type": "hole_to_hole",
+      "severity": "error",
+      "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+      "items": [
+        {
+          "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+          "x_mm": 149.2,
+          "y_mm": 102.71,
+          "uuid": "63c6d414-d302-4a26-b86c-c8d2636bcc4c"
+        },
+        {
+          "description": "PTH pad 1 [Net-(U1D-O)] of C4",
+          "x_mm": 149.0,
+          "y_mm": 102.87,
+          "uuid": "d73fd411-04f7-4175-89dd-08b8a688920a"
+        }
+      ]
+    }
+  ],
+  "error": "",
+  "drc": {
+    "schema_version": 1,
+    "kicad_version": "10.0.7",
+    "source": "routed_board.kicad_pcb",
+    "violation_count": 47,
+    "unconnected_count": 27,
+    "parity_count": 0,
+    "violations": [
+      {
+        "type": "shorting_items",
+        "severity": "error",
+        "description": "Items shorting two nets (nets <no net> and Net-(U1A-O))",
+        "items": [
+          {
+            "description": "PCB text 'TDO-DONE' on top_copper",
+            "x_mm": 158.115,
+            "y_mm": 86.36,
+            "uuid": "2be32b3c-9123-4383-9cf1-02617616cbbd"
+          },
+          {
+            "description": "Track [Net-(U1A-O)] on top_copper, length 5.5000 mm",
+            "x_mm": 152.2,
+            "y_mm": 88.71,
+            "uuid": "8ee06cf6-beda-4a1f-8a8d-8e3cadaf6880"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+            "x_mm": 127.2,
+            "y_mm": 87.71,
+            "uuid": "2a07a9f5-5fd3-4461-b098-ad7804ca4813"
+          },
+          {
+            "description": "PTH pad 3 [Net-(U1A-O)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 87.63,
+            "uuid": "8865c04e-1de2-484d-807f-92aa9bf849d6"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+            "x_mm": 141.2,
+            "y_mm": 85.21,
+            "uuid": "ac8a02fa-55dd-4e61-a9c2-f4a7fc02082d"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 85.09,
+            "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of R2",
+            "x_mm": 147.32,
+            "y_mm": 72.39,
+            "uuid": "7e170c02-a1dd-437b-a508-4a6ee05b0f3e"
+          },
+          {
+            "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+            "x_mm": 147.2,
+            "y_mm": 72.21,
+            "uuid": "e9a2a430-2c94-4e46-8228-5e270f513ad6"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 3 [Net-(U2A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 87.63,
+            "uuid": "0356a0f5-8f42-447f-996a-4e7c6443a6a3"
+          },
+          {
+            "description": "Via [Net-(U2A-O)] on top_copper - bottom_copper",
+            "x_mm": 141.2,
+            "y_mm": 87.71,
+            "uuid": "31ff651d-b995-495d-a0de-595b6cac4b25"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+            "x_mm": 134.7,
+            "y_mm": 90.21,
+            "uuid": "16c9aa09-ae5b-4d3e-93b2-90c4d6f186ff"
+          },
+          {
+            "description": "PTH pad 11 [Net-(U1D-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 90.17,
+            "uuid": "fb829f29-3714-42a3-9de3-1a85cef818e4"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+            "x_mm": 149.2,
+            "y_mm": 102.71,
+            "uuid": "63c6d414-d302-4a26-b86c-c8d2636bcc4c"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1D-O)] of C4",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "uuid": "d73fd411-04f7-4175-89dd-08b8a688920a"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 145.2,
+            "y_mm": 102.71,
+            "uuid": "2967b272-d56c-41ed-826c-a790c439ae34"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1C-O)] of C5",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "uuid": "c90a2607-754a-4f50-a72c-157232733302"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0721 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 135.2,
+            "y_mm": 98.21,
+            "uuid": "72b9929d-f5aa-476b-b1f1-fb5cfcd8f435"
+          },
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 134.7,
+            "y_mm": 97.71,
+            "uuid": "9aec9dcb-1e51-48dd-b2a6-cd09bb94498f"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 97.79,
+            "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+          },
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 135.2,
+            "y_mm": 98.21,
+            "uuid": "72b9929d-f5aa-476b-b1f1-fb5cfcd8f435"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 97.79,
+            "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+          },
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 134.7,
+            "y_mm": 97.71,
+            "uuid": "9aec9dcb-1e51-48dd-b2a6-cd09bb94498f"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 152.2,
+            "y_mm": 99.21,
+            "uuid": "a8646722-8eda-44c3-bf27-d84ea2396192"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1C-O)] of R12",
+            "x_mm": 152.4,
+            "y_mm": 99.06,
+            "uuid": "b30ee46f-774a-4171-b36f-05bede0be75b"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 152.2,
+            "y_mm": 99.21,
+            "uuid": "a8646722-8eda-44c3-bf27-d84ea2396192"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1C-O)] of R12",
+            "x_mm": 152.4,
+            "y_mm": 99.06,
+            "uuid": "b30ee46f-774a-4171-b36f-05bede0be75b"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of R2",
+            "x_mm": 147.32,
+            "y_mm": 72.39,
+            "uuid": "7e170c02-a1dd-437b-a508-4a6ee05b0f3e"
+          },
+          {
+            "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+            "x_mm": 147.2,
+            "y_mm": 72.21,
+            "uuid": "e9a2a430-2c94-4e46-8228-5e270f513ad6"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+            "x_mm": 141.2,
+            "y_mm": 85.21,
+            "uuid": "ac8a02fa-55dd-4e61-a9c2-f4a7fc02082d"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 85.09,
+            "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 3 [Net-(U2A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 87.63,
+            "uuid": "0356a0f5-8f42-447f-996a-4e7c6443a6a3"
+          },
+          {
+            "description": "Via [Net-(U2A-O)] on top_copper - bottom_copper",
+            "x_mm": 141.2,
+            "y_mm": 87.71,
+            "uuid": "31ff651d-b995-495d-a0de-595b6cac4b25"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1A-O)] on top_copper - bottom_copper",
+            "x_mm": 127.2,
+            "y_mm": 87.71,
+            "uuid": "2a07a9f5-5fd3-4461-b098-ad7804ca4813"
+          },
+          {
+            "description": "PTH pad 3 [Net-(U1A-O)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 87.63,
+            "uuid": "8865c04e-1de2-484d-807f-92aa9bf849d6"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 97.79,
+            "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+          },
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 135.2,
+            "y_mm": 98.21,
+            "uuid": "72b9929d-f5aa-476b-b1f1-fb5cfcd8f435"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 97.79,
+            "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+          },
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 134.7,
+            "y_mm": 97.71,
+            "uuid": "9aec9dcb-1e51-48dd-b2a6-cd09bb94498f"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+            "x_mm": 134.7,
+            "y_mm": 90.21,
+            "uuid": "16c9aa09-ae5b-4d3e-93b2-90c4d6f186ff"
+          },
+          {
+            "description": "PTH pad 11 [Net-(U1D-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 90.17,
+            "uuid": "fb829f29-3714-42a3-9de3-1a85cef818e4"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1C-O)] on top_copper - bottom_copper",
+            "x_mm": 145.2,
+            "y_mm": 102.71,
+            "uuid": "2967b272-d56c-41ed-826c-a790c439ae34"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1C-O)] of C5",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "uuid": "c90a2607-754a-4f50-a72c-157232733302"
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "error",
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)",
+        "items": [
+          {
+            "description": "Via [Net-(U1D-O)] on top_copper - bottom_copper",
+            "x_mm": 149.2,
+            "y_mm": 102.71,
+            "uuid": "63c6d414-d302-4a26-b86c-c8d2636bcc4c"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1D-O)] of C4",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "uuid": "d73fd411-04f7-4175-89dd-08b8a688920a"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R14",
+            "x_mm": 162.56,
+            "y_mm": 88.9,
+            "uuid": "00000000-0000-0000-0000-00005a56ced6"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R9",
+            "x_mm": 121.92,
+            "y_mm": 80.518,
+            "uuid": "00000000-0000-0000-0000-00005a56ceec"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R4",
+            "x_mm": 121.92,
+            "y_mm": 104.14,
+            "uuid": "00000000-0000-0000-0000-00005a56cf02"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R13",
+            "x_mm": 162.56,
+            "y_mm": 105.41,
+            "uuid": "00000000-0000-0000-0000-00005a56cf18"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R12",
+            "x_mm": 162.56,
+            "y_mm": 99.06,
+            "uuid": "00000000-0000-0000-0000-00005a56cf2e"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R11",
+            "x_mm": 162.56,
+            "y_mm": 93.98,
+            "uuid": "00000000-0000-0000-0000-00005a56cf44"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R8",
+            "x_mm": 121.92,
+            "y_mm": 87.63,
+            "uuid": "00000000-0000-0000-0000-00005a56cf5a"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R7",
+            "x_mm": 121.92,
+            "y_mm": 92.71,
+            "uuid": "00000000-0000-0000-0000-00005a56cf70"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R6",
+            "x_mm": 121.9327,
+            "y_mm": 83.82,
+            "uuid": "00000000-0000-0000-0000-00005a56cf86"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R2",
+            "x_mm": 137.16,
+            "y_mm": 72.39,
+            "uuid": "00000000-0000-0000-0000-00005a56cf9c"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R5",
+            "x_mm": 151.13,
+            "y_mm": 73.66,
+            "uuid": "00000000-0000-0000-0000-00005a56cfc8"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R10",
+            "x_mm": 121.92,
+            "y_mm": 77.216,
+            "uuid": "00000000-0000-0000-0000-00005a56cfde"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint D2",
+            "x_mm": 160.02,
+            "y_mm": 78.74,
+            "uuid": "00000000-0000-0000-0000-00005a56d036"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint D1",
+            "x_mm": 134.62,
+            "y_mm": 72.39,
+            "uuid": "00000000-0000-0000-0000-00005a56d054"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R1",
+            "x_mm": 121.92,
+            "y_mm": 73.8632,
+            "uuid": "00000000-0000-0000-0000-00005a56d255"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C1",
+            "x_mm": 134.62,
+            "y_mm": 76.2,
+            "uuid": "00000000-0000-0000-0000-00005a5834a9"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint P1",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "uuid": "00000000-0000-0000-0000-00005a583d55"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint U2",
+            "x_mm": 140.97,
+            "y_mm": 82.55,
+            "uuid": "00000000-0000-0000-0000-00005a58f58c"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint U1",
+            "x_mm": 127.0,
+            "y_mm": 82.55,
+            "uuid": "00000000-0000-0000-0000-00005a58f5ad"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C5",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "uuid": "00000000-0000-0000-0000-00005a59b977"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C4",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "uuid": "00000000-0000-0000-0000-00005a59b98b"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C3",
+            "x_mm": 151.13,
+            "y_mm": 69.85,
+            "uuid": "00000000-0000-0000-0000-00005a59b99f"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C2",
+            "x_mm": 140.97,
+            "y_mm": 102.87,
+            "uuid": "00000000-0000-0000-0000-00005a59b9b3"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint J1",
+            "x_mm": 105.5116,
+            "y_mm": 89.1032,
+            "uuid": "00000000-0000-0000-0000-00005a73ac29"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint J2",
+            "x_mm": 181.61,
+            "y_mm": 90.1192,
+            "uuid": "00000000-0000-0000-0000-00005a73b143"
+          }
+        ]
+      }
+    ],
+    "unconnected_items": [
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 3 [/TD0-DONE] of P1",
+            "x_mm": 169.672,
+            "y_mm": 85.217,
+            "uuid": "40455fc5-80ca-4ebc-b854-23a4bb003b73"
+          },
+          {
+            "description": "PTH pad 1 [/TD0-DONE] of R14",
+            "x_mm": 162.56,
+            "y_mm": 88.9,
+            "uuid": "d635f7bd-86f0-42fb-8cf2-caf6cbab272b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 2 [/TD0-DONE] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 87.3492,
+            "uuid": "e470a78d-3c4f-4270-983b-5e321f13b801"
+          },
+          {
+            "description": "PTH pad 3 [/TD0-DONE] of P1",
+            "x_mm": 169.672,
+            "y_mm": 85.217,
+            "uuid": "40455fc5-80ca-4ebc-b854-23a4bb003b73"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1D-D)] of R9",
+            "x_mm": 121.92,
+            "y_mm": 80.518,
+            "uuid": "a67489c6-f351-4364-9869-0c5c04d81b27"
+          },
+          {
+            "description": "PTH pad 12 [Net-(U1D-D)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 87.63,
+            "uuid": "d6c4a115-8510-4b3b-98cc-4577055df330"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 4 [/TMS-PROG-D2] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 80.7932,
+            "uuid": "d85bd893-df4f-4810-8c87-827b3177da9d"
+          },
+          {
+            "description": "PTH pad 2 [/TMS-PROG-D2] of R9",
+            "x_mm": 111.76,
+            "y_mm": 80.518,
+            "uuid": "d2695ed2-e944-42d8-a12a-36c5066b6545"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 13 [/DONE-SELECT*] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 105.7232,
+            "uuid": "64433fa7-8320-4ab2-ad0f-3ea6b4e2c1ce"
+          },
+          {
+            "description": "PTH pad 2 [/DONE-SELECT*] of R4",
+            "x_mm": 111.76,
+            "y_mm": 104.14,
+            "uuid": "9b6a1ef5-51c5-4a90-959b-fc7dc608f3f1"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 6 [/TMS-PROG] of P1",
+            "x_mm": 169.672,
+            "y_mm": 92.837,
+            "uuid": "a2220205-9f1f-4dbf-a67d-8d00cb75b066"
+          },
+          {
+            "description": "PTH pad 1 [/TMS-PROG] of R13",
+            "x_mm": 162.56,
+            "y_mm": 105.41,
+            "uuid": "4bbecfd2-3afa-4dc3-83fa-9dfc2599e52c"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 5 [/TMS-PROG] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 95.6592,
+            "uuid": "daf68687-c87d-47bb-ab09-8478764358d4"
+          },
+          {
+            "description": "PTH pad 6 [/TMS-PROG] of P1",
+            "x_mm": 169.672,
+            "y_mm": 92.837,
+            "uuid": "a2220205-9f1f-4dbf-a67d-8d00cb75b066"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 5 [/TCK-CCLK] of P1",
+            "x_mm": 169.672,
+            "y_mm": 90.297,
+            "uuid": "59bd6feb-e4ad-4da4-b965-b60d494d4161"
+          },
+          {
+            "description": "PTH pad 1 [/TCK-CCLK] of R12",
+            "x_mm": 162.56,
+            "y_mm": 99.06,
+            "uuid": "23b006a3-e67f-4521-bdc3-e424d572065e"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 4 [/TCK-CCLK] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 92.8892,
+            "uuid": "2d96c25a-5fd0-43eb-8ecb-e76d7473de19"
+          },
+          {
+            "description": "PTH pad 5 [/TCK-CCLK] of P1",
+            "x_mm": 169.672,
+            "y_mm": 90.297,
+            "uuid": "59bd6feb-e4ad-4da4-b965-b60d494d4161"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 4 [/TDI-DIN] of P1",
+            "x_mm": 169.672,
+            "y_mm": 87.757,
+            "uuid": "2816d0ee-480e-439f-8e76-f498aa49f87b"
+          },
+          {
+            "description": "PTH pad 1 [/TDI-DIN] of R11",
+            "x_mm": 162.56,
+            "y_mm": 93.98,
+            "uuid": "1e8c81a0-391a-40d6-89d0-282d946cb294"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 3 [/TDI-DIN] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 90.1192,
+            "uuid": "86e91185-7b00-4329-9a90-dd9de5d2824a"
+          },
+          {
+            "description": "PTH pad 4 [/TDI-DIN] of P1",
+            "x_mm": 169.672,
+            "y_mm": 87.757,
+            "uuid": "2816d0ee-480e-439f-8e76-f498aa49f87b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 5 [/CTRL-D3] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 83.5632,
+            "uuid": "dc921a8b-7d05-48bc-b1a5-3d6e8d368fb4"
+          },
+          {
+            "description": "PTH pad 2 [/CTRL-D3] of R8",
+            "x_mm": 111.76,
+            "y_mm": 87.63,
+            "uuid": "25db75d3-b9cd-47d9-b91a-bf24f0210e4f"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 2 [/TDI-DIN-D0] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 75.2532,
+            "uuid": "b29319db-1b9b-4b6a-a4a6-108e3206839b"
+          },
+          {
+            "description": "PTH pad 2 [/TDI-DIN-D0] of R7",
+            "x_mm": 111.76,
+            "y_mm": 92.71,
+            "uuid": "bb5bda22-3abc-49ad-89e0-9f28048757c8"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 6 [/TD0-PROG-D4] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 86.3332,
+            "uuid": "ac6477f2-ce8d-4c64-a22d-48cf72e3229e"
+          },
+          {
+            "description": "PTH pad 2 [/TD0-PROG-D4] of R6",
+            "x_mm": 111.7727,
+            "y_mm": 83.82,
+            "uuid": "a2943ec0-19e8-47a6-a579-0e1c46243f05"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 7 [GND] of U1",
+            "x_mm": 127.0,
+            "y_mm": 97.79,
+            "uuid": "e6be32e7-c8b1-4b4e-9651-33f6a1ef2c91"
+          },
+          {
+            "description": "PTH pad 2 [GND] of U1",
+            "x_mm": 127.0,
+            "y_mm": 85.09,
+            "uuid": "1c81992c-be6e-40bf-8af7-6fef1a04ba6f"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 4 [GND] of U2",
+            "x_mm": 140.97,
+            "y_mm": 90.17,
+            "uuid": "b1ed72dc-5b63-494e-bc1d-7a82178483e0"
+          },
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 182.88,
+            "y_mm": 110.49,
+            "uuid": "00000000-0000-0000-0000-00005b221ae5"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 7 [GND] of U2",
+            "x_mm": 140.97,
+            "y_mm": 97.79,
+            "uuid": "0f0bdd72-f350-4208-82f8-0eb0f5b20c59"
+          },
+          {
+            "description": "Zone [GND] on bottom_copper, priority 0",
+            "x_mm": 182.88,
+            "y_mm": 110.49,
+            "uuid": "00000000-0000-0000-0000-00005b221ae5"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 6 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 85.9642,
+            "uuid": "d6700b04-2a63-47e1-b09e-feb3edf7df67"
+          },
+          {
+            "description": "PTH pad 2 [GND] of P1",
+            "x_mm": 169.672,
+            "y_mm": 82.677,
+            "uuid": "3d6c4114-fe31-4a9c-944e-f57200513aa8"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 7 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 88.7342,
+            "uuid": "edbbf432-5304-453b-8560-b7f1d22f025d"
+          },
+          {
+            "description": "Pad 6 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 85.9642,
+            "uuid": "d6700b04-2a63-47e1-b09e-feb3edf7df67"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 8 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 91.5042,
+            "uuid": "874d351c-1cca-41df-862f-99aa41303e1b"
+          },
+          {
+            "description": "Pad 7 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 88.7342,
+            "uuid": "edbbf432-5304-453b-8560-b7f1d22f025d"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 9 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 94.2742,
+            "uuid": "00203f73-f051-4825-8700-366fa481308d"
+          },
+          {
+            "description": "Pad 8 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 91.5042,
+            "uuid": "874d351c-1cca-41df-862f-99aa41303e1b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 3 [/CLK-D1] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 78.0232,
+            "uuid": "1f175e1c-1773-4fbe-861f-248be328a2e5"
+          },
+          {
+            "description": "PTH pad 2 [/CLK-D1] of R10",
+            "x_mm": 111.76,
+            "y_mm": 77.216,
+            "uuid": "79c3e59c-5074-45ca-8ca6-bb089b0c1f57"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [/PWR_3,3-5V] of P1",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "uuid": "e27e19f1-9c0b-4480-b63e-ae6238e44dc3"
+          },
+          {
+            "description": "PTH pad 1 [/PWR_3,3-5V] of D2",
+            "x_mm": 160.02,
+            "y_mm": 78.74,
+            "uuid": "12802cfd-c86e-4201-933e-bb8485ebb2df"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 1 [/PWR_3,3-5V] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 84.5792,
+            "uuid": "5a71f1b5-55fa-4504-91d2-8225955318aa"
+          },
+          {
+            "description": "PTH pad 1 [/PWR_3,3-5V] of P1",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "uuid": "e27e19f1-9c0b-4480-b63e-ae6238e44dc3"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 15 [/VCC_SENSE-ERROR*] of J1 on bottom_copper",
+            "x_mm": 105.5116,
+            "y_mm": 76.6382,
+            "uuid": "6f117566-67af-4b13-9c24-27ba5c49f01b"
+          },
+          {
+            "description": "PTH pad 2 [/VCC_SENSE-ERROR*] of R1",
+            "x_mm": 111.76,
+            "y_mm": 73.8632,
+            "uuid": "7665802f-e7f3-4377-a628-fe63417c94df"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 8 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 91.8732,
+            "uuid": "e1b15f58-e809-4df9-94d9-ae3fdc35bf20"
+          },
+          {
+            "description": "Pad 11 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 100.1832,
+            "uuid": "6b74bbef-21ff-43b9-ac28-7ebbfd0683ed"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 11 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 100.1832,
+            "uuid": "6b74bbef-21ff-43b9-ac28-7ebbfd0683ed"
+          },
+          {
+            "description": "Pad 12 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 102.9532,
+            "uuid": "d56a4cb9-4811-4641-949c-e6081680acca"
+          }
+        ]
+      }
+    ],
+    "schematic_parity": [],
+    "ignored_checks": [
+      {
+        "description": "Copper connection too narrow",
+        "key": "connection_width"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      }
+    ]
+  },
+  "baseline_drc": {
+    "schema_version": 1,
+    "kicad_version": "10.0.7",
+    "source": "routing_baseline.kicad_pcb",
+    "violation_count": 25,
+    "unconnected_count": 48,
+    "parity_count": 0,
+    "violations": [
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R14",
+            "x_mm": 162.56,
+            "y_mm": 88.9,
+            "uuid": "00000000-0000-0000-0000-00005a56ced6"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R9",
+            "x_mm": 121.92,
+            "y_mm": 80.518,
+            "uuid": "00000000-0000-0000-0000-00005a56ceec"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R4",
+            "x_mm": 121.92,
+            "y_mm": 104.14,
+            "uuid": "00000000-0000-0000-0000-00005a56cf02"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R13",
+            "x_mm": 162.56,
+            "y_mm": 105.41,
+            "uuid": "00000000-0000-0000-0000-00005a56cf18"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R12",
+            "x_mm": 162.56,
+            "y_mm": 99.06,
+            "uuid": "00000000-0000-0000-0000-00005a56cf2e"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R11",
+            "x_mm": 162.56,
+            "y_mm": 93.98,
+            "uuid": "00000000-0000-0000-0000-00005a56cf44"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R8",
+            "x_mm": 121.92,
+            "y_mm": 87.63,
+            "uuid": "00000000-0000-0000-0000-00005a56cf5a"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R7",
+            "x_mm": 121.92,
+            "y_mm": 92.71,
+            "uuid": "00000000-0000-0000-0000-00005a56cf70"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R6",
+            "x_mm": 121.9327,
+            "y_mm": 83.82,
+            "uuid": "00000000-0000-0000-0000-00005a56cf86"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R2",
+            "x_mm": 137.16,
+            "y_mm": 72.39,
+            "uuid": "00000000-0000-0000-0000-00005a56cf9c"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R5",
+            "x_mm": 151.13,
+            "y_mm": 73.66,
+            "uuid": "00000000-0000-0000-0000-00005a56cfc8"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R10",
+            "x_mm": 121.92,
+            "y_mm": 77.216,
+            "uuid": "00000000-0000-0000-0000-00005a56cfde"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint D2",
+            "x_mm": 160.02,
+            "y_mm": 78.74,
+            "uuid": "00000000-0000-0000-0000-00005a56d036"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint D1",
+            "x_mm": 134.62,
+            "y_mm": 72.39,
+            "uuid": "00000000-0000-0000-0000-00005a56d054"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint R1",
+            "x_mm": 121.92,
+            "y_mm": 73.8632,
+            "uuid": "00000000-0000-0000-0000-00005a56d255"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C1",
+            "x_mm": 134.62,
+            "y_mm": 76.2,
+            "uuid": "00000000-0000-0000-0000-00005a5834a9"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint P1",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "uuid": "00000000-0000-0000-0000-00005a583d55"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint U2",
+            "x_mm": 140.97,
+            "y_mm": 82.55,
+            "uuid": "00000000-0000-0000-0000-00005a58f58c"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint U1",
+            "x_mm": 127.0,
+            "y_mm": 82.55,
+            "uuid": "00000000-0000-0000-0000-00005a58f5ad"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C5",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "uuid": "00000000-0000-0000-0000-00005a59b977"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C4",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "uuid": "00000000-0000-0000-0000-00005a59b98b"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C3",
+            "x_mm": 151.13,
+            "y_mm": 69.85,
+            "uuid": "00000000-0000-0000-0000-00005a59b99f"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint C2",
+            "x_mm": 140.97,
+            "y_mm": 102.87,
+            "uuid": "00000000-0000-0000-0000-00005a59b9b3"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint J1",
+            "x_mm": 105.5116,
+            "y_mm": 89.1032,
+            "uuid": "00000000-0000-0000-0000-00005a73ac29"
+          }
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "severity": "warning",
+        "description": "The current configuration does not include the footprint library 'sonde-xilinx'",
+        "items": [
+          {
+            "description": "Footprint J2",
+            "x_mm": 181.61,
+            "y_mm": 90.1192,
+            "uuid": "00000000-0000-0000-0000-00005a73b143"
+          }
+        ]
+      }
+    ],
+    "unconnected_items": [
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 3 [/TD0-DONE] of P1",
+            "x_mm": 169.672,
+            "y_mm": 85.217,
+            "uuid": "40455fc5-80ca-4ebc-b854-23a4bb003b73"
+          },
+          {
+            "description": "PTH pad 1 [/TD0-DONE] of R14",
+            "x_mm": 162.56,
+            "y_mm": 88.9,
+            "uuid": "d635f7bd-86f0-42fb-8cf2-caf6cbab272b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 2 [/TD0-DONE] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 87.3492,
+            "uuid": "e470a78d-3c4f-4270-983b-5e321f13b801"
+          },
+          {
+            "description": "PTH pad 3 [/TD0-DONE] of P1",
+            "x_mm": 169.672,
+            "y_mm": 85.217,
+            "uuid": "40455fc5-80ca-4ebc-b854-23a4bb003b73"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 85.09,
+            "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of R14",
+            "x_mm": 152.4,
+            "y_mm": 88.9,
+            "uuid": "960b4293-6d19-40f7-996e-444a6ef82e8a"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 85.09,
+            "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+          },
+          {
+            "description": "PTH pad 3 [Net-(U1A-O)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 87.63,
+            "uuid": "8865c04e-1de2-484d-807f-92aa9bf849d6"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of R2",
+            "x_mm": 147.32,
+            "y_mm": 72.39,
+            "uuid": "7e170c02-a1dd-437b-a508-4a6ee05b0f3e"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 85.09,
+            "uuid": "e26a53b2-a211-4ec9-9a25-df843e4a9b64"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1A-O)] of C3",
+            "x_mm": 151.13,
+            "y_mm": 69.85,
+            "uuid": "4134ac71-4649-4315-a470-7aab44164468"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1A-O)] of R2",
+            "x_mm": 147.32,
+            "y_mm": 72.39,
+            "uuid": "7e170c02-a1dd-437b-a508-4a6ee05b0f3e"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1D-D)] of R9",
+            "x_mm": 121.92,
+            "y_mm": 80.518,
+            "uuid": "a67489c6-f351-4364-9869-0c5c04d81b27"
+          },
+          {
+            "description": "PTH pad 12 [Net-(U1D-D)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 87.63,
+            "uuid": "d6c4a115-8510-4b3b-98cc-4577055df330"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 4 [/TMS-PROG-D2] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 80.7932,
+            "uuid": "d85bd893-df4f-4810-8c87-827b3177da9d"
+          },
+          {
+            "description": "PTH pad 2 [/TMS-PROG-D2] of R9",
+            "x_mm": 111.76,
+            "y_mm": 80.518,
+            "uuid": "d2695ed2-e944-42d8-a12a-36c5066b6545"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U2A-O)] of R4",
+            "x_mm": 121.92,
+            "y_mm": 104.14,
+            "uuid": "6baff7c9-6e4c-420c-8314-5e30b7268214"
+          },
+          {
+            "description": "PTH pad 3 [Net-(U2A-O)] of U2",
+            "x_mm": 140.97,
+            "y_mm": 87.63,
+            "uuid": "0356a0f5-8f42-447f-996a-4e7c6443a6a3"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 13 [/DONE-SELECT*] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 105.7232,
+            "uuid": "64433fa7-8320-4ab2-ad0f-3ea6b4e2c1ce"
+          },
+          {
+            "description": "PTH pad 2 [/DONE-SELECT*] of R4",
+            "x_mm": 111.76,
+            "y_mm": 104.14,
+            "uuid": "9b6a1ef5-51c5-4a90-959b-fc7dc608f3f1"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 6 [/TMS-PROG] of P1",
+            "x_mm": 169.672,
+            "y_mm": 92.837,
+            "uuid": "a2220205-9f1f-4dbf-a67d-8d00cb75b066"
+          },
+          {
+            "description": "PTH pad 1 [/TMS-PROG] of R13",
+            "x_mm": 162.56,
+            "y_mm": 105.41,
+            "uuid": "4bbecfd2-3afa-4dc3-83fa-9dfc2599e52c"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 5 [/TMS-PROG] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 95.6592,
+            "uuid": "daf68687-c87d-47bb-ab09-8478764358d4"
+          },
+          {
+            "description": "PTH pad 6 [/TMS-PROG] of P1",
+            "x_mm": 169.672,
+            "y_mm": 92.837,
+            "uuid": "a2220205-9f1f-4dbf-a67d-8d00cb75b066"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 11 [Net-(U1D-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 90.17,
+            "uuid": "fb829f29-3714-42a3-9de3-1a85cef818e4"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1D-O)] of C4",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "uuid": "d73fd411-04f7-4175-89dd-08b8a688920a"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1D-O)] of C4",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "uuid": "d73fd411-04f7-4175-89dd-08b8a688920a"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1D-O)] of R13",
+            "x_mm": 152.4,
+            "y_mm": 105.41,
+            "uuid": "0475f946-d4a3-47c4-a885-ea2141c90b69"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 5 [/TCK-CCLK] of P1",
+            "x_mm": 169.672,
+            "y_mm": 90.297,
+            "uuid": "59bd6feb-e4ad-4da4-b965-b60d494d4161"
+          },
+          {
+            "description": "PTH pad 1 [/TCK-CCLK] of R12",
+            "x_mm": 162.56,
+            "y_mm": 99.06,
+            "uuid": "23b006a3-e67f-4521-bdc3-e424d572065e"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 4 [/TCK-CCLK] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 92.8892,
+            "uuid": "2d96c25a-5fd0-43eb-8ecb-e76d7473de19"
+          },
+          {
+            "description": "PTH pad 5 [/TCK-CCLK] of P1",
+            "x_mm": 169.672,
+            "y_mm": 90.297,
+            "uuid": "59bd6feb-e4ad-4da4-b965-b60d494d4161"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 8 [Net-(U1C-O)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 97.79,
+            "uuid": "7016adbd-3a4a-4d00-acee-45ecd8c4a3eb"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1C-O)] of C5",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "uuid": "c90a2607-754a-4f50-a72c-157232733302"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1C-O)] of C5",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "uuid": "c90a2607-754a-4f50-a72c-157232733302"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1C-O)] of R12",
+            "x_mm": 152.4,
+            "y_mm": 99.06,
+            "uuid": "b30ee46f-774a-4171-b36f-05bede0be75b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 4 [/TDI-DIN] of P1",
+            "x_mm": 169.672,
+            "y_mm": 87.757,
+            "uuid": "2816d0ee-480e-439f-8e76-f498aa49f87b"
+          },
+          {
+            "description": "PTH pad 1 [/TDI-DIN] of R11",
+            "x_mm": 162.56,
+            "y_mm": 93.98,
+            "uuid": "1e8c81a0-391a-40d6-89d0-282d946cb294"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 3 [/TDI-DIN] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 90.1192,
+            "uuid": "86e91185-7b00-4329-9a90-dd9de5d2824a"
+          },
+          {
+            "description": "PTH pad 4 [/TDI-DIN] of P1",
+            "x_mm": 169.672,
+            "y_mm": 87.757,
+            "uuid": "2816d0ee-480e-439f-8e76-f498aa49f87b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 6 [Net-(U1B-O)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 95.25,
+            "uuid": "af21886d-ddf3-4272-b9fa-bcf7a564067e"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1B-O)] of C2",
+            "x_mm": 140.97,
+            "y_mm": 102.87,
+            "uuid": "0f98b4f6-020f-498c-a127-d97f65fa26d1"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1B-O)] of C2",
+            "x_mm": 140.97,
+            "y_mm": 102.87,
+            "uuid": "0f98b4f6-020f-498c-a127-d97f65fa26d1"
+          },
+          {
+            "description": "PTH pad 2 [Net-(U1B-O)] of R11",
+            "x_mm": 152.4,
+            "y_mm": 93.98,
+            "uuid": "0c841b77-dfe7-4f38-aed3-51d0fb0003c0"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1B-E)] of R8",
+            "x_mm": 121.92,
+            "y_mm": 87.63,
+            "uuid": "b9ad73cc-419f-4fe5-aa1a-9ffbe839ca5d"
+          },
+          {
+            "description": "PTH pad 4 [Net-(U1B-E)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 90.17,
+            "uuid": "33da7a8c-ee5b-490c-9582-a92d6b1a6a6e"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 4 [Net-(U1B-E)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 90.17,
+            "uuid": "33da7a8c-ee5b-490c-9582-a92d6b1a6a6e"
+          },
+          {
+            "description": "PTH pad 10 [Net-(U1B-E)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 92.71,
+            "uuid": "afd15ace-1ebd-406e-89f7-a8d99205910c"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 10 [Net-(U1B-E)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 92.71,
+            "uuid": "afd15ace-1ebd-406e-89f7-a8d99205910c"
+          },
+          {
+            "description": "PTH pad 13 [Net-(U1B-E)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 85.09,
+            "uuid": "f32b3439-6dd8-4a67-a5bf-b22da2ce3075"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 5 [/CTRL-D3] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 83.5632,
+            "uuid": "dc921a8b-7d05-48bc-b1a5-3d6e8d368fb4"
+          },
+          {
+            "description": "PTH pad 2 [/CTRL-D3] of R8",
+            "x_mm": 111.76,
+            "y_mm": 87.63,
+            "uuid": "25db75d3-b9cd-47d9-b91a-bf24f0210e4f"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1B-D)] of R7",
+            "x_mm": 121.92,
+            "y_mm": 92.71,
+            "uuid": "382349e0-5f94-485c-8acb-85f5fea9fa22"
+          },
+          {
+            "description": "PTH pad 5 [Net-(U1B-D)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 92.71,
+            "uuid": "6bdf9d31-01bd-4b6d-8a20-b78811adf6a8"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 2 [/TDI-DIN-D0] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 75.2532,
+            "uuid": "b29319db-1b9b-4b6a-a4a6-108e3206839b"
+          },
+          {
+            "description": "PTH pad 2 [/TDI-DIN-D0] of R7",
+            "x_mm": 111.76,
+            "y_mm": 92.71,
+            "uuid": "bb5bda22-3abc-49ad-89e0-9f28048757c8"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1A-E)] of R6",
+            "x_mm": 121.9327,
+            "y_mm": 83.82,
+            "uuid": "10c23125-6d32-48e3-b72a-dd8b5864ae26"
+          },
+          {
+            "description": "PTH pad 1 [Net-(U1A-E)] of U1",
+            "x_mm": 127.0,
+            "y_mm": 82.55,
+            "uuid": "e3c8cf45-aaed-457e-b73e-b5fc88ecbcad"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 6 [/TD0-PROG-D4] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 86.3332,
+            "uuid": "ac6477f2-ce8d-4c64-a22d-48cf72e3229e"
+          },
+          {
+            "description": "PTH pad 2 [/TD0-PROG-D4] of R6",
+            "x_mm": 111.7727,
+            "y_mm": 83.82,
+            "uuid": "a2943ec0-19e8-47a6-a579-0e1c46243f05"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [VCC] of D1",
+            "x_mm": 134.62,
+            "y_mm": 72.39,
+            "uuid": "727555b6-6be7-4b3a-9046-d3ca876d6786"
+          },
+          {
+            "description": "PTH pad 1 [VCC] of C1",
+            "x_mm": 134.62,
+            "y_mm": 76.2,
+            "uuid": "2b3f2d2f-4413-4386-999a-9f4008c185c0"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [VCC] of C1",
+            "x_mm": 134.62,
+            "y_mm": 76.2,
+            "uuid": "2b3f2d2f-4413-4386-999a-9f4008c185c0"
+          },
+          {
+            "description": "PTH pad 14 [VCC] of U1",
+            "x_mm": 134.62,
+            "y_mm": 82.55,
+            "uuid": "1b65e52d-86ed-4b40-b7e9-dbe77b3d1a19"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 14 [VCC] of U1",
+            "x_mm": 134.62,
+            "y_mm": 82.55,
+            "uuid": "1b65e52d-86ed-4b40-b7e9-dbe77b3d1a19"
+          },
+          {
+            "description": "PTH pad 14 [VCC] of U2",
+            "x_mm": 148.59,
+            "y_mm": 82.55,
+            "uuid": "1d3301c7-cf67-46fc-8910-4fe1ad681cef"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [VCC] of R2",
+            "x_mm": 137.16,
+            "y_mm": 72.39,
+            "uuid": "6b7bfb5b-317c-44b2-bc57-aeb520a2f5e8"
+          },
+          {
+            "description": "PTH pad 1 [VCC] of D1",
+            "x_mm": 134.62,
+            "y_mm": 72.39,
+            "uuid": "727555b6-6be7-4b3a-9046-d3ca876d6786"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 14 [VCC] of U2",
+            "x_mm": 148.59,
+            "y_mm": 82.55,
+            "uuid": "1d3301c7-cf67-46fc-8910-4fe1ad681cef"
+          },
+          {
+            "description": "PTH pad 2 [VCC] of D2",
+            "x_mm": 152.4,
+            "y_mm": 78.74,
+            "uuid": "dc2851e0-549e-494b-8894-670e2ea76275"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 2 [VCC] of D2",
+            "x_mm": 152.4,
+            "y_mm": 78.74,
+            "uuid": "dc2851e0-549e-494b-8894-670e2ea76275"
+          },
+          {
+            "description": "PTH pad 1 [VCC] of R5",
+            "x_mm": 151.13,
+            "y_mm": 73.66,
+            "uuid": "660d8bce-d1bc-4f67-a7bc-0594a370d836"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 2 [GND] of P1",
+            "x_mm": 169.672,
+            "y_mm": 82.677,
+            "uuid": "3d6c4114-fe31-4a9c-944e-f57200513aa8"
+          },
+          {
+            "description": "Pad 6 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 85.9642,
+            "uuid": "d6700b04-2a63-47e1-b09e-feb3edf7df67"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 7 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 88.7342,
+            "uuid": "edbbf432-5304-453b-8560-b7f1d22f025d"
+          },
+          {
+            "description": "Pad 6 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 85.9642,
+            "uuid": "d6700b04-2a63-47e1-b09e-feb3edf7df67"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 8 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 91.5042,
+            "uuid": "874d351c-1cca-41df-862f-99aa41303e1b"
+          },
+          {
+            "description": "Pad 7 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 88.7342,
+            "uuid": "edbbf432-5304-453b-8560-b7f1d22f025d"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 9 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 94.2742,
+            "uuid": "00203f73-f051-4825-8700-366fa481308d"
+          },
+          {
+            "description": "Pad 8 [GND] of J2 on top_copper",
+            "x_mm": 181.61,
+            "y_mm": 91.5042,
+            "uuid": "874d351c-1cca-41df-862f-99aa41303e1b"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(U1C-D)] of R10",
+            "x_mm": 121.92,
+            "y_mm": 77.216,
+            "uuid": "7bb1b896-6846-40a6-90bd-fb47ab1c4cd1"
+          },
+          {
+            "description": "PTH pad 9 [Net-(U1C-D)] of U1",
+            "x_mm": 134.62,
+            "y_mm": 95.25,
+            "uuid": "82733397-d2a6-4952-9bd8-79cc6eed498f"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 3 [/CLK-D1] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 78.0232,
+            "uuid": "1f175e1c-1773-4fbe-861f-248be328a2e5"
+          },
+          {
+            "description": "PTH pad 2 [/CLK-D1] of R10",
+            "x_mm": 111.76,
+            "y_mm": 77.216,
+            "uuid": "79c3e59c-5074-45ca-8ca6-bb089b0c1f57"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [/PWR_3,3-5V] of P1",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "uuid": "e27e19f1-9c0b-4480-b63e-ae6238e44dc3"
+          },
+          {
+            "description": "PTH pad 1 [/PWR_3,3-5V] of D2",
+            "x_mm": 160.02,
+            "y_mm": 78.74,
+            "uuid": "12802cfd-c86e-4201-933e-bb8485ebb2df"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 1 [/PWR_3,3-5V] of J2 on bottom_copper",
+            "x_mm": 181.61,
+            "y_mm": 84.5792,
+            "uuid": "5a71f1b5-55fa-4504-91d2-8225955318aa"
+          },
+          {
+            "description": "PTH pad 1 [/PWR_3,3-5V] of P1",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "uuid": "e27e19f1-9c0b-4480-b63e-ae6238e44dc3"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "PTH pad 1 [Net-(D1-K)] of R1",
+            "x_mm": 121.92,
+            "y_mm": 73.8632,
+            "uuid": "8c0c8714-ad58-43f2-a75c-b6b749fe2807"
+          },
+          {
+            "description": "PTH pad 2 [Net-(D1-K)] of D1",
+            "x_mm": 127.0,
+            "y_mm": 72.39,
+            "uuid": "738a02c5-1fea-425e-a405-757d413a265c"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 15 [/VCC_SENSE-ERROR*] of J1 on bottom_copper",
+            "x_mm": 105.5116,
+            "y_mm": 76.6382,
+            "uuid": "6f117566-67af-4b13-9c24-27ba5c49f01b"
+          },
+          {
+            "description": "PTH pad 2 [/VCC_SENSE-ERROR*] of R1",
+            "x_mm": 111.76,
+            "y_mm": 73.8632,
+            "uuid": "7665802f-e7f3-4377-a628-fe63417c94df"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 8 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 91.8732,
+            "uuid": "e1b15f58-e809-4df9-94d9-ae3fdc35bf20"
+          },
+          {
+            "description": "Pad 11 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 100.1832,
+            "uuid": "6b74bbef-21ff-43b9-ac28-7ebbfd0683ed"
+          }
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "severity": "error",
+        "description": "Missing connection between items",
+        "items": [
+          {
+            "description": "Pad 11 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 100.1832,
+            "uuid": "6b74bbef-21ff-43b9-ac28-7ebbfd0683ed"
+          },
+          {
+            "description": "Pad 12 [Net-(J1-Pad11)] of J1 on top_copper",
+            "x_mm": 105.5116,
+            "y_mm": 102.9532,
+            "uuid": "d56a4cb9-4811-4641-949c-e6081680acca"
+          }
+        ]
+      }
+    ],
+    "schematic_parity": [],
+    "ignored_checks": [
+      {
+        "description": "Copper connection too narrow",
+        "key": "connection_width"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "signal_edges": [
+    {
+      "source": "component:U1",
+      "target": "component:R1",
+      "type": "FEEDBACK_TO",
+      "via_net": "/+5V",
+      "evidence_ids": [
+        "EV-RULE-U1->R1"
+      ],
+      "confidence": 0.8,
+      "status": "SUGGESTED"
+    }
+  ],
+  "signal_topologies": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "/+5V"
+      ],
+      "inputs": [
+        "/+5V"
+      ],
+      "outputs": [
+        "/+5V"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C2 form an RC filter on /+5V"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "/+5V"
+      ],
+      "inputs": [
+        "/+5V"
+      ],
+      "outputs": [
+        "/+5V"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C3 form an RC filter on /+5V"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D3"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_A",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D3 identified as LED"
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "signal_edges": [],
+  "signal_topologies": [
+    {
+      "topology_id": "INVERTING_AMPLIFIER",
+      "name": "Inverting Amplifier",
+      "domain": "ANALOG",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/FB_NODE",
+        "/OP2_FOLLOWER",
+        "/SENSOR_FILTERED"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "feedback network"
+      ],
+      "evidence": [
+        "U1 op-amp without a detected feedback path"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C1"
+      ],
+      "pins": [],
+      "nets": [
+        "/SENSOR_FILTERED"
+      ],
+      "inputs": [
+        "/SENSOR_FILTERED"
+      ],
+      "outputs": [
+        "/SENSOR_FILTERED"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C1 form an RC filter on /SENSOR_FILTERED"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R4",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "/ADC_FILTERED"
+      ],
+      "inputs": [
+        "/ADC_FILTERED"
+      ],
+      "outputs": [
+        "/ADC_FILTERED"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R4 and C3 form an RC filter on /ADC_FILTERED"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "SENSOR_SIGNAL_CONDITIONING",
+      "name": "Sensor Signal Conditioning",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "J1",
+        "J2",
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "+5V",
+        "/SENSOR_RAW",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "J1 sensor with conditioning: J2, U1"
+      ],
+      "confidence": 0.75
+    }
+  ]
+}

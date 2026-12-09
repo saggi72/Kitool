@@ -1,0 +1,86 @@
+[
+  {
+    "board": "ecc83",
+    "best": {
+      "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\ecc83\\auto_0",
+      "completion": 100.0,
+      "routed": 8,
+      "unrouted": 0,
+      "length_mm": 168.585,
+      "vias": 0,
+      "drc": "PASS",
+      "drc_errors": 0,
+      "drc_new": 0,
+      "types": {},
+      "pcb": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\ecc83\\auto_0\\routed_board.kicad_pcb"
+    }
+  },
+  {
+    "board": "pic_programmer",
+    "best": {
+      "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\pic_programmer\\auto_0",
+      "completion": 84.85,
+      "routed": 28,
+      "unrouted": 5,
+      "length_mm": 1244.711,
+      "vias": 5,
+      "drc": "INCOMPLETE",
+      "drc_errors": 0,
+      "drc_new": 0,
+      "types": {},
+      "pcb": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\pic_programmer\\auto_0\\routed_board.kicad_pcb"
+    }
+  },
+  {
+    "board": "sonde_xilinx",
+    "best": {
+      "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\sonde_xilinx\\auto_0",
+      "completion": 80.0,
+      "routed": 20,
+      "unrouted": 5,
+      "length_mm": 444.704,
+      "vias": 4,
+      "drc": "INCOMPLETE",
+      "drc_errors": 0,
+      "drc_new": 0,
+      "types": {},
+      "pcb": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\sonde_xilinx\\auto_0\\routed_board.kicad_pcb"
+    }
+  },
+  {
+    "board": "interf_u",
+    "best": {
+      "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\interf_u\\auto_0",
+      "completion": 47.71,
+      "routed": 52,
+      "unrouted": 57,
+      "length_mm": 1792.697,
+      "vias": 16,
+      "drc": "FAIL",
+      "drc_errors": 2,
+      "drc_new": 2,
+      "types": {
+        "starved_thermal/error": 2
+      },
+      "pcb": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\interf_u\\auto_0\\routed_board.kicad_pcb"
+    }
+  },
+  {
+    "board": "stickhub",
+    "best": {
+      "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\stickhub\\auto_0",
+      "completion": 2.38,
+      "routed": 1,
+      "unrouted": 41,
+      "length_mm": 9.82,
+      "vias": 1,
+      "drc": "FAIL",
+      "drc_errors": 2,
+      "drc_new": 2,
+      "types": {
+        "copper_edge_clearance/error": 2
+      },
+      "pcb": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\stickhub\\auto_0\\routed_board.kicad_pcb"
+    }
+  }
+]

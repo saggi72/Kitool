@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 19,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-FND-ELC-001-U1.8",
+      "finding_id": "FND-ELC-001-U1.8",
+      "proposed_action": "Provide the driver supply voltage from a datasheet.",
+      "technical_reason": "Driver U1.8 on net /OP2_FOLLOWER: supply voltage not available from datasheet.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R1",
+      "finding_id": "FND-ELC-008-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (10k): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R2",
+      "finding_id": "FND-ELC-008-R2",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R2 (10k): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R3",
+      "finding_id": "FND-ELC-008-R3",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R3 (100k): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R4",
+      "finding_id": "FND-ELC-008-R4",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R4 (1k): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PWR-001-J1",
+      "finding_id": "FND-PWR-001-J1",
+      "proposed_action": "Add a fuse sized for the maximum input current.",
+      "technical_reason": "Input connector J1 on +5V has no fuse in the power path.",
+      "expected_benefit": "Improves power path robustness and regulation margin.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PWR-002-J1",
+      "finding_id": "FND-PWR-002-J1",
+      "proposed_action": "Add a TVS diode across the input supply.",
+      "technical_reason": "Input connector J1 has no TVS/ESD diode on the power net.",
+      "expected_benefit": "Improves power path robustness and regulation margin.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/FB_NODE",
+      "finding_id": "FND-SIG-010-/FB_NODE",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /FB_NODE has input(s) U1.2 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/SENSOR_FILTERED",
+      "finding_id": "FND-SIG-010-/SENSOR_FILTERED",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /SENSOR_FILTERED has input(s) U1.3 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-001-J1",
+      "finding_id": "FND-PRT-001-J1",
+      "proposed_action": "Add a series diode or ideal-diode controller.",
+      "technical_reason": "Input connector J1 has no series diode or protection device.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-002-+5V",
+      "finding_id": "FND-PRT-002-+5V",
+      "proposed_action": "Add a TVS diode if the net is exposed to transients.",
+      "technical_reason": "Power net +5V has no TVS diode.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-003-J1",
+      "finding_id": "FND-PRT-003-J1",
+      "proposed_action": "Add a fuse or current-limiting device.",
+      "technical_reason": "Input connector J1 has no fuse or current limiter.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-J1",
+      "finding_id": "FND-PRT-004-J1",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector J1 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-J2",
+      "finding_id": "FND-PRT-004-J2",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector J2 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-008-project",
+      "finding_id": "FND-PRT-008-project",
+      "proposed_action": "Declare the surge requirement if the product needs it.",
+      "technical_reason": "No surge requirement was provided; surge protection is not evaluated.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R1",
+      "finding_id": "FND-THM-001-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (10k): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R2",
+      "finding_id": "FND-THM-001-R2",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R2 (10k): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R3",
+      "finding_id": "FND-THM-001-R3",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R3 (100k): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R4",
+      "finding_id": "FND-THM-001-R4",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R4 (1k): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    }
+  ]
+}

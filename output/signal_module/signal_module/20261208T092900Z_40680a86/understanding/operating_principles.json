@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "INVERTING_AMPLIFIER",
+      "subject_name": "Inverting Amplifier",
+      "purpose": "Implement the Inverting Amplifier function.",
+      "input": [],
+      "processing": "The input drives the inverting pin through a resistor; feedback sets the gain and inverts the signal.",
+      "output": [],
+      "power": [
+        "/FB_NODE",
+        "/OP2_FOLLOWER",
+        "/SENSOR_FILTERED"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: feedback network",
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-INVERTING_AMPLIFIER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "/SENSOR_FILTERED"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "/SENSOR_FILTERED"
+      ],
+      "power": [
+        "/SENSOR_FILTERED"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for C1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "/ADC_FILTERED"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "/ADC_FILTERED"
+      ],
+      "power": [
+        "/ADC_FILTERED"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R4; electrical limits not verified.",
+        "No datasheet operating conditions for C3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "SENSOR_SIGNAL_CONDITIONING",
+      "subject_name": "Sensor Signal Conditioning",
+      "purpose": "Implement the Sensor Signal Conditioning function.",
+      "input": [],
+      "processing": "The sensor output is amplified, filtered or buffered before reaching the ADC or controller.",
+      "output": [],
+      "power": [
+        "+5V",
+        "/SENSOR_RAW",
+        "GND"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for J1; electrical limits not verified.",
+        "No datasheet operating conditions for J2; electrical limits not verified.",
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-SENSOR_SIGNAL_CONDITIONING"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "+5V",
+        "/ADC_FILTERED",
+        "/AMP_OUT",
+        "/FB_NODE",
+        "/OP2_FOLLOWER",
+        "/SENSOR_FILTERED",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for C3.",
+        "No datasheet operating conditions for J2.",
+        "No datasheet operating conditions for R1.",
+        "No datasheet operating conditions for R4.",
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-ADC-J2",
+        "EV-RULE-COND-OPAMP-U1",
+        "EV-RULE-COND-RC-R1-C1",
+        "EV-RULE-COND-RC-R4-C3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "+5V"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for J1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-INPUT-J1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "SENSOR_INTERFACE",
+      "subject_name": "Sensor Interface",
+      "purpose": "Implement the Sensor Interface function.",
+      "input": [
+        "+5V",
+        "/SENSOR_RAW",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for J1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-SENS-J1"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

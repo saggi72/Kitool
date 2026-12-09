@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "470uF/25V",
+      "manufacturer": "",
+      "part_number": "470uF/25V",
+      "category": "",
+      "functional_description": "Polarized capacitor",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "",
+        "2": ""
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-C1"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "C2",
+      "value": "220uF/10V",
+      "manufacturer": "",
+      "part_number": "220uF/10V",
+      "category": "",
+      "functional_description": "Polarized capacitor",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "",
+        "2": ""
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-C2"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "C3",
+      "value": "100nF",
+      "manufacturer": "",
+      "part_number": "100nF",
+      "category": "",
+      "functional_description": "Unpolarized capacitor",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "",
+        "2": ""
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-C3"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "D1",
+      "value": "SMAJ15A",
+      "manufacturer": "",
+      "part_number": "SMAJ15A",
+      "category": "",
+      "functional_description": "Bidirectional transient-voltage-suppression diode",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "A1",
+        "2": "A2"
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-D1"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "D2",
+      "value": "SS34",
+      "manufacturer": "",
+      "part_number": "SS34",
+      "category": "",
+      "functional_description": "Schottky diode",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "K",
+        "2": "A"
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-D2"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "D3",
+      "value": "PWR",
+      "manufacturer": "",
+      "part_number": "PWR",
+      "category": "",
+      "functional_description": "Light emitting diode",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "K",
+        "2": "A"
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-D3"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "F1",
+      "value": "2A",
+      "manufacturer": "",
+      "part_number": "2A",
+      "category": "",
+      "functional_description": "Fuse",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "",
+        "2": ""
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-F1"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "J1",
+      "value": "12V_IN",
+      "manufacturer": "",
+      "part_number": "12V_IN",
+      "category": "",
+      "functional_description": "Generic connector, single row, 01x02",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "Pin_1",
+        "2": "Pin_2"
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-J1"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "J2",
+      "value": "5V_OUT",
+      "manufacturer": "",
+      "part_number": "5V_OUT",
+      "category": "",
+      "functional_description": "Generic connector, single row, 01x02",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "Pin_1",
+        "2": "Pin_2"
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-J2"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "L1",
+      "value": "33uH",
+      "manufacturer": "",
+      "part_number": "33uH",
+      "category": "",
+      "functional_description": "Inductor",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "",
+        "2": ""
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-L1"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "R1",
+      "value": "1k",
+      "manufacturer": "",
+      "part_number": "1k",
+      "category": "",
+      "functional_description": "Resistor",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "",
+        "2": ""
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-R1"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "reference": "U1",
+      "value": "LM2596S-5",
+      "manufacturer": "",
+      "part_number": "LM2596S-5",
+      "category": "",
+      "functional_description": "5V 3A Step-Down Voltage Regulator, TO-263",
+      "datasheet_reference": "",
+      "provenance": "LIBRARY_DERIVED",
+      "electrical_characteristics": [],
+      "absolute_maximum_ratings": [],
+      "recommended_operating": [],
+      "thermal_characteristics": [],
+      "operating_modes": [],
+      "protection_features": [],
+      "pin_functions": {
+        "1": "VIN",
+        "2": "OUT",
+        "3": "GND",
+        "4": "FB",
+        "5": "~{ON}/OFF"
+      },
+      "evidence_ids": [
+        "EV-LIBRARY-U1"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ]
+}

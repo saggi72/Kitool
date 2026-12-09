@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "signal_edges": [],
+  "signal_topologies": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R2",
+        "R1",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "inputs": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "outputs": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R2, R1 and C2 form an RC filter on Net-(U1-VBUS_SENSE)"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "U1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "GPIO_INTERFACE",
+      "name": "GPIO Interface",
+      "domain": "CONTROL",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/D+",
+        "/D-",
+        "/LED1",
+        "/U1D+",
+        "/U1D-",
+        "/U2D+",
+        "/U2D-",
+        "/U3D+",
+        "/U3D-",
+        "/U4D+",
+        "/U4D-",
+        "/U5D+",
+        "/U5D-",
+        "/U6D+",
+        "/U6D-",
+        "/U7D+",
+        "/U7D-",
+        "unconnected-(U1-TEST#/SDA-Pad2)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "18 bidirectional GPIO net(s) on U1"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "MCU_MINIMUM_SYSTEM",
+      "name": "MCU Minimum System",
+      "domain": "CONTROL",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "+1V8",
+        "+3.3V",
+        "+5V"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "clock",
+        "reset",
+        "debug"
+      ],
+      "evidence": [
+        "U1 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [
+        "/U1D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D1 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D10"
+      ],
+      "pins": [],
+      "nets": [
+        "/U5D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D10 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D11"
+      ],
+      "pins": [],
+      "nets": [
+        "/U6D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D11 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D12"
+      ],
+      "pins": [],
+      "nets": [
+        "/U6D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D12 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D13"
+      ],
+      "pins": [],
+      "nets": [
+        "/U7D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D13 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D14"
+      ],
+      "pins": [],
+      "nets": [
+        "/U7D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D14 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D15"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D15-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D15 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D16"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D16-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D16 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D17"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D17-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D17 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D18"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D18-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D18 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D19"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D19-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D19 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D2"
+      ],
+      "pins": [],
+      "nets": [
+        "/U1D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D2 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D20"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D20-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D20 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D21"
+      ],
+      "pins": [],
+      "nets": [
+        "/LC",
+        "Net-(D21-1)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D21 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D22"
+      ],
+      "pins": [],
+      "nets": [
+        "/D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D22 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D23"
+      ],
+      "pins": [],
+      "nets": [
+        "/D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D23 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D24"
+      ],
+      "pins": [],
+      "nets": [
+        "GND",
+        "VIN"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D24 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D25"
+      ],
+      "pins": [],
+      "nets": [
+        "+5V",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D25 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D3"
+      ],
+      "pins": [],
+      "nets": [
+        "/U2D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D3 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D4"
+      ],
+      "pins": [],
+      "nets": [
+        "/U2D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D4 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D5"
+      ],
+      "pins": [],
+      "nets": [
+        "/U3D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D5 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D6"
+      ],
+      "pins": [],
+      "nets": [
+        "/U3D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D6 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D7"
+      ],
+      "pins": [],
+      "nets": [
+        "/U4D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D7 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D8"
+      ],
+      "pins": [],
+      "nets": [
+        "/U4D+",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D8 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D9"
+      ],
+      "pins": [],
+      "nets": [
+        "/U5D-",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D9 identified as LED"
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

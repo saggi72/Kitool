@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "category": "POWER_INTEGRITY",
+  "finding_count": 14,
+  "findings": [
+    {
+      "finding_id": "PCB-PWR-002-/LED2:0b664664-f50d-4ac3-acb3-551a7c778420",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /LED2 is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/LED2",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 175.895,
+        "y_mm": 45.72
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-/LED2:b9a01cc5-1fec-40e2-8b4f-d3a55ac9ba49",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /LED2 is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/LED2",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 179.578,
+        "y_mm": 42.037
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-/PC-A6:d8f7838a-1872-4ae1-aa6e-0b28e735fdac",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /PC-A6 is 0.300 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/PC-A6",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 107.315,
+        "y_mm": 103.886
+      },
+      "evidence": [
+        "width 0.300 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-/PC-A7:3de4d977-3cae-4335-9ca5-4c616b718793",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /PC-A7 is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/PC-A7",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 112.395,
+        "y_mm": 109.601
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-/PC-A7:76f2317d-6b41-4c34-aeb5-47fa3d9517db",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /PC-A7 is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/PC-A7",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 112.395,
+        "y_mm": 101.6
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-/PC-A7:e99367d1-9103-4b49-8809-c92ce3ecd04d",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /PC-A7 is 0.300 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/PC-A7",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 112.395,
+        "y_mm": 103.886
+      },
+      "evidence": [
+        "width 0.300 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-/PC-A8:8a196ecb-dfde-4800-9f5f-0494bc04f2bb",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on /PC-A8 is 0.300 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "/PC-A8",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 102.235,
+        "y_mm": 103.886
+      },
+      "evidence": [
+        "width 0.300 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-GND:2effbe4b-43b6-4e41-941d-e36f75344cfc",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on GND is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "GND",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 150.368,
+        "y_mm": 43.815
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-GND:772f766a-471f-493d-a849-ba32c9445e02",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on GND is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "GND",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 155.58,
+        "y_mm": 38.06
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-GND:8f6edf35-527d-4581-89d0-f848c591587e",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on GND is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "GND",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 150.368,
+        "y_mm": 40.132
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-GND:db33c1cd-62bd-4af1-a339-bb35413d4dcb",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on GND is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "GND",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 152.44,
+        "y_mm": 38.06
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-Net-(D2-A):23556f3c-80ca-4141-acbc-475859f671f3",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on Net-(D2-A) is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "Net-(D2-A)",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 171.958,
+        "y_mm": 41.788
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-002-Net-(D2-A):dc3614ea-6854-4290-aaa8-a6dee49943c1",
+      "rule_id": "PWR-002",
+      "category": "POWER_INTEGRITY",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Track on Net-(D2-A) is 0.381 mm wide (net class requires 0.400 mm).",
+      "component": "",
+      "net": "Net-(D2-A)",
+      "footprint": "",
+      "layer": "F.Cu",
+      "coordinates": {
+        "x_mm": 168.25,
+        "y_mm": 38.08
+      },
+      "evidence": [
+        "width 0.381 mm",
+        "required 0.400 mm"
+      ],
+      "rationale": "A track narrower than its net class may not carry the design current.",
+      "recommended_action": "Widen the track or confirm the net class.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PWR-006-current",
+      "rule_id": "PWR-006",
+      "category": "POWER_INTEGRITY",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Current capacity not verified: no net current data.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Current values were not provided.",
+      "recommended_action": "Provide net currents to verify capacity.",
+      "confidence": 0.0,
+      "verification_method": "CALCULATION",
+      "provenance": "m13"
+    }
+  ]
+}

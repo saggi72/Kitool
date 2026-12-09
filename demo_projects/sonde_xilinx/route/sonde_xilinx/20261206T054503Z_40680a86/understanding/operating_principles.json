@@ -1,0 +1,771 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U1B-O)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U1B-O)"
+      ],
+      "power": [
+        "Net-(U1B-O)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R11; electrical limits not verified.",
+        "No datasheet operating conditions for C2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U1C-O)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U1C-O)"
+      ],
+      "power": [
+        "Net-(U1C-O)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R12; electrical limits not verified.",
+        "No datasheet operating conditions for C5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U1D-O)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U1D-O)"
+      ],
+      "power": [
+        "Net-(U1D-O)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R13; electrical limits not verified.",
+        "No datasheet operating conditions for C4; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U1A-O)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U1A-O)"
+      ],
+      "power": [
+        "Net-(U1A-O)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R2; electrical limits not verified.",
+        "No datasheet operating conditions for R14; electrical limits not verified.",
+        "No datasheet operating conditions for C3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER-4"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for C1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for C2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for C3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for C4; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-4"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for C5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-5"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [
+        "D1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-6"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [
+        "D2"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for D2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-7"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for J1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-8"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for J2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-9"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for P1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-10"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-11"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R10; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-12"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R11; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-13"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R12; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-14"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R13; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-15"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R14; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-16"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-17"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R4; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-18"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-19"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R6; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-20"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R7; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-21"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R8; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-22"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for R9; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER-23"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "REVERSE_POLARITY_PROTECTION",
+      "subject_name": "Reverse Polarity Protection",
+      "purpose": "Implement the Reverse Polarity Protection function.",
+      "input": [],
+      "processing": "A series diode blocks current when the input polarity is reversed.",
+      "output": [],
+      "power": [
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "control": [],
+      "protection": [
+        "D1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: confirmed diode orientation",
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-REVERSE_POLARITY_PROTECTION"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "REVERSE_POLARITY_PROTECTION",
+      "subject_name": "Reverse Polarity Protection",
+      "purpose": "Implement the Reverse Polarity Protection function.",
+      "input": [],
+      "processing": "A series diode blocks current when the input polarity is reversed.",
+      "output": [],
+      "power": [
+        "/PWR_3,3-5V",
+        "VCC"
+      ],
+      "control": [],
+      "protection": [
+        "D2"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: confirmed diode orientation",
+        "No datasheet operating conditions for D2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-REVERSE_POLARITY_PROTECTION-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "VOLTAGE_DIVIDER",
+      "subject_name": "Voltage Divider",
+      "purpose": "Implement the Voltage Divider function.",
+      "input": [],
+      "processing": "Two resistors in series scale the input voltage down to a lower voltage at their midpoint.",
+      "output": [
+        "VCC"
+      ],
+      "power": [
+        "VCC"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R2; electrical limits not verified.",
+        "No datasheet operating conditions for R5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-VOLTAGE_DIVIDER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "Net-(U1A-O)",
+        "Net-(U1B-O)",
+        "Net-(U1C-O)",
+        "Net-(U1D-O)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C2.",
+        "No datasheet operating conditions for C3.",
+        "No datasheet operating conditions for C4.",
+        "No datasheet operating conditions for C5.",
+        "No datasheet operating conditions for R11.",
+        "No datasheet operating conditions for R12.",
+        "No datasheet operating conditions for R13.",
+        "No datasheet operating conditions for R14.",
+        "No datasheet operating conditions for R2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R11-C2",
+        "EV-RULE-COND-RC-R2-C3",
+        "EV-RULE-COND-RC-R14-C3",
+        "EV-RULE-COND-RC-R13-C4",
+        "EV-RULE-COND-RC-R12-C5"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "GND",
+        "VCC"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for D1.",
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for R2.",
+        "No datasheet operating conditions for R5.",
+        "No datasheet operating conditions for U1.",
+        "No datasheet operating conditions for U2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-DIST-VCC",
+        "EV-RULE-PWR-CAP-C1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "PROTECTION",
+      "subject_name": "Protection Circuit",
+      "purpose": "Implement the Protection Circuit function.",
+      "input": [
+        "/PWR_3,3-5V",
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1.",
+        "No datasheet operating conditions for D2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-REVPOL-D1",
+        "EV-RULE-PWR-REVPOL-D2"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

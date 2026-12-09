@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "BUS1",
+        "D1",
+        "D2",
+        "JP1",
+        "R3",
+        "R4",
+        "R5",
+        "RR1",
+        "U1",
+        "U2",
+        "U3",
+        "U5",
+        "U8",
+        "U9",
+        "X1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "P1"
+      ],
+      "input_nets": [
+        "/ACK",
+        "/AUTOFD-",
+        "/BIT0",
+        "/BIT1",
+        "/BIT2",
+        "/BIT3",
+        "/BIT4",
+        "/BIT5",
+        "/BIT6",
+        "/BIT7",
+        "/BUST+",
+        "/ERROR-",
+        "/INIT-",
+        "/PE+",
+        "/SLCT+",
+        "/SLCTIN-",
+        "/STROBE"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.7,
+      "evidence": [
+        "P1: CONN-P1: P1 is a passive connector",
+        "P1: CONN-P1: Signal net(s): /ACK, /AUTOFD-, /BIT0, /BIT1, /BIT2, /BIT3, /BIT4, /BIT5, /BIT6, /BIT7, /BUST+, /ERROR-, /INIT-, /PE+, /SLCT+, /SLCTIN-, /STROBE"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "parent": "POWER",
+      "components": [
+        "C1",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "input_nets": [
+        "VCC"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.7,
+      "evidence": [
+        "C1: PWR-CAP-C1: C1 is a capacitor between power and ground",
+        "C1: PWR-CAP-C1: Power net(s): VCC",
+        "C4: PWR-CAP-C4: C4 is a capacitor between power and ground",
+        "C4: PWR-CAP-C4: Power net(s): VCC",
+        "C5: PWR-CAP-C5: C5 is a capacitor between power and ground",
+        "C5: PWR-CAP-C5: Power net(s): VCC",
+        "C6: PWR-CAP-C6: C6 is a capacitor between power and ground",
+        "C6: PWR-CAP-C6: Power net(s): VCC"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C2",
+        "C3",
+        "R1",
+        "R2"
+      ],
+      "input_nets": [
+        "/8MH-OUT",
+        "Net-(C3-Pad1)",
+        "Net-(U9-P/A3)"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.7,
+      "evidence": [
+        "C2: COND-RC-R1-C2: R1 and C2 share signal net Net-(U9-P/A3)",
+        "C2: COND-RC-R1-C2: C2 returns to ground",
+        "C3: COND-RC-R2-C3: R2 and C3 share signal net Net-(C3-Pad1)",
+        "C3: COND-RC-R2-C3: C3 returns to ground",
+        "R1: COND-RC-R1-C2: R1 and C2 share signal net Net-(U9-P/A3)",
+        "R1: COND-RC-R1-C2: C2 returns to ground",
+        "R2: COND-RC-R2-C3: R2 and C3 share signal net Net-(C3-Pad1)",
+        "R2: COND-RC-R2-C3: C3 returns to ground"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "children": []
+    },
+    {
+      "id": "POWER",
+      "name": "Power",
+      "children": [
+        {
+          "id": "OUTPUT_CONNECTOR",
+          "name": "Output Connector",
+          "children": []
+        },
+        {
+          "id": "POWER_DISTRIBUTION",
+          "name": "Power Distribution",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "failure_count": 41,
+  "failures": [
+    {
+      "net": "+3.3V",
+      "reason": "16 pad pair(s) could not be routed: R4.1->R5.1, R4.1->C9.1, R4.1->U1.42"
+    },
+    {
+      "net": "/LC",
+      "reason": "14 pad pair(s) could not be routed: D15.GK->D19.RA, D15.GK->D15.RA, D15.GK->D16.GK"
+    },
+    {
+      "net": "VIN",
+      "reason": "3 pad pair(s) could not be routed: U2.1->U2.2, U2.1->U2.3, U2.1->D24.2"
+    },
+    {
+      "net": "Net-(U1-VBUS_SENSE)",
+      "reason": "3 pad pair(s) could not be routed: C2.1->R2.1, C2.1->R1.2, C2.1->U1.41"
+    },
+    {
+      "net": "/D+",
+      "reason": "2 pad pair(s) could not be routed: J1.3->D23.2, J1.3->U1.30"
+    },
+    {
+      "net": "/D-",
+      "reason": "2 pad pair(s) could not be routed: J1.2->D22.2, J1.2->U1.29"
+    },
+    {
+      "net": "/U1D+",
+      "reason": "2 pad pair(s) could not be routed: J2.3->D2.2, J2.3->U1.19"
+    },
+    {
+      "net": "/U1D-",
+      "reason": "2 pad pair(s) could not be routed: D1.2->J2.2, D1.2->U1.18"
+    },
+    {
+      "net": "/U2D+",
+      "reason": "2 pad pair(s) could not be routed: D4.2->J3.3, D4.2->U1.17"
+    },
+    {
+      "net": "/U2D-",
+      "reason": "2 pad pair(s) could not be routed: D3.2->J3.2, D3.2->U1.16"
+    },
+    {
+      "net": "/U3D+",
+      "reason": "2 pad pair(s) could not be routed: D6.2->J4.3, D6.2->U1.14"
+    },
+    {
+      "net": "/U3D-",
+      "reason": "2 pad pair(s) could not be routed: D5.2->J4.2, D5.2->U1.13"
+    },
+    {
+      "net": "/U4D+",
+      "reason": "2 pad pair(s) could not be routed: D8.2->J5.3, D8.2->U1.12"
+    },
+    {
+      "net": "/U4D-",
+      "reason": "2 pad pair(s) could not be routed: J5.2->D7.2, J5.2->U1.11"
+    },
+    {
+      "net": "/U5D+",
+      "reason": "2 pad pair(s) could not be routed: D10.2->J6.3, D10.2->U1.33"
+    },
+    {
+      "net": "/U5D-",
+      "reason": "2 pad pair(s) could not be routed: D9.2->J6.2, D9.2->U1.32"
+    },
+    {
+      "net": "/U6D+",
+      "reason": "2 pad pair(s) could not be routed: J7.3->D12.2, J7.3->U1.35"
+    },
+    {
+      "net": "/U6D-",
+      "reason": "2 pad pair(s) could not be routed: J7.2->D11.2, J7.2->U1.34"
+    },
+    {
+      "net": "/U7D+",
+      "reason": "2 pad pair(s) could not be routed: J8.3->D14.2, J8.3->U1.38"
+    },
+    {
+      "net": "/U7D-",
+      "reason": "2 pad pair(s) could not be routed: J8.2->D13.2, J8.2->U1.37"
+    },
+    {
+      "net": "Net-(D15-1)",
+      "reason": "2 pad pair(s) could not be routed: D15.GA->D15.RK, D15.GA->R7.1"
+    },
+    {
+      "net": "Net-(D16-1)",
+      "reason": "2 pad pair(s) could not be routed: D16.GA->D16.RK, D16.GA->R8.1"
+    },
+    {
+      "net": "Net-(D17-1)",
+      "reason": "2 pad pair(s) could not be routed: D17.GA->D17.RK, D17.GA->R9.1"
+    },
+    {
+      "net": "Net-(D18-1)",
+      "reason": "2 pad pair(s) could not be routed: D18.GA->D18.RK, D18.GA->R10.1"
+    },
+    {
+      "net": "Net-(D19-1)",
+      "reason": "2 pad pair(s) could not be routed: D19.GA->D19.RK, D19.GA->R11.1"
+    },
+    {
+      "net": "Net-(D20-1)",
+      "reason": "2 pad pair(s) could not be routed: D20.GA->D20.RK, D20.GA->R12.1"
+    },
+    {
+      "net": "Net-(D21-1)",
+      "reason": "2 pad pair(s) could not be routed: D21.GA->D21.RK, D21.GA->R13.1"
+    },
+    {
+      "net": "/LED1",
+      "reason": "1 pad pair(s) could not be routed: R7.2->U1.3"
+    },
+    {
+      "net": "/LED2",
+      "reason": "1 pad pair(s) could not be routed: R8.2->U1.4"
+    },
+    {
+      "net": "/LED3",
+      "reason": "1 pad pair(s) could not be routed: U1.5->R9.2"
+    },
+    {
+      "net": "/LED4",
+      "reason": "1 pad pair(s) could not be routed: R10.2->U1.7"
+    },
+    {
+      "net": "/LED5",
+      "reason": "1 pad pair(s) could not be routed: R11.2->U1.48"
+    },
+    {
+      "net": "/LED6",
+      "reason": "1 pad pair(s) could not be routed: R12.2->U1.47"
+    },
+    {
+      "net": "/LED7",
+      "reason": "1 pad pair(s) could not be routed: R13.2->U1.46"
+    },
+    {
+      "net": "/XI",
+      "reason": "1 pad pair(s) could not be routed: Y1.1->U1.22"
+    },
+    {
+      "net": "/XO",
+      "reason": "1 pad pair(s) could not be routed: Y1.3->U1.23"
+    },
+    {
+      "net": "Net-(U1-EXT_RST#)",
+      "reason": "1 pad pair(s) could not be routed: U1.40->R3.2"
+    },
+    {
+      "net": "Net-(U1-REXT)",
+      "reason": "1 pad pair(s) could not be routed: R6.1->U1.27"
+    },
+    {
+      "net": "Net-(U1-TEST1#)",
+      "reason": "1 pad pair(s) could not be routed: U1.43->R5.2"
+    },
+    {
+      "net": "Net-(U1-TEST3#)",
+      "reason": "1 pad pair(s) could not be routed: R4.2->U1.45"
+    },
+    {
+      "net": "Net-(U2-CAP)",
+      "reason": "1 pad pair(s) could not be routed: U2.7->C28.1"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "470uF/25V",
+      "footprint": "Capacitor_SMD:CP_Elec_6.3x7.7",
+      "library_id": "Device:C_Polarized",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "220uF/10V",
+      "footprint": "Capacitor_SMD:CP_Elec_6.3x7.7",
+      "library_id": "Device:C_Polarized",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "library_id": "Device:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "SMAJ15A",
+      "footprint": "Diode_SMD:D_SMA",
+      "library_id": "Device:D_TVS",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "electrical_type": "passive",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_TVS"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "SS34",
+      "footprint": "Diode_SMD:D_SMA",
+      "library_id": "Device:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "/SW",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "PWR",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "library_id": "Device:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "/LED_A",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "F1",
+      "value": "2A",
+      "footprint": "Fuse:Fuse_1206_3216Metric",
+      "library_id": "Device:Fuse",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VIN_FUSED",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "PROTECTION_FUSE"
+      ],
+      "functional_blocks": [
+        "INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "12V_IN",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "/VIN_FUSED",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "5V_OUT",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "L1",
+      "value": "33uH",
+      "footprint": "Inductor_SMD:L_12x12mm_H8mm",
+      "library_id": "Device:L",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/SW",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED_A",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "LM2596S-5",
+      "footprint": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+      "library_id": "Regulator_Switching:LM2596S-5",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "demo_projects/generated/power_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VIN",
+          "electrical_type": "power_in",
+          "net": "/VIN",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "OUT",
+          "electrical_type": "output",
+          "net": "/SW",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "FB",
+          "electrical_type": "input",
+          "net": "/+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "~{ON}/OFF",
+          "electrical_type": "input",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_CONVERSION"
+      ],
+      "functional_blocks": [
+        "DC_DC_CONVERTER"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "powered_components": {
+    "component:VCC": [
+      "U1",
+      "U2"
+    ]
+  },
+  "power_topologies": [
+    {
+      "topology_id": "REVERSE_POLARITY_PROTECTION",
+      "name": "Reverse Polarity Protection",
+      "domain": "POWER",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [
+        "Net-(D1-K)",
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "confirmed diode orientation"
+      ],
+      "evidence": [
+        "D1 is a series diode between power nets: Net-(D1-K), VCC"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "REVERSE_POLARITY_PROTECTION",
+      "name": "Reverse Polarity Protection",
+      "domain": "POWER",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D2"
+      ],
+      "pins": [],
+      "nets": [
+        "/PWR_3,3-5V",
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "confirmed diode orientation"
+      ],
+      "evidence": [
+        "D2 is a series diode between power nets: /PWR_3,3-5V, VCC"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "VOLTAGE_DIVIDER",
+      "name": "Voltage Divider",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "R2",
+        "R5"
+      ],
+      "pins": [],
+      "nets": [
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [
+        "VCC"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R2 and R5 form a divider via VCC"
+      ],
+      "confidence": 0.85
+    }
+  ]
+}

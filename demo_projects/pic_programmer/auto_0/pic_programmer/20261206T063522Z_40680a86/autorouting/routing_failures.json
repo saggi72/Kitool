@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "failure_count": 8,
+  "failures": [
+    {
+      "net": "VCC",
+      "reason": "1 pad pair(s) could not be routed: R14.1->Q3.3"
+    },
+    {
+      "net": "/pic_sockets/VCC_PIC",
+      "reason": "2 pad pair(s) could not be routed: P3.11->JP1.2, R21.2->Q3.1"
+    },
+    {
+      "net": "VPP",
+      "reason": "1 pad pair(s) could not be routed: C3.1->R16.2"
+    },
+    {
+      "net": "/VPP{slash}MCLR",
+      "reason": "2 pad pair(s) could not be routed: P3.1->P2.1, U5.4->U6.4"
+    },
+    {
+      "net": "Net-(Q2-B)",
+      "reason": "1 pad pair(s) could not be routed: Q2.2->R11.2"
+    },
+    {
+      "net": "Net-(Q3-B)",
+      "reason": "2 pad pair(s) could not be routed: Q3.2->R20.2, Q3.2->R19.2"
+    },
+    {
+      "net": "Net-(D8-A)",
+      "reason": "1 pad pair(s) could not be routed: R9.2->D8.2"
+    },
+    {
+      "net": "Net-(R13-Pad1)",
+      "reason": "1 pad pair(s) could not be routed: U2.8->R13.1"
+    }
+  ]
+}

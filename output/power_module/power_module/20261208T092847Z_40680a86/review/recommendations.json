@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 16,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-FND-ELC-010-D1",
+      "finding_id": "FND-ELC-010-D1",
+      "proposed_action": "Provide the diode reverse voltage rating.",
+      "technical_reason": "D1 (SMAJ15A): reverse voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-010-D2",
+      "finding_id": "FND-ELC-010-D2",
+      "proposed_action": "Provide the diode reverse voltage rating.",
+      "technical_reason": "D2 (SS34): reverse voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-010-D3",
+      "finding_id": "FND-ELC-010-D3",
+      "proposed_action": "Provide the diode reverse voltage rating.",
+      "technical_reason": "D3 (PWR): reverse voltage rating not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-009-L1",
+      "finding_id": "FND-ELC-009-L1",
+      "proposed_action": "Provide the inductor current and saturation ratings.",
+      "technical_reason": "L1 (33uH): current and saturation ratings not available.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R1",
+      "finding_id": "FND-ELC-008-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (1k): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-011-U1",
+      "finding_id": "FND-ELC-011-U1",
+      "proposed_action": "Provide the regulator output current rating.",
+      "technical_reason": "U1: output current capability not available; load current cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PWR-008-U1",
+      "finding_id": "FND-PWR-008-U1",
+      "proposed_action": "Provide the LDO dropout voltage from a datasheet.",
+      "technical_reason": "U1: dropout voltage not available; headroom cannot be checked.",
+      "expected_benefit": "Improves power path robustness and regulation margin.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PWR-009-U1",
+      "finding_id": "FND-PWR-009-U1",
+      "proposed_action": "Add the output capacitor required for stability.",
+      "technical_reason": "U1 output net /SW has no output capacitor.",
+      "expected_benefit": "Improves power path robustness and regulation margin.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PWR-010-/VIN",
+      "finding_id": "FND-PWR-010-/VIN",
+      "proposed_action": "Confirm the power source for this domain.",
+      "technical_reason": "Power net /VIN feeds C1, D1, F1, U1 but no regulator output or connector was identified as its source.",
+      "expected_benefit": "Improves power path robustness and regulation margin.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-/+5V",
+      "finding_id": "FND-SIG-010-/+5V",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net /+5V has input(s) U1.4 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-GND",
+      "finding_id": "FND-SIG-010-GND",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net GND has input(s) U1.5 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-008-project",
+      "finding_id": "FND-PRT-008-project",
+      "proposed_action": "Declare the surge requirement if the product needs it.",
+      "technical_reason": "No surge requirement was provided; surge protection is not evaluated.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R1",
+      "finding_id": "FND-THM-001-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (1k): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-002-U1",
+      "finding_id": "FND-THM-002-U1",
+      "proposed_action": "Provide the LDO RthJA from a datasheet.",
+      "technical_reason": "U1: RthJA not available; junction temperature cannot be estimated.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-004-U1",
+      "finding_id": "FND-THM-004-U1",
+      "proposed_action": "Provide the maximum junction temperature.",
+      "technical_reason": "U1: maximum junction temperature not available.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFT-006-/VIN",
+      "finding_id": "FND-DFT-006-/VIN",
+      "proposed_action": "Add a test point if production measurement is required.",
+      "technical_reason": "Power net /VIN does not reach a connector or test point.",
+      "expected_benefit": "Improves production testability and debug access.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "powered_components": {
+    "component:/pic_sockets/VCC_PIC": [
+      "U1",
+      "U5",
+      "U6"
+    ],
+    "component:VCC": [
+      "U2",
+      "U4"
+    ]
+  },
+  "power_topologies": [
+    {
+      "topology_id": "LDO",
+      "name": "LDO",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "U3"
+      ],
+      "pins": [],
+      "nets": [
+        "VCC"
+      ],
+      "inputs": [],
+      "outputs": [
+        "VCC"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "U3 has output pin(s) on VCC and no switching pin"
+      ],
+      "confidence": 0.8
+    }
+  ]
+}

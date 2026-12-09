@@ -1,0 +1,1184 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "ecc83-pp",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\ecc83\\ecc83-pp.kicad_sch",
+    "schematic_sha256": "a10616bf2f96e889f6293b485329271f91607fd1e70ba9f1478855db44d96c21",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T06:00:09.515089+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "10uF",
+      "footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+      "library_id": "ecc83-pp:CP",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "CP_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P3-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "680nF",
+      "footprint": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "library_id": "ecc83-pp:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "C? C_????_* C_???? SMD*_c Capacitor*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P2-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "IN",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "Net-(P1-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P2",
+      "value": "OUT",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "Net-(P2-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P3",
+      "value": "POWER",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "Net-(P3-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P4",
+      "value": "CONN_2",
+      "footprint": "Footprints:Altech_AK300_1x02_P5.00mm_45-Degree",
+      "library_id": "ecc83-pp:CONN_2",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "P1",
+          "electrical_type": "passive",
+          "net": "Net-(P4-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "PM",
+          "electrical_type": "passive",
+          "net": "Net-(P4-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P5",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P6",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P7",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P8",
+      "value": "MOUNTING_HOLE",
+      "footprint": "Footprints:MountingHole_3.2mm_M3_DIN965_Pad",
+      "library_id": "ecc83-pp:CONN_1",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "exclude_from_bom": ""
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "1.5K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-G)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "1.5K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "100K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P2-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "47K",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "library_id": "ecc83-pp:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch",
+        "ki_fp_filters": "R_* Resistor_*"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "Net-(P1-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "ECC83",
+      "footprint": "Footprints:Valve_ECC-83-1",
+      "library_id": "ecc83-pp:ECC83",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "ecc83-pp",
+        "Sheetfile": "ecc83-pp.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-G)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "G",
+          "electrical_type": "input",
+          "net": "Net-(P1-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(U1B-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "F1",
+          "electrical_type": "input",
+          "net": "Net-(P4-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "F1",
+          "electrical_type": "input",
+          "net": "Net-(P4-PM)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "Net-(P3-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "G",
+          "electrical_type": "input",
+          "net": "Net-(U1A-G)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "Net-(U1A-K)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "9",
+          "name": "F2",
+          "electrical_type": "input",
+          "net": "Net-(P4-P1)",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    }
+  ],
+  "connectivity": {
+    "nets": [
+      {
+        "name": "GND",
+        "code": "1",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P1",
+            "pin": "1",
+            "pinfunction": "P1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P2",
+            "pin": "2",
+            "pinfunction": "PM_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "2",
+            "pinfunction": "PM_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R3",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R4",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(P1-PM)",
+        "code": "2",
+        "nodes": [
+          {
+            "reference": "P1",
+            "pin": "2",
+            "pinfunction": "PM_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R4",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "2",
+            "pinfunction": "G_2",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(P2-P1)",
+        "code": "3",
+        "nodes": [
+          {
+            "reference": "C2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P2",
+            "pin": "1",
+            "pinfunction": "P1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R3",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(P3-P1)",
+        "code": "4",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "P3",
+            "pin": "1",
+            "pinfunction": "P1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "6",
+            "pinfunction": "A_6",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(P4-P1)",
+        "code": "5",
+        "nodes": [
+          {
+            "reference": "P4",
+            "pin": "1",
+            "pinfunction": "P1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "9",
+            "pinfunction": "F2_9",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(P4-PM)",
+        "code": "6",
+        "nodes": [
+          {
+            "reference": "P4",
+            "pin": "2",
+            "pinfunction": "PM_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "4",
+            "pinfunction": "F1_4",
+            "pintype": "input"
+          },
+          {
+            "reference": "U1",
+            "pin": "5",
+            "pinfunction": "F1_5",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(U1A-G)",
+        "code": "7",
+        "nodes": [
+          {
+            "reference": "R1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "1",
+            "pinfunction": "A_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "7",
+            "pinfunction": "G_7",
+            "pintype": "input"
+          }
+        ]
+      },
+      {
+        "name": "Net-(U1A-K)",
+        "code": "8",
+        "nodes": [
+          {
+            "reference": "C2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "8",
+            "pinfunction": "K_8",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "Net-(U1B-K)",
+        "code": "9",
+        "nodes": [
+          {
+            "reference": "R2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "3",
+            "pinfunction": "K_3",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P5-Pad1)",
+        "code": "10",
+        "nodes": [
+          {
+            "reference": "P5",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P6-Pad1)",
+        "code": "11",
+        "nodes": [
+          {
+            "reference": "P6",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P7-Pad1)",
+        "code": "12",
+        "nodes": [
+          {
+            "reference": "P7",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(P8-Pad1)",
+        "code": "13",
+        "nodes": [
+          {
+            "reference": "P8",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive+no_connect"
+          }
+        ]
+      }
+    ],
+    "relationships": [],
+    "power_relationships": [],
+    "signal_relationships": [],
+    "unconnected_pins": [
+      {
+        "reference": "P5",
+        "pin": "1",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P6",
+        "pin": "1",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P7",
+        "pin": "1",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "P8",
+        "pin": "1",
+        "basis": "UNCONNECTED_NET_MARKER"
+      }
+    ],
+    "unknown_pins": []
+  },
+  "functional_blocks": [
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "C1",
+        "C2",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "U1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "input_nets": [
+        "Net-(P1-PM)",
+        "Net-(P2-P1)",
+        "Net-(P3-P1)",
+        "Net-(P4-P1)",
+        "Net-(P4-PM)"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(P5-Pad1)",
+        "unconnected-(P6-Pad1)",
+        "unconnected-(P7-Pad1)",
+        "unconnected-(P8-Pad1)"
+      ],
+      "dependencies": [],
+      "confidence": 0.7,
+      "evidence": [
+        "P1: CONN-P1: P1 is a passive connector",
+        "P1: CONN-P1: Signal net(s): Net-(P1-PM)",
+        "P2: CONN-P2: P2 is a passive connector",
+        "P2: CONN-P2: Signal net(s): Net-(P2-P1)",
+        "P3: CONN-P3: P3 is a passive connector",
+        "P3: CONN-P3: Signal net(s): Net-(P3-P1)",
+        "P4: CONN-P4: P4 is a passive connector",
+        "P4: CONN-P4: Signal net(s): Net-(P4-P1), Net-(P4-PM)",
+        "P5: CONN-P5: P5 is a passive connector",
+        "P5: CONN-P5: Signal net(s): unconnected-(P5-Pad1)",
+        "P6: CONN-P6: P6 is a passive connector",
+        "P6: CONN-P6: Signal net(s): unconnected-(P6-Pad1)",
+        "P7: CONN-P7: P7 is a passive connector",
+        "P7: CONN-P7: Signal net(s): unconnected-(P7-Pad1)",
+        "P8: CONN-P8: P8 is a passive connector",
+        "P8: CONN-P8: Signal net(s): unconnected-(P8-Pad1)"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "validation": [
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "P5",
+      "evidence": {
+        "reference": "P5",
+        "pins": [
+          "1"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "P5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "P6",
+      "evidence": {
+        "reference": "P6",
+        "pins": [
+          "1"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "P6"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "P7",
+      "evidence": {
+        "reference": "P7",
+        "pins": [
+          "1"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "P7"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "P8",
+      "evidence": {
+        "reference": "P8",
+        "pins": [
+          "1"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "P8"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "C1",
+      "evidence": {
+        "reference": "C1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "C1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "C2",
+      "evidence": {
+        "reference": "C2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "C2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R1",
+      "evidence": {
+        "reference": "R1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R2",
+      "evidence": {
+        "reference": "R2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R3",
+      "evidence": {
+        "reference": "R3",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R3"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R4",
+      "evidence": {
+        "reference": "R4",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R4"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    }
+  ]
+}

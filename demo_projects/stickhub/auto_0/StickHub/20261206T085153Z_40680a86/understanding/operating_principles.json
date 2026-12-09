@@ -1,0 +1,1095 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "power": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R2; electrical limits not verified.",
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for C2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LIN_TRANSCEIVER",
+      "subject_name": "LIN Transceiver",
+      "purpose": "Implement the LIN Transceiver function.",
+      "input": [],
+      "processing": "The transceiver converts the MCU UART signal to and from the single-wire LIN bus.",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: LIN bus net",
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LIN_TRANSCEIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "GPIO_INTERFACE",
+      "subject_name": "GPIO Interface",
+      "purpose": "Implement the GPIO Interface function.",
+      "input": [],
+      "processing": "Bidirectional GPIO pins carry digital signals between the MCU and other devices.",
+      "output": [],
+      "power": [
+        "/D+",
+        "/D-",
+        "/LED1",
+        "/U1D+",
+        "/U1D-",
+        "/U2D+",
+        "/U2D-",
+        "/U3D+",
+        "/U3D-",
+        "/U4D+",
+        "/U4D-",
+        "/U5D+",
+        "/U5D-",
+        "/U6D+",
+        "/U6D-",
+        "/U7D+",
+        "/U7D-",
+        "unconnected-(U1-TEST#/SDA-Pad2)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-GPIO_INTERFACE"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_MINIMUM_SYSTEM",
+      "subject_name": "MCU Minimum System",
+      "purpose": "Implement the MCU Minimum System function.",
+      "input": [],
+      "processing": "The MCU runs from its supply rails with a clock source, reset network, boot configuration and debug interface.",
+      "output": [],
+      "power": [
+        "+1V8",
+        "+3.3V",
+        "+5V"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: clock, reset, debug",
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU_MINIMUM_SYSTEM"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U1D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U5D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D10"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D10; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U6D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D11"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D11; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-3"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U6D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D12"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D12; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-4"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U7D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D13"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D13; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-5"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U7D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D14"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D14; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-6"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D15-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D15; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-7"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D16-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D16; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-8"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D17-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D17; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-9"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D18-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D18; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-10"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D19-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D19; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-11"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U1D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D2"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-12"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D20-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D20; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-13"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LC",
+        "Net-(D21-1)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D21; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-14"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D22"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D22; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-15"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D23"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D23; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-16"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "GND",
+        "VIN"
+      ],
+      "control": [],
+      "protection": [
+        "D24"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D24; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-17"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "+5V",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D25"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D25; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-18"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U2D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D3"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D3; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-19"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U2D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D4"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D4; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-20"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U3D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D5"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D5; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-21"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U3D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D6"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D6; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-22"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U4D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D7"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D7; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-23"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U4D+",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D8"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D8; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-24"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/U5D-",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D9"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D9; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER-25"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "INPUT_PROTECTION",
+      "subject_name": "Input Protection",
+      "purpose": "Implement the Input Protection function.",
+      "input": [],
+      "processing": "The fuse limits fault current and the TVS diode clamps transient overvoltage, protecting downstream circuitry.",
+      "output": [],
+      "power": [
+        "+5V",
+        "VIN"
+      ],
+      "control": [],
+      "protection": [
+        "D1",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D2",
+        "D22",
+        "D23",
+        "D24",
+        "D25",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: fuse",
+        "No datasheet operating conditions for D1; electrical limits not verified.",
+        "No datasheet operating conditions for D2; electrical limits not verified.",
+        "No datasheet operating conditions for D3; electrical limits not verified.",
+        "No datasheet operating conditions for D4; electrical limits not verified.",
+        "No datasheet operating conditions for D5; electrical limits not verified.",
+        "No datasheet operating conditions for D6; electrical limits not verified.",
+        "No datasheet operating conditions for D7; electrical limits not verified.",
+        "No datasheet operating conditions for D8; electrical limits not verified.",
+        "No datasheet operating conditions for D9; electrical limits not verified.",
+        "No datasheet operating conditions for D10; electrical limits not verified.",
+        "No datasheet operating conditions for D11; electrical limits not verified.",
+        "No datasheet operating conditions for D12; electrical limits not verified.",
+        "No datasheet operating conditions for D13; electrical limits not verified.",
+        "No datasheet operating conditions for D14; electrical limits not verified.",
+        "No datasheet operating conditions for D22; electrical limits not verified.",
+        "No datasheet operating conditions for D23; electrical limits not verified.",
+        "No datasheet operating conditions for D24; electrical limits not verified.",
+        "No datasheet operating conditions for D25; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-INPUT_PROTECTION"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "VOLTAGE_DIVIDER",
+      "subject_name": "Voltage Divider",
+      "purpose": "Implement the Voltage Divider function.",
+      "input": [],
+      "processing": "Two resistors in series scale the input voltage down to a lower voltage at their midpoint.",
+      "output": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "power": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R1; electrical limits not verified.",
+        "No datasheet operating conditions for R2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-VOLTAGE_DIVIDER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "Net-(U1-VBUS_SENSE)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C2.",
+        "No datasheet operating conditions for R1.",
+        "No datasheet operating conditions for R2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R2-C2",
+        "EV-RULE-COND-RC-R1-C2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_CONTROL",
+      "subject_name": "MCU Control",
+      "purpose": "Implement the MCU Control function.",
+      "input": [
+        "+1V8",
+        "+3.3V",
+        "+5V",
+        "/D+",
+        "/D-",
+        "/LC",
+        "/LED1",
+        "/LED2",
+        "/LED3",
+        "/LED4",
+        "/LED5",
+        "/LED6",
+        "/LED7",
+        "/U1D+",
+        "/U1D-",
+        "/U2D+",
+        "/U2D-",
+        "/U3D+",
+        "/U3D-",
+        "/U4D+",
+        "/U4D-",
+        "/U5D+",
+        "/U5D-",
+        "/U6D+",
+        "/U6D-",
+        "/U7D+",
+        "/U7D-",
+        "/XI",
+        "/XO",
+        "GND",
+        "Net-(U1-EXT_RST#)",
+        "Net-(U1-REXT)",
+        "Net-(U1-TEST1#)",
+        "Net-(U1-TEST3#)",
+        "Net-(U1-VBUS_SENSE)",
+        "unconnected-(U1-TEST#/SDA-Pad2)",
+        "unconnected-(U1-TEST#2/DNC-Pad44)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "+1V8",
+        "+3.3V",
+        "+5V",
+        "GND",
+        "VIN"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for C10.",
+        "No datasheet operating conditions for C11.",
+        "No datasheet operating conditions for C12.",
+        "No datasheet operating conditions for C13.",
+        "No datasheet operating conditions for C14.",
+        "No datasheet operating conditions for C15.",
+        "No datasheet operating conditions for C16.",
+        "No datasheet operating conditions for C17.",
+        "No datasheet operating conditions for C18.",
+        "No datasheet operating conditions for C19.",
+        "No datasheet operating conditions for C20.",
+        "No datasheet operating conditions for C21.",
+        "No datasheet operating conditions for C22.",
+        "No datasheet operating conditions for C23.",
+        "No datasheet operating conditions for C24.",
+        "No datasheet operating conditions for C25.",
+        "No datasheet operating conditions for C26.",
+        "No datasheet operating conditions for C27.",
+        "No datasheet operating conditions for C29.",
+        "No datasheet operating conditions for C3.",
+        "No datasheet operating conditions for C30.",
+        "No datasheet operating conditions for C31.",
+        "No datasheet operating conditions for C32.",
+        "No datasheet operating conditions for C33.",
+        "No datasheet operating conditions for C34.",
+        "No datasheet operating conditions for C35.",
+        "No datasheet operating conditions for C36.",
+        "No datasheet operating conditions for C37.",
+        "No datasheet operating conditions for C38.",
+        "No datasheet operating conditions for C4.",
+        "No datasheet operating conditions for C5.",
+        "No datasheet operating conditions for C6.",
+        "No datasheet operating conditions for C7.",
+        "No datasheet operating conditions for C8.",
+        "No datasheet operating conditions for C9.",
+        "No datasheet operating conditions for D24.",
+        "No datasheet operating conditions for D25.",
+        "No datasheet operating conditions for J2.",
+        "No datasheet operating conditions for J3.",
+        "No datasheet operating conditions for J4.",
+        "No datasheet operating conditions for J5.",
+        "No datasheet operating conditions for J6.",
+        "No datasheet operating conditions for J7.",
+        "No datasheet operating conditions for J8.",
+        "No datasheet operating conditions for JP1.",
+        "No datasheet operating conditions for R1.",
+        "No datasheet operating conditions for R3.",
+        "No datasheet operating conditions for R4.",
+        "No datasheet operating conditions for R5.",
+        "No datasheet operating conditions for U1.",
+        "No datasheet operating conditions for U2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-INPUT-J2",
+        "EV-RULE-PWR-INPUT-J3",
+        "EV-RULE-PWR-INPUT-J4",
+        "EV-RULE-PWR-INPUT-J5",
+        "EV-RULE-PWR-INPUT-J6",
+        "EV-RULE-PWR-INPUT-J7",
+        "EV-RULE-PWR-INPUT-J8",
+        "EV-RULE-PWR-DIST-+1V8",
+        "EV-RULE-PWR-DIST-+3.3V",
+        "EV-RULE-PWR-DIST-+5V",
+        "EV-RULE-PWR-DIST-VIN",
+        "EV-RULE-PWR-CAP-C1",
+        "EV-RULE-PWR-CAP-C3",
+        "EV-RULE-PWR-CAP-C4",
+        "EV-RULE-PWR-CAP-C5",
+        "EV-RULE-PWR-CAP-C6",
+        "EV-RULE-PWR-CAP-C7",
+        "EV-RULE-PWR-CAP-C8",
+        "EV-RULE-PWR-CAP-C9",
+        "EV-RULE-PWR-CAP-C10",
+        "EV-RULE-PWR-CAP-C11",
+        "EV-RULE-PWR-CAP-C12",
+        "EV-RULE-PWR-CAP-C13",
+        "EV-RULE-PWR-CAP-C14",
+        "EV-RULE-PWR-CAP-C15",
+        "EV-RULE-PWR-CAP-C16",
+        "EV-RULE-PWR-CAP-C17",
+        "EV-RULE-PWR-CAP-C18",
+        "EV-RULE-PWR-CAP-C19",
+        "EV-RULE-PWR-CAP-C20",
+        "EV-RULE-PWR-CAP-C21",
+        "EV-RULE-PWR-CAP-C22",
+        "EV-RULE-PWR-CAP-C23",
+        "EV-RULE-PWR-CAP-C24",
+        "EV-RULE-PWR-CAP-C25",
+        "EV-RULE-PWR-CAP-C26",
+        "EV-RULE-PWR-CAP-C27",
+        "EV-RULE-PWR-CAP-C29",
+        "EV-RULE-PWR-CAP-C30",
+        "EV-RULE-PWR-CAP-C31",
+        "EV-RULE-PWR-CAP-C32",
+        "EV-RULE-PWR-CAP-C33",
+        "EV-RULE-PWR-CAP-C34",
+        "EV-RULE-PWR-CAP-C35",
+        "EV-RULE-PWR-CAP-C36",
+        "EV-RULE-PWR-CAP-C37",
+        "EV-RULE-PWR-CAP-C38",
+        "EV-RULE-DEC-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "PROTECTION",
+      "subject_name": "Protection Circuit",
+      "purpose": "Implement the Protection Circuit function.",
+      "input": [
+        "+5V",
+        "/D+",
+        "/D-",
+        "/U1D+",
+        "/U1D-",
+        "/U2D+",
+        "/U2D-",
+        "/U3D+",
+        "/U3D-",
+        "/U4D+",
+        "/U4D-",
+        "/U5D+",
+        "/U5D-",
+        "/U6D+",
+        "/U6D-",
+        "/U7D+",
+        "/U7D-",
+        "GND",
+        "VIN"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1.",
+        "No datasheet operating conditions for D10.",
+        "No datasheet operating conditions for D11.",
+        "No datasheet operating conditions for D12.",
+        "No datasheet operating conditions for D13.",
+        "No datasheet operating conditions for D14.",
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for D22.",
+        "No datasheet operating conditions for D23.",
+        "No datasheet operating conditions for D24.",
+        "No datasheet operating conditions for D25.",
+        "No datasheet operating conditions for D3.",
+        "No datasheet operating conditions for D4.",
+        "No datasheet operating conditions for D5.",
+        "No datasheet operating conditions for D6.",
+        "No datasheet operating conditions for D7.",
+        "No datasheet operating conditions for D8.",
+        "No datasheet operating conditions for D9."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-TVS-D1",
+        "EV-RULE-PWR-TVS-D2",
+        "EV-RULE-PWR-TVS-D3",
+        "EV-RULE-PWR-TVS-D4",
+        "EV-RULE-PWR-TVS-D5",
+        "EV-RULE-PWR-TVS-D6",
+        "EV-RULE-PWR-TVS-D7",
+        "EV-RULE-PWR-TVS-D8",
+        "EV-RULE-PWR-TVS-D9",
+        "EV-RULE-PWR-TVS-D10",
+        "EV-RULE-PWR-TVS-D11",
+        "EV-RULE-PWR-TVS-D12",
+        "EV-RULE-PWR-TVS-D13",
+        "EV-RULE-PWR-TVS-D14",
+        "EV-RULE-PWR-TVS-D22",
+        "EV-RULE-PWR-TVS-D23",
+        "EV-RULE-PWR-TVS-D24",
+        "EV-RULE-PWR-TVS-D25"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

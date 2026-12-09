@@ -1,0 +1,4661 @@
+{
+  "schema_version": 1,
+  "footprints": [
+    {
+      "reference": "C1",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -43.15343567883254,
+        "courtyard_offset_y_mm": -177.496364536898,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 155.7048,
+            "y_mm": 95.313,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 156.3412,
+            "y_mm": 94.6766,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C2",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 170.24636547537358,
+        "courtyard_offset_y_mm": -33.653435567494654,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1-VBUS_SENSE)",
+            "x_mm": 144.4971,
+            "y_mm": 96.904,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 143.8607,
+            "y_mm": 96.2676,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C3",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -43.153435678832565,
+        "courtyard_offset_y_mm": -178.24636441543134,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 156.2351,
+            "y_mm": 95.8433,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 156.8715,
+            "y_mm": 95.2069,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C4",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 30.759144981614824,
+        "courtyard_offset_y_mm": 179.67583309950174,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+1V8",
+            "x_mm": 149.1182,
+            "y_mm": 104.9818,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 148.4818,
+            "y_mm": 105.6182,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C5",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 30.75914498161481,
+        "courtyard_offset_y_mm": 178.9687263183152,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 148.6182,
+            "y_mm": 104.4818,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 147.9818,
+            "y_mm": 105.1182,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C6",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 30.759144981614824,
+        "courtyard_offset_y_mm": 175.78674580297573,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 146.3682,
+            "y_mm": 102.2318,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 145.7318,
+            "y_mm": 102.8682,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C7",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 30.76955288632709,
+        "courtyard_offset_y_mm": 173.67314211571914,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 144.881,
+            "y_mm": 100.7299,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 144.2446,
+            "y_mm": 101.3663,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C8",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -38.289832201251556,
+        "courtyard_offset_y_mm": -181.973930138358,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 155.4318,
+            "y_mm": 101.9182,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 156.0682,
+            "y_mm": 101.2818,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C9",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 170.2463647682668,
+        "courtyard_offset_y_mm": -36.65343578873471,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 146.6184,
+            "y_mm": 94.7827,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 145.9821,
+            "y_mm": 94.1463,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C10",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -182.4231409343102,
+        "courtyard_offset_y_mm": 36.269551759869216,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 154.3209,
+            "y_mm": 103.028,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 154.9573,
+            "y_mm": 103.6644,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C11",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -43.153435678832565,
+        "courtyard_offset_y_mm": -175.99636477983137,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+1V8",
+            "x_mm": 154.6441,
+            "y_mm": 94.2523,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 155.2805,
+            "y_mm": 93.6159,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C12",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -104.35000000000001,
+        "courtyard_offset_y_mm": 153.55,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+1V8",
+            "x_mm": 153.55,
+            "y_mm": 103.9,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 153.55,
+            "y_mm": 104.8,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C13",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 30.75914498161481,
+        "courtyard_offset_y_mm": 177.55451275594208,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+1V8",
+            "x_mm": 147.6182,
+            "y_mm": 103.4818,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 146.9818,
+            "y_mm": 104.1182,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C14",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": -0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.825,
+            "y_mm": 107.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 149.175,
+            "y_mm": 107.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C15",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 149.175,
+            "y_mm": 102.0,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 150.825,
+            "y_mm": 102.0,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C16",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": -0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.825,
+            "y_mm": 100.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 149.175,
+            "y_mm": 100.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C17",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 149.175,
+            "y_mm": 94.95,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 150.825,
+            "y_mm": 94.95,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C18",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": -0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.825,
+            "y_mm": 93.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 149.175,
+            "y_mm": 93.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C19",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 149.175,
+            "y_mm": 88.0,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 150.825,
+            "y_mm": 88.0,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C20",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 2.59,
+        "height_mm": 1.54,
+        "courtyard_w_mm": 2.59,
+        "courtyard_h_mm": 1.54,
+        "courtyard_offset_x_mm": -0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 2.59,
+        "fab_h_mm": 1.54,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.825,
+            "y_mm": 86.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 149.175,
+            "y_mm": 86.5,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C21",
+      "footprint_id": "footprints:2012_C",
+      "footprint": {
+        "fpid": "2012_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 102.49999999999999,
+        "courtyard_offset_y_mm": -157.25,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "VIN",
+            "x_mm": 157.25,
+            "y_mm": 103.325,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 157.25,
+            "y_mm": 101.675,
+            "w_mm": 0.65,
+            "h_mm": 1.2,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C22",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 184.37809319439225,
+        "courtyard_offset_y_mm": -33.05724202047111,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 154.2273,
+            "y_mm": 107.4773,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 153.2727,
+            "y_mm": 106.5227,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C23",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 42.32034014690808,
+        "courtyard_offset_y_mm": 168.50874955555702,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 149.556,
+            "y_mm": 88.7514,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 148.6014,
+            "y_mm": 89.706,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C24",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 42.32034014690808,
+        "courtyard_offset_y_mm": 169.5087484507924,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.2631,
+            "y_mm": 89.4585,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 149.3085,
+            "y_mm": 90.4131,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C25",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 42.32034085401487,
+        "courtyard_offset_y_mm": 170.50874946734817,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.9702,
+            "y_mm": 90.1656,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 150.0156,
+            "y_mm": 91.1202,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C26",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 42.32034085401486,
+        "courtyard_offset_y_mm": 171.5087497767971,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 151.6773,
+            "y_mm": 90.8727,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 150.7227,
+            "y_mm": 91.8273,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C27",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 42.320340146908066,
+        "courtyard_offset_y_mm": 172.50874937913926,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 152.3844,
+            "y_mm": 91.5798,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 151.4298,
+            "y_mm": 92.5344,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C28",
+      "footprint_id": "footprints:1005_C",
+      "footprint": {
+        "fpid": "1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 152.5,
+        "courtyard_offset_y_mm": 107.74999999999999,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U2-CAP)",
+            "x_mm": 152.95,
+            "y_mm": 107.75,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 152.05,
+            "y_mm": 107.75,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C29",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -106.70000000000002,
+        "courtyard_offset_y_mm": 144.15,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 144.15,
+            "y_mm": 106.025,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 144.15,
+            "y_mm": 107.375,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C30",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -106.70000000000002,
+        "courtyard_offset_y_mm": 145.15,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 145.15,
+            "y_mm": 106.025,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 145.15,
+            "y_mm": 107.375,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C31",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -106.70000000000002,
+        "courtyard_offset_y_mm": 143.15,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 143.15,
+            "y_mm": 106.025,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 143.15,
+            "y_mm": 107.375,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C32",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 104.59999999999998,
+        "courtyard_offset_y_mm": -142.65,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 142.65,
+            "y_mm": 105.275,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 142.65,
+            "y_mm": 103.925,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C33",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 104.59999999999998,
+        "courtyard_offset_y_mm": -143.65,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 143.65,
+            "y_mm": 105.275,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 143.65,
+            "y_mm": 103.925,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C34",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -44.58308255381182,
+        "courtyard_offset_y_mm": -171.5188005925849,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 152.3298,
+            "y_mm": 90.2344,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 153.2844,
+            "y_mm": 89.2798,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C35",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -44.58308255381182,
+        "courtyard_offset_y_mm": -170.51880028313593,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 151.6227,
+            "y_mm": 89.5273,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 152.5773,
+            "y_mm": 88.5727,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C36",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -44.583082553811806,
+        "courtyard_offset_y_mm": -169.51879997368698,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.9156,
+            "y_mm": 88.8202,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 151.8702,
+            "y_mm": 87.8656,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C37",
+      "footprint_id": "footprints:1608_C",
+      "footprint": {
+        "fpid": "1608_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -44.58308255381183,
+        "courtyard_offset_y_mm": -168.51879966423803,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 150.2085,
+            "y_mm": 88.1131,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 151.1631,
+            "y_mm": 87.1585,
+            "w_mm": 0.55,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C38",
+      "footprint_id": "footprints:CP_Elec_6.3x11_Board_Edge_Mirrored",
+      "footprint": {
+        "fpid": "CP_Elec_6.3x11_Board_Edge_Mirrored",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 155.0,
+        "courtyard_offset_y_mm": 79.99999999999999,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 153.75,
+            "y_mm": 82.25,
+            "w_mm": 1.5,
+            "h_mm": 4.0,
+            "pad_type": "2",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 156.25,
+            "y_mm": 82.25,
+            "w_mm": 1.5,
+            "h_mm": 4.0,
+            "pad_type": "2",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D1",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 106.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U1D-",
+            "x_mm": 150.4,
+            "y_mm": 105.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D2",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 103.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U1D+",
+            "x_mm": 150.4,
+            "y_mm": 104.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D3",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 99.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U2D-",
+            "x_mm": 150.4,
+            "y_mm": 98.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D4",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 96.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U2D+",
+            "x_mm": 150.4,
+            "y_mm": 97.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D5",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 92.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U3D-",
+            "x_mm": 150.4,
+            "y_mm": 91.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D6",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 89.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U3D+",
+            "x_mm": 150.4,
+            "y_mm": 90.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D7",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 85.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U4D-",
+            "x_mm": 150.4,
+            "y_mm": 84.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D8",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 150.4,
+            "y_mm": 82.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U4D+",
+            "x_mm": 150.4,
+            "y_mm": 83.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D9",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 149.6,
+            "y_mm": 103.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U5D-",
+            "x_mm": 149.6,
+            "y_mm": 104.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D10",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 149.6,
+            "y_mm": 106.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U5D+",
+            "x_mm": 149.6,
+            "y_mm": 105.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D11",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 149.6,
+            "y_mm": 96.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U6D-",
+            "x_mm": 149.6,
+            "y_mm": 97.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D12",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 149.6,
+            "y_mm": 99.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U6D+",
+            "x_mm": 149.6,
+            "y_mm": 98.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D13",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 149.6,
+            "y_mm": 89.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U7D-",
+            "x_mm": 149.6,
+            "y_mm": 90.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D14",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 1.59,
+        "height_mm": 0.89,
+        "courtyard_w_mm": 1.59,
+        "courtyard_h_mm": 0.89,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 0.89,
+        "fab_h_mm": 1.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 149.6,
+            "y_mm": 92.2,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U7D+",
+            "x_mm": 149.6,
+            "y_mm": 91.3,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D15",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": -1.4210854715202004e-14,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D15-1)",
+            "x_mm": 147.7528,
+            "y_mm": 86.5,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 146.5528,
+            "y_mm": 86.5,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 147.7528,
+            "y_mm": 85.8,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D15-1)",
+            "x_mm": 146.5528,
+            "y_mm": 85.8,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D16",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D16-1)",
+            "x_mm": 147.7528,
+            "y_mm": 85.1,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 146.5528,
+            "y_mm": 85.1,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 147.7528,
+            "y_mm": 84.4,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D16-1)",
+            "x_mm": 146.5528,
+            "y_mm": 84.4,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D17",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D17-1)",
+            "x_mm": 147.7528,
+            "y_mm": 83.7,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 146.5528,
+            "y_mm": 83.7,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 147.7528,
+            "y_mm": 83.0,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D17-1)",
+            "x_mm": 146.5528,
+            "y_mm": 83.0,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D18",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": -1.4210854715202004e-14,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D18-1)",
+            "x_mm": 147.7528,
+            "y_mm": 82.3,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 146.5528,
+            "y_mm": 82.3,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 147.7528,
+            "y_mm": 81.6,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D18-1)",
+            "x_mm": 146.5528,
+            "y_mm": 81.6,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D19",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": -1.4210854715202004e-14,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D19-1)",
+            "x_mm": 145.7528,
+            "y_mm": 86.5,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 144.5528,
+            "y_mm": 86.5,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 145.7528,
+            "y_mm": 85.8,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D19-1)",
+            "x_mm": 144.5528,
+            "y_mm": 85.8,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D20",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D20-1)",
+            "x_mm": 145.7528,
+            "y_mm": 85.1,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 144.5528,
+            "y_mm": 85.1,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 145.7528,
+            "y_mm": 84.4,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D20-1)",
+            "x_mm": 144.5528,
+            "y_mm": 84.4,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D21",
+      "footprint_id": "footprints:Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "footprint": {
+        "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+        "library": "footprints",
+        "width_mm": 1.99,
+        "height_mm": 1.39,
+        "courtyard_w_mm": 1.99,
+        "courtyard_h_mm": 1.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 1.99,
+        "fab_h_mm": 1.39,
+        "pads": [
+          {
+            "number": "GA",
+            "net": "Net-(D21-1)",
+            "x_mm": 145.7528,
+            "y_mm": 83.7,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "GK",
+            "net": "/LC",
+            "x_mm": 144.5528,
+            "y_mm": 83.7,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RA",
+            "net": "/LC",
+            "x_mm": 145.7528,
+            "y_mm": 83.0,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "RK",
+            "net": "Net-(D21-1)",
+            "x_mm": 144.5528,
+            "y_mm": 83.0,
+            "w_mm": 0.5,
+            "h_mm": 0.4,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D22",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -107.20000000000002,
+        "courtyard_offset_y_mm": 147.1,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 147.1,
+            "y_mm": 106.75,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/D-",
+            "x_mm": 147.1,
+            "y_mm": 107.65,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D23",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -107.20000000000002,
+        "courtyard_offset_y_mm": 146.25,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 146.25,
+            "y_mm": 106.75,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/D+",
+            "x_mm": 146.25,
+            "y_mm": 107.65,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D24",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -103.10000000000001,
+        "courtyard_offset_y_mm": 155.9,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 155.9,
+            "y_mm": 102.65,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "VIN",
+            "x_mm": 155.9,
+            "y_mm": 103.55,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D25",
+      "footprint_id": "footprints:D_0402",
+      "footprint": {
+        "fpid": "D_0402",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -43.487067042972676,
+        "courtyard_offset_y_mm": -167.44288578497446,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 148.8318,
+            "y_mm": 87.9682,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "+5V",
+            "x_mm": 149.4682,
+            "y_mm": 87.3318,
+            "w_mm": 0.4,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "H1",
+      "footprint_id": "footprints:Plain_Hole_3mm",
+      "footprint": {
+        "fpid": "Plain_Hole_3mm",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -150.0,
+        "courtyard_offset_y_mm": -109.25,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "",
+            "net": "",
+            "x_mm": 150.0,
+            "y_mm": 109.25,
+            "w_mm": 4.0,
+            "h_mm": 1.5,
+            "pad_type": "3",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J1",
+      "footprint_id": "footprints:USB_A_PCB_traces_small",
+      "footprint": {
+        "fpid": "USB_A_PCB_traces_small",
+        "library": "footprints",
+        "width_mm": 11.59,
+        "height_mm": 12.29,
+        "courtyard_w_mm": 11.59,
+        "courtyard_h_mm": 12.29,
+        "courtyard_offset_x_mm": 5.75,
+        "courtyard_offset_y_mm": -3.5208595475486404e-16,
+        "fab_w_mm": 12.29,
+        "fab_h_mm": 11.59,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(J1-Pin_1)",
+            "x_mm": 153.81,
+            "y_mm": 115.15,
+            "w_mm": 8.5,
+            "h_mm": 1.5,
+            "pad_type": "2",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/D-",
+            "x_mm": 151.27,
+            "y_mm": 114.775,
+            "w_mm": 7.75,
+            "h_mm": 1.1,
+            "pad_type": "2",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/D+",
+            "x_mm": 148.73,
+            "y_mm": 114.775,
+            "w_mm": 7.75,
+            "h_mm": 1.1,
+            "pad_type": "2",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 146.19,
+            "y_mm": 115.15,
+            "w_mm": 8.5,
+            "h_mm": 1.5,
+            "pad_type": "2",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J2",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 151.85,
+            "y_mm": 106.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U1D-",
+            "x_mm": 151.85,
+            "y_mm": 105.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U1D+",
+            "x_mm": 151.85,
+            "y_mm": 104.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 151.85,
+            "y_mm": 103.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 107.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 101.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J3",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 151.85,
+            "y_mm": 99.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U2D-",
+            "x_mm": 151.85,
+            "y_mm": 98.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U2D+",
+            "x_mm": 151.85,
+            "y_mm": 97.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 151.85,
+            "y_mm": 96.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 100.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 94.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J4",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 151.85,
+            "y_mm": 92.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U3D-",
+            "x_mm": 151.85,
+            "y_mm": 91.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U3D+",
+            "x_mm": 151.85,
+            "y_mm": 90.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 151.85,
+            "y_mm": 89.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 93.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 87.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J5",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 151.85,
+            "y_mm": 85.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U4D-",
+            "x_mm": 151.85,
+            "y_mm": 84.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U4D+",
+            "x_mm": 151.85,
+            "y_mm": 83.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 151.85,
+            "y_mm": 82.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 86.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 155.725,
+            "y_mm": 80.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J6",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": -1.7403277740120206e-30,
+        "courtyard_offset_y_mm": 2.842170943040401e-14,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 148.15,
+            "y_mm": 103.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U5D-",
+            "x_mm": 148.15,
+            "y_mm": 104.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U5D+",
+            "x_mm": 148.15,
+            "y_mm": 105.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 148.15,
+            "y_mm": 106.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 144.275,
+            "y_mm": 101.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 144.275,
+            "y_mm": 107.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J7",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": -1.7403277740120206e-30,
+        "courtyard_offset_y_mm": 2.842170943040401e-14,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 148.15,
+            "y_mm": 96.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U6D-",
+            "x_mm": 148.15,
+            "y_mm": 97.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U6D+",
+            "x_mm": 148.15,
+            "y_mm": 98.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 148.15,
+            "y_mm": 99.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 144.275,
+            "y_mm": 94.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 144.275,
+            "y_mm": 100.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J8",
+      "footprint_id": "footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "footprint": {
+        "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+        "library": "footprints",
+        "width_mm": 7.89,
+        "height_mm": 6.65,
+        "courtyard_w_mm": 7.89,
+        "courtyard_h_mm": 6.65,
+        "courtyard_offset_x_mm": -1.7403277740120206e-30,
+        "courtyard_offset_y_mm": 2.842170943040401e-14,
+        "fab_w_mm": 6.65,
+        "fab_h_mm": 7.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 148.15,
+            "y_mm": 89.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/U7D-",
+            "x_mm": 148.15,
+            "y_mm": 90.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/U7D+",
+            "x_mm": 148.15,
+            "y_mm": 91.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 148.15,
+            "y_mm": 92.25,
+            "w_mm": 0.6,
+            "h_mm": 1.55,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 144.275,
+            "y_mm": 87.95,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "MP",
+            "net": "GND",
+            "x_mm": 144.275,
+            "y_mm": 93.55,
+            "w_mm": 1.2,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J9",
+      "footprint_id": "footprints:1P-1.5x1.5",
+      "footprint": {
+        "fpid": "1P-1.5x1.5",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -157.25,
+        "courtyard_offset_y_mm": -100.25,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 157.25,
+            "y_mm": 100.25,
+            "w_mm": 1.5,
+            "h_mm": 1.5,
+            "pad_type": "2",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "JP1",
+      "footprint_id": "footprints:JP-2_1.5x1.5",
+      "footprint": {
+        "fpid": "JP-2_1.5x1.5",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 105.89999999999999,
+        "courtyard_offset_y_mm": -157.25,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(J1-Pin_1)",
+            "x_mm": 157.3,
+            "y_mm": 106.875,
+            "w_mm": 1.5,
+            "h_mm": 1.5,
+            "pad_type": "2",
+            "shape": "6"
+          },
+          {
+            "number": "2",
+            "net": "VIN",
+            "x_mm": 157.3,
+            "y_mm": 104.925,
+            "w_mm": 1.5,
+            "h_mm": 1.5,
+            "pad_type": "2",
+            "shape": "6"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "LOGO1",
+      "footprint_id": "footprints:Creative_Commons_CC_Mask",
+      "footprint": {
+        "fpid": "Creative_Commons_CC_Mask",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 149.4,
+        "courtyard_offset_y_mm": 98.59999999999998,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "LOGO2",
+      "footprint_id": "footprints:Creative_Commons_BY_Mask",
+      "footprint": {
+        "fpid": "Creative_Commons_BY_Mask",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -150.9,
+        "courtyard_offset_y_mm": -98.6,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "LOGO3",
+      "footprint_id": "footprints:Creative_Commons_NC_Mask",
+      "footprint": {
+        "fpid": "Creative_Commons_NC_Mask",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -149.4,
+        "courtyard_offset_y_mm": -97.1,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "LOGO4",
+      "footprint_id": "footprints:Creative_Commons_SA_Mask",
+      "footprint": {
+        "fpid": "Creative_Commons_SA_Mask",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -150.9,
+        "courtyard_offset_y_mm": -97.1,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R1",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.24636476826686,
+        "courtyard_offset_y_mm": 35.903435910201395,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 145.4517,
+            "y_mm": 94.6766,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1-VBUS_SENSE)",
+            "x_mm": 146.0881,
+            "y_mm": 95.313,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R2",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 170.2463647682668,
+        "courtyard_offset_y_mm": -34.403436153134734,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1-VBUS_SENSE)",
+            "x_mm": 145.0275,
+            "y_mm": 96.3737,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 144.3911,
+            "y_mm": 95.7373,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R3",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.2463647682668,
+        "courtyard_offset_y_mm": 35.15343603166805,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 144.9214,
+            "y_mm": 95.2069,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1-EXT_RST#)",
+            "x_mm": 145.5578,
+            "y_mm": 95.8433,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R4",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.24636476826686,
+        "courtyard_offset_y_mm": 38.15343554580137,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 147.0427,
+            "y_mm": 93.0856,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1-TEST3#)",
+            "x_mm": 147.6791,
+            "y_mm": 93.722,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R5",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.2463647682668,
+        "courtyard_offset_y_mm": 37.40343566726803,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "x_mm": 146.5124,
+            "y_mm": 93.6159,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1-TEST1#)",
+            "x_mm": 147.1488,
+            "y_mm": 94.2523,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R6",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 30.75914498161481,
+        "courtyard_offset_y_mm": 178.26161953712864,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1-REXT)",
+            "x_mm": 148.1182,
+            "y_mm": 103.9818,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 147.4818,
+            "y_mm": 104.6182,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R7",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 43.15343567883252,
+        "courtyard_offset_y_mm": 173.7463651442314,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D15-1)",
+            "x_mm": 153.6895,
+            "y_mm": 92.0249,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED1",
+            "x_mm": 153.0531,
+            "y_mm": 92.6613,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R8",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 43.15343567883252,
+        "courtyard_offset_y_mm": 174.49636502276468,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D16-1)",
+            "x_mm": 154.2198,
+            "y_mm": 92.5553,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED2",
+            "x_mm": 153.5835,
+            "y_mm": 93.1917,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R9",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 43.15343567883255,
+        "courtyard_offset_y_mm": 175.24636490129802,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D17-1)",
+            "x_mm": 154.7502,
+            "y_mm": 93.0856,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED3",
+            "x_mm": 154.1138,
+            "y_mm": 93.722,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R10",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 43.15343567883252,
+        "courtyard_offset_y_mm": 176.74636465836466,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D18-1)",
+            "x_mm": 155.8108,
+            "y_mm": 94.1463,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED4",
+            "x_mm": 155.1744,
+            "y_mm": 94.7827,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R11",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.2463647682668,
+        "courtyard_offset_y_mm": 40.40343518140132,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D19-1)",
+            "x_mm": 148.6337,
+            "y_mm": 91.4946,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED5",
+            "x_mm": 149.2701,
+            "y_mm": 92.131,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R12",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.24636476826683,
+        "courtyard_offset_y_mm": 39.65343530286799,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D20-1)",
+            "x_mm": 148.1034,
+            "y_mm": 92.0249,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED6",
+            "x_mm": 148.7398,
+            "y_mm": 92.6613,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R13",
+      "footprint_id": "footprints:R_1005_C",
+      "footprint": {
+        "fpid": "R_1005_C",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -170.24636476826683,
+        "courtyard_offset_y_mm": 38.903435424334674,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D21-1)",
+            "x_mm": 147.573,
+            "y_mm": 92.5553,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED7",
+            "x_mm": 148.2094,
+            "y_mm": 93.1917,
+            "w_mm": 0.4,
+            "h_mm": 0.5,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "U1",
+      "footprint_id": "footprints:LQFP-48_7x7mm_P0.5mm",
+      "footprint": {
+        "fpid": "LQFP-48_7x7mm_P0.5mm",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 36.769552621700456,
+        "courtyard_offset_y_mm": 176.4231419060436,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/LC",
+            "x_mm": 151.7488,
+            "y_mm": 93.8621,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "unconnected-(U1-TEST#{slash}SDA-Pad2)",
+            "x_mm": 152.1023,
+            "y_mm": 94.2157,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/LED1",
+            "x_mm": 152.4559,
+            "y_mm": 94.5692,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "/LED2",
+            "x_mm": 152.8094,
+            "y_mm": 94.9228,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "5",
+            "net": "/LED3",
+            "x_mm": 153.163,
+            "y_mm": 95.2763,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "6",
+            "net": "+1V8",
+            "x_mm": 153.5166,
+            "y_mm": 95.6299,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "7",
+            "net": "/LED4",
+            "x_mm": 153.8701,
+            "y_mm": 95.9834,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "8",
+            "net": "+5V",
+            "x_mm": 154.2237,
+            "y_mm": 96.337,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "9",
+            "net": "+3.3V",
+            "x_mm": 154.5772,
+            "y_mm": 96.6906,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "10",
+            "net": "GND",
+            "x_mm": 154.9308,
+            "y_mm": 97.0441,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "11",
+            "net": "/U4D-",
+            "x_mm": 155.2843,
+            "y_mm": 97.3977,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "12",
+            "net": "/U4D+",
+            "x_mm": 155.6379,
+            "y_mm": 97.7512,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "13",
+            "net": "/U3D-",
+            "x_mm": 155.6379,
+            "y_mm": 99.7488,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "14",
+            "net": "/U3D+",
+            "x_mm": 155.2843,
+            "y_mm": 100.1023,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "15",
+            "net": "+3.3V",
+            "x_mm": 154.9308,
+            "y_mm": 100.4559,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "16",
+            "net": "/U2D-",
+            "x_mm": 154.5772,
+            "y_mm": 100.8094,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "17",
+            "net": "/U2D+",
+            "x_mm": 154.2237,
+            "y_mm": 101.163,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "18",
+            "net": "/U1D-",
+            "x_mm": 153.8701,
+            "y_mm": 101.5166,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "19",
+            "net": "/U1D+",
+            "x_mm": 153.5166,
+            "y_mm": 101.8701,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "20",
+            "net": "+3.3V",
+            "x_mm": 153.163,
+            "y_mm": 102.2237,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "21",
+            "net": "+1V8",
+            "x_mm": 152.8094,
+            "y_mm": 102.5772,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "22",
+            "net": "/XI",
+            "x_mm": 152.4559,
+            "y_mm": 102.9308,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "23",
+            "net": "/XO",
+            "x_mm": 152.1023,
+            "y_mm": 103.2843,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "24",
+            "net": "GND",
+            "x_mm": 151.7488,
+            "y_mm": 103.6379,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "25",
+            "net": "+1V8",
+            "x_mm": 149.7512,
+            "y_mm": 103.6379,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "26",
+            "net": "+3.3V",
+            "x_mm": 149.3977,
+            "y_mm": 103.2843,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "27",
+            "net": "Net-(U1-REXT)",
+            "x_mm": 149.0441,
+            "y_mm": 102.9308,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "28",
+            "net": "+1V8",
+            "x_mm": 148.6906,
+            "y_mm": 102.5772,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "29",
+            "net": "/D-",
+            "x_mm": 148.337,
+            "y_mm": 102.2237,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "30",
+            "net": "/D+",
+            "x_mm": 147.9834,
+            "y_mm": 101.8701,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "31",
+            "net": "+3.3V",
+            "x_mm": 147.6299,
+            "y_mm": 101.5166,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "32",
+            "net": "/U5D-",
+            "x_mm": 147.2763,
+            "y_mm": 101.163,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "33",
+            "net": "/U5D+",
+            "x_mm": 146.9228,
+            "y_mm": 100.8094,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "34",
+            "net": "/U6D-",
+            "x_mm": 146.5692,
+            "y_mm": 100.4559,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "35",
+            "net": "/U6D+",
+            "x_mm": 146.2157,
+            "y_mm": 100.1023,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "36",
+            "net": "+3.3V",
+            "x_mm": 145.8621,
+            "y_mm": 99.7488,
+            "w_mm": 1.475,
+            "h_mm": 0.3,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "37",
+            "net": "/U7D-",
+            "x_mm": 145.8621,
+            "y_mm": 97.7512,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "38",
+            "net": "/U7D+",
+            "x_mm": 146.2157,
+            "y_mm": 97.3977,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "39",
+            "net": "GND",
+            "x_mm": 146.5692,
+            "y_mm": 97.0441,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "40",
+            "net": "Net-(U1-EXT_RST#)",
+            "x_mm": 146.9228,
+            "y_mm": 96.6906,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "41",
+            "net": "Net-(U1-VBUS_SENSE)",
+            "x_mm": 147.2763,
+            "y_mm": 96.337,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "42",
+            "net": "+3.3V",
+            "x_mm": 147.6299,
+            "y_mm": 95.9834,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "43",
+            "net": "Net-(U1-TEST1#)",
+            "x_mm": 147.9834,
+            "y_mm": 95.6299,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "44",
+            "net": "unconnected-(U1-TEST#2{slash}DNC-Pad44)",
+            "x_mm": 148.337,
+            "y_mm": 95.2763,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "45",
+            "net": "Net-(U1-TEST3#)",
+            "x_mm": 148.6906,
+            "y_mm": 94.9228,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "46",
+            "net": "/LED7",
+            "x_mm": 149.0441,
+            "y_mm": 94.5692,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "47",
+            "net": "/LED6",
+            "x_mm": 149.3977,
+            "y_mm": 94.2157,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "48",
+            "net": "/LED5",
+            "x_mm": 149.7512,
+            "y_mm": 93.8621,
+            "w_mm": 0.3,
+            "h_mm": 1.475,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "U2",
+      "footprint_id": "footprints:TDFN-8_1.5x2mm_Fused-Lead_JEDEC_MO-252_W2015D",
+      "footprint": {
+        "fpid": "TDFN-8_1.5x2mm_Fused-Lead_JEDEC_MO-252_W2015D",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 34.68358761720016,
+        "courtyard_offset_y_mm": 184.37809319439228,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "VIN",
+            "x_mm": 154.8116,
+            "y_mm": 104.8777,
+            "w_mm": 0.65,
+            "h_mm": 0.25,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "VIN",
+            "x_mm": 155.1652,
+            "y_mm": 105.2313,
+            "w_mm": 0.65,
+            "h_mm": 0.25,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "VIN",
+            "x_mm": 155.6372,
+            "y_mm": 105.8199,
+            "w_mm": 0.815,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "5",
+            "net": "+5V",
+            "x_mm": 154.8699,
+            "y_mm": 106.5872,
+            "w_mm": 0.815,
+            "h_mm": 0.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "7",
+            "net": "Net-(U2-CAP)",
+            "x_mm": 154.2813,
+            "y_mm": 106.1152,
+            "w_mm": 0.65,
+            "h_mm": 0.25,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "8",
+            "net": "GND",
+            "x_mm": 153.9277,
+            "y_mm": 105.7616,
+            "w_mm": 0.65,
+            "h_mm": 0.25,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "Y1",
+      "footprint_id": "footprints:Crystal_4-SMD_2.5x2mm",
+      "footprint": {
+        "fpid": "Crystal_4-SMD_2.5x2mm",
+        "library": "footprints",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": 31.869551529664648,
+        "courtyard_offset_y_mm": 181.67314246999047,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "",
+            "net": "",
+            "x_mm": 152.0935,
+            "y_mm": 105.8211,
+            "w_mm": 1.0,
+            "h_mm": 1.0,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "",
+            "net": "",
+            "x_mm": 151.1036,
+            "y_mm": 104.8311,
+            "w_mm": 1.0,
+            "h_mm": 1.0,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "",
+            "net": "",
+            "x_mm": 150.8914,
+            "y_mm": 107.0232,
+            "w_mm": 1.0,
+            "h_mm": 1.0,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "",
+            "net": "",
+            "x_mm": 149.9015,
+            "y_mm": 106.0332,
+            "w_mm": 1.0,
+            "h_mm": 1.0,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "1",
+            "net": "/XI",
+            "x_mm": 152.0935,
+            "y_mm": 105.8211,
+            "w_mm": 1.2,
+            "h_mm": 1.1,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 150.8914,
+            "y_mm": 107.0232,
+            "w_mm": 1.2,
+            "h_mm": 1.1,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "/XO",
+            "x_mm": 149.9015,
+            "y_mm": 106.0332,
+            "w_mm": 1.2,
+            "h_mm": 1.1,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 151.1036,
+            "y_mm": 104.8311,
+            "w_mm": 1.2,
+            "h_mm": 1.1,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    }
+  ]
+}

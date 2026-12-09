@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "nets": {
+    "+1V8": [
+      {
+        "component": "U1",
+        "pin": "6"
+      },
+      {
+        "component": "U1",
+        "pin": "21"
+      },
+      {
+        "component": "U1",
+        "pin": "28"
+      }
+    ],
+    "+3.3V": [
+      {
+        "component": "U1",
+        "pin": "15"
+      },
+      {
+        "component": "U1",
+        "pin": "20"
+      },
+      {
+        "component": "U1",
+        "pin": "26"
+      },
+      {
+        "component": "U1",
+        "pin": "31"
+      },
+      {
+        "component": "U1",
+        "pin": "36"
+      },
+      {
+        "component": "U1",
+        "pin": "42"
+      }
+    ],
+    "+5V": [
+      {
+        "component": "U1",
+        "pin": "8"
+      }
+    ],
+    "VIN": [
+      {
+        "component": "U2",
+        "pin": "1"
+      },
+      {
+        "component": "U2",
+        "pin": "3"
+      }
+    ]
+  }
+}

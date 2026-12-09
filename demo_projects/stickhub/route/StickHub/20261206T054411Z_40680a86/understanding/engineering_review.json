@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "NEEDS_REVIEW",
+  "rule_status_counts": {
+    "PASS": 4
+  },
+  "rule_findings": [],
+  "partial_topologies": [
+    {
+      "topology_id": "LIN_TRANSCEIVER",
+      "name": "LIN Transceiver",
+      "domain": "COMMUNICATION",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "LIN bus net"
+      ],
+      "evidence": [
+        "U1 LIN interface, bus net(s): none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "MCU_MINIMUM_SYSTEM",
+      "name": "MCU Minimum System",
+      "domain": "CONTROL",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "+1V8",
+        "+3.3V",
+        "+5V"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "clock",
+        "reset",
+        "debug"
+      ],
+      "evidence": [
+        "U1 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "domain": "POWER",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D22",
+        "D23",
+        "D24",
+        "D25"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "+5V",
+        "VIN"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "fuse"
+      ],
+      "evidence": [
+        "Fuse(s): none",
+        "TVS/ESD diode(s): D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D22, D23, D24, D25"
+      ],
+      "confidence": 0.6
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 35,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-FND-ELC-008-R1",
+      "finding_id": "FND-ELC-008-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (1.5K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R2",
+      "finding_id": "FND-ELC-008-R2",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R2 (1.5K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R3",
+      "finding_id": "FND-ELC-008-R3",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R3 (100K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-ELC-008-R4",
+      "finding_id": "FND-ELC-008-R4",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R4 (47K): power rating not available; dissipation cannot be checked.",
+      "expected_benefit": "Prevents logic-level and rating violations.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-Net-(P1-PM)",
+      "finding_id": "FND-SIG-010-Net-(P1-PM)",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net Net-(P1-PM) has input(s) U1.2 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-Net-(P4-P1)",
+      "finding_id": "FND-SIG-010-Net-(P4-P1)",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net Net-(P4-P1) has input(s) U1.9 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-Net-(P4-PM)",
+      "finding_id": "FND-SIG-010-Net-(P4-PM)",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net Net-(P4-PM) has input(s) U1.4, U1.5 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-SIG-010-Net-(U1A-G)",
+      "finding_id": "FND-SIG-010-Net-(U1A-G)",
+      "proposed_action": "Confirm the signal source for this net.",
+      "technical_reason": "Net Net-(U1A-G) has input(s) U1.7 but no output driver.",
+      "expected_benefit": "Improves signal integrity and interface reliability.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "RECOMMENDED"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P1",
+      "finding_id": "FND-PRT-004-P1",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P1 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P2",
+      "finding_id": "FND-PRT-004-P2",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P2 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P3",
+      "finding_id": "FND-PRT-004-P3",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P3 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P4",
+      "finding_id": "FND-PRT-004-P4",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P4 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P5",
+      "finding_id": "FND-PRT-004-P5",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P5 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P6",
+      "finding_id": "FND-PRT-004-P6",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P6 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P7",
+      "finding_id": "FND-PRT-004-P7",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P7 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-004-P8",
+      "finding_id": "FND-PRT-004-P8",
+      "proposed_action": "Add ESD protection on externally accessible signals.",
+      "technical_reason": "Connector P8 has no ESD/TVS diode on its signal nets.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "OPTIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-PRT-008-project",
+      "finding_id": "FND-PRT-008-project",
+      "proposed_action": "Declare the surge requirement if the product needs it.",
+      "technical_reason": "No surge requirement was provided; surge protection is not evaluated.",
+      "expected_benefit": "Reduces the risk of damage from fault conditions.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R1",
+      "finding_id": "FND-THM-001-R1",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R1 (1.5K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R2",
+      "finding_id": "FND-THM-001-R2",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R2 (1.5K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R3",
+      "finding_id": "FND-THM-001-R3",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R3 (100K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-THM-001-R4",
+      "finding_id": "FND-THM-001-R4",
+      "proposed_action": "Provide the resistor power rating.",
+      "technical_reason": "R4 (47K): power rating not available; dissipation cannot be compared.",
+      "expected_benefit": "Reduces the risk of overheating and thermal shutdown.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-C2",
+      "finding_id": "FND-DFM-007-C2",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "C2 (680nF) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P1",
+      "finding_id": "FND-DFM-007-P1",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P1 (IN) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P2",
+      "finding_id": "FND-DFM-007-P2",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P2 (OUT) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P3",
+      "finding_id": "FND-DFM-007-P3",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P3 (POWER) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P4",
+      "finding_id": "FND-DFM-007-P4",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P4 (CONN_2) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P5",
+      "finding_id": "FND-DFM-007-P5",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P5 (MOUNTING_HOLE) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P6",
+      "finding_id": "FND-DFM-007-P6",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P6 (MOUNTING_HOLE) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P7",
+      "finding_id": "FND-DFM-007-P7",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P7 (MOUNTING_HOLE) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-P8",
+      "finding_id": "FND-DFM-007-P8",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "P8 (MOUNTING_HOLE) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R1",
+      "finding_id": "FND-DFM-007-R1",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R1 (1.5K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R2",
+      "finding_id": "FND-DFM-007-R2",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R2 (1.5K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R3",
+      "finding_id": "FND-DFM-007-R3",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R3 (100K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-R4",
+      "finding_id": "FND-DFM-007-R4",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "R4 (47K) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    },
+    {
+      "recommendation_id": "REC-FND-DFM-007-U1",
+      "finding_id": "FND-DFM-007-U1",
+      "proposed_action": "Add a description for the BOM.",
+      "technical_reason": "U1 (ECC83) has no description field.",
+      "expected_benefit": "Improves manufacturability and BOM completeness.",
+      "potential_side_effects": [],
+      "required_verification": [
+        "Confirm the change against the component datasheet.",
+        "Re-run the analysis after the schematic is updated."
+      ],
+      "datasheet_evidence": [],
+      "human_approval_required": true,
+      "recommendation_class": "INFORMATIONAL"
+    }
+  ]
+}

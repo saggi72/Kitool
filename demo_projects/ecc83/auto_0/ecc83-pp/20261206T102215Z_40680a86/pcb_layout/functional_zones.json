@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "zone_count": 1,
+  "zones": [
+    {
+      "zone_id": "CONNECTOR_INTERFACE",
+      "name": "Connector / Interface",
+      "priority": 10,
+      "components": [
+        "P1",
+        "P1",
+        "P2",
+        "P2",
+        "P3",
+        "P3",
+        "P4",
+        "P4",
+        "P5",
+        "P5",
+        "P6",
+        "P6",
+        "P7",
+        "P7",
+        "P8",
+        "P8"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "P1: functional block OUTPUT_CONNECTOR",
+        "P1: circuit role CONNECTOR",
+        "P2: functional block OUTPUT_CONNECTOR",
+        "P2: circuit role CONNECTOR",
+        "P3: functional block OUTPUT_CONNECTOR",
+        "P3: circuit role CONNECTOR",
+        "P4: functional block OUTPUT_CONNECTOR",
+        "P4: circuit role CONNECTOR",
+        "P5: functional block OUTPUT_CONNECTOR",
+        "P5: circuit role CONNECTOR",
+        "P6: functional block OUTPUT_CONNECTOR",
+        "P6: circuit role CONNECTOR",
+        "P7: functional block OUTPUT_CONNECTOR",
+        "P7: circuit role CONNECTOR",
+        "P8: functional block OUTPUT_CONNECTOR",
+        "P8: circuit role CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    }
+  ]
+}

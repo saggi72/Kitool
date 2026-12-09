@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "sonde xilinx",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\sonde xilinx\\sonde xilinx.kicad_sch",
+    "schematic_sha256": "df67e81d8dd3d68889ce0e9e9ea2eabfa94dcc2a6b5c5159b40560864915662d",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-06T06:54:15.305190+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "finding_count": 68,
+  "severity_counts": {
+    "INFO": 56,
+    "MEDIUM": 8,
+    "LOW": 4
+  },
+  "overall_risk": "HIGH",
+  "module_findings": {
+    "electrical": 16,
+    "power": 1,
+    "signal": 7,
+    "protection": 5,
+    "thermal": 13,
+    "dfm": 25,
+    "dft": 1
+  },
+  "recommendation_count": 68,
+  "ai_review_status": "DISABLED"
+}

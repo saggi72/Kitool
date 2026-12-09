@@ -1,0 +1,2472 @@
+{
+  "schema_version": 1,
+  "category": "THERMAL",
+  "finding_count": 103,
+  "findings": [
+    {
+      "finding_id": "PCB-THM-002-density",
+      "rule_id": "THM-002",
+      "category": "THERMAL",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "31 power components over 666 mm2 (4.66 per 100 mm2).",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "31 power parts",
+        "665.7 mm2"
+      ],
+      "rationale": "Geometric thermal density indicator.",
+      "recommended_action": "Confirm thermal performance with a simulation.",
+      "confidence": 0.5,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/D3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and D3 are only 2.0 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/D11",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and D11 are only 0.8 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 0.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/D12",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and D12 are only 2.2 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/LOGO2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and LOGO2 are only 1.9 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 1.92 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/LOGO1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and LOGO1 are only 2.1 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.10 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/LOGO3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and LOGO3 are only 1.1 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 1.06 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and LOGO4 are only 0.6 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 0.61 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D4/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D4 and U1 are only 2.0 mm apart.",
+      "component": "D4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.03 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D10/D9",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D10 and D9 are only 2.0 mm apart.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D10/D1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D10 and D1 are only 0.8 mm apart.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 0.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D10/D2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D10 and D2 are only 2.2 mm apart.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D10/D23",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D10 and D23 are only 3.7 mm apart.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 3.65 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D10/D22",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D10 and D22 are only 2.9 mm apart.",
+      "component": "D10",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 2.89 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D8",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D8 are only 4.7 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 4.70 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D16",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D16 are only 1.4 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 1.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D19",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D19 are only 2.0 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D20",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D20 are only 2.4 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 2.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D6",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D6 are only 4.8 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 4.85 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D7",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D7 are only 3.5 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 3.54 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D21",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D21 are only 3.4 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 3.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D17 are only 2.8 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 2.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D18 are only 4.2 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 4.20 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D13",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D13 are only 4.4 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 4.35 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D15/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D15 and D25 are only 2.5 mm apart.",
+      "component": "D15",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 2.50 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D8/D16",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D8 and D16 are only 3.8 mm apart.",
+      "component": "D8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 82.75
+      },
+      "evidence": [
+        "distance 3.81 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D8/D7",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D8 and D7 are only 2.0 mm apart.",
+      "component": "D8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 82.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D8/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D8 and D17 are only 3.3 mm apart.",
+      "component": "D8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 82.75
+      },
+      "evidence": [
+        "distance 3.30 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D8/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D8 and D18 are only 3.3 mm apart.",
+      "component": "D8",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 82.75
+      },
+      "evidence": [
+        "distance 3.34 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D9/D1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D9 and D1 are only 2.2 mm apart.",
+      "component": "D9",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 103.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D9/D2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D9 and D2 are only 0.8 mm apart.",
+      "component": "D9",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 103.75
+      },
+      "evidence": [
+        "distance 0.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D9/D23",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D9 and D23 are only 4.8 mm apart.",
+      "component": "D9",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 103.75
+      },
+      "evidence": [
+        "distance 4.81 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D9/D22",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D9 and D22 are only 4.3 mm apart.",
+      "component": "D9",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 103.75
+      },
+      "evidence": [
+        "distance 4.26 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D19",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D19 are only 2.4 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 2.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D20",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D20 are only 2.0 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D7",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D7 are only 3.2 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 3.25 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D21",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D21 are only 2.4 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 2.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D17 are only 1.4 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 1.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D18 are only 2.8 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 2.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D16/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D16 and D25 are only 3.5 mm apart.",
+      "component": "D16",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 3.52 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D1/D2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D1 and D2 are only 2.0 mm apart.",
+      "component": "D1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D1/D23",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D1 and D23 are only 4.4 mm apart.",
+      "component": "D1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 4.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D1/U2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D1 and U2 are only 4.5 mm apart.",
+      "component": "D1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 4.50 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D1/D22",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D1 and D22 are only 3.6 mm apart.",
+      "component": "D1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 105.75
+      },
+      "evidence": [
+        "distance 3.60 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D5/D6",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D5 and D6 are only 2.0 mm apart.",
+      "component": "D5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 91.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D5/D14",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D5 and D14 are only 0.8 mm apart.",
+      "component": "D5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 91.75
+      },
+      "evidence": [
+        "distance 0.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D5/D13",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D5 and D13 are only 2.2 mm apart.",
+      "component": "D5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 91.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D5/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D5 and D25 are only 4.3 mm apart.",
+      "component": "D5",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 91.75
+      },
+      "evidence": [
+        "distance 4.29 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/D11",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and D11 are only 2.2 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/D12",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and D12 are only 0.8 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 0.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/LOGO2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and LOGO2 are only 0.5 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 0.52 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/LOGO1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and LOGO1 are only 1.0 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 1.01 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/LOGO3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and LOGO3 are only 1.9 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 1.93 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and LOGO4 are only 1.7 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 1.72 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D3/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D3 and U1 are only 0.3 mm apart.",
+      "component": "D3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 0.35 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D19/D20",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D19 and D20 are only 1.4 mm apart.",
+      "component": "D19",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 1.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D19/D21",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D19 and D21 are only 2.8 mm apart.",
+      "component": "D19",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 2.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D19/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D19 and D17 are only 3.4 mm apart.",
+      "component": "D19",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 3.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D19/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D19 and D18 are only 4.7 mm apart.",
+      "component": "D19",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 4.65 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D19/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D19 and D25 are only 4.3 mm apart.",
+      "component": "D19",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 86.15
+      },
+      "evidence": [
+        "distance 4.27 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D20/D21",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D20 and D21 are only 1.4 mm apart.",
+      "component": "D20",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 1.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D20/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D20 and D17 are only 2.4 mm apart.",
+      "component": "D20",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 2.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D20/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D20 and D18 are only 3.4 mm apart.",
+      "component": "D20",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 3.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D20/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D20 and D25 are only 4.9 mm apart.",
+      "component": "D20",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 4.94 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D6/D14",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D6 and D14 are only 2.2 mm apart.",
+      "component": "D6",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 89.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D6/D13",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D6 and D13 are only 0.8 mm apart.",
+      "component": "D6",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 89.75
+      },
+      "evidence": [
+        "distance 0.80 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D6/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D6 and D25 are only 2.4 mm apart.",
+      "component": "D6",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 89.75
+      },
+      "evidence": [
+        "distance 2.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D7/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D7 and D17 are only 3.5 mm apart.",
+      "component": "D7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 3.54 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D7/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D7 and D18 are only 4.3 mm apart.",
+      "component": "D7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 4.29 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D7/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D7 and D25 are only 3.2 mm apart.",
+      "component": "D7",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 84.75
+      },
+      "evidence": [
+        "distance 3.16 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D14/D13",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D14 and D13 are only 2.0 mm apart.",
+      "component": "D14",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 91.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D14/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D14 and D25 are only 4.1 mm apart.",
+      "component": "D14",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 91.75
+      },
+      "evidence": [
+        "distance 4.12 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D21/D17",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D21 and D17 are only 2.0 mm apart.",
+      "component": "D21",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 83.35
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D21/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D21 and D18 are only 2.4 mm apart.",
+      "component": "D21",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 145.152792,
+        "y_mm": 83.35
+      },
+      "evidence": [
+        "distance 2.44 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D11/D12",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D11 and D12 are only 2.0 mm apart.",
+      "component": "D11",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.00 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D11/LOGO2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D11 and LOGO2 are only 2.3 mm apart.",
+      "component": "D11",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.26 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D11/LOGO1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D11 and LOGO1 are only 1.9 mm apart.",
+      "component": "D11",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 1.86 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D11/LOGO3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D11 and LOGO3 are only 0.4 mm apart.",
+      "component": "D11",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 0.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D11/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D11 and LOGO4 are only 1.3 mm apart.",
+      "component": "D11",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 1.35 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D11/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D11 and U1 are only 2.3 mm apart.",
+      "component": "D11",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 96.75
+      },
+      "evidence": [
+        "distance 2.31 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D17/D18",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D17 and D18 are only 1.4 mm apart.",
+      "component": "D17",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 83.35
+      },
+      "evidence": [
+        "distance 1.40 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D17/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D17 and D25 are only 4.7 mm apart.",
+      "component": "D17",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 147.152792,
+        "y_mm": 83.35
+      },
+      "evidence": [
+        "distance 4.74 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D2/U2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D2 and U2 are only 5.0 mm apart.",
+      "component": "D2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 103.75
+      },
+      "evidence": [
+        "distance 4.97 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D2/D22",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D2 and D22 are only 4.8 mm apart.",
+      "component": "D2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.4,
+        "y_mm": 103.75
+      },
+      "evidence": [
+        "distance 4.77 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D12/LOGO2",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D12 and LOGO2 are only 1.3 mm apart.",
+      "component": "D12",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 1.31 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D12/LOGO1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D12 and LOGO1 are only 0.2 mm apart.",
+      "component": "D12",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 0.25 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D12/LOGO3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D12 and LOGO3 are only 1.7 mm apart.",
+      "component": "D12",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 1.66 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D12/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D12 and LOGO4 are only 2.1 mm apart.",
+      "component": "D12",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 2.10 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D12/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D12 and U1 are only 1.2 mm apart.",
+      "component": "D12",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 98.75
+      },
+      "evidence": [
+        "distance 1.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D13/D25",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D13 and D25 are only 2.1 mm apart.",
+      "component": "D13",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.6,
+        "y_mm": 89.75
+      },
+      "evidence": [
+        "distance 2.15 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D23/D22",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D23 and D22 are only 0.8 mm apart.",
+      "component": "D23",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 146.25,
+        "y_mm": 107.2
+      },
+      "evidence": [
+        "distance 0.85 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-U2/D24",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components U2 and D24 are only 2.9 mm apart.",
+      "component": "U2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 154.9,
+        "y_mm": 105.85
+      },
+      "evidence": [
+        "distance 2.93 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO2/LOGO1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO2 and LOGO1 are only 1.5 mm apart.",
+      "component": "LOGO2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 1.50 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO2/LOGO3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO2 and LOGO3 are only 2.1 mm apart.",
+      "component": "LOGO2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 2.12 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO2/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO2 and LOGO4 are only 1.5 mm apart.",
+      "component": "LOGO2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 1.50 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO2/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO2 and U1 are only 0.2 mm apart.",
+      "component": "LOGO2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 0.21 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO1/LOGO3",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO1 and LOGO3 are only 1.5 mm apart.",
+      "component": "LOGO1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 1.50 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO1/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO1 and LOGO4 are only 2.1 mm apart.",
+      "component": "LOGO1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 2.12 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO1/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO1 and U1 are only 1.4 mm apart.",
+      "component": "LOGO1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 98.6
+      },
+      "evidence": [
+        "distance 1.36 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO3/LOGO4",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO3 and LOGO4 are only 1.5 mm apart.",
+      "component": "LOGO3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 97.1
+      },
+      "evidence": [
+        "distance 1.50 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO3/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO3 and U1 are only 2.1 mm apart.",
+      "component": "LOGO3",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 149.4,
+        "y_mm": 97.1
+      },
+      "evidence": [
+        "distance 2.13 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-LOGO4/U1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components LOGO4 and U1 are only 1.7 mm apart.",
+      "component": "LOGO4",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 150.9,
+        "y_mm": 97.1
+      },
+      "evidence": [
+        "distance 1.66 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-005-junction",
+      "rule_id": "THM-005",
+      "category": "THERMAL",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Junction temperature not verified: no thermal model.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "A thermal model and boundary conditions are required.",
+      "recommended_action": "Run a thermal simulation for junction temperature.",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "m13"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "board": "ecc83",
+    "attempts": [
+      {
+        "params": {
+          "step": 0.5,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 12.0
+        },
+        "completion": 100.0,
+        "drc_errors": 0,
+        "drc": "PASS",
+        "routed": 8,
+        "unrouted": 0,
+        "length_mm": 168.585,
+        "vias": 0,
+        "drc_new": 0
+      }
+    ],
+    "best": {
+      "params": {
+        "step": 0.5,
+        "time_limit": 600.0
+      },
+      "stage": {
+        "exit": 0,
+        "elapsed_s": 12.0
+      },
+      "completion": 100.0,
+      "drc_errors": 0,
+      "drc": "PASS",
+      "routed": 8,
+      "unrouted": 0,
+      "length_mm": 168.585,
+      "vias": 0,
+      "drc_new": 0,
+      "route_dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\ecc83\\auto_0"
+    }
+  },
+  {
+    "board": "pic_programmer",
+    "attempts": [
+      {
+        "params": {
+          "step": 0.5,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 121.8
+        },
+        "completion": 84.85,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 28,
+        "unrouted": 5,
+        "length_mm": 1244.711,
+        "vias": 5,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.6,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 88.4
+        },
+        "completion": 81.82,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 27,
+        "unrouted": 6,
+        "length_mm": 1233.17,
+        "vias": 4,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.75,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 54.9
+        },
+        "completion": 69.7,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 23,
+        "unrouted": 10,
+        "length_mm": 900.457,
+        "vias": 2,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.4,
+          "time_limit": 900.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 209.1
+        },
+        "completion": 81.82,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 27,
+        "unrouted": 6,
+        "length_mm": 1198.458,
+        "vias": 5,
+        "drc_new": 0
+      }
+    ],
+    "best": {
+      "params": {
+        "step": 0.5,
+        "time_limit": 600.0
+      },
+      "stage": {
+        "exit": 0,
+        "elapsed_s": 121.8
+      },
+      "completion": 84.85,
+      "drc_errors": 0,
+      "drc": "INCOMPLETE",
+      "routed": 28,
+      "unrouted": 5,
+      "length_mm": 1244.711,
+      "vias": 5,
+      "drc_new": 0,
+      "route_dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\pic_programmer\\auto_0"
+    }
+  },
+  {
+    "board": "sonde_xilinx",
+    "attempts": [
+      {
+        "params": {
+          "step": 0.5,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 16.5
+        },
+        "completion": 80.0,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 20,
+        "unrouted": 5,
+        "length_mm": 444.704,
+        "vias": 4,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.6,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 17.5
+        },
+        "completion": 80.0,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 20,
+        "unrouted": 5,
+        "length_mm": 486.067,
+        "vias": 4,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.75,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 29.1
+        },
+        "completion": 72.0,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 18,
+        "unrouted": 7,
+        "length_mm": 393.651,
+        "vias": 1,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.4,
+          "time_limit": 900.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 18.4
+        },
+        "completion": 80.0,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 20,
+        "unrouted": 5,
+        "length_mm": 438.486,
+        "vias": 4,
+        "drc_new": 0
+      }
+    ],
+    "best": {
+      "params": {
+        "step": 0.5,
+        "time_limit": 600.0
+      },
+      "stage": {
+        "exit": 0,
+        "elapsed_s": 16.5
+      },
+      "completion": 80.0,
+      "drc_errors": 0,
+      "drc": "INCOMPLETE",
+      "routed": 20,
+      "unrouted": 5,
+      "length_mm": 444.704,
+      "vias": 4,
+      "drc_new": 0,
+      "route_dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\sonde_xilinx\\auto_0"
+    }
+  },
+  {
+    "board": "interf_u",
+    "attempts": [
+      {
+        "params": {
+          "step": 0.5,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 301.0
+        },
+        "completion": 47.71,
+        "drc_errors": 2,
+        "drc": "FAIL",
+        "routed": 52,
+        "unrouted": 57,
+        "length_mm": 1792.697,
+        "vias": 16,
+        "drc_new": 2
+      },
+      {
+        "params": {
+          "step": 0.6,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 221.4
+        },
+        "completion": 43.12,
+        "drc_errors": 1,
+        "drc": "FAIL",
+        "routed": 47,
+        "unrouted": 62,
+        "length_mm": 1702.549,
+        "vias": 13,
+        "drc_new": 1
+      },
+      {
+        "params": {
+          "step": 0.75,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 171.1
+        },
+        "completion": 45.87,
+        "drc_errors": 0,
+        "drc": "INCOMPLETE",
+        "routed": 50,
+        "unrouted": 59,
+        "length_mm": 1510.271,
+        "vias": 7,
+        "drc_new": 0
+      },
+      {
+        "params": {
+          "step": 0.4,
+          "time_limit": 900.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 470.0
+        },
+        "completion": 40.37,
+        "drc_errors": 3,
+        "drc": "FAIL",
+        "routed": 44,
+        "unrouted": 65,
+        "length_mm": 1713.585,
+        "vias": 19,
+        "drc_new": 3
+      }
+    ],
+    "best": {
+      "params": {
+        "step": 0.5,
+        "time_limit": 600.0
+      },
+      "stage": {
+        "exit": 0,
+        "elapsed_s": 301.0
+      },
+      "completion": 47.71,
+      "drc_errors": 2,
+      "drc": "FAIL",
+      "routed": 52,
+      "unrouted": 57,
+      "length_mm": 1792.697,
+      "vias": 16,
+      "drc_new": 2,
+      "route_dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\interf_u\\auto_0"
+    }
+  },
+  {
+    "board": "stickhub",
+    "attempts": [
+      {
+        "params": {
+          "step": 0.5,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 24.7
+        },
+        "completion": 2.38,
+        "drc_errors": 2,
+        "drc": "FAIL",
+        "routed": 1,
+        "unrouted": 41,
+        "length_mm": 9.82,
+        "vias": 1,
+        "drc_new": 2
+      },
+      {
+        "params": {
+          "step": 0.6,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 18.1
+        },
+        "completion": 2.38,
+        "drc_errors": 4,
+        "drc": "FAIL",
+        "routed": 1,
+        "unrouted": 41,
+        "length_mm": 10.212,
+        "vias": 1,
+        "drc_new": 4
+      },
+      {
+        "params": {
+          "step": 0.75,
+          "time_limit": 600.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 7.6
+        },
+        "completion": 0.0,
+        "drc_errors": 0,
+        "drc": "NOT_RUN",
+        "routed": 0,
+        "unrouted": 42,
+        "length_mm": 0.0,
+        "vias": 0,
+        "drc_new": null
+      },
+      {
+        "params": {
+          "step": 0.4,
+          "time_limit": 900.0
+        },
+        "stage": {
+          "exit": 0,
+          "elapsed_s": 29.7
+        },
+        "completion": 2.38,
+        "drc_errors": 2,
+        "drc": "FAIL",
+        "routed": 1,
+        "unrouted": 41,
+        "length_mm": 10.126,
+        "vias": 1,
+        "drc_new": 2
+      }
+    ],
+    "best": {
+      "params": {
+        "step": 0.5,
+        "time_limit": 600.0
+      },
+      "stage": {
+        "exit": 0,
+        "elapsed_s": 24.7
+      },
+      "completion": 2.38,
+      "drc_errors": 2,
+      "drc": "FAIL",
+      "routed": 1,
+      "unrouted": 41,
+      "length_mm": 9.82,
+      "vias": 1,
+      "drc_new": 2,
+      "route_dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\stickhub\\auto_0"
+    }
+  }
+]

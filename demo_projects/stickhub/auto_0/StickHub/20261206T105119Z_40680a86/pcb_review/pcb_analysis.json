@@ -1,0 +1,7432 @@
+{
+  "schema_version": 1,
+  "pcb_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\demo_projects\\stickhub\\unrouted_board.kicad_pcb",
+  "kicad_version": "10.0.7",
+  "source": "pcbnew",
+  "board": {
+    "x_mm": 141.7,
+    "y_mm": 79.95,
+    "width_mm": 16.6,
+    "height_mm": 40.1,
+    "thickness_mm": 1.6,
+    "copper_layers": 2,
+    "copper_layer_names": [
+      "F.Cu",
+      "B.Cu"
+    ],
+    "track_count": 0,
+    "zone_count": 5
+  },
+  "footprint_count": 94,
+  "track_count": 0,
+  "via_count": 0,
+  "zone_count": 5,
+  "net_class_count": 1,
+  "footprints": [
+    {
+      "reference": "D4",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 96.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/e39fe460-a61f-4801-b4be-ea7b77090978",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 95.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 96.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 96.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U2D+",
+          "x_mm": 150.4,
+          "y_mm": 97.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 97.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J7",
+      "value": "USB6",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 146.15,
+      "y_mm": 97.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/4c7dd532-6755-4735-85ce-5676cc11668e",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": -1.7403277740120206e-30,
+      "courtyard_local_dy_mm": 2.842170943040401e-14,
+      "courtyard_x_mm": 142.825,
+      "courtyard_y_mm": 93.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 148.15,
+          "y_mm": 96.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 95.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U6D-",
+          "x_mm": 148.15,
+          "y_mm": 97.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 96.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U6D+",
+          "x_mm": 148.15,
+          "y_mm": 98.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 97.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 148.15,
+          "y_mm": 99.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 98.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 144.275,
+          "y_mm": 94.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 143.375,
+          "bbox_y_mm": 94.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 144.275,
+          "y_mm": 100.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 143.375,
+          "bbox_y_mm": 99.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J8",
+      "value": "USB7",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 146.15,
+      "y_mm": 90.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/2d1a670d-ecc0-419a-8be9-70d8c7796a8b",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": -1.7403277740120206e-30,
+      "courtyard_local_dy_mm": 2.842170943040401e-14,
+      "courtyard_x_mm": 142.825,
+      "courtyard_y_mm": 86.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 148.15,
+          "y_mm": 89.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 88.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U7D-",
+          "x_mm": 148.15,
+          "y_mm": 90.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 89.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U7D+",
+          "x_mm": 148.15,
+          "y_mm": 91.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 90.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 148.15,
+          "y_mm": 92.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 91.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 144.275,
+          "y_mm": 87.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 143.375,
+          "bbox_y_mm": 87.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 144.275,
+          "y_mm": 93.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 143.375,
+          "bbox_y_mm": 92.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D10",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.6,
+      "y_mm": 105.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/aa6616bd-d145-4c22-9725-04cb975c937e",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.155,
+      "courtyard_y_mm": 104.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 149.6,
+          "y_mm": 106.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 106.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U5D+",
+          "x_mm": 149.6,
+          "y_mm": 105.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 105.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C18",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 93.5,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/df1bf563-a529-43aa-ba7d-57168ffe2ffc",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": -0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 92.73,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.825,
+          "y_mm": 93.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 92.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 149.175,
+          "y_mm": 93.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 92.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C16",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 100.5,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/ef7b8393-2e04-4c82-a113-e65c4fbf0343",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": -0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 99.73,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.825,
+          "y_mm": 100.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 99.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 149.175,
+          "y_mm": 100.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 99.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D15",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 147.152792,
+      "y_mm": 86.15,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/1b901486-070d-454d-a8df-269ea5a323cd",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": -1.4210854715202004e-14,
+      "courtyard_x_mm": 146.157792,
+      "courtyard_y_mm": 85.455,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D15-1)",
+          "x_mm": 147.752792,
+          "y_mm": 86.5,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 86.3,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 146.552792,
+          "y_mm": 86.5,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 86.3,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 147.752792,
+          "y_mm": 85.8,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 85.6,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D15-1)",
+          "x_mm": 146.552792,
+          "y_mm": 85.8,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 85.6,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C14",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 107.5,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/cd197870-20b8-4617-9c8c-c2b9dc9135eb",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": -0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 106.73,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.825,
+          "y_mm": 107.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 106.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 149.175,
+          "y_mm": 107.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 106.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D8",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 82.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/e96033d2-0c72-45d1-897f-6f641fefd05b",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 81.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 82.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 82.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U4D+",
+          "x_mm": 150.4,
+          "y_mm": 83.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 83.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D9",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.6,
+      "y_mm": 103.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/17df0147-6ccc-449e-a2ef-93d42c44f096",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.155,
+      "courtyard_y_mm": 102.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 149.6,
+          "y_mm": 103.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 103.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U5D-",
+          "x_mm": 149.6,
+          "y_mm": 104.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 104.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D16",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 147.152792,
+      "y_mm": 84.75,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/a5eb7b6b-f9a0-49ab-95d7-b14e9054dd7b",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 146.157792,
+      "courtyard_y_mm": 84.055,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D16-1)",
+          "x_mm": 147.752792,
+          "y_mm": 85.1,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 84.9,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 146.552792,
+          "y_mm": 85.1,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 84.9,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 147.752792,
+          "y_mm": 84.4,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 84.2,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D16-1)",
+          "x_mm": 146.552792,
+          "y_mm": 84.4,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 84.2,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 105.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b7ac02ea-fd19-4099-b73f-c93eb2646efc",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 104.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 106.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 106.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U1D-",
+          "x_mm": 150.4,
+          "y_mm": 105.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 105.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D5",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 91.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/999c73b0-1802-46a5-abfe-b73d62cb76e3",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 90.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 92.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 92.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U3D-",
+          "x_mm": 150.4,
+          "y_mm": 91.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 91.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 98.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/52414144-c65b-410a-b49f-a523d13669e9",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 97.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 99.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 99.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U2D-",
+          "x_mm": 150.4,
+          "y_mm": 98.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 98.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C15",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 102.0,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/9d5ded5f-9b93-4114-bfcb-130f60ebf384",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 101.23,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 149.175,
+          "y_mm": 102.0,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 101.4,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 150.825,
+          "y_mm": 102.0,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 101.4,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "USB1",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 153.85,
+      "y_mm": 104.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/ff60306e-5ab1-4c71-b81f-ed21f16b622b",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 150.525,
+      "courtyard_y_mm": 100.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 151.85,
+          "y_mm": 106.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 105.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U1D-",
+          "x_mm": 151.85,
+          "y_mm": 105.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 104.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U1D+",
+          "x_mm": 151.85,
+          "y_mm": 104.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 103.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 151.85,
+          "y_mm": 103.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 102.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 107.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 106.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 101.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 101.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D19",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 145.152792,
+      "y_mm": 86.15,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/ea91d5c3-327e-4f5d-b2e8-e522a3b64b7b",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": -1.4210854715202004e-14,
+      "courtyard_x_mm": 144.157792,
+      "courtyard_y_mm": 85.455,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D19-1)",
+          "x_mm": 145.752792,
+          "y_mm": 86.5,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 145.502792,
+          "bbox_y_mm": 86.3,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 144.552792,
+          "y_mm": 86.5,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 144.302792,
+          "bbox_y_mm": 86.3,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 145.752792,
+          "y_mm": 85.8,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 145.502792,
+          "bbox_y_mm": 85.6,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D19-1)",
+          "x_mm": 144.552792,
+          "y_mm": 85.8,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 144.302792,
+          "bbox_y_mm": 85.6,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J5",
+      "value": "USB4",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 153.85,
+      "y_mm": 83.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/2a6682c7-b69b-452e-8a7c-b9646fd5c645",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 150.525,
+      "courtyard_y_mm": 79.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 151.85,
+          "y_mm": 85.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 84.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U4D-",
+          "x_mm": 151.85,
+          "y_mm": 84.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 83.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U4D+",
+          "x_mm": 151.85,
+          "y_mm": 83.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 82.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 151.85,
+          "y_mm": 82.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 81.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 86.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 85.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 80.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 80.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C20",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 86.5,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/d125f985-1129-4f05-8f80-7f56720f69ad",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": -0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 85.73,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.825,
+          "y_mm": 86.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 85.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 149.175,
+          "y_mm": 86.5,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 85.9,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D20",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 145.152792,
+      "y_mm": 84.75,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/389c21be-5283-4c4e-8cb5-62328c9bb3cf",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 144.157792,
+      "courtyard_y_mm": 84.055,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D20-1)",
+          "x_mm": 145.752792,
+          "y_mm": 85.1,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 145.502792,
+          "bbox_y_mm": 84.9,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 144.552792,
+          "y_mm": 85.1,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 144.302792,
+          "bbox_y_mm": 84.9,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 145.752792,
+          "y_mm": 84.4,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 145.502792,
+          "bbox_y_mm": 84.2,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D20-1)",
+          "x_mm": 144.552792,
+          "y_mm": 84.4,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 144.302792,
+          "bbox_y_mm": 84.2,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D6",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 89.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/63195f9e-b5ee-4a57-a1f8-287c3fea749f",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 88.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 89.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 89.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U3D+",
+          "x_mm": 150.4,
+          "y_mm": 90.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 90.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "HOST",
+      "fpid": "USB_A_PCB_traces_small",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 120.0,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b91558ca-ff4b-4259-a02d-1c028595025a",
+      "courtyard_w_mm": 12.29,
+      "courtyard_h_mm": 11.59,
+      "courtyard_local_w_mm": 11.59,
+      "courtyard_local_h_mm": 12.29,
+      "courtyard_local_dx_mm": 5.75,
+      "courtyard_local_dy_mm": -3.5208595475486404e-16,
+      "courtyard_x_mm": 143.855,
+      "courtyard_y_mm": 108.455,
+      "fab_w_mm": 12.29,
+      "fab_h_mm": 11.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J1-Pin_1)",
+          "x_mm": 153.81,
+          "y_mm": 115.15,
+          "w_mm": 8.5,
+          "h_mm": 1.5,
+          "bbox_x_mm": 153.06,
+          "bbox_y_mm": 110.9,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 8.5,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/D-",
+          "x_mm": 151.27,
+          "y_mm": 114.775,
+          "w_mm": 7.75,
+          "h_mm": 1.1,
+          "bbox_x_mm": 150.72,
+          "bbox_y_mm": 110.9,
+          "bbox_w_mm": 1.1,
+          "bbox_h_mm": 7.75,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/D+",
+          "x_mm": 148.73,
+          "y_mm": 114.775,
+          "w_mm": 7.75,
+          "h_mm": 1.1,
+          "bbox_x_mm": 148.18,
+          "bbox_y_mm": 110.9,
+          "bbox_w_mm": 1.1,
+          "bbox_h_mm": 7.75,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 146.19,
+          "y_mm": 115.15,
+          "w_mm": 8.5,
+          "h_mm": 1.5,
+          "bbox_x_mm": 145.44,
+          "bbox_y_mm": 110.9,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 8.5,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C17",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 94.95,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/13f55e82-3c7c-40b8-a54b-9ac60e170cc1",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 94.18,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 149.175,
+          "y_mm": 94.95,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 94.35,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 150.825,
+          "y_mm": 94.95,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 94.35,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D7",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 84.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/ff418aad-261e-4d53-9a54-d7a98913066e",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 83.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 85.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 85.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U4D-",
+          "x_mm": 150.4,
+          "y_mm": 84.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 84.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D14",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.6,
+      "y_mm": 91.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/5aff87c8-e1ef-4c5c-8217-b08b67c7ec29",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.155,
+      "courtyard_y_mm": 90.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 149.6,
+          "y_mm": 92.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 92.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U7D+",
+          "x_mm": 149.6,
+          "y_mm": 91.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 91.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D21",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 145.152792,
+      "y_mm": 83.35,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/38fd9280-9e5a-44e8-ab6e-155591feab1f",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 144.157792,
+      "courtyard_y_mm": 82.655,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D21-1)",
+          "x_mm": 145.752792,
+          "y_mm": 83.7,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 145.502792,
+          "bbox_y_mm": 83.5,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 144.552792,
+          "y_mm": 83.7,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 144.302792,
+          "bbox_y_mm": 83.5,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 145.752792,
+          "y_mm": 83.0,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 145.502792,
+          "bbox_y_mm": 82.8,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D21-1)",
+          "x_mm": 144.552792,
+          "y_mm": 83.0,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 144.302792,
+          "bbox_y_mm": 82.8,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J4",
+      "value": "USB3",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 153.85,
+      "y_mm": 90.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/e34bcd95-dfc7-449c-8d53-5576b5370163",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 150.525,
+      "courtyard_y_mm": 86.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 151.85,
+          "y_mm": 92.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 91.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U3D-",
+          "x_mm": 151.85,
+          "y_mm": 91.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 90.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U3D+",
+          "x_mm": 151.85,
+          "y_mm": 90.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 89.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 151.85,
+          "y_mm": 89.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 88.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 93.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 92.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 87.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 87.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D11",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.6,
+      "y_mm": 96.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/62cbd40e-7b19-436a-b1cc-2a66c64c595f",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.155,
+      "courtyard_y_mm": 95.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 149.6,
+          "y_mm": 96.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 96.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U6D-",
+          "x_mm": 149.6,
+          "y_mm": 97.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 97.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J6",
+      "value": "USB5",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 146.15,
+      "y_mm": 104.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/ef35a45d-a6bc-477d-ac69-a3ebe1bca21f",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": -1.7403277740120206e-30,
+      "courtyard_local_dy_mm": 2.842170943040401e-14,
+      "courtyard_x_mm": 142.825,
+      "courtyard_y_mm": 100.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 148.15,
+          "y_mm": 103.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 102.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U5D-",
+          "x_mm": 148.15,
+          "y_mm": 104.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 103.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U5D+",
+          "x_mm": 148.15,
+          "y_mm": 105.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 104.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 148.15,
+          "y_mm": 106.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 147.375,
+          "bbox_y_mm": 105.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 144.275,
+          "y_mm": 101.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 143.375,
+          "bbox_y_mm": 101.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 144.275,
+          "y_mm": 107.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 143.375,
+          "bbox_y_mm": 106.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C19",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 88.0,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/31d08a12-57fc-44c0-a74e-7ab342a73ef3",
+      "courtyard_w_mm": 2.59,
+      "courtyard_h_mm": 1.54,
+      "courtyard_local_w_mm": 2.59,
+      "courtyard_local_h_mm": 1.54,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 148.705,
+      "courtyard_y_mm": 87.23,
+      "fab_w_mm": 2.59,
+      "fab_h_mm": 1.54,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 149.175,
+          "y_mm": 88.0,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 148.85,
+          "bbox_y_mm": 87.4,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 150.825,
+          "y_mm": 88.0,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 150.5,
+          "bbox_y_mm": 87.4,
+          "bbox_w_mm": 0.65,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D17",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 147.152792,
+      "y_mm": 83.35,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b389e83d-2aab-4ca3-a8f9-39f772013e61",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 146.157792,
+      "courtyard_y_mm": 82.655,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D17-1)",
+          "x_mm": 147.752792,
+          "y_mm": 83.7,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 83.5,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 146.552792,
+          "y_mm": 83.7,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 83.5,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 147.752792,
+          "y_mm": 83.0,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 82.8,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D17-1)",
+          "x_mm": 146.552792,
+          "y_mm": 83.0,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 82.8,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D18",
+      "value": "USB",
+      "fpid": "Duo_LED_1.6x0.8_Kingbright_APHB1608LZGKSURKC",
+      "library": "footprints",
+      "x_mm": 147.152792,
+      "y_mm": 81.95,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/9262bd66-1d18-4a68-82d1-286fa7f231ad",
+      "courtyard_w_mm": 1.99,
+      "courtyard_h_mm": 1.39,
+      "courtyard_local_w_mm": 1.99,
+      "courtyard_local_h_mm": 1.39,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": -1.4210854715202004e-14,
+      "courtyard_x_mm": 146.157792,
+      "courtyard_y_mm": 81.255,
+      "fab_w_mm": 1.99,
+      "fab_h_mm": 1.39,
+      "pads": [
+        {
+          "number": "GA",
+          "net": "Net-(D18-1)",
+          "x_mm": 147.752792,
+          "y_mm": 82.3,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 82.1,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "GK",
+          "net": "/LC",
+          "x_mm": 146.552792,
+          "y_mm": 82.3,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 82.1,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RA",
+          "net": "/LC",
+          "x_mm": 147.752792,
+          "y_mm": 81.6,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 147.502792,
+          "bbox_y_mm": 81.4,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "RK",
+          "net": "Net-(D18-1)",
+          "x_mm": 146.552792,
+          "y_mm": 81.6,
+          "w_mm": 0.5,
+          "h_mm": 0.4,
+          "bbox_x_mm": 146.302792,
+          "bbox_y_mm": 81.4,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 150.4,
+      "y_mm": 103.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/a95536aa-fba3-495b-bdf7-3b954860fcb4",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.955,
+      "courtyard_y_mm": 102.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 150.4,
+          "y_mm": 103.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 103.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U1D+",
+          "x_mm": 150.4,
+          "y_mm": 104.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 150.1,
+          "bbox_y_mm": 104.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D12",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.6,
+      "y_mm": 98.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/3ef60ca1-6433-4358-bcfa-e55daef0a018",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.155,
+      "courtyard_y_mm": 97.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 149.6,
+          "y_mm": 99.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 99.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U6D+",
+          "x_mm": 149.6,
+          "y_mm": 98.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 98.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "H1",
+      "value": "Strap",
+      "fpid": "Plain_Hole_3mm",
+      "library": "footprints",
+      "x_mm": 150.0,
+      "y_mm": 109.25,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/8fde059f-61e9-4194-96bb-aa74f98556b2",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -150.0,
+      "courtyard_local_dy_mm": -109.25,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x_mm": 150.0,
+          "y_mm": 109.25,
+          "w_mm": 4.0,
+          "h_mm": 1.5,
+          "bbox_x_mm": 148.0,
+          "bbox_y_mm": 108.5,
+          "bbox_w_mm": 4.0,
+          "bbox_h_mm": 1.5,
+          "shape": 2,
+          "attribute": 3,
+          "drill_mm": 4.0,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J3",
+      "value": "USB2",
+      "fpid": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "library": "footprints",
+      "x_mm": 153.85,
+      "y_mm": 97.75,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/c85c3366-1a34-4da5-be9b-198b60a73557",
+      "courtyard_w_mm": 6.65,
+      "courtyard_h_mm": 7.89,
+      "courtyard_local_w_mm": 7.89,
+      "courtyard_local_h_mm": 6.65,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 150.525,
+      "courtyard_y_mm": 93.805,
+      "fab_w_mm": 6.65,
+      "fab_h_mm": 7.89,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 151.85,
+          "y_mm": 99.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 98.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U2D-",
+          "x_mm": 151.85,
+          "y_mm": 98.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 97.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/U2D+",
+          "x_mm": 151.85,
+          "y_mm": 97.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 96.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 151.85,
+          "y_mm": 96.25,
+          "w_mm": 0.6,
+          "h_mm": 1.55,
+          "bbox_x_mm": 151.075,
+          "bbox_y_mm": 95.95,
+          "bbox_w_mm": 1.55,
+          "bbox_h_mm": 0.6,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 100.55,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 99.95,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "MP",
+          "net": "GND",
+          "x_mm": 155.725,
+          "y_mm": 94.95,
+          "w_mm": 1.2,
+          "h_mm": 1.8,
+          "bbox_x_mm": 154.825,
+          "bbox_y_mm": 94.35,
+          "bbox_w_mm": 1.8,
+          "bbox_h_mm": 1.2,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D13",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.6,
+      "y_mm": 89.75,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/0b8dbfc1-102d-4031-a2eb-d5b8b6915854",
+      "courtyard_w_mm": 0.89,
+      "courtyard_h_mm": 1.59,
+      "courtyard_local_w_mm": 1.59,
+      "courtyard_local_h_mm": 0.89,
+      "courtyard_local_dx_mm": 0.0,
+      "courtyard_local_dy_mm": 0.0,
+      "courtyard_x_mm": 149.155,
+      "courtyard_y_mm": 88.955,
+      "fab_w_mm": 0.89,
+      "fab_h_mm": 1.59,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 149.6,
+          "y_mm": 89.3,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 89.1,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/U7D-",
+          "x_mm": 149.6,
+          "y_mm": 90.2,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.3,
+          "bbox_y_mm": 90.0,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C36",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 151.392893,
+      "y_mm": 88.342893,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/eb355e11-acef-419f-9fd4-c4202497464a",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -44.583082553811806,
+      "courtyard_local_dy_mm": -169.51879997368698,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.915596,
+          "y_mm": 88.82019,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 150.461081,
+          "bbox_y_mm": 88.365675,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 151.87019,
+          "y_mm": 87.865596,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 151.415675,
+          "bbox_y_mm": 87.411081,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R7",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 153.37132,
+      "y_mm": 92.343146,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/6ef91327-b5b5-43e3-97a9-8944825508c4",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 43.15343567883252,
+      "courtyard_local_dy_mm": 173.7463651442314,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D15-1)",
+          "x_mm": 153.689518,
+          "y_mm": 92.024948,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 153.387888,
+          "bbox_y_mm": 91.723318,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED1",
+          "x_mm": 153.053122,
+          "y_mm": 92.661344,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 152.751492,
+          "bbox_y_mm": 92.359714,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C32",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 142.65,
+      "y_mm": 104.6,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/573d421b-f46e-40c7-aba3-2f66d6fc1726",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 104.59999999999998,
+      "courtyard_local_dy_mm": -142.65,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 142.65,
+          "y_mm": 105.275,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 142.25,
+          "bbox_y_mm": 105.0,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 142.65,
+          "y_mm": 103.925,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 142.25,
+          "bbox_y_mm": 103.65,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D23",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 146.25,
+      "y_mm": 107.2,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/eb46341f-e89a-4d69-9dc0-8d2108464c84",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -107.20000000000002,
+      "courtyard_local_dy_mm": 146.25,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 146.25,
+          "y_mm": 106.75,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 145.95,
+          "bbox_y_mm": 106.55,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/D+",
+          "x_mm": 146.25,
+          "y_mm": 107.65,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 145.95,
+          "bbox_y_mm": 107.45,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C37",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 150.685786,
+      "y_mm": 87.635786,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/c5c4d8bd-ba2f-47c4-9fbc-272c14147ec8",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -44.58308255381183,
+      "courtyard_local_dy_mm": -168.51879966423803,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.208489,
+          "y_mm": 88.113083,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 149.753974,
+          "bbox_y_mm": 87.658568,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 151.163083,
+          "y_mm": 87.158489,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 150.708568,
+          "bbox_y_mm": 86.703974,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C11",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 154.96231,
+      "y_mm": 93.934136,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/187cbcfb-0221-4b21-a923-4cff72ab092a",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -43.153435678832565,
+      "courtyard_local_dy_mm": -175.99636477983137,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+1V8",
+          "x_mm": 154.644112,
+          "y_mm": 94.252334,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 154.342482,
+          "bbox_y_mm": 93.950704,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 155.280508,
+          "y_mm": 93.615938,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 154.978878,
+          "bbox_y_mm": 93.314308,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R13",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 147.891242,
+      "y_mm": 92.873476,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/54599c59-9925-4edb-9a39-8f27f723bd38",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.24636476826683,
+      "courtyard_local_dy_mm": 38.903435424334674,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D21-1)",
+          "x_mm": 147.573044,
+          "y_mm": 92.555278,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.271414,
+          "bbox_y_mm": 92.253648,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED7",
+          "x_mm": 148.20944,
+          "y_mm": 93.191674,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.90781,
+          "bbox_y_mm": 92.890044,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "Dialog_SLG5NT1487V",
+      "fpid": "TDFN-8_1.5x2mm_Fused-Lead_JEDEC_MO-252_W2015D",
+      "library": "footprints",
+      "x_mm": 154.9,
+      "y_mm": 105.85,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/f4af031b-38a2-4c91-852f-f908b796c84e",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 34.68358761720016,
+      "courtyard_local_dy_mm": 184.37809319439228,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "VIN",
+          "x_mm": 154.811612,
+          "y_mm": 104.877728,
+          "w_mm": 0.65,
+          "h_mm": 0.25,
+          "bbox_x_mm": 154.519302,
+          "bbox_y_mm": 104.585418,
+          "bbox_w_mm": 0.58462,
+          "bbox_h_mm": 0.58462,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "VIN",
+          "x_mm": 155.165165,
+          "y_mm": 105.231282,
+          "w_mm": 0.65,
+          "h_mm": 0.25,
+          "bbox_x_mm": 154.872855,
+          "bbox_y_mm": 104.938972,
+          "bbox_w_mm": 0.58462,
+          "bbox_h_mm": 0.58462,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "VIN",
+          "x_mm": 155.637159,
+          "y_mm": 105.819948,
+          "w_mm": 0.815,
+          "h_mm": 0.8,
+          "bbox_x_mm": 155.086715,
+          "bbox_y_mm": 105.269504,
+          "bbox_w_mm": 1.100888,
+          "bbox_h_mm": 1.100888,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "5",
+          "net": "+5V",
+          "x_mm": 154.869948,
+          "y_mm": 106.587159,
+          "w_mm": 0.815,
+          "h_mm": 0.8,
+          "bbox_x_mm": 154.319504,
+          "bbox_y_mm": 106.036715,
+          "bbox_w_mm": 1.100888,
+          "bbox_h_mm": 1.100888,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "7",
+          "net": "Net-(U2-CAP)",
+          "x_mm": 154.281282,
+          "y_mm": 106.115165,
+          "w_mm": 0.65,
+          "h_mm": 0.25,
+          "bbox_x_mm": 153.988972,
+          "bbox_y_mm": 105.822855,
+          "bbox_w_mm": 0.58462,
+          "bbox_h_mm": 0.58462,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "8",
+          "net": "GND",
+          "x_mm": 153.927728,
+          "y_mm": 105.761612,
+          "w_mm": 0.65,
+          "h_mm": 0.25,
+          "bbox_x_mm": 153.635418,
+          "bbox_y_mm": 105.469302,
+          "bbox_w_mm": 0.58462,
+          "bbox_h_mm": 0.58462,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "J9",
+      "value": "EXTGND",
+      "fpid": "1P-1.5x1.5",
+      "library": "footprints",
+      "x_mm": 157.25,
+      "y_mm": 100.25,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/0d33ce19-7282-4b4c-9053-a1ac4e8faba1",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -157.25,
+      "courtyard_local_dy_mm": -100.25,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 157.25,
+          "y_mm": 100.25,
+          "w_mm": 1.5,
+          "h_mm": 1.5,
+          "bbox_x_mm": 156.5,
+          "bbox_y_mm": 99.5,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 1.5,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "100k",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 147.360912,
+      "y_mm": 93.403806,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/94a59e24-b79a-4ab7-a653-e722a82d8663",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.24636476826686,
+      "courtyard_local_dy_mm": 38.15343554580137,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 147.042714,
+          "y_mm": 93.085608,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 146.741084,
+          "bbox_y_mm": 92.783978,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-TEST3#)",
+          "x_mm": 147.67911,
+          "y_mm": 93.722004,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.37748,
+          "bbox_y_mm": 93.420374,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C8",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 155.75,
+      "y_mm": 101.6,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/49581400-5be9-4958-b58e-7f2dc6d09c56",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -38.289832201251556,
+      "courtyard_local_dy_mm": -181.973930138358,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 155.431802,
+          "y_mm": 101.918198,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 155.130172,
+          "bbox_y_mm": 101.616568,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 156.068198,
+          "y_mm": 101.281802,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 155.766568,
+          "bbox_y_mm": 100.980172,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R11",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 148.951902,
+      "y_mm": 91.812816,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/01bc4446-2f2f-4610-83f0-090dc0167739",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.2463647682668,
+      "courtyard_local_dy_mm": 40.40343518140132,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D19-1)",
+          "x_mm": 148.633704,
+          "y_mm": 91.494618,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 148.332074,
+          "bbox_y_mm": 91.192988,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED5",
+          "x_mm": 149.2701,
+          "y_mm": 92.131014,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 148.96847,
+          "bbox_y_mm": 91.829384,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C6",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 146.05,
+      "y_mm": 102.55,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/a83a6fb4-22ef-40a8-a714-77e2663c5e01",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 30.759144981614824,
+      "courtyard_local_dy_mm": 175.78674580297573,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 146.368198,
+          "y_mm": 102.231802,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 146.066568,
+          "bbox_y_mm": 101.930172,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 145.731802,
+          "y_mm": 102.868198,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 145.430172,
+          "bbox_y_mm": 102.566568,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 144.178932,
+      "y_mm": 96.585787,
+      "rotation": 135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b75563f9-c42d-4764-aa54-e2aea659c00e",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 170.24636547537358,
+      "courtyard_local_dy_mm": -33.653435567494654,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "x_mm": 144.49713,
+          "y_mm": 96.903985,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 144.1955,
+          "bbox_y_mm": 96.602355,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 143.860734,
+          "y_mm": 96.267589,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 143.559104,
+          "bbox_y_mm": 95.965959,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "2.7k",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 147.8,
+      "y_mm": 104.3,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/d1955761-b82d-4107-89ec-31276d769b32",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 30.75914498161481,
+      "courtyard_local_dy_mm": 178.26161953712864,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1-REXT)",
+          "x_mm": 148.118198,
+          "y_mm": 103.981802,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.816568,
+          "bbox_y_mm": 103.680172,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 147.481802,
+          "y_mm": 104.618198,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.180172,
+          "bbox_y_mm": 104.316568,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "10uF 6.3V",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 148.8,
+      "y_mm": 105.3,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/6d68b773-a382-4732-a4de-1ecbaad13276",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 30.759144981614824,
+      "courtyard_local_dy_mm": 179.67583309950174,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+1V8",
+          "x_mm": 149.118198,
+          "y_mm": 104.981802,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 148.816568,
+          "bbox_y_mm": 104.680172,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 148.481802,
+          "y_mm": 105.618198,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 148.180172,
+          "bbox_y_mm": 105.316568,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D24",
+      "value": "5V",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 155.9,
+      "y_mm": 103.1,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/fa7a0ab2-8351-40c6-b850-d2496c5c6bbf",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -103.10000000000001,
+      "courtyard_local_dy_mm": 155.9,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 155.9,
+          "y_mm": 102.65,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 155.6,
+          "bbox_y_mm": 102.45,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "VIN",
+          "x_mm": 155.9,
+          "y_mm": 103.55,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 155.6,
+          "bbox_y_mm": 103.35,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "LOGO2",
+      "value": "Logo",
+      "fpid": "Creative_Commons_BY_Mask",
+      "library": "footprints",
+      "x_mm": 150.9,
+      "y_mm": 98.6,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/c201bc48-ff1f-467d-8199-1fabc49f1fc5",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -150.9,
+      "courtyard_local_dy_mm": -98.6,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": []
+    },
+    {
+      "reference": "D25",
+      "value": "5V",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 149.15,
+      "y_mm": 87.65,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/6c3712ac-fbda-45b8-bf8f-4ff3dc5c72cf",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -43.487067042972676,
+      "courtyard_local_dy_mm": -167.44288578497446,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 148.831802,
+          "y_mm": 87.968198,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 148.498959,
+          "bbox_y_mm": 87.635355,
+          "bbox_w_mm": 0.665686,
+          "bbox_h_mm": 0.665686,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "+5V",
+          "x_mm": 149.468198,
+          "y_mm": 87.331802,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 149.135355,
+          "bbox_y_mm": 86.998959,
+          "bbox_w_mm": 0.665686,
+          "bbox_h_mm": 0.665686,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R10",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 155.49264,
+      "y_mm": 94.464466,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/ab5e5150-8432-4521-8bf0-f96c41380e7d",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 43.15343567883252,
+      "courtyard_local_dy_mm": 176.74636465836466,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D18-1)",
+          "x_mm": 155.810838,
+          "y_mm": 94.146268,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 155.509208,
+          "bbox_y_mm": 93.844638,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED4",
+          "x_mm": 155.174442,
+          "y_mm": 94.782664,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 154.872812,
+          "bbox_y_mm": 94.481034,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "100k",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 144.709262,
+      "y_mm": 96.055456,
+      "rotation": 135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/f9385dc7-2299-41f0-b79b-28cc0ec47d81",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 170.2463647682668,
+      "courtyard_local_dy_mm": -34.403436153134734,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "x_mm": 145.02746,
+          "y_mm": 96.373654,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 144.72583,
+          "bbox_y_mm": 96.072024,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 144.391064,
+          "y_mm": 95.737258,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 144.089434,
+          "bbox_y_mm": 95.435628,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R8",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 153.90165,
+      "y_mm": 92.873476,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/f4fcb370-39ed-4239-bf3e-7fdd8c21cf47",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 43.15343567883252,
+      "courtyard_local_dy_mm": 174.49636502276468,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D16-1)",
+          "x_mm": 154.219848,
+          "y_mm": 92.555278,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 153.918218,
+          "bbox_y_mm": 92.253648,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED2",
+          "x_mm": 153.583452,
+          "y_mm": 93.191674,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 153.281822,
+          "bbox_y_mm": 92.890044,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C28",
+      "value": "15nF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 152.5,
+      "y_mm": 107.75,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/368f650b-6bef-476c-8ed7-42ac7db403ef",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 152.5,
+      "courtyard_local_dy_mm": 107.74999999999999,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U2-CAP)",
+          "x_mm": 152.95,
+          "y_mm": 107.75,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 152.75,
+          "bbox_y_mm": 107.5,
+          "bbox_w_mm": 0.4,
+          "bbox_h_mm": 0.5,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 152.05,
+          "y_mm": 107.75,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 151.85,
+          "bbox_y_mm": 107.5,
+          "bbox_w_mm": 0.4,
+          "bbox_h_mm": 0.5,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "10uF 6.3V",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 156.5533,
+      "y_mm": 95.525126,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/497ba736-67ba-40bf-8532-af2476f9caf5",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -43.153435678832565,
+      "courtyard_local_dy_mm": -178.24636441543134,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 156.235102,
+          "y_mm": 95.843324,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 155.933472,
+          "bbox_y_mm": 95.541694,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 156.871498,
+          "y_mm": 95.206928,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 156.569868,
+          "bbox_y_mm": 94.905298,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 148.3,
+      "y_mm": 104.8,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/f14262c6-c745-4b00-93f2-0be3097e8996",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 30.75914498161481,
+      "courtyard_local_dy_mm": 178.9687263183152,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 148.618198,
+          "y_mm": 104.481802,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 148.316568,
+          "bbox_y_mm": 104.180172,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 147.981802,
+          "y_mm": 105.118198,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.680172,
+          "bbox_y_mm": 104.816568,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C22",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 153.75,
+      "y_mm": 107.0,
+      "rotation": 135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/8bd94de0-dec5-4c18-aaf5-046e9e35223c",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 184.37809319439225,
+      "courtyard_local_dy_mm": -33.05724202047111,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 154.227297,
+          "y_mm": 107.477297,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 153.772782,
+          "bbox_y_mm": 107.022782,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 153.272703,
+          "y_mm": 106.522703,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 152.818188,
+          "bbox_y_mm": 106.068188,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C26",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 151.2,
+      "y_mm": 91.35,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/c78fc458-ceaf-46dc-b2af-6b2b5b01f08c",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 42.32034085401486,
+      "courtyard_local_dy_mm": 171.5087497767971,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 151.677297,
+          "y_mm": 90.872703,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 151.222782,
+          "bbox_y_mm": 90.418188,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 150.722703,
+          "y_mm": 91.827297,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 150.268188,
+          "bbox_y_mm": 91.372782,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "LOGO1",
+      "value": "Logo",
+      "fpid": "Creative_Commons_CC_Mask",
+      "library": "footprints",
+      "x_mm": 149.4,
+      "y_mm": 98.6,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/5a207e6d-f5a0-4f41-adf5-3554c4a712ae",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 149.4,
+      "courtyard_local_dy_mm": 98.59999999999998,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": []
+    },
+    {
+      "reference": "LOGO3",
+      "value": "Logo",
+      "fpid": "Creative_Commons_NC_Mask",
+      "library": "footprints",
+      "x_mm": 149.4,
+      "y_mm": 97.1,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/2f955473-17e1-45a5-ad91-cf50654cb72b",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -149.4,
+      "courtyard_local_dy_mm": -97.1,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": []
+    },
+    {
+      "reference": "LOGO4",
+      "value": "Logo",
+      "fpid": "Creative_Commons_SA_Mask",
+      "library": "footprints",
+      "x_mm": 150.9,
+      "y_mm": 97.1,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/056b7f6c-58d3-4590-be7f-311c8c33aea7",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -150.9,
+      "courtyard_local_dy_mm": -97.1,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": []
+    },
+    {
+      "reference": "C25",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 150.492893,
+      "y_mm": 90.642893,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/70565d78-21ca-471b-ba12-eeaf04820013",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 42.32034085401487,
+      "courtyard_local_dy_mm": 170.50874946734817,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.97019,
+          "y_mm": 90.165596,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 150.515675,
+          "bbox_y_mm": 89.711081,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 150.015596,
+          "y_mm": 91.12019,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 149.561081,
+          "bbox_y_mm": 90.665675,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "Y1",
+      "value": "12MHz 50ppm 16-20pF",
+      "fpid": "Crystal_4-SMD_2.5x2mm",
+      "library": "footprints",
+      "x_mm": 150.997487,
+      "y_mm": 105.927135,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/1de61492-6341-4da2-9183-c47c958ab453",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 31.869551529664648,
+      "courtyard_local_dy_mm": 181.67314246999047,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x_mm": 152.093503,
+          "y_mm": 105.821069,
+          "w_mm": 1.0,
+          "h_mm": 1.0,
+          "bbox_x_mm": 151.523087,
+          "bbox_y_mm": 105.250653,
+          "bbox_w_mm": 1.140832,
+          "bbox_h_mm": 1.140832,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "",
+          "net": "",
+          "x_mm": 151.103553,
+          "y_mm": 104.831119,
+          "w_mm": 1.0,
+          "h_mm": 1.0,
+          "bbox_x_mm": 150.533137,
+          "bbox_y_mm": 104.260703,
+          "bbox_w_mm": 1.140832,
+          "bbox_h_mm": 1.140832,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "",
+          "net": "",
+          "x_mm": 150.891421,
+          "y_mm": 107.023151,
+          "w_mm": 1.0,
+          "h_mm": 1.0,
+          "bbox_x_mm": 150.321005,
+          "bbox_y_mm": 106.452735,
+          "bbox_w_mm": 1.140832,
+          "bbox_h_mm": 1.140832,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "",
+          "net": "",
+          "x_mm": 149.901471,
+          "y_mm": 106.033201,
+          "w_mm": 1.0,
+          "h_mm": 1.0,
+          "bbox_x_mm": 149.331055,
+          "bbox_y_mm": 105.462785,
+          "bbox_w_mm": 1.140832,
+          "bbox_h_mm": 1.140832,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        {
+          "number": "1",
+          "net": "/XI",
+          "x_mm": 152.093503,
+          "y_mm": 105.821069,
+          "w_mm": 1.2,
+          "h_mm": 1.1,
+          "bbox_x_mm": 151.325894,
+          "bbox_y_mm": 105.05346,
+          "bbox_w_mm": 1.535218,
+          "bbox_h_mm": 1.535218,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 150.891421,
+          "y_mm": 107.023151,
+          "w_mm": 1.2,
+          "h_mm": 1.1,
+          "bbox_x_mm": 150.123812,
+          "bbox_y_mm": 106.255542,
+          "bbox_w_mm": 1.535218,
+          "bbox_h_mm": 1.535218,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/XO",
+          "x_mm": 149.901471,
+          "y_mm": 106.033201,
+          "w_mm": 1.2,
+          "h_mm": 1.1,
+          "bbox_x_mm": 149.133862,
+          "bbox_y_mm": 105.265592,
+          "bbox_w_mm": 1.535218,
+          "bbox_h_mm": 1.535218,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "x_mm": 151.103553,
+          "y_mm": 104.831119,
+          "w_mm": 1.2,
+          "h_mm": 1.1,
+          "bbox_x_mm": 150.335944,
+          "bbox_y_mm": 104.06351,
+          "bbox_w_mm": 1.535218,
+          "bbox_h_mm": 1.535218,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C34",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 152.807107,
+      "y_mm": 89.757107,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/fdbbdaf0-55d1-4569-a757-e72ef949195a",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -44.58308255381182,
+      "courtyard_local_dy_mm": -171.5188005925849,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 152.32981,
+          "y_mm": 90.234404,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 151.875295,
+          "bbox_y_mm": 89.779889,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 153.284404,
+          "y_mm": 89.27981,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 152.829889,
+          "bbox_y_mm": 88.825295,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C29",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 144.15,
+      "y_mm": 106.7,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b9f8ee6d-b065-42f9-9515-2903db2e9aed",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -106.70000000000002,
+      "courtyard_local_dy_mm": 144.15,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 144.15,
+          "y_mm": 106.025,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 143.75,
+          "bbox_y_mm": 105.75,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 144.15,
+          "y_mm": 107.375,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 143.75,
+          "bbox_y_mm": 107.1,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R12",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 148.421572,
+      "y_mm": 92.343146,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/a7aaa39b-b6e4-45a5-8875-d983de9b25dd",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.24636476826683,
+      "courtyard_local_dy_mm": 39.65343530286799,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D20-1)",
+          "x_mm": 148.103374,
+          "y_mm": 92.024948,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.801744,
+          "bbox_y_mm": 91.723318,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED6",
+          "x_mm": 148.73977,
+          "y_mm": 92.661344,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 148.43814,
+          "bbox_y_mm": 92.359714,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D22",
+      "value": "TVS",
+      "fpid": "D_0402",
+      "library": "footprints",
+      "x_mm": 147.1,
+      "y_mm": 107.2,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/5a63f629-f4e1-4e4f-9817-0ee2eda38711",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -107.20000000000002,
+      "courtyard_local_dy_mm": 147.1,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x_mm": 147.1,
+          "y_mm": 106.75,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 146.8,
+          "bbox_y_mm": 106.55,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/D-",
+          "x_mm": 147.1,
+          "y_mm": 107.65,
+          "w_mm": 0.4,
+          "h_mm": 0.6,
+          "bbox_x_mm": 146.8,
+          "bbox_y_mm": 107.45,
+          "bbox_w_mm": 0.6,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "MaxLinear_XR22417-48",
+      "fpid": "LQFP-48_7x7mm_P0.5mm",
+      "library": "footprints",
+      "x_mm": 150.75,
+      "y_mm": 98.75,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b5027a94-94dd-4a9c-b125-32a2a331e9a8",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 36.769552621700456,
+      "courtyard_local_dy_mm": 176.4231419060436,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LC",
+          "x_mm": 151.748788,
+          "y_mm": 93.862124,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 151.152297,
+          "bbox_y_mm": 93.265633,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "unconnected-(U1-TEST#{slash}SDA-Pad2)",
+          "x_mm": 152.102342,
+          "y_mm": 94.215678,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 151.505851,
+          "bbox_y_mm": 93.619187,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "/LED1",
+          "x_mm": 152.455895,
+          "y_mm": 94.569231,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 151.859404,
+          "bbox_y_mm": 93.97274,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "/LED2",
+          "x_mm": 152.809449,
+          "y_mm": 94.922785,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 152.212958,
+          "bbox_y_mm": 94.326294,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "5",
+          "net": "/LED3",
+          "x_mm": 153.163002,
+          "y_mm": 95.276338,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 152.566511,
+          "bbox_y_mm": 94.679847,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "6",
+          "net": "+1V8",
+          "x_mm": 153.516555,
+          "y_mm": 95.629891,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 152.920064,
+          "bbox_y_mm": 95.0334,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "7",
+          "net": "/LED4",
+          "x_mm": 153.870109,
+          "y_mm": 95.983445,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 153.273618,
+          "bbox_y_mm": 95.386954,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "8",
+          "net": "+5V",
+          "x_mm": 154.223662,
+          "y_mm": 96.336998,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 153.627171,
+          "bbox_y_mm": 95.740507,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "9",
+          "net": "+3.3V",
+          "x_mm": 154.577215,
+          "y_mm": 96.690551,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 153.980724,
+          "bbox_y_mm": 96.09406,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "10",
+          "net": "GND",
+          "x_mm": 154.930769,
+          "y_mm": 97.044105,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 154.334278,
+          "bbox_y_mm": 96.447614,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "11",
+          "net": "/U4D-",
+          "x_mm": 155.284322,
+          "y_mm": 97.397658,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 154.687831,
+          "bbox_y_mm": 96.801167,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "12",
+          "net": "/U4D+",
+          "x_mm": 155.637876,
+          "y_mm": 97.751212,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 155.041385,
+          "bbox_y_mm": 97.154721,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "13",
+          "net": "/U3D-",
+          "x_mm": 155.637876,
+          "y_mm": 99.748788,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 155.041385,
+          "bbox_y_mm": 99.152297,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "14",
+          "net": "/U3D+",
+          "x_mm": 155.284322,
+          "y_mm": 100.102342,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 154.687831,
+          "bbox_y_mm": 99.505851,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "15",
+          "net": "+3.3V",
+          "x_mm": 154.930769,
+          "y_mm": 100.455895,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 154.334278,
+          "bbox_y_mm": 99.859404,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "16",
+          "net": "/U2D-",
+          "x_mm": 154.577215,
+          "y_mm": 100.809449,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 153.980724,
+          "bbox_y_mm": 100.212958,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "17",
+          "net": "/U2D+",
+          "x_mm": 154.223662,
+          "y_mm": 101.163002,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 153.627171,
+          "bbox_y_mm": 100.566511,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "18",
+          "net": "/U1D-",
+          "x_mm": 153.870109,
+          "y_mm": 101.516555,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 153.273618,
+          "bbox_y_mm": 100.920064,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "19",
+          "net": "/U1D+",
+          "x_mm": 153.516555,
+          "y_mm": 101.870109,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 152.920064,
+          "bbox_y_mm": 101.273618,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "20",
+          "net": "+3.3V",
+          "x_mm": 153.163002,
+          "y_mm": 102.223662,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 152.566511,
+          "bbox_y_mm": 101.627171,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "21",
+          "net": "+1V8",
+          "x_mm": 152.809449,
+          "y_mm": 102.577215,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 152.212958,
+          "bbox_y_mm": 101.980724,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "22",
+          "net": "/XI",
+          "x_mm": 152.455895,
+          "y_mm": 102.930769,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 151.859404,
+          "bbox_y_mm": 102.334278,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "23",
+          "net": "/XO",
+          "x_mm": 152.102342,
+          "y_mm": 103.284322,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 151.505851,
+          "bbox_y_mm": 102.687831,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "24",
+          "net": "GND",
+          "x_mm": 151.748788,
+          "y_mm": 103.637876,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 151.152297,
+          "bbox_y_mm": 103.041385,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "25",
+          "net": "+1V8",
+          "x_mm": 149.751212,
+          "y_mm": 103.637876,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 149.154721,
+          "bbox_y_mm": 103.041385,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "26",
+          "net": "+3.3V",
+          "x_mm": 149.397658,
+          "y_mm": 103.284322,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 148.801167,
+          "bbox_y_mm": 102.687831,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "27",
+          "net": "Net-(U1-REXT)",
+          "x_mm": 149.044105,
+          "y_mm": 102.930769,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 148.447614,
+          "bbox_y_mm": 102.334278,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "28",
+          "net": "+1V8",
+          "x_mm": 148.690551,
+          "y_mm": 102.577215,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 148.09406,
+          "bbox_y_mm": 101.980724,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "29",
+          "net": "/D-",
+          "x_mm": 148.336998,
+          "y_mm": 102.223662,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 147.740507,
+          "bbox_y_mm": 101.627171,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "30",
+          "net": "/D+",
+          "x_mm": 147.983445,
+          "y_mm": 101.870109,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 147.386954,
+          "bbox_y_mm": 101.273618,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "31",
+          "net": "+3.3V",
+          "x_mm": 147.629891,
+          "y_mm": 101.516555,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 147.0334,
+          "bbox_y_mm": 100.920064,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "32",
+          "net": "/U5D-",
+          "x_mm": 147.276338,
+          "y_mm": 101.163002,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 146.679847,
+          "bbox_y_mm": 100.566511,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "33",
+          "net": "/U5D+",
+          "x_mm": 146.922785,
+          "y_mm": 100.809449,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 146.326294,
+          "bbox_y_mm": 100.212958,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "34",
+          "net": "/U6D-",
+          "x_mm": 146.569231,
+          "y_mm": 100.455895,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 145.97274,
+          "bbox_y_mm": 99.859404,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "35",
+          "net": "/U6D+",
+          "x_mm": 146.215678,
+          "y_mm": 100.102342,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 145.619187,
+          "bbox_y_mm": 99.505851,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "36",
+          "net": "+3.3V",
+          "x_mm": 145.862124,
+          "y_mm": 99.748788,
+          "w_mm": 1.475,
+          "h_mm": 0.3,
+          "bbox_x_mm": 145.265633,
+          "bbox_y_mm": 99.152297,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "37",
+          "net": "/U7D-",
+          "x_mm": 145.862124,
+          "y_mm": 97.751212,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 145.265633,
+          "bbox_y_mm": 97.154721,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "38",
+          "net": "/U7D+",
+          "x_mm": 146.215678,
+          "y_mm": 97.397658,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 145.619187,
+          "bbox_y_mm": 96.801167,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "39",
+          "net": "GND",
+          "x_mm": 146.569231,
+          "y_mm": 97.044105,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 145.97274,
+          "bbox_y_mm": 96.447614,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "40",
+          "net": "Net-(U1-EXT_RST#)",
+          "x_mm": 146.922785,
+          "y_mm": 96.690551,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 146.326294,
+          "bbox_y_mm": 96.09406,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "41",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "x_mm": 147.276338,
+          "y_mm": 96.336998,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 146.679847,
+          "bbox_y_mm": 95.740507,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "42",
+          "net": "+3.3V",
+          "x_mm": 147.629891,
+          "y_mm": 95.983445,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 147.0334,
+          "bbox_y_mm": 95.386954,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "43",
+          "net": "Net-(U1-TEST1#)",
+          "x_mm": 147.983445,
+          "y_mm": 95.629891,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 147.386954,
+          "bbox_y_mm": 95.0334,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "44",
+          "net": "unconnected-(U1-TEST#2{slash}DNC-Pad44)",
+          "x_mm": 148.336998,
+          "y_mm": 95.276338,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 147.740507,
+          "bbox_y_mm": 94.679847,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "45",
+          "net": "Net-(U1-TEST3#)",
+          "x_mm": 148.690551,
+          "y_mm": 94.922785,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 148.09406,
+          "bbox_y_mm": 94.326294,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "46",
+          "net": "/LED7",
+          "x_mm": 149.044105,
+          "y_mm": 94.569231,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 148.447614,
+          "bbox_y_mm": 93.97274,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "47",
+          "net": "/LED6",
+          "x_mm": 149.397658,
+          "y_mm": 94.215678,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 148.801167,
+          "bbox_y_mm": 93.619187,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "48",
+          "net": "/LED5",
+          "x_mm": 149.751212,
+          "y_mm": 93.862124,
+          "w_mm": 0.3,
+          "h_mm": 1.475,
+          "bbox_x_mm": 149.154721,
+          "bbox_y_mm": 93.265633,
+          "bbox_w_mm": 1.192982,
+          "bbox_h_mm": 1.192982,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "JP1",
+      "value": "EXTPWR",
+      "fpid": "JP-2_1.5x1.5",
+      "library": "footprints",
+      "x_mm": 157.25,
+      "y_mm": 105.9,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/2c8f6746-7e1d-4236-a2a0-cd0f5b926195",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 105.89999999999999,
+      "courtyard_local_dy_mm": -157.25,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J1-Pin_1)",
+          "x_mm": 157.3,
+          "y_mm": 106.875,
+          "w_mm": 1.5,
+          "h_mm": 1.5,
+          "bbox_x_mm": 156.55,
+          "bbox_y_mm": 105.825,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 1.8,
+          "shape": 6,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "VIN",
+          "x_mm": 157.3,
+          "y_mm": 104.925,
+          "w_mm": 1.5,
+          "h_mm": 1.5,
+          "bbox_x_mm": 156.55,
+          "bbox_y_mm": 104.175,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 1.8,
+          "shape": 6,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "10k",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 145.769922,
+      "y_mm": 94.994796,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/36b87fa0-f17a-447a-85c9-9674b9e139ce",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.24636476826686,
+      "courtyard_local_dy_mm": 35.903435910201395,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 145.451724,
+          "y_mm": 94.676598,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 145.150094,
+          "bbox_y_mm": 94.374968,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-VBUS_SENSE)",
+          "x_mm": 146.08812,
+          "y_mm": 95.312994,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 145.78649,
+          "bbox_y_mm": 95.011364,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R9",
+      "value": "470",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 154.43198,
+      "y_mm": 93.403806,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/bb38b348-7856-4022-8f7b-800878a96d0c",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 43.15343567883255,
+      "courtyard_local_dy_mm": 175.24636490129802,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D17-1)",
+          "x_mm": 154.750178,
+          "y_mm": 93.085608,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 154.448548,
+          "bbox_y_mm": 92.783978,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "/LED3",
+          "x_mm": 154.113782,
+          "y_mm": 93.722004,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 153.812152,
+          "bbox_y_mm": 93.420374,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C24",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 149.785785,
+      "y_mm": 89.935786,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/7a3dfc26-bd52-4d02-b300-35cb07182f91",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 42.32034014690808,
+      "courtyard_local_dy_mm": 169.5087484507924,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 150.263082,
+          "y_mm": 89.458489,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 149.808567,
+          "bbox_y_mm": 89.003974,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 149.308488,
+          "y_mm": 90.413083,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 148.853973,
+          "bbox_y_mm": 89.958568,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C35",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 152.1,
+      "y_mm": 89.05,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/5636ddc0-3df7-4842-92ef-1e2a390bff4b",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -44.58308255381182,
+      "courtyard_local_dy_mm": -170.51880028313593,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 151.622703,
+          "y_mm": 89.527297,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 151.168188,
+          "bbox_y_mm": 89.072782,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 152.577297,
+          "y_mm": 88.572703,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 152.122782,
+          "bbox_y_mm": 88.118188,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C38",
+      "value": "330uF 10V",
+      "fpid": "CP_Elec_6.3x11_Board_Edge_Mirrored",
+      "library": "footprints",
+      "x_mm": 155.0,
+      "y_mm": 80.0,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/bd66d73f-0f87-447e-9d5e-a5ae9d9acd9f",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 155.0,
+      "courtyard_local_dy_mm": 79.99999999999999,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 153.75,
+          "y_mm": 82.25,
+          "w_mm": 1.5,
+          "h_mm": 4.0,
+          "bbox_x_mm": 153.0,
+          "bbox_y_mm": 80.25,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 4.0,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 156.25,
+          "y_mm": 82.25,
+          "w_mm": 1.5,
+          "h_mm": 4.0,
+          "bbox_x_mm": 155.5,
+          "bbox_y_mm": 80.25,
+          "bbox_w_mm": 1.5,
+          "bbox_h_mm": 4.0,
+          "shape": 4,
+          "attribute": 2,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 144.562816,
+      "y_mm": 101.048097,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/7ffd8206-7a7b-472e-9008-1291a22e01ad",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 30.76955288632709,
+      "courtyard_local_dy_mm": 173.67314211571914,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 144.881014,
+          "y_mm": 100.729899,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 144.579384,
+          "bbox_y_mm": 100.428269,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 144.244618,
+          "y_mm": 101.366295,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 143.942988,
+          "bbox_y_mm": 101.064665,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C1",
+      "value": "1uF 10V",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 156.02297,
+      "y_mm": 94.994796,
+      "rotation": 45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/3ff6a8ea-fa56-496b-96a8-6998788543cf",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -43.15343567883254,
+      "courtyard_local_dy_mm": -177.496364536898,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 155.704772,
+          "y_mm": 95.312994,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 155.403142,
+          "bbox_y_mm": 95.011364,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 156.341168,
+          "y_mm": 94.676598,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 156.039538,
+          "bbox_y_mm": 94.374968,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 146.300252,
+      "y_mm": 94.464466,
+      "rotation": 135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/350daf5d-c172-4295-9ff6-6a3440d3010a",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 170.2463647682668,
+      "courtyard_local_dy_mm": -36.65343578873471,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 146.61845,
+          "y_mm": 94.782664,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 146.31682,
+          "bbox_y_mm": 94.481034,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 145.982054,
+          "y_mm": 94.146268,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 145.680424,
+          "bbox_y_mm": 93.844638,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C13",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 147.3,
+      "y_mm": 103.8,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/d726183d-c1a5-4f03-a363-7a68afc0229d",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 30.75914498161481,
+      "courtyard_local_dy_mm": 177.55451275594208,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+1V8",
+          "x_mm": 147.618198,
+          "y_mm": 103.481802,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 147.316568,
+          "bbox_y_mm": 103.180172,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 146.981802,
+          "y_mm": 104.118198,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 146.680172,
+          "bbox_y_mm": 103.816568,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C10",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 154.639086,
+      "y_mm": 103.346194,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/a604afad-fd22-424a-bf25-ea2a220d77d2",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -182.4231409343102,
+      "courtyard_local_dy_mm": 36.269551759869216,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 154.320888,
+          "y_mm": 103.027996,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 154.019258,
+          "bbox_y_mm": 102.726366,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 154.957284,
+          "y_mm": 103.664392,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 154.655654,
+          "bbox_y_mm": 103.362762,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C31",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 143.15,
+      "y_mm": 106.7,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/95afa59d-b92a-4c33-a2d4-de79ce643e6d",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -106.70000000000002,
+      "courtyard_local_dy_mm": 143.15,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 143.15,
+          "y_mm": 106.025,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 142.75,
+          "bbox_y_mm": 105.75,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 143.15,
+          "y_mm": 107.375,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 142.75,
+          "bbox_y_mm": 107.1,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C12",
+      "value": "0.1uF",
+      "fpid": "1005_C",
+      "library": "footprints",
+      "x_mm": 153.55,
+      "y_mm": 104.35,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/f4b72881-8f71-439b-b249-e5242efa07e4",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -104.35000000000001,
+      "courtyard_local_dy_mm": 153.55,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+1V8",
+          "x_mm": 153.55,
+          "y_mm": 103.9,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 153.3,
+          "bbox_y_mm": 103.7,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 153.55,
+          "y_mm": 104.8,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 153.3,
+          "bbox_y_mm": 104.6,
+          "bbox_w_mm": 0.5,
+          "bbox_h_mm": 0.4,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "100k",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 146.830582,
+      "y_mm": 93.934136,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/2a368dc8-42a3-4ab0-b161-7e8894a94bd2",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.2463647682668,
+      "courtyard_local_dy_mm": 37.40343566726803,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 146.512384,
+          "y_mm": 93.615938,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 146.210754,
+          "bbox_y_mm": 93.314308,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-TEST1#)",
+          "x_mm": 147.14878,
+          "y_mm": 94.252334,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 146.84715,
+          "bbox_y_mm": 93.950704,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C33",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 143.65,
+      "y_mm": 104.6,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/b50743f8-c678-4a3f-9e14-e97a9e501bb3",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 104.59999999999998,
+      "courtyard_local_dy_mm": -143.65,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 143.65,
+          "y_mm": 105.275,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 143.25,
+          "bbox_y_mm": 105.0,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 143.65,
+          "y_mm": 103.925,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 143.25,
+          "bbox_y_mm": 103.65,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C30",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 145.15,
+      "y_mm": 106.7,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/9f536388-262d-4c56-97fc-52b9949c72ae",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -106.70000000000002,
+      "courtyard_local_dy_mm": 145.15,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 145.15,
+          "y_mm": 106.025,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 144.75,
+          "bbox_y_mm": 105.75,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 145.15,
+          "y_mm": 107.375,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 144.75,
+          "bbox_y_mm": 107.1,
+          "bbox_w_mm": 0.8,
+          "bbox_h_mm": 0.55,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "100k",
+      "fpid": "R_1005_C",
+      "library": "footprints",
+      "x_mm": 145.239592,
+      "y_mm": 95.525126,
+      "rotation": -45.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/2b7ca191-e3fa-4edb-a327-9a324c38ab6a",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": -170.2463647682668,
+      "courtyard_local_dy_mm": 35.15343603166805,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x_mm": 144.921394,
+          "y_mm": 95.206928,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 144.619764,
+          "bbox_y_mm": 94.905298,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-EXT_RST#)",
+          "x_mm": 145.55779,
+          "y_mm": 95.843324,
+          "w_mm": 0.4,
+          "h_mm": 0.5,
+          "bbox_x_mm": 145.25616,
+          "bbox_y_mm": 95.541694,
+          "bbox_w_mm": 0.60326,
+          "bbox_h_mm": 0.60326,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C27",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 151.907106,
+      "y_mm": 92.057107,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/bcfebe05-b52b-436e-89fa-2d192f09407f",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 42.320340146908066,
+      "courtyard_local_dy_mm": 172.50874937913926,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 152.384403,
+          "y_mm": 91.57981,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 151.929888,
+          "bbox_y_mm": 91.125295,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 151.429809,
+          "y_mm": 92.534404,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 150.975294,
+          "bbox_y_mm": 92.079889,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C23",
+      "value": "22uF 10V",
+      "fpid": "1608_C",
+      "library": "footprints",
+      "x_mm": 149.078679,
+      "y_mm": 89.22868,
+      "rotation": -135.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/a72deb30-8040-4d18-a75f-c92c86f6a504",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 42.32034014690808,
+      "courtyard_local_dy_mm": 168.50874955555702,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "x_mm": 149.555976,
+          "y_mm": 88.751383,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 149.101461,
+          "bbox_y_mm": 88.296868,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 148.601382,
+          "y_mm": 89.705977,
+          "w_mm": 0.55,
+          "h_mm": 0.8,
+          "bbox_x_mm": 148.146867,
+          "bbox_y_mm": 89.251462,
+          "bbox_w_mm": 0.90903,
+          "bbox_h_mm": 0.90903,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C21",
+      "value": "0.1uF 100V",
+      "fpid": "2012_C",
+      "library": "footprints",
+      "x_mm": 157.25,
+      "y_mm": 102.5,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "locked": false,
+      "dnp": false,
+      "path": "/236810cf-09bb-40de-9fef-c387fe83e4f8",
+      "courtyard_w_mm": 0.0,
+      "courtyard_h_mm": 0.0,
+      "courtyard_local_w_mm": 0.0,
+      "courtyard_local_h_mm": 0.0,
+      "courtyard_local_dx_mm": 102.49999999999999,
+      "courtyard_local_dy_mm": -157.25,
+      "courtyard_x_mm": 0.0,
+      "courtyard_y_mm": 0.0,
+      "fab_w_mm": 0.0,
+      "fab_h_mm": 0.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "VIN",
+          "x_mm": 157.25,
+          "y_mm": 103.325,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 156.65,
+          "bbox_y_mm": 103.0,
+          "bbox_w_mm": 1.2,
+          "bbox_h_mm": 0.65,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x_mm": 157.25,
+          "y_mm": 101.675,
+          "w_mm": 0.65,
+          "h_mm": 1.2,
+          "bbox_x_mm": 156.65,
+          "bbox_y_mm": 101.35,
+          "bbox_w_mm": 1.2,
+          "bbox_h_mm": 0.65,
+          "shape": 4,
+          "attribute": 1,
+          "drill_mm": 0.0,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    }
+  ],
+  "tracks": [],
+  "vias": [],
+  "zones": [
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "filled": true,
+      "priority": 0
+    },
+    {
+      "net": "+5V",
+      "layer": "B.Cu",
+      "filled": true,
+      "priority": 2
+    },
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "filled": true,
+      "priority": 0
+    },
+    {
+      "net": "+5V",
+      "layer": "B.Cu",
+      "filled": true,
+      "priority": 3
+    },
+    {
+      "net": "+1V8",
+      "layer": "B.Cu",
+      "filled": true,
+      "priority": 5
+    }
+  ],
+  "net_classes": [
+    {
+      "name": "Default",
+      "clearance_mm": 0.15,
+      "track_width_mm": 0.15,
+      "via_diameter_mm": 0.5,
+      "via_drill_mm": 0.3
+    }
+  ],
+  "design_settings": {
+    "min_track_width_mm": 0.15,
+    "min_via_size_mm": 0.5,
+    "min_via_drill_mm": null,
+    "min_clearance_mm": 0.15,
+    "copper_edge_clearance_mm": 0.0,
+    "solder_mask_expansion_mm": 0.0,
+    "hole_to_hole_min_mm": 0.25,
+    "hole_clearance_mm": 0.0
+  },
+  "warnings": []
+}

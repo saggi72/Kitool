@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "module_versions": {
+    "parser": "1.0.0",
+    "pin_logic": "1.0.0",
+    "circuit": "1.0.0",
+    "graph": "1.0.0",
+    "blocks": "1.0.0",
+    "ai": "1.0.0",
+    "validation": "1.0.0",
+    "reporting": "1.0.0"
+  },
+  "created_utc": "2026-12-06T10:51:19.269624+00:00",
+  "input": {
+    "schematic": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\demos\\stickhub\\StickHub.kicad_sch",
+    "sha256": "f8a9731ce735b1b2668307a9bd77f9bfc0040cd7f1b9562b9d42ba1c7fea282f"
+  },
+  "pin_logic": null,
+  "configuration": {
+    "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\config",
+    "sha256": "40680a86fa180173d67b93b1f4817c6d968d8c0dac8cfc6dd8ed3d168e1e0acd"
+  },
+  "kicad_version": "10.0.7",
+  "ai": {
+    "enabled": false,
+    "provider": "ollama",
+    "model": "qwen2.5:7b",
+    "status": "DISABLED"
+  },
+  "analysis_status": "WARNING",
+  "outputs": [
+    "circuit_model.json",
+    "components.json",
+    "connectivity_graph.json",
+    "functional_blocks.json",
+    "power_tree.json",
+    "signal_paths.json",
+    "validation_report.json",
+    "ai_analysis.json",
+    "conflicts.json",
+    "pipeline_log.json",
+    "manifest.json",
+    "analysis_report.html"
+  ],
+  "analysis_id": "20261206T105119Z_40680a86",
+  "project": "StickHub",
+  "pipeline_status": "COMPLETED",
+  "consistency_status": "PASS",
+  "conflict_count": 0
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "category": "ROUTING",
+  "finding_count": 3,
+  "findings": [
+    {
+      "finding_id": "PCB-RTG-001-GND",
+      "rule_id": "RTG-001",
+      "category": "ROUTING",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "Net GND routes 440.8 mm.",
+      "component": "",
+      "net": "GND",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "length 440.8 mm"
+      ],
+      "rationale": "Long nets add delay and are more exposed to noise.",
+      "recommended_action": "Confirm the length is acceptable for the signal.",
+      "confidence": 0.5,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-RTG-001-VCC",
+      "rule_id": "RTG-001",
+      "category": "ROUTING",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "Net VCC routes 339.4 mm.",
+      "component": "",
+      "net": "VCC",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "length 339.4 mm"
+      ],
+      "rationale": "Long nets add delay and are more exposed to noise.",
+      "recommended_action": "Confirm the length is acceptable for the signal.",
+      "confidence": 0.5,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-RTG-005-impedance",
+      "rule_id": "RTG-005",
+      "category": "ROUTING",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Impedance not verified: no PCB stackup provided.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Impedance needs stackup and material data.",
+      "recommended_action": "Provide the stackup to verify impedance.",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "m13"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "category": "DFM",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "PCB-DFM-007-edge",
+      "rule_id": "DFM-007",
+      "category": "DFM",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "Copper-to-edge clearance not configured.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "No copper edge clearance was found.",
+      "recommended_action": "",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    }
+  ]
+}

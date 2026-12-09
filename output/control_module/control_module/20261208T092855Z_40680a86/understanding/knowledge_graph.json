@@ -1,0 +1,1245 @@
+{
+  "schema_version": 1,
+  "electrical_graph": {
+    "node_count": 50,
+    "edge_count": 54,
+    "nodes": [
+      {
+        "id": "component:C1",
+        "type": "component",
+        "reference": "C1",
+        "value": "100nF",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:C1:1",
+        "type": "pin",
+        "reference": "C1",
+        "number": "1",
+        "name": "",
+        "net": "+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:C1:2",
+        "type": "pin",
+        "reference": "C1",
+        "number": "2",
+        "name": "",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:D1",
+        "type": "component",
+        "reference": "D1",
+        "value": "STATUS",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:D1:1",
+        "type": "pin",
+        "reference": "D1",
+        "number": "1",
+        "name": "K",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:D1:2",
+        "type": "pin",
+        "reference": "D1",
+        "number": "2",
+        "name": "A",
+        "net": "/LED_A",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:D2",
+        "type": "component",
+        "reference": "D2",
+        "value": "1N4148",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:D2:1",
+        "type": "pin",
+        "reference": "D2",
+        "number": "1",
+        "name": "K",
+        "net": "/RELAY_COIL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:D2:2",
+        "type": "pin",
+        "reference": "D2",
+        "number": "2",
+        "name": "A",
+        "net": "+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:J1",
+        "type": "component",
+        "reference": "J1",
+        "value": "RELAY",
+        "block": "CONNECTOR"
+      },
+      {
+        "id": "pin:J1:1",
+        "type": "pin",
+        "reference": "J1",
+        "number": "1",
+        "name": "Pin_1",
+        "net": "/RELAY_COIL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:J1:2",
+        "type": "pin",
+        "reference": "J1",
+        "number": "2",
+        "name": "Pin_2",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:Q1",
+        "type": "component",
+        "reference": "Q1",
+        "value": "BC817",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:Q1:1",
+        "type": "pin",
+        "reference": "Q1",
+        "number": "1",
+        "name": "B",
+        "net": "/Q1_BASE",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:Q1:2",
+        "type": "pin",
+        "reference": "Q1",
+        "number": "2",
+        "name": "C",
+        "net": "/RELAY_COIL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:Q1:3",
+        "type": "pin",
+        "reference": "Q1",
+        "number": "3",
+        "name": "E",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:R1",
+        "type": "component",
+        "reference": "R1",
+        "value": "10k",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:R1:1",
+        "type": "pin",
+        "reference": "R1",
+        "number": "1",
+        "name": "",
+        "net": "+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:R1:2",
+        "type": "pin",
+        "reference": "R1",
+        "number": "2",
+        "name": "",
+        "net": "/RESET",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:R2",
+        "type": "component",
+        "reference": "R2",
+        "value": "330R",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:R2:1",
+        "type": "pin",
+        "reference": "R2",
+        "number": "1",
+        "name": "",
+        "net": "/LED_CTRL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:R2:2",
+        "type": "pin",
+        "reference": "R2",
+        "number": "2",
+        "name": "",
+        "net": "/LED_A",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:R3",
+        "type": "component",
+        "reference": "R3",
+        "value": "1k",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:R3:1",
+        "type": "pin",
+        "reference": "R3",
+        "number": "1",
+        "name": "",
+        "net": "/RELAY_CTRL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:R3:2",
+        "type": "pin",
+        "reference": "R3",
+        "number": "2",
+        "name": "",
+        "net": "/Q1_BASE",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:SW1",
+        "type": "component",
+        "reference": "SW1",
+        "value": "RESET",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:SW1:1",
+        "type": "pin",
+        "reference": "SW1",
+        "number": "1",
+        "name": "1",
+        "net": "/RESET",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:SW1:2",
+        "type": "pin",
+        "reference": "SW1",
+        "number": "2",
+        "name": "2",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "component:U1",
+        "type": "component",
+        "reference": "U1",
+        "value": "ATtiny85-20P",
+        "block": "NEEDS_REVIEW"
+      },
+      {
+        "id": "pin:U1:1",
+        "type": "pin",
+        "reference": "U1",
+        "number": "1",
+        "name": "~{RESET}/PB5",
+        "net": "/RESET",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:2",
+        "type": "pin",
+        "reference": "U1",
+        "number": "2",
+        "name": "XTAL1/PB3",
+        "net": null,
+        "status": "UNCONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:3",
+        "type": "pin",
+        "reference": "U1",
+        "number": "3",
+        "name": "XTAL2/PB4",
+        "net": null,
+        "status": "UNCONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:4",
+        "type": "pin",
+        "reference": "U1",
+        "number": "4",
+        "name": "GND",
+        "net": "GND",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:5",
+        "type": "pin",
+        "reference": "U1",
+        "number": "5",
+        "name": "AREF/PB0",
+        "net": null,
+        "status": "UNCONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:6",
+        "type": "pin",
+        "reference": "U1",
+        "number": "6",
+        "name": "PB1",
+        "net": "/LED_CTRL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:7",
+        "type": "pin",
+        "reference": "U1",
+        "number": "7",
+        "name": "PB2",
+        "net": "/RELAY_CTRL",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "pin:U1:8",
+        "type": "pin",
+        "reference": "U1",
+        "number": "8",
+        "name": "VCC",
+        "net": "+5V",
+        "status": "CONNECTED",
+        "logic": {}
+      },
+      {
+        "id": "net:1:+5V",
+        "type": "net",
+        "name": "+5V",
+        "code": "1"
+      },
+      {
+        "id": "net:2:/LED_A",
+        "type": "net",
+        "name": "/LED_A",
+        "code": "2"
+      },
+      {
+        "id": "net:3:/LED_CTRL",
+        "type": "net",
+        "name": "/LED_CTRL",
+        "code": "3"
+      },
+      {
+        "id": "net:4:/Q1_BASE",
+        "type": "net",
+        "name": "/Q1_BASE",
+        "code": "4"
+      },
+      {
+        "id": "net:5:/RELAY_COIL",
+        "type": "net",
+        "name": "/RELAY_COIL",
+        "code": "5"
+      },
+      {
+        "id": "net:6:/RELAY_CTRL",
+        "type": "net",
+        "name": "/RELAY_CTRL",
+        "code": "6"
+      },
+      {
+        "id": "net:7:/RESET",
+        "type": "net",
+        "name": "/RESET",
+        "code": "7"
+      },
+      {
+        "id": "net:8:GND",
+        "type": "net",
+        "name": "GND",
+        "code": "8"
+      },
+      {
+        "id": "net:9:unconnected-(U1-AREF/PB0-Pad5)",
+        "type": "net",
+        "name": "unconnected-(U1-AREF/PB0-Pad5)",
+        "code": "9"
+      },
+      {
+        "id": "net:10:unconnected-(U1-XTAL1/PB3-Pad2)",
+        "type": "net",
+        "name": "unconnected-(U1-XTAL1/PB3-Pad2)",
+        "code": "10"
+      },
+      {
+        "id": "net:11:unconnected-(U1-XTAL2/PB4-Pad3)",
+        "type": "net",
+        "name": "unconnected-(U1-XTAL2/PB4-Pad3)",
+        "code": "11"
+      },
+      {
+        "id": "block:NEEDS_REVIEW",
+        "type": "block",
+        "name": "NEEDS_REVIEW"
+      },
+      {
+        "id": "block:CONNECTOR",
+        "type": "block",
+        "name": "CONNECTOR"
+      }
+    ],
+    "edges": [
+      {
+        "source": "component:C1",
+        "target": "pin:C1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:C1",
+        "target": "pin:C1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D1",
+        "target": "pin:D1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D1",
+        "target": "pin:D1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D2",
+        "target": "pin:D2:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:D2",
+        "target": "pin:D2:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:J1",
+        "target": "pin:J1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:J1",
+        "target": "pin:J1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:Q1",
+        "target": "pin:Q1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:Q1",
+        "target": "pin:Q1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:Q1",
+        "target": "pin:Q1:3",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R1",
+        "target": "pin:R1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R1",
+        "target": "pin:R1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R2",
+        "target": "pin:R2:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R2",
+        "target": "pin:R2:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R3",
+        "target": "pin:R3:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:R3",
+        "target": "pin:R3:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:SW1",
+        "target": "pin:SW1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:SW1",
+        "target": "pin:SW1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:1",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:2",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:3",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:4",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:5",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:6",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:7",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "component:U1",
+        "target": "pin:U1:8",
+        "type": "HAS_PIN"
+      },
+      {
+        "source": "pin:C1:1",
+        "target": "net:1:+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D2:2",
+        "target": "net:1:+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R1:1",
+        "target": "net:1:+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:8",
+        "target": "net:1:+5V",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D1:2",
+        "target": "net:2:/LED_A",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R2:2",
+        "target": "net:2:/LED_A",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R2:1",
+        "target": "net:3:/LED_CTRL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:6",
+        "target": "net:3:/LED_CTRL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:Q1:1",
+        "target": "net:4:/Q1_BASE",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R3:2",
+        "target": "net:4:/Q1_BASE",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D2:1",
+        "target": "net:5:/RELAY_COIL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:J1:1",
+        "target": "net:5:/RELAY_COIL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:Q1:2",
+        "target": "net:5:/RELAY_COIL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R3:1",
+        "target": "net:6:/RELAY_CTRL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:7",
+        "target": "net:6:/RELAY_CTRL",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:R1:2",
+        "target": "net:7:/RESET",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:SW1:1",
+        "target": "net:7:/RESET",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:1",
+        "target": "net:7:/RESET",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:C1:2",
+        "target": "net:8:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:D1:1",
+        "target": "net:8:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:J1:2",
+        "target": "net:8:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:Q1:3",
+        "target": "net:8:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:SW1:2",
+        "target": "net:8:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:4",
+        "target": "net:8:GND",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:5",
+        "target": "net:9:unconnected-(U1-AREF/PB0-Pad5)",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:2",
+        "target": "net:10:unconnected-(U1-XTAL1/PB3-Pad2)",
+        "type": "CONNECTED_TO"
+      },
+      {
+        "source": "pin:U1:3",
+        "target": "net:11:unconnected-(U1-XTAL2/PB4-Pad3)",
+        "type": "CONNECTED_TO"
+      }
+    ]
+  },
+  "knowledge_graph": {
+    "node_count": 26,
+    "edge_count": 25,
+    "node_types": [
+      "circuit_function",
+      "engineering_rule",
+      "evidence"
+    ],
+    "edge_types": [
+      "BELONGS_TO",
+      "EVALUATED_BY",
+      "POWERED_BY",
+      "SHARES_REFERENCE_GROUND"
+    ],
+    "nodes": [
+      {
+        "id": "function:MCU_CONTROL",
+        "type": "circuit_function",
+        "function_id": "MCU_CONTROL",
+        "name": "MCU Control",
+        "category": "CONTROL",
+        "review_status": "SUGGESTED"
+      },
+      {
+        "id": "function:MOSFET_DRIVER",
+        "type": "circuit_function",
+        "function_id": "MOSFET_DRIVER",
+        "name": "MOSFET Driver",
+        "category": "DRIVER",
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "id": "function:POWER_SUPPLY",
+        "type": "circuit_function",
+        "function_id": "POWER_SUPPLY",
+        "name": "Power Supply",
+        "category": "POWER",
+        "review_status": "SUGGESTED"
+      },
+      {
+        "id": "rule:KN-PWR-001",
+        "type": "engineering_rule",
+        "rule_id": "KN-PWR-001",
+        "category": "POWER",
+        "severity": "WARNING"
+      },
+      {
+        "id": "rule:KN-MCU-002",
+        "type": "engineering_rule",
+        "rule_id": "KN-MCU-002",
+        "category": "MCU",
+        "severity": "WARNING"
+      },
+      {
+        "id": "evidence:EV-LIBRARY-C1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component C1 (100nF) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-D1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component D1 (STATUS) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-D2",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component D2 (1N4148) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-J1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component J1 (RELAY) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-Q1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component Q1 (BC817) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-R1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component R1 (10k) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-R2",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component R2 (330R) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-R3",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component R3 (1k) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-SW1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component SW1 (RESET) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-LIBRARY-U1",
+        "type": "evidence",
+        "kind": "LIBRARY",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Component U1 (ATtiny85-20P) parsed from the netlist with a library part definition."
+      },
+      {
+        "id": "evidence:EV-RULE-MCU-U1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "MCU: U1 identified as MCU by value/library text or pin structure; Pin count: 8"
+      },
+      {
+        "id": "evidence:EV-RULE-DRV-FLYBACK-D2",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "FLYBACK_DIODE: D2 is a Schottky diode near a switching load"
+      },
+      {
+        "id": "evidence:EV-RULE-DRV-BJT-Q1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "BJT: Q1 has B/C/E pin structure"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-DIST-+5V",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "POWER_DISTRIBUTION: Power net +5V feeds 4 component(s): C1, D2, R1, U1"
+      },
+      {
+        "id": "evidence:EV-RULE-PWR-CAP-C1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "POWER_CAPACITOR: C1 is a capacitor between power and ground; Power net(s): +5V"
+      },
+      {
+        "id": "evidence:EV-RULE-DEC-U1",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "DECOUPLING: Capacitor(s) between power and ground: C1"
+      },
+      {
+        "id": "evidence:EV-PARSER-U1.8",
+        "type": "evidence",
+        "kind": "PARSER",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "U1 pin 8 (VCC) is power_in on +5V"
+      },
+      {
+        "id": "evidence:EV-PARSER-GND",
+        "type": "evidence",
+        "kind": "PARSER",
+        "provenance": "LIBRARY_DERIVED",
+        "description": "Ground net GND shared by 6 components"
+      },
+      {
+        "id": "evidence:EV-RULE-GPIO_INTERFACE",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology GPIO Interface matched with status CONFIRMED"
+      },
+      {
+        "id": "evidence:EV-RULE-MCU_MINIMUM_SYSTEM",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology MCU Minimum System matched with status PARTIAL_MATCH"
+      },
+      {
+        "id": "evidence:EV-RULE-LED_DRIVER",
+        "type": "evidence",
+        "kind": "RULE",
+        "provenance": "RULE_INFERRED",
+        "description": "Topology LED Driver matched with status CONFIRMED"
+      }
+    ],
+    "edges": [
+      {
+        "source": "component:U1",
+        "target": "function:MCU_CONTROL",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-MCU-U1"
+        ]
+      },
+      {
+        "source": "component:D2",
+        "target": "function:MOSFET_DRIVER",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-DRV-FLYBACK-D2",
+          "EV-RULE-DRV-BJT-Q1"
+        ]
+      },
+      {
+        "source": "component:Q1",
+        "target": "function:MOSFET_DRIVER",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-DRV-FLYBACK-D2",
+          "EV-RULE-DRV-BJT-Q1"
+        ]
+      },
+      {
+        "source": "component:C1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-+5V",
+          "EV-RULE-PWR-CAP-C1",
+          "EV-RULE-DEC-U1"
+        ]
+      },
+      {
+        "source": "component:D2",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-+5V",
+          "EV-RULE-PWR-CAP-C1",
+          "EV-RULE-DEC-U1"
+        ]
+      },
+      {
+        "source": "component:R1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-+5V",
+          "EV-RULE-PWR-CAP-C1",
+          "EV-RULE-DEC-U1"
+        ]
+      },
+      {
+        "source": "component:U1",
+        "target": "function:POWER_SUPPLY",
+        "type": "BELONGS_TO",
+        "role": "main",
+        "evidence_ids": [
+          "EV-RULE-PWR-DIST-+5V",
+          "EV-RULE-PWR-CAP-C1",
+          "EV-RULE-DEC-U1"
+        ]
+      },
+      {
+        "source": "component:U1",
+        "target": "component:+5V",
+        "type": "POWERED_BY",
+        "via_net": "+5V",
+        "evidence_ids": [
+          "EV-PARSER-U1.8"
+        ],
+        "confidence": 0.9,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:D1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:Q1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:SW1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:C1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:J1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:Q1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:SW1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:D1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:J1",
+        "target": "component:Q1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:J1",
+        "target": "component:SW1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:J1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:Q1",
+        "target": "component:SW1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:Q1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:SW1",
+        "target": "component:U1",
+        "type": "SHARES_REFERENCE_GROUND",
+        "via_net": "GND",
+        "evidence_ids": [
+          "EV-PARSER-GND"
+        ],
+        "confidence": 0.85,
+        "status": "SUGGESTED"
+      },
+      {
+        "source": "component:U1",
+        "target": "rule:KN-PWR-001",
+        "type": "EVALUATED_BY",
+        "status": "PASS",
+        "message": "Decoupling capacitor present on the supply net."
+      },
+      {
+        "source": "component:U1",
+        "target": "rule:KN-MCU-002",
+        "type": "EVALUATED_BY",
+        "status": "PASS",
+        "message": "MCU supply connected to power and ground."
+      }
+    ]
+  },
+  "topology_matches": [
+    {
+      "topology_id": "GPIO_INTERFACE",
+      "name": "GPIO Interface",
+      "domain": "CONTROL",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_CTRL",
+        "/RELAY_CTRL",
+        "/RESET",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)",
+        "unconnected-(U1-XTAL2/PB4-Pad3)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "6 bidirectional GPIO net(s) on U1"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "MCU_MINIMUM_SYSTEM",
+      "name": "MCU Minimum System",
+      "domain": "CONTROL",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "+5V"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "clock",
+        "reset",
+        "debug"
+      ],
+      "evidence": [
+        "U1 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_A",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D1 identified as LED"
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

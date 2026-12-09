@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "failure_count": 101,
+  "failures": [
+    {
+      "net": "VCC",
+      "reason": "11 pad pair(s) could not be routed: C6.1->U9.M7, C6.1->U9.L10, C6.1->U9.L3"
+    },
+    {
+      "net": "/CLKLCA",
+      "reason": "2 pad pair(s) could not be routed: U8.16->U9.M4, U8.16->U9.L4"
+    },
+    {
+      "net": "/PC-A0",
+      "reason": "2 pad pair(s) could not be routed: U3.3->BUS1.62, U3.3->U9.M6"
+    },
+    {
+      "net": "/PC-A1",
+      "reason": "1 pad pair(s) could not be routed: U3.2->BUS1.61"
+    },
+    {
+      "net": "/PC-A10",
+      "reason": "2 pad pair(s) could not be routed: U2.11->BUS1.52, U2.11->U9.L8"
+    },
+    {
+      "net": "/PC-A2",
+      "reason": "2 pad pair(s) could not be routed: U3.4->BUS1.60, U3.4->U9.M5"
+    },
+    {
+      "net": "/PC-A3",
+      "reason": "2 pad pair(s) could not be routed: U3.5->BUS1.59, U3.5->U9.K2"
+    },
+    {
+      "net": "/PC-A4",
+      "reason": "2 pad pair(s) could not be routed: U2.17->BUS1.58, U2.17->U9.H3"
+    },
+    {
+      "net": "/PC-A5",
+      "reason": "2 pad pair(s) could not be routed: U2.2->BUS1.57, U2.2->U9.J2"
+    },
+    {
+      "net": "/PC-A6",
+      "reason": "1 pad pair(s) could not be routed: U2.15->BUS1.56"
+    },
+    {
+      "net": "/PC-A7",
+      "reason": "2 pad pair(s) could not be routed: U2.13->BUS1.55, U2.13->U9.H2"
+    },
+    {
+      "net": "/PC-A8",
+      "reason": "1 pad pair(s) could not be routed: U2.4->BUS1.54"
+    },
+    {
+      "net": "/PC-A9",
+      "reason": "1 pad pair(s) could not be routed: U2.6->BUS1.53"
+    },
+    {
+      "net": "/PC-AEN",
+      "reason": "2 pad pair(s) could not be routed: U2.1->BUS1.42, U2.1->U9.N10"
+    },
+    {
+      "net": "/PC-RD",
+      "reason": "1 pad pair(s) could not be routed: U8.14->U9.M8"
+    },
+    {
+      "net": "/PC-RST",
+      "reason": "1 pad pair(s) could not be routed: U3.9->BUS1.2"
+    },
+    {
+      "net": "/PC-WR",
+      "reason": "1 pad pair(s) could not be routed: U8.7->U9.N6"
+    },
+    {
+      "net": "/REF10",
+      "reason": "2 pad pair(s) could not be routed: JP1.2->RR1.9, JP1.2->U2.12"
+    },
+    {
+      "net": "/REF11",
+      "reason": "2 pad pair(s) could not be routed: JP1.4->RR1.8, JP1.4->U2.9"
+    },
+    {
+      "net": "/REF4",
+      "reason": "2 pad pair(s) could not be routed: JP1.14->RR1.3, JP1.14->U2.18"
+    },
+    {
+      "net": "/REF5",
+      "reason": "1 pad pair(s) could not be routed: RR1.2->U2.3"
+    },
+    {
+      "net": "/REF6",
+      "reason": "2 pad pair(s) could not be routed: JP1.10->RR1.5, JP1.10->U2.16"
+    },
+    {
+      "net": "/REF7",
+      "reason": "2 pad pair(s) could not be routed: JP1.6->RR1.7, JP1.6->U2.14"
+    },
+    {
+      "net": "/REF8",
+      "reason": "2 pad pair(s) could not be routed: JP1.12->RR1.4, JP1.12->U2.5"
+    },
+    {
+      "net": "/REF9",
+      "reason": "2 pad pair(s) could not be routed: JP1.8->RR1.6, JP1.8->U2.7"
+    },
+    {
+      "net": "/AUTOFD-",
+      "reason": "1 pad pair(s) could not be routed: P1.14->U9.C12"
+    },
+    {
+      "net": "/BIT0",
+      "reason": "1 pad pair(s) could not be routed: P1.2->U9.D12"
+    },
+    {
+      "net": "/BIT2",
+      "reason": "1 pad pair(s) could not be routed: P1.4->U9.F12"
+    },
+    {
+      "net": "/BIT5",
+      "reason": "1 pad pair(s) could not be routed: P1.7->U9.H12"
+    },
+    {
+      "net": "/BIT6",
+      "reason": "1 pad pair(s) could not be routed: P1.8->U9.J13"
+    },
+    {
+      "net": "/BIT7",
+      "reason": "1 pad pair(s) could not be routed: P1.9->U9.H11"
+    },
+    {
+      "net": "/BUST+",
+      "reason": "1 pad pair(s) could not be routed: P1.11->U9.J12"
+    },
+    {
+      "net": "/CS1-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D1",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D2",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D3",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D4",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D5",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D6",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/D7",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/DIR",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/DONE",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/ENBBUF",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/ERROR-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/INIT-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/LED1",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/LED2",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA0",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA1",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA10",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA11",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA12",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA13",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA14",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA15",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA16",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA2",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA3",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA4",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA5",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA6",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA7",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA8",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MA9",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MATCHL",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD0",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD1",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD2",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD3",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD4",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD5",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD6",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/MD7",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/OE-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-A11",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB0",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB1",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB2",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB3",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB4",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB5",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB6",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-DB7",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-IOR",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PC-IOW",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PE+",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/PROG-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/RSTL",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/SEL_LPT",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/SLCT+",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/SLCTIN-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/STROBE",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/WR-",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "/WR_REG",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(D1-A)",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(D2-A)",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(U3-Y0)",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(U3-Y1)",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(U3-Y2)",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(U3-Y3)",
+      "reason": "Not tried: time limit reached."
+    },
+    {
+      "net": "Net-(U5-CS2)",
+      "reason": "Not tried: time limit reached."
+    }
+  ]
+}

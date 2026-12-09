@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "match_count": 6,
+  "matches": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "/+5V"
+      ],
+      "inputs": [
+        "/+5V"
+      ],
+      "outputs": [
+        "/+5V"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C2 form an RC filter on /+5V"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R1",
+        "C3"
+      ],
+      "pins": [],
+      "nets": [
+        "/+5V"
+      ],
+      "inputs": [
+        "/+5V"
+      ],
+      "outputs": [
+        "/+5V"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R1 and C3 form an RC filter on /+5V"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D3"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_A",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D3 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "INPUT_PROTECTION",
+      "name": "Input Protection",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "F1",
+        "D1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "/VIN"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "Fuse(s): F1",
+        "TVS/ESD diode(s): D1"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "topology_id": "LDO",
+      "name": "LDO",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/SW"
+      ],
+      "inputs": [],
+      "outputs": [
+        "/SW"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "U1 has output pin(s) on /SW and no switching pin"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "topology_id": "OVERCURRENT_PROTECTION",
+      "name": "Overcurrent Protection",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "F1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "Fuse(s): F1",
+        "Shunt(s): none"
+      ],
+      "confidence": 0.8
+    }
+  ]
+}

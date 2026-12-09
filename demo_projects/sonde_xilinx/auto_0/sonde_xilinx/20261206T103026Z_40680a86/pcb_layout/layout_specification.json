@@ -1,0 +1,5531 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "created_utc": "2026-12-06T10:30:11.755419+00:00",
+  "kicad_version": "10.0.7",
+  "project_fingerprint": {
+    "schematic_sha256": "df67e81d8dd3d68889ce0e9e9ea2eabfa94dcc2a6b5c5159b40560864915662d",
+    "pcb_sha256": "f5ae306a0d6488df1e09fc4837bf9715dc33cd44d60ee410116e303b406c1eaa"
+  },
+  "mode": "EXISTING_PCB",
+  "component_inventory": [
+    {
+      "reference": "C1",
+      "value": "1uF",
+      "footprint_id": "Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal",
+      "library_id": "sonde_xilinx:CP",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 14.69,
+        "height_mm": 3.69,
+        "courtyard_w_mm": 14.69,
+        "courtyard_h_mm": 3.69,
+        "courtyard_offset_x_mm": 6.25,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 14.69,
+        "fab_h_mm": 3.69,
+        "pads": [
+          {
+            "number": "1",
+            "net": "VCC",
+            "x_mm": 134.62,
+            "y_mm": 76.2,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 147.12,
+            "y_mm": 76.2,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 134.62,
+      "y_mm": 76.2,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf82c6",
+      "connected_nets": [
+        "VCC",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "POWER_DISTRIBUTION",
+      "allowed_zones": [
+        "POWER_DISTRIBUTION"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone POWER_DISTRIBUTION from functional block POWER_DISTRIBUTION",
+        "zone POWER_DISTRIBUTION from circuit role POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "100pF",
+      "footprint_id": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "C_Disc_D5.1mm_W3.2mm_P5.00mm",
+        "library": "sonde-xilinx",
+        "width_mm": 7.19,
+        "height_mm": 3.79,
+        "courtyard_w_mm": 7.19,
+        "courtyard_h_mm": 3.79,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 1.5308084989341916e-16,
+        "fab_w_mm": 3.79,
+        "fab_h_mm": 7.19,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1B-O)",
+            "x_mm": 140.97,
+            "y_mm": 102.87,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 140.97,
+            "y_mm": 107.87,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 140.97,
+      "y_mm": 102.87,
+      "rotation": -90.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d528085",
+      "connected_nets": [
+        "Net-(U1B-O)",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "100pF",
+      "footprint_id": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "C_Disc_D5.1mm_W3.2mm_P5.00mm",
+        "library": "sonde-xilinx",
+        "width_mm": 7.19,
+        "height_mm": 3.79,
+        "courtyard_w_mm": 7.19,
+        "courtyard_h_mm": 3.79,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 7.19,
+        "fab_h_mm": 3.79,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1A-O)",
+            "x_mm": 151.13,
+            "y_mm": 69.85,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 156.13,
+            "y_mm": 69.85,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 151.13,
+      "y_mm": 69.85,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d528084",
+      "connected_nets": [
+        "Net-(U1A-O)",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "100pF",
+      "footprint_id": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "C_Disc_D5.1mm_W3.2mm_P5.00mm",
+        "library": "sonde-xilinx",
+        "width_mm": 7.19,
+        "height_mm": 3.79,
+        "courtyard_w_mm": 7.19,
+        "courtyard_h_mm": 3.79,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 1.5308084989341916e-16,
+        "fab_w_mm": 3.79,
+        "fab_h_mm": 7.19,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1D-O)",
+            "x_mm": 149.0,
+            "y_mm": 102.87,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 149.0,
+            "y_mm": 107.87,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 149.0,
+      "y_mm": 102.87,
+      "rotation": -90.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf81a7",
+      "connected_nets": [
+        "Net-(U1D-O)",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "100pF",
+      "footprint_id": "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm",
+      "library_id": "sonde_xilinx:C",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "C_Disc_D5.1mm_W3.2mm_P5.00mm",
+        "library": "sonde-xilinx",
+        "width_mm": 7.19,
+        "height_mm": 3.79,
+        "courtyard_w_mm": 7.19,
+        "courtyard_h_mm": 3.79,
+        "courtyard_offset_x_mm": 2.5,
+        "courtyard_offset_y_mm": 1.5308084989341916e-16,
+        "fab_w_mm": 3.79,
+        "fab_h_mm": 7.19,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1C-O)",
+            "x_mm": 145.0,
+            "y_mm": 102.87,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 145.0,
+            "y_mm": 107.87,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 145.0,
+      "y_mm": 102.87,
+      "rotation": -90.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d528086",
+      "connected_nets": [
+        "Net-(U1C-O)",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "BAT46",
+      "footprint_id": "Diode_THT:D_A-405_P7.62mm_Horizontal",
+      "library_id": "sonde_xilinx:DIODESCH",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "D_A-405_P7.62mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 10.01,
+        "height_mm": 3.29,
+        "courtyard_w_mm": 10.01,
+        "courtyard_h_mm": 3.29,
+        "courtyard_offset_x_mm": 3.8100000000000023,
+        "courtyard_offset_y_mm": -4.665904304751418e-16,
+        "fab_w_mm": 10.01,
+        "fab_h_mm": 3.29,
+        "pads": [
+          {
+            "number": "1",
+            "net": "VCC",
+            "x_mm": 134.62,
+            "y_mm": 72.39,
+            "w_mm": 1.8,
+            "h_mm": 1.8,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "Net-(D1-K)",
+            "x_mm": 127.0,
+            "y_mm": 72.39,
+            "w_mm": 1.8,
+            "h_mm": 1.8,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 134.62,
+      "y_mm": 72.39,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf815e",
+      "connected_nets": [
+        "VCC",
+        "Net-(D1-K)"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "PROTECTION",
+      "allowed_zones": [
+        "PROTECTION"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone PROTECTION from functional block INPUT_PROTECTION",
+        "zone PROTECTION from circuit role PROTECTION_REVERSE_POLARITY"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "BAT46",
+      "footprint_id": "Diode_THT:D_A-405_P7.62mm_Horizontal",
+      "library_id": "sonde_xilinx:DIODESCH",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "D_A-405_P7.62mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 10.01,
+        "height_mm": 3.29,
+        "courtyard_w_mm": 10.01,
+        "courtyard_h_mm": 3.29,
+        "courtyard_offset_x_mm": 3.8100000000000023,
+        "courtyard_offset_y_mm": -4.665904304751418e-16,
+        "fab_w_mm": 10.01,
+        "fab_h_mm": 3.29,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/PWR_3,3-5V",
+            "x_mm": 160.02,
+            "y_mm": 78.74,
+            "w_mm": 1.8,
+            "h_mm": 1.8,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "VCC",
+            "x_mm": 152.4,
+            "y_mm": 78.74,
+            "w_mm": 1.8,
+            "h_mm": 1.8,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 160.02,
+      "y_mm": 78.74,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf8176",
+      "connected_nets": [
+        "/PWR_3,3-5V",
+        "VCC"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "PROTECTION",
+      "allowed_zones": [
+        "PROTECTION"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone PROTECTION from functional block INPUT_PROTECTION",
+        "zone PROTECTION from circuit role PROTECTION_REVERSE_POLARITY"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "DB25MALE",
+      "footprint_id": "Connector_Dsub:DSUB-25_Male_EdgeMount_P2.77mm",
+      "library_id": "sonde_xilinx:DB25",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "DSUB-25_Male_EdgeMount_P2.77mm",
+        "library": "sonde-xilinx",
+        "width_mm": 54.19,
+        "height_mm": 18.53,
+        "courtyard_w_mm": 54.19,
+        "courtyard_h_mm": 18.53,
+        "courtyard_offset_x_mm": -4.2678940950285255e-16,
+        "courtyard_offset_y_mm": 6.969999999999999,
+        "fab_w_mm": 18.53,
+        "fab_h_mm": 54.19,
+        "pads": [
+          {
+            "number": "1",
+            "net": "unconnected-(J1-Pad1)",
+            "x_mm": 105.5116,
+            "y_mm": 72.4832,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "/TDI-DIN-D0",
+            "x_mm": 105.5116,
+            "y_mm": 75.2532,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "3",
+            "net": "/CLK-D1",
+            "x_mm": 105.5116,
+            "y_mm": 78.0232,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "4",
+            "net": "/TMS-PROG-D2",
+            "x_mm": 105.5116,
+            "y_mm": 80.7932,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "5",
+            "net": "/CTRL-D3",
+            "x_mm": 105.5116,
+            "y_mm": 83.5632,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "6",
+            "net": "/TD0-PROG-D4",
+            "x_mm": 105.5116,
+            "y_mm": 86.3332,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "7",
+            "net": "unconnected-(J1-Pad7)",
+            "x_mm": 105.5116,
+            "y_mm": 89.1032,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "8",
+            "net": "Net-(J1-Pad11)",
+            "x_mm": 105.5116,
+            "y_mm": 91.8732,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "9",
+            "net": "unconnected-(J1-Pad9)",
+            "x_mm": 105.5116,
+            "y_mm": 94.6432,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "10",
+            "net": "unconnected-(J1-Pad10)",
+            "x_mm": 105.5116,
+            "y_mm": 97.4132,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "11",
+            "net": "Net-(J1-Pad11)",
+            "x_mm": 105.5116,
+            "y_mm": 100.1832,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "12",
+            "net": "Net-(J1-Pad11)",
+            "x_mm": 105.5116,
+            "y_mm": 102.9532,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "13",
+            "net": "/DONE-SELECT*",
+            "x_mm": 105.5116,
+            "y_mm": 105.7232,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "14",
+            "net": "unconnected-(J1-P14-Pad14)",
+            "x_mm": 105.5116,
+            "y_mm": 73.8682,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "15",
+            "net": "/VCC_SENSE-ERROR*",
+            "x_mm": 105.5116,
+            "y_mm": 76.6382,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "16",
+            "net": "unconnected-(J1-P16-Pad16)",
+            "x_mm": 105.5116,
+            "y_mm": 79.4082,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "17",
+            "net": "unconnected-(J1-P17-Pad17)",
+            "x_mm": 105.5116,
+            "y_mm": 82.1782,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "18",
+            "net": "unconnected-(J1-P18-Pad18)",
+            "x_mm": 105.5116,
+            "y_mm": 84.9482,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "19",
+            "net": "unconnected-(J1-P19-Pad19)",
+            "x_mm": 105.5116,
+            "y_mm": 87.7182,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "20",
+            "net": "GND",
+            "x_mm": 105.5116,
+            "y_mm": 90.4882,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "21",
+            "net": "unconnected-(J1-P21-Pad21)",
+            "x_mm": 105.5116,
+            "y_mm": 93.2582,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "22",
+            "net": "unconnected-(J1-P22-Pad22)",
+            "x_mm": 105.5116,
+            "y_mm": 96.0282,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "23",
+            "net": "unconnected-(J1-P23-Pad23)",
+            "x_mm": 105.5116,
+            "y_mm": 98.7982,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "24",
+            "net": "unconnected-(J1-P24-Pad24)",
+            "x_mm": 105.5116,
+            "y_mm": 101.5682,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "25",
+            "net": "GND",
+            "x_mm": 105.5116,
+            "y_mm": 104.3382,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 105.5116,
+      "y_mm": 89.1032,
+      "rotation": -90.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7d04",
+      "connected_nets": [
+        "/TDI-DIN-D0",
+        "/CLK-D1",
+        "/TMS-PROG-D2",
+        "/CTRL-D3",
+        "/TD0-PROG-D4",
+        "Net-(J1-Pad11)",
+        "/DONE-SELECT*",
+        "/VCC_SENSE-ERROR*",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "CONNECTOR_INTERFACE",
+      "allowed_zones": [
+        "CONNECTOR_INTERFACE"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone CONNECTOR_INTERFACE from functional block OUTPUT_CONNECTOR",
+        "zone CONNECTOR_INTERFACE from circuit role CONNECTOR"
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "DB9MALE",
+      "footprint_id": "Connector_Dsub:DSUB-9_Male_EdgeMount_P2.77mm",
+      "library_id": "sonde_xilinx:DB9",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "DSUB-9_Male_EdgeMount_P2.77mm",
+        "library": "sonde-xilinx",
+        "width_mm": 0.0,
+        "height_mm": 0.0,
+        "courtyard_w_mm": 0.0,
+        "courtyard_h_mm": 0.0,
+        "courtyard_offset_x_mm": -90.11920000000002,
+        "courtyard_offset_y_mm": 181.61,
+        "fab_w_mm": 0.0,
+        "fab_h_mm": 0.0,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/PWR_3,3-5V",
+            "x_mm": 181.61,
+            "y_mm": 84.5792,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "/TD0-DONE",
+            "x_mm": 181.61,
+            "y_mm": 87.3492,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "3",
+            "net": "/TDI-DIN",
+            "x_mm": 181.61,
+            "y_mm": 90.1192,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "4",
+            "net": "/TCK-CCLK",
+            "x_mm": 181.61,
+            "y_mm": 92.8892,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "5",
+            "net": "/TMS-PROG",
+            "x_mm": 181.61,
+            "y_mm": 95.6592,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "6",
+            "net": "GND",
+            "x_mm": 181.61,
+            "y_mm": 85.9642,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "7",
+            "net": "GND",
+            "x_mm": 181.61,
+            "y_mm": 88.7342,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "8",
+            "net": "GND",
+            "x_mm": 181.61,
+            "y_mm": 91.5042,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "9",
+            "net": "GND",
+            "x_mm": 181.61,
+            "y_mm": 94.2742,
+            "w_mm": 1.8467,
+            "h_mm": 3.48,
+            "pad_type": "1",
+            "shape": "1"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 181.61,
+      "y_mm": 90.1192,
+      "rotation": -90.0,
+      "side": "BACK",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ecde5c8",
+      "connected_nets": [
+        "/PWR_3,3-5V",
+        "/TD0-DONE",
+        "/TDI-DIN",
+        "/TCK-CCLK",
+        "/TMS-PROG",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "CONNECTOR_INTERFACE",
+      "allowed_zones": [
+        "CONNECTOR_INTERFACE"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone CONNECTOR_INTERFACE from functional block OUTPUT_CONNECTOR",
+        "zone CONNECTOR_INTERFACE from circuit role CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "CONN_6",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "library_id": "sonde_xilinx:CONN_6",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "PinHeader_1x06_P2.54mm_Vertical",
+        "library": "sonde-xilinx",
+        "width_mm": 3.69,
+        "height_mm": 16.39,
+        "courtyard_w_mm": 3.69,
+        "courtyard_h_mm": 16.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 6.349999999999994,
+        "fab_w_mm": 3.69,
+        "fab_h_mm": 16.39,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/PWR_3,3-5V",
+            "x_mm": 169.672,
+            "y_mm": 80.137,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 169.672,
+            "y_mm": 82.677,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "3",
+            "net": "/TD0-DONE",
+            "x_mm": 169.672,
+            "y_mm": 85.217,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "4",
+            "net": "/TDI-DIN",
+            "x_mm": 169.672,
+            "y_mm": 87.757,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "5",
+            "net": "/TCK-CCLK",
+            "x_mm": 169.672,
+            "y_mm": 90.297,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "6",
+            "net": "/TMS-PROG",
+            "x_mm": 169.672,
+            "y_mm": 92.837,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 169.672,
+      "y_mm": 80.137,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf830c",
+      "connected_nets": [
+        "/PWR_3,3-5V",
+        "GND",
+        "/TD0-DONE",
+        "/TDI-DIN",
+        "/TCK-CCLK",
+        "/TMS-PROG"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "CONNECTOR_INTERFACE",
+      "allowed_zones": [
+        "CONNECTOR_INTERFACE"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone CONNECTOR_INTERFACE from functional block OUTPUT_CONNECTOR",
+        "zone CONNECTOR_INTERFACE from circuit role CONNECTOR"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -6.221205739668552e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(D1-K)",
+            "x_mm": 121.92,
+            "y_mm": 73.8632,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/VCC_SENSE-ERROR*",
+            "x_mm": 111.76,
+            "y_mm": 73.8632,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.92,
+      "y_mm": 73.8632,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7d16",
+      "connected_nets": [
+        "Net-(D1-K)",
+        "/VCC_SENSE-ERROR*"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "5,1K",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.0800000000000125,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "VCC",
+            "x_mm": 137.16,
+            "y_mm": 72.39,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1A-O)",
+            "x_mm": 147.32,
+            "y_mm": 72.39,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 137.16,
+      "y_mm": 72.39,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf8187",
+      "connected_nets": [
+        "VCC",
+        "Net-(U1A-O)"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "47",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -6.221205739668552e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U2A-O)",
+            "x_mm": 121.92,
+            "y_mm": 104.14,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/DONE-SELECT*",
+            "x_mm": 111.76,
+            "y_mm": 104.14,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.92,
+      "y_mm": 104.14,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7d22",
+      "connected_nets": [
+        "Net-(U2A-O)",
+        "/DONE-SELECT*"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "1K",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.0800000000000125,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "VCC",
+            "x_mm": 151.13,
+            "y_mm": 73.66,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 161.29,
+            "y_mm": 73.66,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 151.13,
+      "y_mm": 73.66,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf818e",
+      "connected_nets": [
+        "VCC",
+        "GND"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -1.483297528916886e-14,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1A-E)",
+            "x_mm": 121.9327,
+            "y_mm": 83.82,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/TD0-PROG-D4",
+            "x_mm": 111.7727,
+            "y_mm": 83.82,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.9327,
+      "y_mm": 83.82,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7d26",
+      "connected_nets": [
+        "Net-(U1A-E)",
+        "/TD0-PROG-D4"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R7",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -1.483297528916886e-14,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1B-D)",
+            "x_mm": 121.92,
+            "y_mm": 92.71,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/TDI-DIN-D0",
+            "x_mm": 111.76,
+            "y_mm": 92.71,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.92,
+      "y_mm": 92.71,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d52807f",
+      "connected_nets": [
+        "Net-(U1B-D)",
+        "/TDI-DIN-D0"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R8",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -6.221205739668552e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1B-E)",
+            "x_mm": 121.92,
+            "y_mm": 87.63,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/CTRL-D3",
+            "x_mm": 111.76,
+            "y_mm": 87.63,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.92,
+      "y_mm": 87.63,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d528080",
+      "connected_nets": [
+        "Net-(U1B-E)",
+        "/CTRL-D3"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R9",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -6.221205739668552e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1D-D)",
+            "x_mm": 121.92,
+            "y_mm": 80.518,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/TMS-PROG-D2",
+            "x_mm": 111.76,
+            "y_mm": 80.518,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.92,
+      "y_mm": 80.518,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7d33",
+      "connected_nets": [
+        "Net-(U1D-D)",
+        "/TMS-PROG-D2"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R10",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999998,
+        "courtyard_offset_y_mm": -1.483297528916886e-14,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1C-D)",
+            "x_mm": 121.92,
+            "y_mm": 77.216,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "/CLK-D1",
+            "x_mm": 111.76,
+            "y_mm": 77.216,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 121.92,
+      "y_mm": 77.216,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7d31",
+      "connected_nets": [
+        "Net-(U1C-D)",
+        "/CLK-D1"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "R11",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999984,
+        "courtyard_offset_y_mm": -6.221205739668535e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/TDI-DIN",
+            "x_mm": 162.56,
+            "y_mm": 93.98,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1B-O)",
+            "x_mm": 152.4,
+            "y_mm": 93.98,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 162.56,
+      "y_mm": 93.98,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d527316",
+      "connected_nets": [
+        "/TDI-DIN",
+        "Net-(U1B-O)"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R12",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999984,
+        "courtyard_offset_y_mm": -6.221205739668535e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/TCK-CCLK",
+            "x_mm": 162.56,
+            "y_mm": 99.06,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1C-O)",
+            "x_mm": 152.4,
+            "y_mm": 99.06,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 162.56,
+      "y_mm": 99.06,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d528083",
+      "connected_nets": [
+        "/TCK-CCLK",
+        "Net-(U1C-O)"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R13",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999984,
+        "courtyard_offset_y_mm": -6.221205739668535e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/TMS-PROG",
+            "x_mm": 162.56,
+            "y_mm": 105.41,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1D-O)",
+            "x_mm": 152.4,
+            "y_mm": 105.41,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 162.56,
+      "y_mm": 105.41,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00004d528082",
+      "connected_nets": [
+        "/TMS-PROG",
+        "Net-(U1D-O)"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R14",
+      "value": "100",
+      "footprint_id": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "library_id": "sonde_xilinx:R",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+        "library": "sonde-xilinx",
+        "width_mm": 12.35,
+        "height_mm": 3.09,
+        "courtyard_w_mm": 12.35,
+        "courtyard_h_mm": 3.09,
+        "courtyard_offset_x_mm": 5.079999999999984,
+        "courtyard_offset_y_mm": -6.221205739668535e-16,
+        "fab_w_mm": 12.35,
+        "fab_h_mm": 3.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/TD0-DONE",
+            "x_mm": 162.56,
+            "y_mm": 88.9,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1A-O)",
+            "x_mm": 152.4,
+            "y_mm": 88.9,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 162.56,
+      "y_mm": 88.9,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf819b",
+      "connected_nets": [
+        "/TD0-DONE",
+        "Net-(U1A-O)"
+      ],
+      "power_pins": [],
+      "ground_pins": [],
+      "signal_pins": [],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "ANALOG_SENSOR",
+      "allowed_zones": [
+        "ANALOG_SENSOR"
+      ],
+      "zone_role": "PRIMARY_ZONE",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "zone ANALOG_SENSOR from functional block SIGNAL_CONDITIONING",
+        "zone ANALOG_SENSOR from circuit role SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "74LS125",
+      "footprint_id": "Package_DIP:DIP-14_W7.62mm_LongPads",
+      "library_id": "74LS125_1",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "DIP-14_W7.62mm_LongPads",
+        "library": "sonde-xilinx",
+        "width_mm": 10.64,
+        "height_mm": 18.44,
+        "courtyard_w_mm": 10.64,
+        "courtyard_h_mm": 18.44,
+        "courtyard_offset_x_mm": 3.8249999999999886,
+        "courtyard_offset_y_mm": 7.625,
+        "fab_w_mm": 10.64,
+        "fab_h_mm": 18.44,
+        "pads": [
+          {
+            "number": "1",
+            "net": "Net-(U1A-E)",
+            "x_mm": 127.0,
+            "y_mm": 82.55,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 127.0,
+            "y_mm": 85.09,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "3",
+            "net": "Net-(U1A-O)",
+            "x_mm": 127.0,
+            "y_mm": 87.63,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "4",
+            "net": "Net-(U1B-E)",
+            "x_mm": 127.0,
+            "y_mm": 90.17,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "5",
+            "net": "Net-(U1B-D)",
+            "x_mm": 127.0,
+            "y_mm": 92.71,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "6",
+            "net": "Net-(U1B-O)",
+            "x_mm": 127.0,
+            "y_mm": 95.25,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "7",
+            "net": "GND",
+            "x_mm": 127.0,
+            "y_mm": 97.79,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "8",
+            "net": "Net-(U1C-O)",
+            "x_mm": 134.62,
+            "y_mm": 97.79,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "9",
+            "net": "Net-(U1C-D)",
+            "x_mm": 134.62,
+            "y_mm": 95.25,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "10",
+            "net": "Net-(U1B-E)",
+            "x_mm": 134.62,
+            "y_mm": 92.71,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "11",
+            "net": "Net-(U1D-O)",
+            "x_mm": 134.62,
+            "y_mm": 90.17,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "12",
+            "net": "Net-(U1D-D)",
+            "x_mm": 134.62,
+            "y_mm": 87.63,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "13",
+            "net": "Net-(U1B-E)",
+            "x_mm": 134.62,
+            "y_mm": 85.09,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "14",
+            "net": "VCC",
+            "x_mm": 134.62,
+            "y_mm": 82.55,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 127.0,
+      "y_mm": 82.55,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7dad",
+      "connected_nets": [
+        "Net-(U1A-E)",
+        "GND",
+        "Net-(U1A-O)",
+        "Net-(U1B-E)",
+        "Net-(U1B-D)",
+        "Net-(U1B-O)",
+        "Net-(U1C-O)",
+        "Net-(U1C-D)",
+        "Net-(U1D-O)",
+        "Net-(U1D-D)",
+        "VCC"
+      ],
+      "power_pins": [
+        "7",
+        "14"
+      ],
+      "ground_pins": [],
+      "signal_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "74LS125",
+      "footprint_id": "Package_DIP:DIP-14_W7.62mm_LongPads",
+      "library_id": "74LS125_2",
+      "datasheet": "",
+      "category": "",
+      "functional_roles": [],
+      "functional_blocks": [],
+      "footprint": {
+        "fpid": "DIP-14_W7.62mm_LongPads",
+        "library": "sonde-xilinx",
+        "width_mm": 10.64,
+        "height_mm": 18.44,
+        "courtyard_w_mm": 10.64,
+        "courtyard_h_mm": 18.44,
+        "courtyard_offset_x_mm": 3.8249999999999886,
+        "courtyard_offset_y_mm": 7.625,
+        "fab_w_mm": 10.64,
+        "fab_h_mm": 18.44,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 140.97,
+            "y_mm": 82.55,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "Net-(U1A-O)",
+            "x_mm": 140.97,
+            "y_mm": 85.09,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "3",
+            "net": "Net-(U2A-O)",
+            "x_mm": 140.97,
+            "y_mm": 87.63,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 140.97,
+            "y_mm": 90.17,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "5",
+            "net": "GND",
+            "x_mm": 140.97,
+            "y_mm": 92.71,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "6",
+            "net": "unconnected-(U2B-O-Pad6)",
+            "x_mm": 140.97,
+            "y_mm": 95.25,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "7",
+            "net": "GND",
+            "x_mm": 140.97,
+            "y_mm": 97.79,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "8",
+            "net": "unconnected-(U2C-O-Pad8)",
+            "x_mm": 148.59,
+            "y_mm": 97.79,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "9",
+            "net": "GND",
+            "x_mm": 148.59,
+            "y_mm": 95.25,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "10",
+            "net": "GND",
+            "x_mm": 148.59,
+            "y_mm": 92.71,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "11",
+            "net": "unconnected-(U2D-O-Pad11)",
+            "x_mm": 148.59,
+            "y_mm": 90.17,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "12",
+            "net": "GND",
+            "x_mm": 148.59,
+            "y_mm": 87.63,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "13",
+            "net": "GND",
+            "x_mm": 148.59,
+            "y_mm": 85.09,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          },
+          {
+            "number": "14",
+            "net": "VCC",
+            "x_mm": 148.59,
+            "y_mm": 82.55,
+            "w_mm": 2.4,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "2"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      },
+      "x_mm": 140.97,
+      "y_mm": 82.55,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "placed": true,
+      "schematic_uuid": "00000000-0000-0000-0000-00003ebf7edd",
+      "connected_nets": [
+        "GND",
+        "Net-(U1A-O)",
+        "Net-(U2A-O)",
+        "VCC"
+      ],
+      "power_pins": [
+        "7",
+        "14"
+      ],
+      "ground_pins": [],
+      "signal_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "high_current_pins": [],
+      "differential_pairs": [],
+      "sensitive_analog_pins": [],
+      "switching_pins": [],
+      "placement_priority": 0,
+      "priority_category": "",
+      "preferred_zone": "",
+      "allowed_zones": [],
+      "zone_role": "NEEDS_REVIEW",
+      "preferred_orientation": null,
+      "allowed_orientations": [],
+      "fixed": false,
+      "keepout": false,
+      "thermal_consideration": "",
+      "status": "VERIFIED",
+      "evidence": [
+        "No functional block or role maps to a zone"
+      ]
+    }
+  ],
+  "board_geometry": {
+    "width_mm": 80.6,
+    "height_mm": 43.38,
+    "origin_x_mm": 103.2,
+    "origin_y_mm": 67.21,
+    "thickness_mm": 1.6,
+    "copper_layers": 2,
+    "outline_available": true,
+    "edge_clearance_mm": 0.5,
+    "area_mm2": 3496.43,
+    "mounting_holes": [],
+    "keepouts": [],
+    "connectors": [
+      {
+        "reference": "J1",
+        "preferred_edge": "UNDEFINED",
+        "allowed_edges": [
+          "LEFT",
+          "RIGHT",
+          "TOP",
+          "BOTTOM"
+        ],
+        "orientation": -90.0,
+        "entry_direction": "",
+        "mechanical_clearance_mm": null,
+        "pin_access": "",
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "reference": "J2",
+        "preferred_edge": "UNDEFINED",
+        "allowed_edges": [
+          "LEFT",
+          "RIGHT",
+          "TOP",
+          "BOTTOM"
+        ],
+        "orientation": -90.0,
+        "entry_direction": "",
+        "mechanical_clearance_mm": null,
+        "pin_access": "",
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "reference": "P1",
+        "preferred_edge": "UNDEFINED",
+        "allowed_edges": [
+          "LEFT",
+          "RIGHT",
+          "TOP",
+          "BOTTOM"
+        ],
+        "orientation": 0.0,
+        "entry_direction": "",
+        "mechanical_clearance_mm": null,
+        "pin_access": "",
+        "status": "NEEDS_REVIEW"
+      }
+    ],
+    "status": "VERIFIED",
+    "source": "pcbnew"
+  },
+  "zones": [
+    {
+      "zone_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "priority": 3,
+      "components": [
+        "C1",
+        "C1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "PROTECTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C1: functional block POWER_DISTRIBUTION",
+        "C1: circuit role POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "ANALOG_SENSOR",
+      "name": "Analog / Sensor",
+      "priority": 6,
+      "components": [
+        "C2",
+        "C2",
+        "C3",
+        "C3",
+        "C4",
+        "C4",
+        "C5",
+        "C5",
+        "R11",
+        "R11",
+        "R12",
+        "R12",
+        "R13",
+        "R13",
+        "R14",
+        "R14",
+        "R2",
+        "R2"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "CONNECTOR_INTERFACE",
+        "POWER_DISTRIBUTION",
+        "PROTECTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C2: functional block SIGNAL_CONDITIONING",
+        "C2: circuit role SIGNAL_CONDITIONING",
+        "C3: functional block SIGNAL_CONDITIONING",
+        "C3: circuit role SIGNAL_CONDITIONING",
+        "C4: functional block SIGNAL_CONDITIONING",
+        "C4: circuit role SIGNAL_CONDITIONING",
+        "C5: functional block SIGNAL_CONDITIONING",
+        "C5: circuit role SIGNAL_CONDITIONING",
+        "R2: functional block SIGNAL_CONDITIONING",
+        "R2: circuit role SIGNAL_CONDITIONING",
+        "R11: functional block SIGNAL_CONDITIONING",
+        "R11: circuit role SIGNAL_CONDITIONING",
+        "R12: functional block SIGNAL_CONDITIONING",
+        "R12: circuit role SIGNAL_CONDITIONING",
+        "R13: functional block SIGNAL_CONDITIONING",
+        "R13: circuit role SIGNAL_CONDITIONING",
+        "R14: functional block SIGNAL_CONDITIONING",
+        "R14: circuit role SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "PROTECTION",
+      "name": "Protection",
+      "priority": 8,
+      "components": [
+        "D1",
+        "D1",
+        "D2",
+        "D2"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "CONNECTOR_INTERFACE",
+        "POWER_DISTRIBUTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "D1: functional block INPUT_PROTECTION",
+        "D1: circuit role PROTECTION_REVERSE_POLARITY",
+        "D2: functional block INPUT_PROTECTION",
+        "D2: circuit role PROTECTION_REVERSE_POLARITY"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "CONNECTOR_INTERFACE",
+      "name": "Connector / Interface",
+      "priority": 10,
+      "components": [
+        "J1",
+        "J1",
+        "J2",
+        "J2",
+        "P1",
+        "P1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "PROTECTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "J1: functional block OUTPUT_CONNECTOR",
+        "J1: circuit role CONNECTOR",
+        "J2: functional block OUTPUT_CONNECTOR",
+        "J2: circuit role CONNECTOR",
+        "P1: functional block OUTPUT_CONNECTOR",
+        "P1: circuit role CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "GRP-DECOUPLING-U1",
+      "components": [
+        "C1",
+        "U1"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U1 supply pins on VCC",
+        "Decoupling capacitors: C1"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-DECOUPLING-U2",
+      "components": [
+        "C1",
+        "U2"
+      ],
+      "group_type": "ELECTRICAL",
+      "criticality": "HIGH",
+      "required_adjacency": true,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 3,
+      "evidence": [
+        "U2 supply pins on VCC",
+        "Decoupling capacitors: C1"
+      ],
+      "constraint_source": "decoupling rule"
+    },
+    {
+      "group_id": "GRP-FUNC-INPUT_PROTECTION",
+      "components": [
+        "D1",
+        "D2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block INPUT_PROTECTION",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-NEEDS_REVIEW",
+      "components": [
+        "R1",
+        "R10",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "U1",
+        "U2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block NEEDS_REVIEW",
+        "Review status NEEDS_REVIEW"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-OUTPUT_CONNECTOR",
+      "components": [
+        "J1",
+        "J2",
+        "P1"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block OUTPUT_CONNECTOR",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    },
+    {
+      "group_id": "GRP-FUNC-SIGNAL_CONDITIONING",
+      "components": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R2"
+      ],
+      "group_type": "FUNCTIONAL",
+      "criticality": "MEDIUM",
+      "required_adjacency": false,
+      "relative_order": [],
+      "separation": [],
+      "placement_priority": 5,
+      "evidence": [
+        "Functional block SIGNAL_CONDITIONING",
+        "Review status SUGGESTED"
+      ],
+      "constraint_source": "functional block"
+    }
+  ],
+  "constraints": [
+    {
+      "constraint_id": "HC-BOUNDARY-C1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 134.62,
+        "y_mm": 76.2,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 140.97,
+        "y_mm": 102.87,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C3",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C3"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 151.13,
+        "y_mm": 69.85,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C4",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C4"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 149.0,
+        "y_mm": 102.87,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-C5",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "C5"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 145.0,
+        "y_mm": 102.87,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-D1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "D1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 134.62,
+        "y_mm": 72.39,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-D2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "D2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 160.02,
+        "y_mm": 78.74,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-J1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "J1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 105.5116,
+        "y_mm": 89.1032,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-J2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "J2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 181.61,
+        "y_mm": 90.1192,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-P1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "P1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 169.672,
+        "y_mm": 80.137,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.92,
+        "y_mm": 73.8632,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 137.16,
+        "y_mm": 72.39,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R4",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R4"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.92,
+        "y_mm": 104.14,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R5",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R5"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 151.13,
+        "y_mm": 73.66,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R6",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R6"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.9327,
+        "y_mm": 83.82,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R7",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R7"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.92,
+        "y_mm": 92.71,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R8",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R8"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.92,
+        "y_mm": 87.63,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R9",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R9"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.92,
+        "y_mm": 80.518,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R10",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R10"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 121.92,
+        "y_mm": 77.216,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R11",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R11"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 162.56,
+        "y_mm": 93.98,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R12",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R12"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 162.56,
+        "y_mm": 99.06,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R13",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R13"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 162.56,
+        "y_mm": 105.41,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-R14",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "R14"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 162.56,
+        "y_mm": 88.9,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U1",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U1"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 127.0,
+        "y_mm": 82.55,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "HC-BOUNDARY-U2",
+      "constraint_type": "HARD",
+      "kind": "BOARD_BOUNDARY",
+      "priority": 1,
+      "source": "board",
+      "components": [
+        "U2"
+      ],
+      "zones": [],
+      "parameters": {
+        "x_mm": 140.97,
+        "y_mm": 82.55,
+        "board_width_mm": 80.6,
+        "board_height_mm": 43.38
+      },
+      "evaluation": "",
+      "validation_result": "SATISFIED",
+      "explanation": "Footprint must stay inside the board outline.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U1",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "U1"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U1 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-ADJ-GRP-DECOUPLING-U2",
+      "constraint_type": "SOFT",
+      "kind": "PROXIMITY",
+      "priority": 3,
+      "source": "decoupling rule",
+      "components": [
+        "C1",
+        "U2"
+      ],
+      "zones": [],
+      "parameters": {
+        "criticality": "HIGH"
+      },
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-DECOUPLING-U2 should be placed close together.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-INPUT_PROTECTION",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "D1",
+        "D2"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-INPUT_PROTECTION belongs to one functional area.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-NEEDS_REVIEW",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "R1",
+        "R10",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "U1",
+        "U2"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-NEEDS_REVIEW belongs to one functional area.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-OUTPUT_CONNECTOR",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "J1",
+        "J2",
+        "P1"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-OUTPUT_CONNECTOR belongs to one functional area.",
+      "user_approved": false
+    },
+    {
+      "constraint_id": "SC-GROUP-GRP-FUNC-SIGNAL_CONDITIONING",
+      "constraint_type": "SOFT",
+      "kind": "FUNCTIONAL_GROUPING",
+      "priority": 5,
+      "source": "functional block",
+      "components": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R2"
+      ],
+      "zones": [],
+      "parameters": {},
+      "evaluation": "",
+      "validation_result": "NOT_EVALUATED",
+      "explanation": "Group GRP-FUNC-SIGNAL_CONDITIONING belongs to one functional area.",
+      "user_approved": false
+    }
+  ],
+  "routing": {
+    "schema_version": 1,
+    "net_classes": [
+      {
+        "net": "/CLK-D1",
+        "classification": "CLOCK",
+        "evidence": [
+          "clock naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/CTRL-D3",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/DONE-SELECT*",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/PWR_3,3-5V",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TCK-CCLK",
+        "classification": "CLOCK",
+        "evidence": [
+          "clock naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TD0-DONE",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TD0-PROG-D4",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TDI-DIN",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TDI-DIN-D0",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TMS-PROG",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/TMS-PROG-D2",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "/VCC_SENSE-ERROR*",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "GND",
+        "classification": "GROUND",
+        "evidence": [
+          "ground net"
+        ],
+        "confidence": 0.9,
+        "review_status": "SUGGESTED"
+      },
+      {
+        "net": "Net-(D1-K)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(J1-Pad11)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1A-E)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1A-O)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1B-D)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1B-E)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1B-O)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1C-D)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1C-O)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1D-D)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U1D-O)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "Net-(U2A-O)",
+        "classification": "GENERAL",
+        "evidence": [
+          "no classification evidence"
+        ],
+        "confidence": 0.0,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "VCC",
+        "classification": "POWER",
+        "evidence": [
+          "power net"
+        ],
+        "confidence": 0.9,
+        "review_status": "SUGGESTED"
+      },
+      {
+        "net": "unconnected-(J1-P14-Pad14)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P16-Pad16)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P17-Pad17)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P18-Pad18)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P19-Pad19)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P21-Pad21)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P22-Pad22)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P23-Pad23)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-P24-Pad24)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-Pad1)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-Pad7)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-Pad9)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(J1-Pad10)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(U2B-O-Pad6)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(U2C-O-Pad8)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      },
+      {
+        "net": "unconnected-(U2D-O-Pad11)",
+        "classification": "DIFFERENTIAL",
+        "evidence": [
+          "differential pair naming"
+        ],
+        "confidence": 0.6,
+        "review_status": "NEEDS_REVIEW"
+      }
+    ],
+    "requirements": [
+      {
+        "net": "/CLK-D1",
+        "classification": "CLOCK",
+        "priority": 5,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/CTRL-D3",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/DONE-SELECT*",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/PWR_3,3-5V",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TCK-CCLK",
+        "classification": "CLOCK",
+        "priority": 5,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TD0-DONE",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TD0-PROG-D4",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TDI-DIN",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TDI-DIN-D0",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TMS-PROG",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/TMS-PROG-D2",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "/VCC_SENSE-ERROR*",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "GND",
+        "classification": "GROUND",
+        "priority": 9,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(D1-K)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(J1-Pad11)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1A-E)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1A-O)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1B-D)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1B-E)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1B-O)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1C-D)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1C-O)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1D-D)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U1D-O)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "Net-(U2A-O)",
+        "classification": "GENERAL",
+        "priority": 11,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "VCC",
+        "classification": "POWER",
+        "priority": 3,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P14-Pad14)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P16-Pad16)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P17-Pad17)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P18-Pad18)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P19-Pad19)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P21-Pad21)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P22-Pad22)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P23-Pad23)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-P24-Pad24)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-Pad1)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-Pad7)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-Pad9)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(J1-Pad10)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(U2B-O-Pad6)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(U2C-O-Pad8)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      },
+      {
+        "net": "unconnected-(U2D-O-Pad11)",
+        "classification": "DIFFERENTIAL",
+        "priority": 4,
+        "min_width_mm": 0.635,
+        "preferred_width_mm": 0.635,
+        "max_width_mm": null,
+        "clearance_mm": 0.254,
+        "via_restriction": "",
+        "layer_preference": [],
+        "length_matching": "",
+        "differential_impedance_ohm": null,
+        "net_class_name": "Default",
+        "source": "kicad_netclass",
+        "status": "DEFINED"
+      }
+    ],
+    "relationships": [
+      {
+        "net": "/CLK-D1",
+        "source_component": "J1",
+        "source_pin": "3",
+        "target_component": "R10",
+        "target_pin": "2",
+        "priority": 5,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/CTRL-D3",
+        "source_component": "J1",
+        "source_pin": "5",
+        "target_component": "R8",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/DONE-SELECT*",
+        "source_component": "J1",
+        "source_pin": "13",
+        "target_component": "R4",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/PWR_3,3-5V",
+        "source_component": "D2",
+        "source_pin": "1",
+        "target_component": "J2",
+        "target_pin": "1",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TCK-CCLK",
+        "source_component": "J2",
+        "source_pin": "4",
+        "target_component": "P1",
+        "target_pin": "5",
+        "priority": 5,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TD0-DONE",
+        "source_component": "J2",
+        "source_pin": "2",
+        "target_component": "P1",
+        "target_pin": "3",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TD0-PROG-D4",
+        "source_component": "J1",
+        "source_pin": "6",
+        "target_component": "R6",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TDI-DIN",
+        "source_component": "J2",
+        "source_pin": "3",
+        "target_component": "P1",
+        "target_pin": "4",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TDI-DIN-D0",
+        "source_component": "J1",
+        "source_pin": "2",
+        "target_component": "R7",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TMS-PROG",
+        "source_component": "J2",
+        "source_pin": "5",
+        "target_component": "P1",
+        "target_pin": "6",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/TMS-PROG-D2",
+        "source_component": "J1",
+        "source_pin": "4",
+        "target_component": "R9",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "/VCC_SENSE-ERROR*",
+        "source_component": "J1",
+        "source_pin": "15",
+        "target_component": "R1",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "GND",
+        "source_component": "C1",
+        "source_pin": "2",
+        "target_component": "C2",
+        "target_pin": "2",
+        "priority": 9,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(D1-K)",
+        "source_component": "D1",
+        "source_pin": "2",
+        "target_component": "R1",
+        "target_pin": "1",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(J1-Pad11)",
+        "source_component": "J1",
+        "source_pin": "11",
+        "target_component": "J1",
+        "target_pin": "12",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1A-E)",
+        "source_component": "R6",
+        "source_pin": "1",
+        "target_component": "U1",
+        "target_pin": "1",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1A-O)",
+        "source_component": "C3",
+        "source_pin": "1",
+        "target_component": "R14",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1B-D)",
+        "source_component": "R7",
+        "source_pin": "1",
+        "target_component": "U1",
+        "target_pin": "5",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1B-E)",
+        "source_component": "R8",
+        "source_pin": "1",
+        "target_component": "U1",
+        "target_pin": "10",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1B-O)",
+        "source_component": "C2",
+        "source_pin": "1",
+        "target_component": "R11",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1C-D)",
+        "source_component": "R10",
+        "source_pin": "1",
+        "target_component": "U1",
+        "target_pin": "9",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1C-O)",
+        "source_component": "C5",
+        "source_pin": "1",
+        "target_component": "R12",
+        "target_pin": "2",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1D-D)",
+        "source_component": "R9",
+        "source_pin": "1",
+        "target_component": "U1",
+        "target_pin": "12",
+        "priority": 4,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U1D-O)",
+        "source_component": "C4",
+        "source_pin": "1",
+        "target_component": "R13",
+        "target_pin": "2",
+        "priority": 4,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "Net-(U2A-O)",
+        "source_component": "R4",
+        "source_pin": "1",
+        "target_component": "U2",
+        "target_pin": "3",
+        "priority": 11,
+        "preferred_corridor": "",
+        "zones": []
+      },
+      {
+        "net": "VCC",
+        "source_component": "C1",
+        "source_pin": "1",
+        "target_component": "D1",
+        "target_pin": "1",
+        "priority": 3,
+        "preferred_corridor": "",
+        "zones": []
+      }
+    ],
+    "undefined_count": 0
+  },
+  "priorities": [
+    {
+      "reference": "J1",
+      "score": 101,
+      "category": "CONNECTOR",
+      "evidence": [
+        "Reference indicates a connector"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "J2",
+      "score": 98,
+      "category": "CONNECTOR",
+      "evidence": [
+        "Reference indicates a connector"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "P1",
+      "score": 98,
+      "category": "CONNECTOR",
+      "evidence": [
+        "Reference indicates a connector"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "C2",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C3",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C4",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C5",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R11",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R12",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R13",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R14",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R2",
+      "score": 54,
+      "category": "SENSITIVE_ANALOG",
+      "evidence": [
+        "Analog role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "C1",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Supporting power role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-DECOUPLING-U2"
+      ]
+    },
+    {
+      "reference": "D1",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Protection role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "D2",
+      "score": 34,
+      "category": "SUPPORTING",
+      "evidence": [
+        "Protection role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-INPUT_PROTECTION"
+      ]
+    },
+    {
+      "reference": "U1",
+      "score": 22,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U1",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U2",
+      "score": 16,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [
+        "C1"
+      ],
+      "dependencies": [
+        "GRP-DECOUPLING-U2",
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R1",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R10",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R4",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R5",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R6",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R7",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R8",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R9",
+      "score": 14,
+      "category": "GENERAL_PASSIVE",
+      "evidence": [
+        "No critical role"
+      ],
+      "predecessors": [],
+      "dependencies": [
+        "GRP-FUNC-NEEDS_REVIEW"
+      ]
+    }
+  ],
+  "validation": {
+    "schema_version": 1,
+    "status": "WARNING",
+    "hard_conflicts": 0,
+    "can_handoff": true,
+    "finding_count": 30,
+    "findings": [
+      {
+        "rule_id": "LAY-004",
+        "severity": "WARNING",
+        "message": "PCB pad nets not present in the schematic component.",
+        "subject": "J1",
+        "evidence": {
+          "nets": [
+            "unconnected-(J1-P14-Pad14)",
+            "unconnected-(J1-P16-Pad16)",
+            "unconnected-(J1-P17-Pad17)",
+            "unconnected-(J1-P18-Pad18)",
+            "unconnected-(J1-P19-Pad19)",
+            "unconnected-(J1-P21-Pad21)",
+            "unconnected-(J1-P22-Pad22)",
+            "unconnected-(J1-P23-Pad23)",
+            "unconnected-(J1-P24-Pad24)",
+            "unconnected-(J1-Pad1)",
+            "unconnected-(J1-Pad10)",
+            "unconnected-(J1-Pad7)",
+            "unconnected-(J1-Pad9)"
+          ]
+        },
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-004",
+        "severity": "WARNING",
+        "message": "PCB pad nets not present in the schematic component.",
+        "subject": "U2",
+        "evidence": {
+          "nets": [
+            "unconnected-(U2B-O-Pad6)",
+            "unconnected-(U2C-O-Pad8)",
+            "unconnected-(U2D-O-Pad11)"
+          ]
+        },
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R1",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R4",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R5",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R6",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R7",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R8",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R9",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "R10",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "U1",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-005",
+        "severity": "WARNING",
+        "message": "Component has no functional zone.",
+        "subject": "U2",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "Net-(U1D-D)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "Net-(U1D-O)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P14-Pad14)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P16-Pad16)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P17-Pad17)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P18-Pad18)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P19-Pad19)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P21-Pad21)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P22-Pad22)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P23-Pad23)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-P24-Pad24)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-Pad1)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-Pad7)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-Pad9)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(J1-Pad10)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(U2B-O-Pad6)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(U2C-O-Pad8)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "rule_id": "LAY-010",
+        "severity": "WARNING",
+        "message": "Differential pair classification needs review.",
+        "subject": "unconnected-(U2D-O-Pad11)",
+        "evidence": {},
+        "status": "NEEDS_REVIEW"
+      }
+    ]
+  },
+  "provenance": {
+    "source": "pcbnew",
+    "warnings": []
+  }
+}

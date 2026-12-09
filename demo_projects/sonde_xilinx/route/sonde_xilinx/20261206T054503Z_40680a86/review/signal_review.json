@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "category": "SIGNAL",
+  "finding_count": 7,
+  "findings": [
+    {
+      "finding_id": "FND-SIG-010-GND",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net GND has input(s) U1.2, U2.1, U2.10, U2.12, U2.13, U2.4, U2.5, U2.9 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.2",
+        "U2.1",
+        "U2.10",
+        "U2.12",
+        "U2.13",
+        "U2.4",
+        "U2.5",
+        "U2.9"
+      ],
+      "related_nets": [
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1A-E)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1A-E) has input(s) U1.1 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.1"
+      ],
+      "related_nets": [
+        "Net-(U1A-E)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1A-O)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1A-O) has input(s) U2.2 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U2.2"
+      ],
+      "related_nets": [
+        "Net-(U1A-O)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1B-D)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1B-D) has input(s) U1.5 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.5"
+      ],
+      "related_nets": [
+        "Net-(U1B-D)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1B-E)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1B-E) has input(s) U1.10, U1.13, U1.4 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.10",
+        "U1.13",
+        "U1.4"
+      ],
+      "related_nets": [
+        "Net-(U1B-E)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1C-D)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1C-D) has input(s) U1.9 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.9"
+      ],
+      "related_nets": [
+        "Net-(U1C-D)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-Net-(U1D-D)",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net Net-(U1D-D) has input(s) U1.12 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.12"
+      ],
+      "related_nets": [
+        "Net-(U1D-D)"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    }
+  ]
+}

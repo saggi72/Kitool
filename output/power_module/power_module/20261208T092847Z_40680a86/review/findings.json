@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "finding_count": 16,
+  "severity_counts": {
+    "INFO": 12,
+    "MEDIUM": 4
+  },
+  "findings": [
+    {
+      "finding_id": "FND-ELC-010-D1",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D1 (SMAJ15A): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D2",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D2 (SS34): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D2"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-010-D3",
+      "rule_id": "ELC-010",
+      "category": "ELECTRICAL",
+      "title": "Diode reverse voltage not verified",
+      "description": "D3 (PWR): reverse voltage rating not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "D3"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the diode reverse voltage rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-009-L1",
+      "rule_id": "ELC-009",
+      "category": "ELECTRICAL",
+      "title": "Inductor current rating not verified",
+      "description": "L1 (33uH): current and saturation ratings not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "L1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the inductor current and saturation ratings.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-008-R1",
+      "rule_id": "ELC-008",
+      "category": "ELECTRICAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (1k): power rating not available; dissipation cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-ELC-011-U1",
+      "rule_id": "ELC-011",
+      "category": "ELECTRICAL",
+      "title": "Regulator output current not verified",
+      "description": "U1: output current capability not available; load current cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the regulator output current rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-008-U1",
+      "rule_id": "PWR-008",
+      "category": "POWER",
+      "title": "LDO dropout not verified",
+      "description": "U1: dropout voltage not available; headroom cannot be checked.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the LDO dropout voltage from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-009-U1",
+      "rule_id": "PWR-009",
+      "category": "POWER",
+      "title": "LDO output has no capacitor",
+      "description": "U1 output net /SW has no output capacitor.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/SW"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add the output capacitor required for stability.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-010-/VIN",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net /VIN feeds C1, D1, F1, U1 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "C1",
+        "D1",
+        "F1",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/VIN"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-/+5V",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net /+5V has input(s) U1.4 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.4"
+      ],
+      "related_nets": [
+        "/+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-SIG-010-GND",
+      "rule_id": "SIG-010",
+      "category": "SIGNAL",
+      "title": "Signal net has no driver",
+      "description": "Net GND has input(s) U1.5 but no output driver.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [
+        "U1.5"
+      ],
+      "related_nets": [
+        "GND"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the signal source for this net.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PRT-008-project",
+      "rule_id": "PRT-008",
+      "category": "PROTECTION",
+      "title": "Surge protection requirement not declared",
+      "description": "No surge requirement was provided; surge protection is not evaluated.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Declare the surge requirement if the product needs it.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-001-R1",
+      "rule_id": "THM-001",
+      "category": "THERMAL",
+      "title": "Resistor power rating not verified",
+      "description": "R1 (1k): power rating not available; dissipation cannot be compared.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "R1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the resistor power rating.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-002-U1",
+      "rule_id": "THM-002",
+      "category": "THERMAL",
+      "title": "LDO thermal resistance not verified",
+      "description": "U1: RthJA not available; junction temperature cannot be estimated.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the LDO RthJA from a datasheet.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-THM-004-U1",
+      "rule_id": "THM-004",
+      "category": "THERMAL",
+      "title": "Junction temperature limit not verified",
+      "description": "U1: maximum junction temperature not available.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Provide the maximum junction temperature.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-DFT-006-/VIN",
+      "rule_id": "DFT-006",
+      "category": "DFT",
+      "title": "Power rail has no measurement access",
+      "description": "Power net /VIN does not reach a connector or test point.",
+      "severity": "INFO",
+      "risk_level": "",
+      "related_components": [
+        "C1",
+        "D1",
+        "F1",
+        "U1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/VIN"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW",
+      "suggested_action": "Add a test point if production measurement is required.",
+      "source": ""
+    }
+  ]
+}
