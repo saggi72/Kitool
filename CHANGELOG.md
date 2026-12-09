@@ -5,6 +5,20 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M17 — Demo PCBs and router pad fix (complete)
+- New `tests/demo_circuits/generate_pcbs.py`: builds a PCB for each demo
+  schematic inside KiCad's own Python interpreter. It exports the netlist,
+  loads the real footprints from the KiCad footprint library, places them in
+  rows (connectors first, then parts ordered by shared nets), assigns every
+  pad its net and draws the board outline.
+- The three demo boards pass KiCad DRC with zero rule violations.
+  Auto-routing: power module 6/6 nets (100%), control module 8/8 (100%),
+  signal module 7/8 (87.5%); all with zero new DRC violations.
+- Router fix: pads that share a number inside one footprint (a TO-263 tab and
+  its pad 3) are one electrical pin and are no longer routed as a pair.
+- New `tests/test_m17_demo_pcbs.py`: 20 tests covering the committed boards
+  (footprint count, pad nets, outline, DRC) and the router pad fix.
+
 ### M17 — Generated Demo Circuits (complete)
 - New `tests/demo_circuits/generate_demos.py`: a deterministic generator that
   writes three real KiCad 10 schematics with embedded symbol definitions and

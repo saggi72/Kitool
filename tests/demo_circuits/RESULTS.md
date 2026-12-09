@@ -24,6 +24,30 @@ mạch điều khiển và mạch tín hiệu. Sinh tự động bởi
   BOM (24 dòng), phân tích và routing. Board đã nối sẵn nên routing xác nhận
   100% hoàn thành, DRC PASS.
 
+## Routing PCB của 3 mạch demo
+
+PCB được sinh bởi `generate_pcbs.py` (chạy trong Python của KiCad, dùng
+pcbnew API), footprint thật từ thư viện KiCad, pad được gán net từ netlist.
+
+| Board | Net nối | Hoàn thành | Chiều dài | Via | DRC |
+|---|---|---|---|---|---|
+| `power_module` | 6/6 | 100% | 304.8 mm | 11 | PASS, 0 vi phạm mới |
+| `control_module` | 8/8 | 100% | 198.2 mm | 9 | PASS, 0 vi phạm mới |
+| `signal_module` | 7/8 | 87.5% | 230.3 mm | 12 | INCOMPLETE, 0 vi phạm mới |
+
+Lệnh chạy:
+
+```bash
+phase1 flow tests/demo_circuits/<name>.kicad_sch \
+  --pcb tests/demo_circuits/<name>.kicad_pcb \
+  --route --no-analysis --no-erc --no-bom \
+  --output output/<name>-pcb --step 0.25 --time-limit 180
+```
+
+`signal_module` còn 1 net feedback chưa nối được: hai điện trở feedback nằm
+cùng hàng và pad của chính chúng chặn đường đi trực tiếp — giới hạn của
+router heuristic, không phải lỗi board.
+
 ## power_module
 
 - Thư mục kết quả: `output\power_module\power_module\20261208T092847Z_40680a86`

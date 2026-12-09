@@ -179,10 +179,12 @@ phase1 gui                               # giao diện desktop (M11)
 
 ## 9. Mạch demo có sẵn
 
-Ba mạch KiCad 10 thật được sinh tự động (công suất, điều khiển, tín hiệu):
+Ba mạch KiCad 10 thật được sinh tự động (công suất, điều khiển, tín hiệu),
+mỗi mạch có cả schematic và PCB:
 
 ```bash
 python tests/demo_circuits/generate_demos.py
+"C:/Program Files/KiCad/10.0/bin/python.exe" tests/demo_circuits/generate_pcbs.py
 ```
 
 | Mạch | Chức năng |
@@ -199,7 +201,28 @@ phase1 erc tests/demo_circuits/power_module.kicad_sch --output build
 phase1 bom tests/demo_circuits/power_module.kicad_sch --output build
 ```
 
-Cả ba mạch đều qua ERC với **0 lỗi**.
+Cả ba mạch đều qua ERC với **0 lỗi** và PCB qua DRC với **0 vi phạm**.
+
+### Routing PCB demo
+
+```bash
+phase1 flow tests/demo_circuits/power_module.kicad_sch \
+  --pcb tests/demo_circuits/power_module.kicad_pcb \
+  --route --no-analysis --no-erc --no-bom \
+  --output output/power_module-pcb \
+  --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe" \
+  --step 0.25 --time-limit 180
+```
+
+| Board | Net nối | Hoàn thành | DRC |
+|---|---|---|---|
+| `power_module` | 6/6 | 100% | PASS, 0 vi phạm mới |
+| `control_module` | 8/8 | 100% | PASS, 0 vi phạm mới |
+| `signal_module` | 7/8 | 87.5% | INCOMPLETE, 0 vi phạm mới |
+
+`signal_module` còn 1 net feedback chưa nối được: hai điện trở feedback nằm
+cùng hàng và pad của chính chúng chặn đường đi trực tiếp — giới hạn của
+router heuristic, không phải lỗi board.
 
 ## 10. Chạy test
 
@@ -212,6 +235,9 @@ python -m pytest tests/test_m16_kicad_flow.py -q
 
 # Chỉ test cho 3 mạch demo
 python -m pytest tests/test_m17_demo_circuits.py -q
+
+# Chỉ test cho PCB demo
+python -m pytest tests/test_m17_demo_pcbs.py -q
 ```
 
 Test cần KiCad sẽ tự bỏ qua (skip) nếu không tìm thấy `kicad-cli`.

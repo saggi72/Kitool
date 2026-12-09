@@ -67,17 +67,26 @@ def build_nets(model: PCBAnalysisModel) -> list[RoutingNet]:
     pads_by_net: dict[str, list[RoutingPad]] = {}
     for fp in model.footprints:
         reference = str(fp.get("reference", ""))
+        seen_pins: set[str] = set()
         for pad in fp.get("pads", []):
             net = str(pad.get("net", ""))
             if not net or net.startswith("unconnected-("):
                 continue
+            number = str(pad.get("number", ""))
+            # Pads with the same number in one footprint are the same
+            # electrical pin (for example a TO-263 tab and its pad 3), so
+            # they are already connected and must not be routed as a pair.
+            if number and number in seen_pins:
+                continue
+            if number:
+                seen_pins.add(number)
             layers = [str(name) for name in pad.get("layers", []) if name]
             layer = str(pad.get("layer", "") or "")
             if not layers and layer:
                 layers = [layer]
             pads_by_net.setdefault(net, []).append(RoutingPad(
                 reference=reference,
-                number=str(pad.get("number", "")),
+                number=number,
                 net=net,
                 x_mm=float(pad.get("x_mm", 0.0)),
                 y_mm=float(pad.get("y_mm", 0.0)),
