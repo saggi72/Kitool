@@ -61,9 +61,16 @@ def main() -> int:
         assert best is not None
         routed, pct, variant = best
         shutil.copyfile(variant, target)
+        # Copy the variant's project file too: it holds the net classes.
+        variant_pro = variant.with_suffix(".kicad_pro")
+        if variant_pro.is_file():
+            shutil.copyfile(variant_pro, target.with_suffix(".kicad_pro"))
         print(f"  best: {variant.name} ({routed} nets, {pct}%) -> {target.name}")
         for variant in variants:
             variant.unlink()
+            variant_pro = variant.with_suffix(".kicad_pro")
+            if variant_pro.is_file():
+                variant_pro.unlink()
     return 0
 
 

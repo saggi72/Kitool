@@ -90,6 +90,14 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   control module, signal module) produced by a deterministic generator, with a
   test suite that drives them through netlist export, ERC, BOM and the M16
   flow. See `tests/demo_circuits/README.md`.
+- M18: Track sizing and routing rules: IPC-2221B track width from current,
+  via barrel capacity, IPC-2221B voltage spacing and six routing rules
+  (RT-001..RT-006) that report NOT_VERIFIED instead of PASS when data is
+  missing. See `docs/TRACK_SIZING_RULES.md`.
+- M19: Reference board analysis and placement matching: the KiCad demo
+  projects are measured as real-world placement references (close pair
+  ratio, connector edge distance), and the demo placement is optimised to
+  match or beat them. See `docs/REFERENCE_BOARDS.md`.
 
 This version does **not** perform electrical simulation, ERC/DRC certification, EMI/EMC certification, or datasheet-based electrical verification. PCB placement and routing are produced as separate candidate files and validated with KiCad DRC; the source files are never modified.
 

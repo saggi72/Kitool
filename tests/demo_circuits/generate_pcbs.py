@@ -32,15 +32,50 @@ FP_LIB = Path(r"C:\Program Files\KiCad\10.0\share\kicad\footprints")
 DEMOS = ("power_module", "control_module", "signal_module")
 
 # Placement variants tried when searching for the best layout:
-# (gap mm, parts per row).
+# (gap mm, parts per row). Small gaps keep connected parts close, matching
+# the reference boards; larger gaps leave room for wide power tracks.
 VARIANTS = (
-    (5.0, 4),
+    (2.0, 4),
+    (2.5, 4),
+    (3.0, 4),
+    (3.0, 3),
     (4.0, 4),
-    (6.0, 3),
-    (5.0, 3),
     (4.0, 3),
+    (5.0, 4),
+    (5.0, 3),
+    (6.0, 3),
     (6.0, 2),
+    (8.0, 3),
+    (10.0, 3),
+    (12.0, 2),
 )
+
+# Net classes by design current. The power module uses 2 oz copper (common
+# for power boards), so 3 A needs 0.68 mm at 10 C rise (IPC-2221B) instead
+# of 1.37 mm on 1 oz. 0.8 mm gives margin and still routes on a small board.
+NET_CLASSES = {
+    "Power": {
+        "track_width_mm": 0.8,
+        "clearance_mm": 0.3,
+        "via_diameter_mm": 0.8,
+        "via_drill_mm": 0.4,
+    },
+    "Signal": {
+        "track_width_mm": 0.25,
+        "clearance_mm": 0.2,
+        "via_diameter_mm": 0.6,
+        "via_drill_mm": 0.3,
+    },
+}
+
+# Nets that carry more than 0.5 A go to the Power class.
+POWER_NET_HINTS = ("GND", "VIN", "SW", "+5V", "VCC", "VDD")
+
+
+def net_class_for(net_name: str) -> str:
+    """Pick the net class for a net from its name."""
+    upper = net_name.upper()
+    return "Power" if any(hint in upper for hint in POWER_NET_HINTS) else "Signal"
 
 
 def export_netlist(schematic: Path, target: Path) -> Path:
@@ -103,6 +138,109 @@ def order_components(
 ) -> list[str]:
     """Placement order from the shared rule set (see placement_rules.py)."""
     return placement_rules.order_components(components, nets)
+
+
+def write_project_file(name: str, target: Path) -> Path:
+    """Write the .kicad_pro file with the net classes.
+
+    KiCad 10 stores net classes in the project file, not in the board, so the
+    router reads the class width and clearance from here.
+    """
+    import json
+
+    classes = []
+    for class_name, spec in NET_CLASSES.items():
+        classes.append({
+            "bus_width": 12,
+            "clearance": spec["clearance_mm"],
+            "diff_pair_gap": 0.25,
+            "diff_pair_via_gap": 0.25,
+            "diff_pair_width": 0.2,
+            "line_style": 0,
+            "microvia_diameter": 0.508,
+            "microvia_drill": 0.127,
+            "name": class_name,
+            "pcb_color": "rgba(0, 0, 0, 0.000)",
+            "priority": 2147483647,
+            "schematic_color": "rgba(0, 0, 0, 0.000)",
+            "track_width": spec["track_width_mm"],
+            "via_diameter": spec["via_diameter_mm"],
+            "via_drill": spec["via_drill_mm"],
+            "wire_width": 6,
+        })
+    # Default class: the signal class values.
+    classes.insert(0, {
+        "bus_width": 12,
+        "clearance": NET_CLASSES["Signal"]["clearance_mm"],
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": NET_CLASSES["Signal"]["track_width_mm"],
+        "via_diameter": NET_CLASSES["Signal"]["via_diameter_mm"],
+        "via_drill": NET_CLASSES["Signal"]["via_drill_mm"],
+        "wire_width": 6,
+    })
+
+    project = {
+        "board": {
+            "design_settings": {
+                "defaults": {
+                    "board_outline_line_width": 0.1,
+                    "copper_line_width": 0.2,
+                },
+                "rules": {
+                    "min_clearance": 0.2,
+                    "min_track_width": 0.15,
+                    "min_via_diameter": 0.5,
+                    "min_via_annular_width": 0.1,
+                    "min_via_drill": 0.3,
+                },
+            },
+        },
+        "meta": {"filename": f"{name}.kicad_pro", "version": 1},
+        "net_settings": {
+            "classes": classes,
+            "meta": {"version": 4},
+            "net_colors": None,
+            "netclass_assignments": None,
+            "netclass_patterns": [
+                {"netclass": "Power", "pattern": "GND"},
+                {"netclass": "Power", "pattern": "/VIN*"},
+                {"netclass": "Power", "pattern": "/SW"},
+                {"netclass": "Power", "pattern": "/+5V"},
+                {"netclass": "Power", "pattern": "+5V"},
+            ],
+        },
+        "pcbnew": {
+            "last_paths": {
+                "gencad": "",
+                "idf": "",
+                "netlist": "",
+                "specctra_dsn": "",
+                "step": "",
+                "vrml": "",
+            },
+            "page_layout_descr_file": "",
+        },
+        "schematic": {
+            "legacy_lib_dir": "",
+            "legacy_lib_list": [],
+        },
+        "sheets": [],
+        "text_variables": {},
+    }
+    pro_path = target.with_suffix(".kicad_pro")
+    pro_path.write_text(
+        json.dumps(project, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    return pro_path
 
 
 def build_board(
@@ -212,11 +350,16 @@ def build_variants(
     nets: dict[str, list[tuple[str, str]]],
     target: Path,
 ) -> list[Path]:
-    """Write every placement variant next to the target and return the paths."""
+    """Write every placement variant next to the target and return the paths.
+
+    Each variant gets its own .kicad_pro so the router sees the same net
+    classes it will see on the final board.
+    """
     paths = []
     for gap, per_row in VARIANTS:
         candidate = target.with_name(f"{target.stem}_v{gap}_{per_row}.kicad_pcb")
         build_board(name, components, nets, candidate, gap, per_row)
+        write_project_file(candidate.stem, candidate)
         paths.append(candidate)
     return paths
 
@@ -240,8 +383,10 @@ def main() -> int:
                 print(f"  wrote {path.name}")
         else:
             build_board(name, components, nets, target)
+            pro_path = write_project_file(name, target)
             print(f"  wrote {target} "
                   f"({len(components)} components, {len(nets)} nets)")
+            print(f"  wrote {pro_path.name}")
     return 0
 
 

@@ -69,6 +69,28 @@ rule is tested without KiCad (`tests/test_m17_placement_rules.py`):
 combinations); `select_placement.py` routes each one with the project's own
 router and keeps the best. The chosen layouts route 100% of every demo board.
 
+## Track sizing and reference matching
+
+`track_sizing_report.py` calculates the track width every demo net needs
+(IPC-2221B) and compares it with the routed board. The demo boards carry net
+classes in their `.kicad_pro` files: Power 0.8 mm / 0.3 mm clearance for the
+3 A nets (2 oz copper), Signal 0.25 mm / 0.2 mm for the rest.
+
+`analyze_reference_boards.py` measures the KiCad demo projects as real-world
+placement references. The 10-30 part boards keep a mean close pair ratio
+(connected pairs within 10 mm) of 0.078. `compare_placement.py` measures the
+demo boards the same way, `optimize_placement.py` scores every variant, and
+`select_best_placement.py` keeps the variant that routes 100% with no new DRC
+violations and has the highest close ratio.
+
+| Board | Close ratio | Reference | Routing | DRC |
+|---|---|---|---|---|
+| `power_module` | 0.137 | 0.078 | 100% | PASS, 0 new |
+| `control_module` | 0.222 | 0.078 | 100% | PASS, 0 new |
+| `signal_module` | 0.214 | 0.078 | 100% | PASS, 0 new |
+
+See `docs/TRACK_SIZING_RULES.md` and `docs/REFERENCE_BOARDS.md`.
+
 ## Regenerate
 
 ```bash

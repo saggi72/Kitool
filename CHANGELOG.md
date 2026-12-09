@@ -5,6 +5,53 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M19 — Reference board analysis and placement matching (complete)
+- New `tests/demo_circuits/analyze_reference_boards.py`: measures the KiCad
+  demo projects as real-world placement references. For every demo with a
+  schematic and a PCB it reports the component count, board size, mean
+  distance between connected parts, the close pair ratio (connected pairs
+  within 10 mm) and the connector distance from the board edge.
+- Reference result: the 10-30 part boards (ecc83, interf_u, sonde xilinx)
+  keep a mean close pair ratio of 0.078.
+- New `tests/demo_circuits/compare_placement.py`: measures the same numbers
+  on the demo boards and compares them with the reference.
+- New `tests/demo_circuits/optimize_placement.py`: scores every placement
+  variant on the close pair ratio. With the small gaps (2-3 mm) the demo
+  boards reach 0.137, 0.222 and 0.393, above the reference mean.
+- New `tests/demo_circuits/select_best_placement.py`: picks the variant that
+  routes 100% with no new DRC violations and has the highest close ratio.
+- New `tests/test_m19_reference_placement.py`: the metric functions on
+  hand-built boards, the committed demo boards against the reference, and
+  the analysis output files.
+- New `docs/REFERENCE_BOARDS.md`: the sample circuit sources (EasyEDA,
+  oshwhub, KiCad demos, GitHub), the metrics, the reference numbers and the
+  before/after comparison.
+
+### M18 — Track sizing and routing rules (complete)
+- New `src/phase1/pcb/track_sizing.py`: real track sizing from the IPC
+  standards, all pure functions.
+  - IPC-2221B track width from current: I = k * dT^0.44 * A^0.725, solved
+    for the width. External and inner layers, 0.5/1/2/3 oz copper, and an
+    IPC-2152 safety factor option.
+  - Via barrel capacity and the minimum drill for a current.
+  - IPC-2221B table 6-1 voltage spacing with linear interpolation.
+  - Six routing rules (RT-001..RT-006): current capacity, net class minimum,
+    voltage spacing, via drill, length matching and board minimum width.
+    A rule with missing data reports NOT_VERIFIED, never PASS.
+- New `tests/test_m18_track_sizing.py`: 41 tests against the IPC-2221B
+  worked values (1 A -> 0.30 mm, 2 A -> 0.78 mm, 3 A -> 1.37 mm on 1 oz
+  external copper at 10 C rise), layer and copper weight scaling, via round
+  trips, the spacing table and every routing rule.
+- New `tests/demo_circuits/track_sizing_report.py`: calculates the width
+  every demo net needs and compares it with the routed board. Writes
+  `output/track_sizing/track_sizing.json` and `.md`.
+- The demo boards now carry net classes in their `.kicad_pro` files: Power
+  1.5 mm / 0.3 mm clearance for the 3 A nets, Signal 0.25 mm / 0.2 mm for
+  the rest. The first sizing report showed the 3 A power nets were routed at
+  0.2 mm, which only carries about 0.6 A.
+- New `docs/TRACK_SIZING_RULES.md`: the formulas, the tables, the rules and
+  the demo results.
+
 ### M17 — Placement rules and 100% routing (complete)
 - New `tests/demo_circuits/placement_rules.py`: the placement rules as pure
   functions, so every rule is tested without KiCad.
