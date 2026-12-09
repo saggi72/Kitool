@@ -74,6 +74,8 @@ class PCBZone:
     layer: str
     filled: bool = False
     priority: int = 0
+    outline_points: list[list[list[float]]] = field(default_factory=list)
+    bbox: dict = field(default_factory=dict)
 
     def to_dict(self) -> dict:
         return {
@@ -81,6 +83,9 @@ class PCBZone:
             "layer": self.layer,
             "filled": self.filled,
             "priority": self.priority,
+            "outline_count": len(self.outline_points),
+            "outline_points": self.outline_points,
+            "bbox": dict(self.bbox),
         }
 
 
@@ -303,6 +308,8 @@ def analyze_pcb(
             layer=str(zone.get("layer", "")),
             filled=bool(zone.get("filled", False)),
             priority=int(zone.get("priority", 0)),
+            outline_points=list(zone.get("outline_points", []) or []),
+            bbox=dict(zone.get("bbox", {}) or {}),
         ))
 
     # Copper thickness from the board stackup. pcbnew does not expose the

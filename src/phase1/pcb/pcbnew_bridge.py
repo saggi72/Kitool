@@ -179,12 +179,36 @@ def extract(path):
 
     # Copper zones
     for zone in board.Zones():
-        result["zones"].append({
+        zone_data = {
             "net": str(zone.GetNetname()),
             "layer": standard_layer(board, zone.GetLayer()),
             "filled": bool(zone.IsFilled()),
             "priority": int(zone.GetAssignedPriority()) if hasattr(zone, "GetAssignedPriority") else 0,
-        })
+            "outline_points": [],
+            "bbox": {},
+        }
+        # Zone outline polygon: needed by the via stitching engine to place
+        # vias inside the zone and to test point-in-polygon.
+        try:
+            outline = zone.Outline()
+            for outline_index in range(outline.OutlineCount()):
+                chain = outline.COutline(outline_index)
+                points = []
+                for vertex_index in range(chain.PointCount()):
+                    vertex = chain.CPoint(vertex_index)
+                    points.append([mm(vertex.x), mm(vertex.y)])
+                if points:
+                    zone_data["outline_points"].append(points)
+            bbox = outline.BBox()
+            zone_data["bbox"] = {
+                "x_mm": mm(bbox.GetX()),
+                "y_mm": mm(bbox.GetY()),
+                "width_mm": mm(bbox.GetWidth()),
+                "height_mm": mm(bbox.GetHeight()),
+            }
+        except Exception:
+            pass
+        result["zones"].append(zone_data)
 
     # Drawings on copper layers: text and graphics are real copper, so a
     # track must not run over them. Layer names are canonical, otherwise a

@@ -648,6 +648,79 @@ def _cmd_netclass(args) -> int:
     return 0
 
 
+def _cmd_stitch(args) -> int:
+    """Generate a via stitching plan for the ground net (M23.1)."""
+    from .pcb.autorouting.via_stitching import (
+        StitchConfig,
+        generate_via_stitching,
+        summarize,
+    )
+    from .pcb.review.data_analyzer import analyze_pcb
+
+    model = analyze_pcb(args.pcb)
+    config = StitchConfig(
+        spacing_mm=args.spacing,
+        inset_mm=args.inset,
+        via_diameter_mm=args.via_diameter,
+        via_drill_mm=args.via_drill,
+        clearance_mm=args.clearance,
+        edge_clearance_mm=args.edge_clearance,
+        strategy=args.strategy,
+    )
+    plan = generate_via_stitching(
+        model.zones,
+        args.net,
+        board=model.board,
+        config=config,
+    )
+    summary = summarize([plan])
+
+    if args.output is not None:
+        import json
+
+        target = args.output / "via_stitching.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(
+            json.dumps(summary, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        summary["output"] = str(target)
+
+    _print(summary)
+    return 0 if plan.status != "INFEASIBLE" else 2
+
+
+def _cmd_diffpair(args) -> int:
+    """Detect differential pairs in the schematic (M23.2)."""
+    from .kicad import export_netlist, parse_netlist_xml
+    from .pcb.autorouting.diff_pair import detect_pairs, summarize
+
+    xml_path, _version = export_netlist(args.schematic, args.kicad_cli)
+    try:
+        data = parse_netlist_xml(xml_path)
+    finally:
+        shutil.rmtree(xml_path.parent, ignore_errors=True)
+
+    pairs = detect_pairs([net.name for net in data.nets])
+    summary = summarize([])
+    summary["pair_count"] = len(pairs)
+    summary["pairs"] = [p.to_dict() for p in pairs]
+
+    if args.output is not None:
+        import json
+
+        target = args.output / "diff_pairs.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(
+            json.dumps(summary, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        summary["output"] = str(target)
+
+    _print(summary)
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
     result = analyze(
@@ -913,6 +986,42 @@ def main(argv: list[str] | None = None) -> int:
                    help="Net class rules file "
                         "(default: <config-dir>/net_class_rules.yaml)")
     p.set_defaults(func=_cmd_netclass)
+
+    p = sub.add_parser(
+        "stitch",
+        help="Generate a via stitching plan for the ground net (M23.1)",
+    )
+    p.add_argument("schematic", type=Path)
+    p.add_argument("--pcb", type=Path, required=True,
+                   help="Existing .kicad_pcb file")
+    p.add_argument("--net", default="GND", help="Net to stitch (default GND)")
+    p.add_argument("--spacing", type=float, default=5.0,
+                   help="Via spacing in mm (default 5.0)")
+    p.add_argument("--inset", type=float, default=0.5,
+                   help="Inset from the zone edge in mm (default 0.5)")
+    p.add_argument("--via-diameter", type=float, default=0.8,
+                   help="Via diameter in mm (default 0.8)")
+    p.add_argument("--via-drill", type=float, default=0.4,
+                   help="Via drill in mm (default 0.4)")
+    p.add_argument("--clearance", type=float, default=0.3,
+                   help="Via clearance in mm (default 0.3)")
+    p.add_argument("--edge-clearance", type=float, default=0.5,
+                   help="Board edge clearance in mm (default 0.5)")
+    p.add_argument("--strategy", choices=["perimeter", "grid"],
+                   default="grid", help="Stitching strategy (default grid)")
+    p.add_argument("--output", "--out", dest="output", type=Path,
+                   help="Write via_stitching.json into this directory")
+    p.set_defaults(func=_cmd_stitch)
+
+    p = sub.add_parser(
+        "diffpair",
+        help="Detect differential pairs in the schematic (M23.2)",
+    )
+    p.add_argument("schematic", type=Path)
+    p.add_argument("--kicad-cli")
+    p.add_argument("--output", "--out", dest="output", type=Path,
+                   help="Write diff_pairs.json into this directory")
+    p.set_defaults(func=_cmd_diffpair)
 
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)
