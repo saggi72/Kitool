@@ -7,6 +7,7 @@ Folder này chứa báo cáo tổng kết và các mạch demo hoàn chỉnh c�
 ```
 result/
 ├── PHASE1_SUMMARY_REPORT.md      báo cáo tổng kết toàn phase
+├── PROJECT_STATUS_SUMMARY.md     đã giải quyết & còn tồn đọng (M01–M21)
 ├── README.md                     file này
 ├── circuits/
 │   ├── power_module/             mạch công suất 12V → 5V 3A
