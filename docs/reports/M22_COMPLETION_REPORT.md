@@ -230,11 +230,11 @@ Schematic → Block Assignment → User Override → Net Class → Track Sizing 
 | `tests/test_m22_user_override.py` | Test |
 | `tests/test_m22_net_class.py` | Test |
 | `tests/test_m22_datasheet_current.py` | Test |
-| `docs/M22_BASELINE_AUDIT.md` | Doc |
-| `docs/M22_USER_OVERRIDE.md` | Doc |
-| `docs/M22_NET_CLASS_ENGINE.md` | Doc |
-| `docs/M22_DATASHEET_INTELLIGENCE.md` | Doc |
-| `docs/M22_COMPLETION_REPORT.md` | Doc |
+| `docs/reports/M22_BASELINE_AUDIT.md` | Doc |
+| `docs/reports/M22_USER_OVERRIDE.md` | Doc |
+| `docs/reports/M22_NET_CLASS_ENGINE.md` | Doc |
+| `docs/reports/M22_DATASHEET_INTELLIGENCE.md` | Doc |
+| `docs/reports/M22_COMPLETION_REPORT.md` | Doc |
 
 ### 9.2 Sửa đổi
 
@@ -244,7 +244,7 @@ Schematic → Block Assignment → User Override → Net Class → Track Sizing 
 | `orchestration/runner.py` | Override stage, net class stage |
 | `cli.py` | `override`, `netclass` commands |
 | `pipeline.py` | `override_path` param |
-| `docs/PHASE1_ACCEPTANCE.md` | M05 PASS |
+| `docs/reports/PHASE1_ACCEPTANCE.md` | M05 PASS |
 | `tests/test_m08_e2e.py` | Stage list update |
 
 ---
@@ -339,7 +339,7 @@ feat(m22): user override, automatic net class and datasheet current
   number matching (exact, alias, suffix, family) and user confirmation.
   Only a confirmed continuous or recommended value feeds the net class.
 - 105 new tests; full suite 1002 passed; pyflakes 0.
-- New docs/M22_BASELINE_AUDIT.md, M22_USER_OVERRIDE.md,
+- New docs/reports/M22_BASELINE_AUDIT.md, M22_USER_OVERRIDE.md,
   M22_NET_CLASS_ENGINE.md, M22_DATASHEET_INTELLIGENCE.md and
   M22_COMPLETION_REPORT.md.
 

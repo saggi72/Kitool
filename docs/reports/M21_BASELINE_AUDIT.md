@@ -244,7 +244,7 @@ CLI: phase1 pcb-review <schematic> --pcb <board.kicad_pcb>
 
 | File | Thay đổi |
 |---|---|
-| `docs/PHASE1_ACCEPTANCE.md` | Cập nhật M01 (evidence từ M20), M05 (deferred) |
+| `docs/reports/PHASE1_ACCEPTANCE.md` | Cập nhật M01 (evidence từ M20), M05 (deferred) |
 
 ### M21.3 — Pyflakes Cleanup
 
@@ -259,8 +259,8 @@ CLI: phase1 pcb-review <schematic> --pcb <board.kicad_pcb>
 
 | File | Thay đổi |
 |---|---|
-| `docs/M21_TEST_REPORT.md` | **MỚI** |
-| `docs/M21_COMPLETION_REPORT.md` | **MỚI** |
+| `docs/reports/M21_TEST_REPORT.md` | **MỚI** |
+| `docs/reports/M21_COMPLETION_REPORT.md` | **MỚI** |
 
 ---
 

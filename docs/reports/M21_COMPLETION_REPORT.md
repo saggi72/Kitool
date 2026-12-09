@@ -57,10 +57,10 @@
 |---|---|
 | `src/phase1/pcb/review/track_sizing_review.py` | Adapter track_sizing → PCBFinding |
 | `tests/test_m21_track_sizing_integration.py` | 27 integration tests |
-| `docs/M21_BASELINE_AUDIT.md` | Baseline audit |
-| `docs/M21_IMPLEMENTATION_REPORT.md` | Implementation report |
-| `docs/M21_TEST_REPORT.md` | Test report |
-| `docs/M21_COMPLETION_REPORT.md` | File này |
+| `docs/reports/M21_BASELINE_AUDIT.md` | Baseline audit |
+| `docs/reports/M21_IMPLEMENTATION_REPORT.md` | Implementation report |
+| `docs/reports/M21_TEST_REPORT.md` | Test report |
+| `docs/reports/M21_COMPLETION_REPORT.md` | File này |
 | `remove_unused_imports.py` | Script dọn import (công cụ dev) |
 
 ### 3.2 Sửa đổi — M21.1
@@ -79,7 +79,7 @@
 
 | File | Thay đổi |
 |---|---|
-| `docs/PHASE1_ACCEPTANCE.md` | M01 tick PASS với evidence, M05 deferred |
+| `docs/reports/PHASE1_ACCEPTANCE.md` | M01 tick PASS với evidence, M05 deferred |
 
 ### 3.4 Sửa đổi — M21.3 (pyflakes cleanup)
 
@@ -291,7 +291,7 @@ feat(pcb): integrate track sizing into the M13 PCB review
 - Pyflakes: 149 warnings to 0 (unused imports and variables in src and
   tests), with the behaviour unchanged.
 - New test_m21_track_sizing_integration.py: 27 tests.
-- New docs/M21_BASELINE_AUDIT.md, M21_IMPLEMENTATION_REPORT.md,
+- New docs/reports/M21_BASELINE_AUDIT.md, M21_IMPLEMENTATION_REPORT.md,
   M21_TEST_REPORT.md and M21_COMPLETION_REPORT.md.
 
 Co-Authored-By: VitaCode

@@ -182,8 +182,8 @@ phase1 gui          # giao diện desktop
 | `docs/TRACK_SIZING_RULES.md` | Luật đi dây + tính kích thước dây IPC |
 | `docs/REFERENCE_BOARDS.md` | Nguồn mạch mẫu + phương pháp so sánh |
 | `docs/EXTERNAL_SCHEMATICS.md` | Chạy pipeline trên schematic từ GitHub |
-| `docs/PHASE1_ACCEPTANCE.md` | Tiêu chí nghiệm thu |
-| `docs/PROJECT_REPORT.md` | Báo cáo dự án |
+| `docs/reports/PHASE1_ACCEPTANCE.md` | Tiêu chí nghiệm thu |
+| `docs/reports/PROJECT_REPORT.md` | Báo cáo dự án |
 
 ## 8. Hạn chế đã biết
 

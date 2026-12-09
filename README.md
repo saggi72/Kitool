@@ -103,7 +103,7 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   sensor board, power adapter), with a cached test suite that skips when
   offline. See `docs/EXTERNAL_SCHEMATICS.md`.
 
-The phase summary report is in `docs/PHASE1_SUMMARY_REPORT.md`.
+The phase summary report is in `docs/reports/PHASE1_SUMMARY_REPORT.md`.
 
 This version does **not** perform electrical simulation, ERC/DRC certification, EMI/EMC certification, or datasheet-based electrical verification. PCB placement and routing are produced as separate candidate files and validated with KiCad DRC; the source files are never modified.
 
