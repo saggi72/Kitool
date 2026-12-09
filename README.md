@@ -98,6 +98,10 @@ A standalone Python implementation of the first stage of a KiCad intelligent PCB
   projects are measured as real-world placement references (close pair
   ratio, connector edge distance), and the demo placement is optimised to
   match or beat them. See `docs/REFERENCE_BOARDS.md`.
+- M20: External schematics: the pipeline runs on open-source KiCad
+  schematics downloaded from GitHub (ATtiny85 board, XOR gate toy, BLE
+  sensor board, power adapter), with a cached test suite that skips when
+  offline. See `docs/EXTERNAL_SCHEMATICS.md`.
 
 This version does **not** perform electrical simulation, ERC/DRC certification, EMI/EMC certification, or datasheet-based electrical verification. PCB placement and routing are produced as separate candidate files and validated with KiCad DRC; the source files are never modified.
 

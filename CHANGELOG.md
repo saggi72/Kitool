@@ -5,6 +5,21 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M20 — External schematics from GitHub (complete)
+- New `tests/test_m20_external_schematics.py`: downloads four open-source
+  KiCad schematics from GitHub and runs the pipeline on them.
+  - `attiny85` (USB-Powered ATtiny85 Development Board): 18 parts, ERC 0
+    errors, recognised as MCU + USB + LDO + LED.
+  - `xor_gate` (XOR gate toy): 27 parts, ERC 0 errors.
+  - `sensor` (BLE temperature/humidity sensor): 28 parts, ERC 0 errors,
+    recognised as MCU + SENSOR + I2C + LDO + DEBUG.
+  - `power_adapter` (BC-250 power adapter): 5 parts.
+- The downloads are cached under the system temp directory, so the tests run
+  offline after the first success; with no network and no cache they skip.
+- New `docs/EXTERNAL_SCHEMATICS.md`: the sources, the GitHub API recipes, the
+  results and the limitations (code search needs auth, EasyEDA renders with
+  JavaScript).
+
 ### M19 — Reference board analysis and placement matching (complete)
 - New `tests/demo_circuits/analyze_reference_boards.py`: measures the KiCad
   demo projects as real-world placement references. For every demo with a
