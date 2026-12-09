@@ -26,6 +26,7 @@ def analyze(
     ai_config_path: Path | None = None,
     disable_ai: bool = False,
     waiver_path: Path | None = None,
+    override_path: Path | None = None,
 ) -> dict:
     """Analyze a KiCad schematic and write the flat output set.
 
@@ -39,6 +40,7 @@ def analyze(
         ai_config_path=ai_config_path,
         disable_ai=disable_ai,
         waiver_path=waiver_path,
+        override_path=override_path,
         write_outputs=True,
         export_func=export_netlist,
     )

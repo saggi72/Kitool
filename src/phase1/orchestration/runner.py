@@ -86,6 +86,9 @@ class AnalysisOptions:
     pcb_path: Path | None = None
     pcb_net_currents: dict[str, float] | None = None
     pcb_copper_oz: str | None = None
+    override_path: Path | None = None
+    net_class_config: Path | None = None
+    enable_net_class: bool = True
 
 
 @dataclass
@@ -276,9 +279,20 @@ def _stage_topology(ctx: PipelineContext):
 
 
 def _stage_blocks(ctx: PipelineContext):
+    from ..blocks.override import apply_overrides, load_overrides
+
     ctx.block_assignments = classify_blocks(
         ctx.data.components, ctx.topology, ctx.block_config
     )
+    # M22.1: user overrides are applied after the automatic classification,
+    # so a user lock is never replaced by the rule engine.
+    overrides = load_overrides(ctx.options.override_path)
+    if overrides.overrides:
+        known_blocks = set(ctx.block_config.blocks)
+        ctx.block_assignments, conflicts = apply_overrides(
+            ctx.block_assignments, overrides, known_blocks
+        )
+        ctx.extras["override_conflicts"] = conflicts
     return build_hierarchy(
         ctx.data.components, ctx.data.nets, ctx.block_assignments, ctx.block_config
     )
@@ -441,6 +455,44 @@ def _stage_layout_preparation(ctx: PipelineContext):
     return layout_result
 
 
+def _stage_net_class(ctx: PipelineContext):
+    """Generate current-aware net classes (M22.2).
+
+    Runs before the PCB review so the review can compare the generated
+    design widths with the routed widths. The engine never guesses a
+    current: without current data the classes are NOT_VERIFIED.
+    """
+    from ..pcb.net_class import (
+        generate_net_classes,
+        load_net_class_config,
+        summarize,
+    )
+
+    config_path = ctx.options.net_class_config
+    if config_path is None:
+        config_path = ctx.config_dir / "net_class_rules.yaml"
+    config = load_net_class_config(config_path)
+
+    # Pin names per net: strong classification evidence.
+    net_pin_names: dict[str, list[str]] = {}
+    for comp in ctx.data.components:
+        for pin in comp.pins:
+            if pin.net:
+                net_pin_names.setdefault(pin.net, []).append(
+                    pin.name or pin.pin_function or ""
+                )
+
+    specs = generate_net_classes(
+        [net.name for net in ctx.data.nets],
+        net_currents=ctx.options.pcb_net_currents,
+        net_pin_names=net_pin_names,
+        config=config,
+        copper_oz=ctx.options.pcb_copper_oz,
+    )
+    ctx.extras["net_classes"] = specs
+    return summarize(specs)
+
+
 def _stage_pcb_review(ctx: PipelineContext):
     """Run the PCB design rule and layout review."""
     layout_result = ctx.extras.get("layout_result")
@@ -554,6 +606,12 @@ def run_pipeline(schematic: Path, options: AnalysisOptions) -> tuple[AnalysisRes
         runner.run("layout_preparation", _stage_layout_preparation, ctx)
     else:
         runner.skip("layout_preparation", "layout disabled")
+
+    # M22.2: current-aware net classes, before the PCB review.
+    if options.enable_net_class and options.enable_understanding:
+        runner.run("net_class", _stage_net_class, ctx)
+    else:
+        runner.skip("net_class", "net class generation disabled")
 
     if (options.enable_pcb_review and options.enable_layout
             and options.pcb_path is not None):

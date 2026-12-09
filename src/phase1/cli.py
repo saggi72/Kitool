@@ -38,6 +38,7 @@ def _cmd_analyze(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
     )
     result, ctx, runner = run_pipeline(args.schematic, options)
@@ -70,6 +71,7 @@ def _cmd_understand(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
         component_db_path=args.component_db,
         user_db_path=args.user_db,
@@ -117,6 +119,7 @@ def _cmd_review(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
         component_db_path=args.component_db,
         user_db_path=args.user_db,
@@ -181,6 +184,7 @@ def _cmd_layout(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
         component_db_path=args.component_db,
         user_db_path=args.user_db,
@@ -245,6 +249,7 @@ def _cmd_pcb_review(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
         component_db_path=args.component_db,
         user_db_path=args.user_db,
@@ -299,6 +304,7 @@ def _cmd_autolayout(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
         component_db_path=args.component_db,
         user_db_path=args.user_db,
@@ -359,6 +365,7 @@ def _cmd_route(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
         project_name=args.project_name or "",
         component_db_path=args.component_db,
         user_db_path=args.user_db,
@@ -492,6 +499,155 @@ def _cmd_flow(args) -> int:
     return 0
 
 
+def _cmd_override(args) -> int:
+    """Manage user overrides for functional block assignment (M22.1)."""
+    from .blocks.override import (
+        EXCLUDED_BLOCK,
+        OP_ASSIGN,
+        OP_EXCLUDE,
+        OP_LOCK,
+        OverrideError,
+        build_override,
+        load_overrides,
+        save_overrides,
+    )
+
+    path = args.override_file
+    overrides = load_overrides(path)
+
+    if args.list:
+        _print(overrides.to_dict())
+        return 0
+
+    if args.reset:
+        removed = overrides.remove(args.reset)
+        if not removed:
+            print(f"ERROR: no override for {args.reset}", file=sys.stderr)
+            return 1
+        save_overrides(overrides, path)
+        _print({"removed": args.reset, "path": str(path)})
+        return 0
+
+    if not args.reference:
+        print("ERROR: a component reference is required", file=sys.stderr)
+        return 1
+
+    try:
+        if args.exclude:
+            override = build_override(
+                args.reference, EXCLUDED_BLOCK, OP_EXCLUDE, args.note or ""
+            )
+        elif args.unlock:
+            existing = overrides.get(args.reference)
+            if existing is None:
+                print(f"ERROR: no override for {args.reference}", file=sys.stderr)
+                return 1
+            existing.locked = False
+            existing.source = "user_override"
+            save_overrides(overrides, path)
+            _print({"unlocked": args.reference, "path": str(path)})
+            return 0
+        elif args.lock:
+            if not args.block:
+                print("ERROR: --lock needs --block", file=sys.stderr)
+                return 1
+            override = build_override(
+                args.reference, args.block, OP_LOCK, args.note or ""
+            )
+        elif args.block:
+            override = build_override(
+                args.reference, args.block, OP_ASSIGN, args.note or ""
+            )
+        else:
+            print(
+                "ERROR: pass --block, --lock, --unlock, --exclude or --reset",
+                file=sys.stderr,
+            )
+            return 1
+    except OverrideError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    overrides.add(override)
+    save_overrides(overrides, path)
+    _print({
+        "reference": override.reference,
+        "assigned_block": override.assigned_block,
+        "locked": override.locked,
+        "excluded": override.excluded,
+        "path": str(path),
+    })
+    return 0
+
+
+def _cmd_netclass(args) -> int:
+    """Generate current-aware net classes (M22.2)."""
+    from .kicad import export_netlist, parse_netlist_xml
+    from .pcb.net_class import (
+        generate_net_classes,
+        load_net_class_config,
+        summarize,
+    )
+
+    config_path = args.net_class_config
+    if config_path is None:
+        config_path = _package_config_dir() / "net_class_rules.yaml"
+    config = load_net_class_config(config_path)
+
+    net_currents = None
+    if args.net_currents is not None:
+        import json
+
+        try:
+            net_currents = {
+                str(net): float(current)
+                for net, current in json.loads(
+                    args.net_currents.read_text(encoding="utf-8")
+                ).items()
+            }
+        except (OSError, ValueError, AttributeError) as exc:
+            print(f"ERROR: cannot read --net-currents: {exc}", file=sys.stderr)
+            return 1
+
+    # Parse the schematic to get the nets and pin names.
+    xml_path, _version = export_netlist(args.schematic, args.kicad_cli)
+    try:
+        data = parse_netlist_xml(xml_path)
+    finally:
+        shutil.rmtree(xml_path.parent, ignore_errors=True)
+
+    net_pin_names: dict[str, list[str]] = {}
+    for comp in data.components:
+        for pin in comp.pins:
+            if pin.net:
+                net_pin_names.setdefault(pin.net, []).append(
+                    pin.name or pin.pin_function or ""
+                )
+
+    specs = generate_net_classes(
+        [net.name for net in data.nets],
+        net_currents=net_currents,
+        net_pin_names=net_pin_names,
+        config=config,
+        copper_oz=args.copper_oz,
+    )
+    summary = summarize(specs)
+
+    if args.output is not None:
+        import json
+
+        target = args.output / "net_classes.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(
+            json.dumps(summary, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        summary["output"] = str(target)
+
+    _print(summary)
+    return 0
+
+
 def _cmd_validate(args) -> int:
     from .pipeline import analyze
     result = analyze(
@@ -503,6 +659,7 @@ def _cmd_validate(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
     )
     _print({
         "status": result["validation"].get("status", ""),
@@ -525,6 +682,7 @@ def _cmd_export(args) -> int:
         ai_config_path=args.ai_config,
         disable_ai=args.no_ai,
         waiver_path=args.waivers,
+        override_path=args.override_file,
     )
     out_dir = Path(result["out_dir"])
     available = sorted(p.name for p in out_dir.iterdir() if p.is_file())
@@ -650,6 +808,8 @@ def _add_common(p: argparse.ArgumentParser) -> None:
     p.add_argument("--ai-config", type=Path)
     p.add_argument("--no-ai", action="store_true")
     p.add_argument("--waivers", type=Path)
+    p.add_argument("--override-file", type=Path,
+                   help="User block overrides (M22.1)")
 
 
 def _add_understanding(p: argparse.ArgumentParser) -> None:
@@ -737,9 +897,48 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_route)
 
+    p = sub.add_parser(
+        "netclass",
+        help="Generate current-aware net classes (M22.2)",
+    )
+    p.add_argument("schematic", type=Path)
+    p.add_argument("--kicad-cli")
+    p.add_argument("--output", "--out", dest="output", type=Path,
+                   help="Write net_classes.json into this directory")
+    p.add_argument("--net-currents", type=Path,
+                   help="JSON file mapping net name to current in A")
+    p.add_argument("--copper-oz", choices=["0.5oz", "1oz", "2oz", "3oz"],
+                   help="Copper weight (default: from the rules file)")
+    p.add_argument("--net-class-config", type=Path,
+                   help="Net class rules file "
+                        "(default: <config-dir>/net_class_rules.yaml)")
+    p.set_defaults(func=_cmd_netclass)
+
     p = sub.add_parser("validate", help="Run validation only")
     _add_common(p)
     p.set_defaults(func=_cmd_validate)
+
+    p = sub.add_parser(
+        "override",
+        help="Manage user overrides for functional block assignment (M22.1)",
+    )
+    p.add_argument("reference", nargs="?", help="Component reference, e.g. U1")
+    p.add_argument("--override-file", type=Path,
+                   default=Path("block_overrides.yaml"),
+                   help="Override file (default: block_overrides.yaml)")
+    p.add_argument("--block", help="Assign the component to this block")
+    p.add_argument("--lock", action="store_true",
+                   help="Lock the assignment against automatic changes")
+    p.add_argument("--unlock", action="store_true",
+                   help="Remove the lock from an existing override")
+    p.add_argument("--exclude", action="store_true",
+                   help="Exclude the component from every block")
+    p.add_argument("--reset", metavar="REF",
+                   help="Remove the override for this component")
+    p.add_argument("--note", help="User note kept with the override")
+    p.add_argument("--list", action="store_true",
+                   help="List every override in the file")
+    p.set_defaults(func=_cmd_override)
 
     p = sub.add_parser("erc", help="Run KiCad ERC on the schematic")
     p.add_argument("schematic", type=Path)

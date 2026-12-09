@@ -1,0 +1,94 @@
+schema_version: 1
+# Net class rules for the automatic net class engine (M22.2).
+#
+# The engine classifies every net from connectivity, pin functions and
+# naming evidence, then computes the track width from the design current
+# with the IPC-2221B model in pcb/track_sizing.py. Nothing here is a
+# default width: the width comes from the current, the copper weight and
+# the allowed temperature rise.
+#
+# classification: one of POWER, GROUND, HIGH_CURRENT, SIGNAL, ANALOG,
+# CLOCK, DIFFERENTIAL, HIGH_SPEED, PROTECTION, UNKNOWN.
+
+# Copper configuration. The stackup of the board wins when it is present;
+# these values are the fallback for boards without a stackup.
+copper:
+  default_oz: "1oz"
+  layer: "external"
+  rise_c: 10.0
+
+# Design margin per classification. The design width is the calculated
+# minimum times the margin, rounded up to the manufacturing grid.
+margin:
+  POWER: 1.20
+  GROUND: 1.20
+  HIGH_CURRENT: 1.25
+  SIGNAL: 1.00
+  ANALOG: 1.00
+  CLOCK: 1.00
+  DIFFERENTIAL: 1.00
+  HIGH_SPEED: 1.00
+  PROTECTION: 1.10
+  UNKNOWN: 1.00
+
+# Manufacturing minimum width per classification, in mm. The design width
+# is never below this value.
+manufacturing_min_mm:
+  POWER: 0.30
+  GROUND: 0.30
+  HIGH_CURRENT: 0.40
+  SIGNAL: 0.15
+  ANALOG: 0.15
+  CLOCK: 0.15
+  DIFFERENTIAL: 0.15
+  HIGH_SPEED: 0.15
+  PROTECTION: 0.20
+  UNKNOWN: 0.15
+
+# Clearance per classification, in mm.
+clearance_mm:
+  POWER: 0.30
+  GROUND: 0.30
+  HIGH_CURRENT: 0.40
+  SIGNAL: 0.20
+  ANALOG: 0.20
+  CLOCK: 0.20
+  DIFFERENTIAL: 0.20
+  HIGH_SPEED: 0.20
+  PROTECTION: 0.25
+  UNKNOWN: 0.20
+
+# Via geometry per classification.
+via:
+  POWER: {diameter_mm: 0.8, drill_mm: 0.4}
+  GROUND: {diameter_mm: 0.8, drill_mm: 0.4}
+  HIGH_CURRENT: {diameter_mm: 1.0, drill_mm: 0.5}
+  SIGNAL: {diameter_mm: 0.6, drill_mm: 0.3}
+  ANALOG: {diameter_mm: 0.6, drill_mm: 0.3}
+  CLOCK: {diameter_mm: 0.6, drill_mm: 0.3}
+  DIFFERENTIAL: {diameter_mm: 0.6, drill_mm: 0.3}
+  HIGH_SPEED: {diameter_mm: 0.6, drill_mm: 0.3}
+  PROTECTION: {diameter_mm: 0.7, drill_mm: 0.35}
+  UNKNOWN: {diameter_mm: 0.6, drill_mm: 0.3}
+
+# Net class names written to KiCad. One class per classification.
+class_names:
+  POWER: "Power"
+  GROUND: "Ground"
+  HIGH_CURRENT: "HighCurrent"
+  SIGNAL: "Signal"
+  ANALOG: "Analog"
+  CLOCK: "Clock"
+  DIFFERENTIAL: "Differential"
+  HIGH_SPEED: "HighSpeed"
+  PROTECTION: "Protection"
+  UNKNOWN: "Default"
+
+# Net name hints. These are evidence, never proof: a net whose name matches
+# a hint is classified with NEEDS_REVIEW confidence, not CONFIRMED.
+name_hints:
+  ground: ["GND", "AGND", "DGND", "PGND", "VSS"]
+  power: ["VCC", "VDD", "VIN", "VBUS", "VBAT", "+5V", "+3V3", "+12V", "+24V"]
+  clock: ["CLK", "CLOCK", "OSC", "XTAL", "MCLK", "SCLK"]
+  differential: ["D+", "D-", "CANH", "CANL", "TX+", "TX-", "RX+", "RX-", "USB_DP", "USB_DM"]
+  communication: ["TX", "RX", "TXD", "RXD", "SDA", "SCL", "MOSI", "MISO", "CAN", "LIN", "UART", "SPI", "I2C"]

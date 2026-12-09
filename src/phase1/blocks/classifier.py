@@ -32,6 +32,8 @@ class BlockAssignment:
     evidence: list[str] = field(default_factory=list)
     confidence: float = 0.0
     status: str = "NEEDS_REVIEW"
+    source: str = "automatic"
+    locked: bool = False
 
 
 def classify_blocks(

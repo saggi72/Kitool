@@ -82,8 +82,8 @@ def test_pipeline_log_records_every_stage(tmp_path, monkeypatch, board):
     ]
     # M10 design review follows the understanding stages.
     assert names[17:18] == ["design_review"]
-    # M12 layout preparation and M13 PCB review follow the design review.
-    assert names[18:20] == ["layout_preparation", "pcb_review"]
+    # M12 layout preparation, M22.2 net class and M13 PCB review follow.
+    assert names[18:21] == ["layout_preparation", "net_class", "pcb_review"]
     assert all(s["status"] in {"COMPLETED", "SKIPPED"} for s in log["stages"])
 
 

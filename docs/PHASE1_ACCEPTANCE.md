@@ -34,8 +34,14 @@
 - [x] Ambiguous components remain NEEDS_REVIEW.
 - [x] Multi-level hierarchy with primary and secondary roles.
 - [x] Block records include input/output/internal nets and dependencies.
-- [ ] User override mechanism is planned before production integration.
-  Deferred to M22 — User Override for Functional Block Assignment.
+- [x] User override mechanism (M22.1).
+  Evidence (2026-12-09): `phase1 override` assigns, reassigns, excludes,
+  locks, unlocks and resets a component's block. Overrides are stored in a
+  project-level YAML file (`block_overrides.yaml`) with a schema version,
+  applied after the automatic classification, and a user lock is never
+  replaced by the rule engine. 31 tests in
+  `tests/test_m22_user_override.py`; end-to-end run on the power module
+  moves U1 from DC_DC_CONVERTER to PROTECTION.
 
 ## M06 — Local AI
 - [x] Providers for Ollama, LM Studio, OpenAI-compatible endpoints and pre-computed files.
