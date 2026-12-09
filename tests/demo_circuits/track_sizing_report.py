@@ -87,6 +87,15 @@ def _tracks_for(board_path: Path) -> tuple[list[TrackInfo], list[ViaInfo]]:
     return tracks, vias
 
 
+# Copper weight per demo board. The power module uses 2 oz copper, which is
+# the common choice for small power boards; the others use 1 oz.
+COPPER_OZ = {
+    "power_module": "2oz",
+    "control_module": "1oz",
+    "signal_module": "1oz",
+}
+
+
 def build_report() -> dict:
     report: dict = {"schema_version": 1, "boards": {}}
     for name in DEMOS:
@@ -96,8 +105,9 @@ def build_report() -> dict:
         tracks, vias = _tracks_for(source)
 
         currents = NET_CURRENTS.get(name, {})
+        copper_oz = COPPER_OZ.get(name, "1oz")
         sizing = {
-            net: width_for_current(current).to_dict()
+            net: width_for_current(current, copper_oz=copper_oz).to_dict()
             for net, current in sorted(currents.items())
         }
         results = check_routing_rules(
@@ -107,9 +117,11 @@ def build_report() -> dict:
             net_voltages=NET_VOLTAGES.get(name, {}),
             board_min_width_mm=0.15,
             min_via_drill_mm=0.3,
+            copper_oz=copper_oz,
         )
         report["boards"][name] = {
             "source": str(source.relative_to(ROOT)),
+            "copper_oz": copper_oz,
             "track_count": len(tracks),
             "via_count": len(vias),
             "widths_used_mm": sorted({round(t.width_mm, 3) for t in tracks}),
@@ -124,8 +136,9 @@ def write_markdown(report: dict, target: Path) -> None:
     lines = [
         "# Track sizing report",
         "",
-        "Track width every demo net needs (IPC-2221B, 1 oz external copper,",
-        "10 C rise) compared with the width the router used.",
+        "Track width every demo net needs (IPC-2221B, external copper, 10 C",
+        "rise) compared with the width the router used. The power module uses",
+        "2 oz copper; the others use 1 oz.",
         "",
     ]
     for name, data in report["boards"].items():
@@ -133,6 +146,7 @@ def write_markdown(report: dict, target: Path) -> None:
         lines.append(f"## {name}")
         lines.append("")
         lines.append(f"- Source: `{data['source']}`")
+        lines.append(f"- Copper: {data['copper_oz']}")
         lines.append(f"- Tracks: {data['track_count']}, vias: {data['via_count']}")
         lines.append(
             "- Widths used: "

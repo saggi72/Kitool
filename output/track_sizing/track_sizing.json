@@ -3,17 +3,19 @@
   "boards": {
     "power_module": {
       "source": "output\\power_module-pcb\\routed_board.kicad_pcb",
-      "track_count": 156,
-      "via_count": 11,
+      "copper_oz": "2oz",
+      "track_count": 186,
+      "via_count": 15,
       "widths_used_mm": [
-        0.2
+        0.25,
+        0.8
       ],
       "sizing": {
         "/+5V": {
           "current_a": 3.0,
           "rise_c": 10.0,
-          "width_mm": 1.367,
-          "copper_oz": "1oz",
+          "width_mm": 0.6835,
+          "copper_oz": "2oz",
           "layer": "external",
           "standard": "ipc2221",
           "area_mil2": 74.16,
@@ -24,8 +26,8 @@
         "/LED_A": {
           "current_a": 0.005,
           "rise_c": 10.0,
-          "width_mm": 0.0002,
-          "copper_oz": "1oz",
+          "width_mm": 0.0001,
+          "copper_oz": "2oz",
           "layer": "external",
           "standard": "ipc2221",
           "area_mil2": 0.01,
@@ -36,8 +38,8 @@
         "/SW": {
           "current_a": 3.0,
           "rise_c": 10.0,
-          "width_mm": 1.367,
-          "copper_oz": "1oz",
+          "width_mm": 0.6835,
+          "copper_oz": "2oz",
           "layer": "external",
           "standard": "ipc2221",
           "area_mil2": 74.16,
@@ -48,8 +50,8 @@
         "/VIN": {
           "current_a": 3.0,
           "rise_c": 10.0,
-          "width_mm": 1.367,
-          "copper_oz": "1oz",
+          "width_mm": 0.6835,
+          "copper_oz": "2oz",
           "layer": "external",
           "standard": "ipc2221",
           "area_mil2": 74.16,
@@ -60,8 +62,8 @@
         "/VIN_FUSED": {
           "current_a": 3.0,
           "rise_c": 10.0,
-          "width_mm": 1.367,
-          "copper_oz": "1oz",
+          "width_mm": 0.6835,
+          "copper_oz": "2oz",
           "layer": "external",
           "standard": "ipc2221",
           "area_mil2": 74.16,
@@ -72,8 +74,8 @@
         "GND": {
           "current_a": 3.0,
           "rise_c": 10.0,
-          "width_mm": 1.367,
-          "copper_oz": "1oz",
+          "width_mm": 0.6835,
+          "copper_oz": "2oz",
           "layer": "external",
           "standard": "ipc2221",
           "area_mil2": 74.16,
@@ -85,68 +87,68 @@
       "rules": [
         {
           "rule_id": "RT-001",
-          "status": "FAIL",
+          "status": "PASS",
           "subject": "/+5V",
-          "message": "Net /+5V carries 3.00 A but its narrowest track is 0.200 mm; 1.367 mm is required.",
+          "message": "Net /+5V track width 0.800 mm covers 3.00 A.",
           "evidence": {
             "current_a": 3.0,
-            "width_mm": 0.2,
-            "required_mm": 1.367
+            "width_mm": 0.8,
+            "required_mm": 0.6835
           }
         },
         {
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/LED_A",
-          "message": "Net /LED_A track width 0.200 mm covers 0.01 A.",
+          "message": "Net /LED_A track width 0.250 mm covers 0.01 A.",
           "evidence": {
             "current_a": 0.005,
-            "width_mm": 0.2,
-            "required_mm": 0.0002
+            "width_mm": 0.25,
+            "required_mm": 0.0001
           }
         },
         {
           "rule_id": "RT-001",
-          "status": "FAIL",
+          "status": "PASS",
           "subject": "/SW",
-          "message": "Net /SW carries 3.00 A but its narrowest track is 0.200 mm; 1.367 mm is required.",
+          "message": "Net /SW track width 0.800 mm covers 3.00 A.",
           "evidence": {
             "current_a": 3.0,
-            "width_mm": 0.2,
-            "required_mm": 1.367
+            "width_mm": 0.8,
+            "required_mm": 0.6835
           }
         },
         {
           "rule_id": "RT-001",
-          "status": "FAIL",
+          "status": "PASS",
           "subject": "/VIN",
-          "message": "Net /VIN carries 3.00 A but its narrowest track is 0.200 mm; 1.367 mm is required.",
+          "message": "Net /VIN track width 0.800 mm covers 3.00 A.",
           "evidence": {
             "current_a": 3.0,
-            "width_mm": 0.2,
-            "required_mm": 1.367
+            "width_mm": 0.8,
+            "required_mm": 0.6835
           }
         },
         {
           "rule_id": "RT-001",
-          "status": "FAIL",
+          "status": "PASS",
           "subject": "/VIN_FUSED",
-          "message": "Net /VIN_FUSED carries 3.00 A but its narrowest track is 0.200 mm; 1.367 mm is required.",
+          "message": "Net /VIN_FUSED track width 0.800 mm covers 3.00 A.",
           "evidence": {
             "current_a": 3.0,
-            "width_mm": 0.2,
-            "required_mm": 1.367
+            "width_mm": 0.8,
+            "required_mm": 0.6835
           }
         },
         {
           "rule_id": "RT-001",
-          "status": "FAIL",
+          "status": "PASS",
           "subject": "GND",
-          "message": "Net GND carries 3.00 A but its narrowest track is 0.200 mm; 1.367 mm is required.",
+          "message": "Net GND track width 0.800 mm covers 3.00 A.",
           "evidence": {
             "current_a": 3.0,
-            "width_mm": 0.2,
-            "required_mm": 1.367
+            "width_mm": 0.8,
+            "required_mm": 0.6835
           }
         },
         {
@@ -200,9 +202,9 @@
           "rule_id": "RT-004",
           "status": "PASS",
           "subject": "/VIN",
-          "message": "Via on /VIN: drill 0.300 mm, minimum 0.300 mm.",
+          "message": "Via on /VIN: drill 0.400 mm, minimum 0.300 mm.",
           "evidence": {
-            "drill_mm": 0.3,
+            "drill_mm": 0.4,
             "minimum_mm": 0.3
           }
         },
@@ -210,29 +212,9 @@
           "rule_id": "RT-004",
           "status": "PASS",
           "subject": "/VIN",
-          "message": "Via on /VIN: drill 0.300 mm, minimum 0.300 mm.",
+          "message": "Via on /VIN: drill 0.400 mm, minimum 0.300 mm.",
           "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/VIN",
-          "message": "Via on /VIN: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/VIN",
-          "message": "Via on /VIN: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
+            "drill_mm": 0.4,
             "minimum_mm": 0.3
           }
         },
@@ -240,9 +222,9 @@
           "rule_id": "RT-004",
           "status": "PASS",
           "subject": "GND",
-          "message": "Via on GND: drill 0.300 mm, minimum 0.300 mm.",
+          "message": "Via on GND: drill 0.400 mm, minimum 0.300 mm.",
           "evidence": {
-            "drill_mm": 0.3,
+            "drill_mm": 0.4,
             "minimum_mm": 0.3
           }
         },
@@ -250,39 +232,9 @@
           "rule_id": "RT-004",
           "status": "PASS",
           "subject": "GND",
-          "message": "Via on GND: drill 0.300 mm, minimum 0.300 mm.",
+          "message": "Via on GND: drill 0.400 mm, minimum 0.300 mm.",
           "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "GND",
-          "message": "Via on GND: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/+5V",
-          "message": "Via on /+5V: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/+5V",
-          "message": "Via on /+5V: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
+            "drill_mm": 0.4,
             "minimum_mm": 0.3
           }
         },
@@ -303,6 +255,96 @@
           "message": "Via on /LED_A: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/+5V",
+          "message": "Via on /+5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/+5V",
+          "message": "Via on /+5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/+5V",
+          "message": "Via on /+5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/+5V",
+          "message": "Via on /+5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/+5V",
+          "message": "Via on /+5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/SW",
+          "message": "Via on /SW: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/SW",
+          "message": "Via on /SW: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/SW",
+          "message": "Via on /SW: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/SW",
+          "message": "Via on /SW: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
             "minimum_mm": 0.3
           }
         },
@@ -322,19 +364,21 @@
         }
       ],
       "summary": {
-        "total": 24,
-        "pass": 13,
-        "fail": 5,
+        "total": 28,
+        "pass": 22,
+        "fail": 0,
         "not_verified": 6,
-        "status": "FAIL"
+        "status": "NOT_VERIFIED"
       }
     },
     "control_module": {
       "source": "output\\control_module-pcb\\routed_board.kicad_pcb",
-      "track_count": 152,
-      "via_count": 12,
+      "copper_oz": "1oz",
+      "track_count": 157,
+      "via_count": 15,
       "widths_used_mm": [
-        0.2
+        0.25,
+        0.8
       ],
       "sizing": {
         "+5V": {
@@ -439,10 +483,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "+5V",
-          "message": "Net +5V track width 0.200 mm covers 0.10 A.",
+          "message": "Net +5V track width 0.800 mm covers 0.10 A.",
           "evidence": {
             "current_a": 0.1,
-            "width_mm": 0.2,
+            "width_mm": 0.8,
             "required_mm": 0.0125
           }
         },
@@ -450,10 +494,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/LED_A",
-          "message": "Net /LED_A track width 0.200 mm covers 0.01 A.",
+          "message": "Net /LED_A track width 0.250 mm covers 0.01 A.",
           "evidence": {
             "current_a": 0.005,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0002
           }
         },
@@ -461,10 +505,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/LED_CTRL",
-          "message": "Net /LED_CTRL track width 0.200 mm covers 0.01 A.",
+          "message": "Net /LED_CTRL track width 0.250 mm covers 0.01 A.",
           "evidence": {
             "current_a": 0.005,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0002
           }
         },
@@ -472,10 +516,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/Q1_BASE",
-          "message": "Net /Q1_BASE track width 0.200 mm covers 0.01 A.",
+          "message": "Net /Q1_BASE track width 0.250 mm covers 0.01 A.",
           "evidence": {
             "current_a": 0.005,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0002
           }
         },
@@ -483,10 +527,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/RELAY_COIL",
-          "message": "Net /RELAY_COIL track width 0.200 mm covers 0.08 A.",
+          "message": "Net /RELAY_COIL track width 0.250 mm covers 0.08 A.",
           "evidence": {
             "current_a": 0.08,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0092
           }
         },
@@ -494,10 +538,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/RELAY_CTRL",
-          "message": "Net /RELAY_CTRL track width 0.200 mm covers 0.01 A.",
+          "message": "Net /RELAY_CTRL track width 0.250 mm covers 0.01 A.",
           "evidence": {
             "current_a": 0.005,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0002
           }
         },
@@ -505,10 +549,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/RESET",
-          "message": "Net /RESET track width 0.200 mm covers 0.00 A.",
+          "message": "Net /RESET track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -516,10 +560,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "GND",
-          "message": "Net GND track width 0.200 mm covers 0.10 A.",
+          "message": "Net GND track width 0.800 mm covers 0.10 A.",
           "evidence": {
             "current_a": 0.1,
-            "width_mm": 0.2,
+            "width_mm": 0.8,
             "required_mm": 0.0125
           }
         },
@@ -543,68 +587,8 @@
         {
           "rule_id": "RT-004",
           "status": "PASS",
-          "subject": "/RELAY_COIL",
-          "message": "Via on /RELAY_COIL: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/RELAY_COIL",
-          "message": "Via on /RELAY_COIL: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "+5V",
-          "message": "Via on +5V: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "+5V",
-          "message": "Via on +5V: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/LED_CTRL",
-          "message": "Via on /LED_CTRL: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/LED_A",
-          "message": "Via on /LED_A: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/LED_A",
-          "message": "Via on /LED_A: drill 0.300 mm, minimum 0.300 mm.",
+          "subject": "/RELAY_CTRL",
+          "message": "Via on /RELAY_CTRL: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
             "minimum_mm": 0.3
@@ -643,6 +627,46 @@
         {
           "rule_id": "RT-004",
           "status": "PASS",
+          "subject": "/RELAY_COIL",
+          "message": "Via on /RELAY_COIL: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/RELAY_COIL",
+          "message": "Via on /RELAY_COIL: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/LED_A",
+          "message": "Via on /LED_A: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/LED_A",
+          "message": "Via on /LED_A: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
           "subject": "/RESET",
           "message": "Via on /RESET: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
@@ -657,6 +681,56 @@
           "message": "Via on /RESET: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/LED_CTRL",
+          "message": "Via on /LED_CTRL: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/LED_CTRL",
+          "message": "Via on /LED_CTRL: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/LED_CTRL",
+          "message": "Via on /LED_CTRL: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "+5V",
+          "message": "Via on +5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "+5V",
+          "message": "Via on +5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
             "minimum_mm": 0.3
           }
         },
@@ -676,8 +750,8 @@
         }
       ],
       "summary": {
-        "total": 24,
-        "pass": 21,
+        "total": 27,
+        "pass": 24,
         "fail": 0,
         "not_verified": 3,
         "status": "NOT_VERIFIED"
@@ -685,10 +759,12 @@
     },
     "signal_module": {
       "source": "output\\signal_module-pcb\\routed_board.kicad_pcb",
-      "track_count": 170,
-      "via_count": 12,
+      "copper_oz": "1oz",
+      "track_count": 165,
+      "via_count": 15,
       "widths_used_mm": [
-        0.2
+        0.25,
+        0.8
       ],
       "sizing": {
         "+5V": {
@@ -793,10 +869,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "+5V",
-          "message": "Net +5V track width 0.200 mm covers 0.05 A.",
+          "message": "Net +5V track width 0.800 mm covers 0.05 A.",
           "evidence": {
             "current_a": 0.05,
-            "width_mm": 0.2,
+            "width_mm": 0.8,
             "required_mm": 0.0048
           }
         },
@@ -804,10 +880,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/ADC_FILTERED",
-          "message": "Net /ADC_FILTERED track width 0.200 mm covers 0.00 A.",
+          "message": "Net /ADC_FILTERED track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -815,10 +891,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/AMP_OUT",
-          "message": "Net /AMP_OUT track width 0.200 mm covers 0.00 A.",
+          "message": "Net /AMP_OUT track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -826,10 +902,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/FB_NODE",
-          "message": "Net /FB_NODE track width 0.200 mm covers 0.00 A.",
+          "message": "Net /FB_NODE track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -837,10 +913,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/OP2_FOLLOWER",
-          "message": "Net /OP2_FOLLOWER track width 0.200 mm covers 0.00 A.",
+          "message": "Net /OP2_FOLLOWER track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -848,10 +924,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/SENSOR_FILTERED",
-          "message": "Net /SENSOR_FILTERED track width 0.200 mm covers 0.00 A.",
+          "message": "Net /SENSOR_FILTERED track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -859,10 +935,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "/SENSOR_RAW",
-          "message": "Net /SENSOR_RAW track width 0.200 mm covers 0.00 A.",
+          "message": "Net /SENSOR_RAW track width 0.250 mm covers 0.00 A.",
           "evidence": {
             "current_a": 0.001,
-            "width_mm": 0.2,
+            "width_mm": 0.25,
             "required_mm": 0.0
           }
         },
@@ -870,10 +946,10 @@
           "rule_id": "RT-001",
           "status": "PASS",
           "subject": "GND",
-          "message": "Net GND track width 0.200 mm covers 0.05 A.",
+          "message": "Net GND track width 0.800 mm covers 0.05 A.",
           "evidence": {
             "current_a": 0.05,
-            "width_mm": 0.2,
+            "width_mm": 0.8,
             "required_mm": 0.0048
           }
         },
@@ -897,6 +973,66 @@
         {
           "rule_id": "RT-004",
           "status": "PASS",
+          "subject": "/FB_NODE",
+          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/FB_NODE",
+          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/FB_NODE",
+          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/FB_NODE",
+          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/FB_NODE",
+          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/FB_NODE",
+          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.3,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
           "subject": "/SENSOR_FILTERED",
           "message": "Via on /SENSOR_FILTERED: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
@@ -917,8 +1053,8 @@
         {
           "rule_id": "RT-004",
           "status": "PASS",
-          "subject": "/FB_NODE",
-          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
+          "subject": "/SENSOR_FILTERED",
+          "message": "Via on /SENSOR_FILTERED: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
             "minimum_mm": 0.3
@@ -927,48 +1063,8 @@
         {
           "rule_id": "RT-004",
           "status": "PASS",
-          "subject": "/FB_NODE",
-          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/FB_NODE",
-          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/FB_NODE",
-          "message": "Via on /FB_NODE: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/AMP_OUT",
-          "message": "Via on /AMP_OUT: drill 0.300 mm, minimum 0.300 mm.",
-          "evidence": {
-            "drill_mm": 0.3,
-            "minimum_mm": 0.3
-          }
-        },
-        {
-          "rule_id": "RT-004",
-          "status": "PASS",
-          "subject": "/AMP_OUT",
-          "message": "Via on /AMP_OUT: drill 0.300 mm, minimum 0.300 mm.",
+          "subject": "/SENSOR_FILTERED",
+          "message": "Via on /SENSOR_FILTERED: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
             "minimum_mm": 0.3
@@ -978,7 +1074,17 @@
           "rule_id": "RT-004",
           "status": "PASS",
           "subject": "+5V",
-          "message": "Via on +5V: drill 0.300 mm, minimum 0.300 mm.",
+          "message": "Via on +5V: drill 0.400 mm, minimum 0.300 mm.",
+          "evidence": {
+            "drill_mm": 0.4,
+            "minimum_mm": 0.3
+          }
+        },
+        {
+          "rule_id": "RT-004",
+          "status": "PASS",
+          "subject": "/ADC_FILTERED",
+          "message": "Via on /ADC_FILTERED: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
             "minimum_mm": 0.3
@@ -997,8 +1103,8 @@
         {
           "rule_id": "RT-004",
           "status": "PASS",
-          "subject": "/SENSOR_RAW",
-          "message": "Via on /SENSOR_RAW: drill 0.300 mm, minimum 0.300 mm.",
+          "subject": "/ADC_FILTERED",
+          "message": "Via on /ADC_FILTERED: drill 0.300 mm, minimum 0.300 mm.",
           "evidence": {
             "drill_mm": 0.3,
             "minimum_mm": 0.3
@@ -1030,8 +1136,8 @@
         }
       ],
       "summary": {
-        "total": 24,
-        "pass": 21,
+        "total": 27,
+        "pass": 24,
         "fail": 0,
         "not_verified": 3,
         "status": "NOT_VERIFIED"
