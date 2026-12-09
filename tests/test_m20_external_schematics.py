@@ -52,6 +52,15 @@ SOURCES = {
         "https://raw.githubusercontent.com/ajz811/BC250-Power-Adapter/"
         "main/BC-250-Power-Adapter/BC-250-Power-Adapter.kicad_sch"
     ),
+    "micpre": (
+        "https://raw.githubusercontent.com/ojg/thatmicpre/"
+        "master/desktop/thatmicpre_v1.kicad_sch"
+    ),
+    "ethersweep": (
+        "https://raw.githubusercontent.com/Neumi/ethersweep/"
+        "master/electronic_design/production/ethersweep405/"
+        "ethersweep.kicad_sch"
+    ),
 }
 
 
@@ -241,3 +250,69 @@ def test_all_external_schematics_complete(external_schematics, tmp_path):
         assert result.erc is not None, name
         assert result.bom is not None, name
         assert Path(result.analysis_dir).is_dir(), name
+
+
+@needs_kicad
+def test_micpre_analog_understanding(external_schematics, tmp_path):
+    """The mic pre-amp is recognised as a signal-conditioning design."""
+    from phase1.kicad_flow.flow import run_flow
+
+    name = "micpre"
+    if name not in external_schematics:
+        pytest.skip(f"{name} not downloaded")
+    out = tmp_path / "flow"
+    result = run_flow(
+        external_schematics[name],
+        out,
+        kicad_cli=str(KICAD_CLI),
+        run_analysis=True,
+    )
+    assert result.status == "COMPLETED"
+    analysis_dir = Path(result.analysis_dir)
+    blocks = json.loads(
+        (analysis_dir / "functional_blocks.json").read_text(encoding="utf-8")
+    )
+    block_ids = {b.get("block_id") for b in blocks.get("blocks", [])}
+    assert "SIGNAL_CONDITIONING" in block_ids
+
+    topology = json.loads(
+        (analysis_dir / "understanding" / "topology_analysis.json")
+        .read_text(encoding="utf-8")
+    )
+    topology_ids = {m.get("topology_id") for m in topology.get("matches", [])}
+    assert "RC_FILTER" in topology_ids
+
+
+@needs_kicad
+def test_ethersweep_motor_controller_understanding(external_schematics, tmp_path):
+    """The motor controller is recognised as an MCU design with buses."""
+    from phase1.kicad_flow.flow import run_flow
+
+    name = "ethersweep"
+    if name not in external_schematics:
+        pytest.skip(f"{name} not downloaded")
+    out = tmp_path / "flow"
+    result = run_flow(
+        external_schematics[name],
+        out,
+        kicad_cli=str(KICAD_CLI),
+        run_analysis=True,
+    )
+    assert result.status == "COMPLETED"
+    analysis_dir = Path(result.analysis_dir)
+    blocks = json.loads(
+        (analysis_dir / "functional_blocks.json").read_text(encoding="utf-8")
+    )
+    block_ids = {b.get("block_id") for b in blocks.get("blocks", [])}
+    assert "MCU" in block_ids
+    assert "ACTUATOR_DRIVER" in block_ids
+
+    topology = json.loads(
+        (analysis_dir / "understanding" / "topology_analysis.json")
+        .read_text(encoding="utf-8")
+    )
+    topology_ids = {m.get("topology_id") for m in topology.get("matches", [])}
+    # A motor controller uses SPI, I2C and UART buses.
+    assert "SPI" in topology_ids
+    assert "I2C" in topology_ids
+    assert "UART_INTERFACE" in topology_ids

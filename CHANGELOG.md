@@ -6,7 +6,7 @@ Format follows Keep a Changelog; versions use semantic versioning.
 ## [Unreleased]
 
 ### M20 — External schematics from GitHub (complete)
-- New `tests/test_m20_external_schematics.py`: downloads four open-source
+- New `tests/test_m20_external_schematics.py`: downloads six open-source
   KiCad schematics from GitHub and runs the pipeline on them.
   - `attiny85` (USB-Powered ATtiny85 Development Board): 18 parts, ERC 0
     errors, recognised as MCU + USB + LDO + LED.
@@ -14,11 +14,17 @@ Format follows Keep a Changelog; versions use semantic versioning.
   - `sensor` (BLE temperature/humidity sensor): 28 parts, ERC 0 errors,
     recognised as MCU + SENSOR + I2C + LDO + DEBUG.
   - `power_adapter` (BC-250 power adapter): 5 parts.
+  - `micpre` (thatmicpre microphone pre-amplifier): 81 parts, recognised
+    as SIGNAL_CONDITIONING with six RC filters and protection.
+  - `ethersweep` (Ethernet stepper motor controller): 110 parts, 31
+    topologies recognised (SPI, I2C, UART, clock, reset, current sensing,
+    LDO, Ethernet PHY).
 - The downloads are cached under the system temp directory, so the tests run
   offline after the first success; with no network and no cache they skip.
-- New `docs/EXTERNAL_SCHEMATICS.md`: the sources, the GitHub API recipes, the
-  results and the limitations (code search needs auth, EasyEDA renders with
-  JavaScript).
+- New `docs/EXTERNAL_SCHEMATICS.md`: the sources, the GitHub API recipes,
+  the GitLab API, the KiCad demos and templates, the results and the
+  limitations (code search needs auth, EasyEDA renders with JavaScript,
+  templates only hold connectors).
 
 ### M19 — Reference board analysis and placement matching (complete)
 - New `tests/demo_circuits/analyze_reference_boards.py`: measures the KiCad
