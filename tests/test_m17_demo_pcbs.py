@@ -160,6 +160,28 @@ def test_router_routes_control_module(tmp_path):
     assert run.validation.new_violation_count == 0
 
 
+@needs_kicad
+@pytest.mark.parametrize("name", DEMOS)
+def test_router_completes_every_demo_board(tmp_path, name):
+    """Every demo board routes to 100% with no new DRC violations."""
+    from phase1.pcb.autorouting import run_routing
+
+    output = tmp_path / f"{name}_routed.kicad_pcb"
+    run = run_routing(
+        DEMO_DIR / f"{name}.kicad_pcb",
+        output_pcb=output,
+        kicad_cli=str(KICAD_CLI),
+        step_mm=0.25,
+        time_limit_s=180,
+        validate=True,
+    )
+    assert run.result.completion_pct == 100.0, (
+        f"{name}: {run.result.unrouted_nets}"
+    )
+    assert run.validation is not None
+    assert run.validation.new_violation_count == 0
+
+
 def test_duplicate_pad_numbers_are_one_pin():
     """Pads sharing a number in one footprint are one pin, not a pair.
 

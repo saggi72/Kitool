@@ -28,12 +28,15 @@ mạch điều khiển và mạch tín hiệu. Sinh tự động bởi
 
 PCB được sinh bởi `generate_pcbs.py` (chạy trong Python của KiCad, dùng
 pcbnew API), footprint thật từ thư viện KiCad, pad được gán net từ netlist.
+Thứ tự đặt linh kiện theo bộ luật trong `placement_rules.py` (R1–R6: connector
+trước, flow tín hiệu, decoupling cạnh IC, cụm tín hiệu, chuỗi nguồn, cụm net).
+`select_placement.py` thử nhiều biến thể placement và giữ bản route tốt nhất.
 
 | Board | Net nối | Hoàn thành | Chiều dài | Via | DRC |
 |---|---|---|---|---|---|
-| `power_module` | 6/6 | 100% | 304.8 mm | 11 | PASS, 0 vi phạm mới |
-| `control_module` | 8/8 | 100% | 198.2 mm | 9 | PASS, 0 vi phạm mới |
-| `signal_module` | 7/8 | 87.5% | 230.3 mm | 12 | INCOMPLETE, 0 vi phạm mới |
+| `power_module` | 6/6 | 100% | 296.3 mm | 11 | PASS, 0 vi phạm mới |
+| `control_module` | 8/8 | 100% | 304.3 mm | 12 | PASS, 0 vi phạm mới |
+| `signal_module` | 8/8 | 100% | 235.9 mm | 12 | PASS, 0 vi phạm mới |
 
 Lệnh chạy:
 
@@ -43,10 +46,6 @@ phase1 flow tests/demo_circuits/<name>.kicad_sch \
   --route --no-analysis --no-erc --no-bom \
   --output output/<name>-pcb --step 0.25 --time-limit 180
 ```
-
-`signal_module` còn 1 net feedback chưa nối được: hai điện trở feedback nằm
-cùng hàng và pad của chính chúng chặn đường đi trực tiếp — giới hạn của
-router heuristic, không phải lỗi board.
 
 ## power_module
 

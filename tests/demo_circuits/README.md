@@ -49,11 +49,25 @@ The boards pass KiCad DRC with **zero rule violations**. Auto-routing results:
 |---|---|---|---|
 | `power_module` | 6/6 | 100% | PASS, 0 new violations |
 | `control_module` | 8/8 | 100% | PASS, 0 new violations |
-| `signal_module` | 7/8 | 87.5% | INCOMPLETE, 0 new violations |
+| `signal_module` | 8/8 | 100% | PASS, 0 new violations |
 
-The signal module leaves one feedback net unrouted: the two feedback resistors
-sit in the same row and their own pads block the direct path. This is a router
-heuristic limit, not a board error.
+## Placement rules
+
+`placement_rules.py` holds the placement rules as pure functions, so every
+rule is tested without KiCad (`tests/test_m17_placement_rules.py`):
+
+| Rule | What it does |
+|---|---|
+| R1 connectors first | connectors land on the board edge |
+| R2 signal flow | BFS from the connectors through signal nets (power nets skipped), so input parts come before output parts |
+| R3 decoupling adjacency | a capacitor across an IC's power pin and GND is placed next to that IC |
+| R4 signal cluster | parts sharing a non-power net with an IC are placed next to that IC |
+| R5 power chain | power parts follow the input-to-output chain (fuse before regulator) |
+| R6 net clusters | parts joined by signal nets stay in one contiguous block |
+
+`generate_pcbs.py --variants` writes several layouts (gap and row length
+combinations); `select_placement.py` routes each one with the project's own
+router and keeps the best. The chosen layouts route 100% of every demo board.
 
 ## Regenerate
 

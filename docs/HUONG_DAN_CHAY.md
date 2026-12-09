@@ -218,11 +218,12 @@ phase1 flow tests/demo_circuits/power_module.kicad_sch \
 |---|---|---|---|
 | `power_module` | 6/6 | 100% | PASS, 0 vi phạm mới |
 | `control_module` | 8/8 | 100% | PASS, 0 vi phạm mới |
-| `signal_module` | 7/8 | 87.5% | INCOMPLETE, 0 vi phạm mới |
+| `signal_module` | 8/8 | 100% | PASS, 0 vi phạm mới |
 
-`signal_module` còn 1 net feedback chưa nối được: hai điện trở feedback nằm
-cùng hàng và pad của chính chúng chặn đường đi trực tiếp — giới hạn của
-router heuristic, không phải lỗi board.
+Thứ tự đặt linh kiện theo bộ luật trong `tests/demo_circuits/placement_rules.py`
+(R1 connector trước, R2 flow tín hiệu, R3 decoupling cạnh IC, R4 cụm tín hiệu,
+R5 chuỗi nguồn, R6 cụm net). `select_placement.py` thử nhiều biến thể
+placement và giữ bản route tốt nhất.
 
 ## 10. Chạy test
 

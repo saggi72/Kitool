@@ -16,19 +16,31 @@ Usage (from the project root):
 from __future__ import annotations
 
 import subprocess
+import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import pcbnew
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import placement_rules  # noqa: E402
+
 KICAD_CLI = Path(r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe")
 FP_LIB = Path(r"C:\Program Files\KiCad\10.0\share\kicad\footprints")
 
 DEMOS = ("power_module", "control_module", "signal_module")
 
-# Footprint per reference, taken from the schematic's Footprint field.
-# (read from the netlist at run time; this table is only a fallback)
+# Placement variants tried when searching for the best layout:
+# (gap mm, parts per row).
+VARIANTS = (
+    (5.0, 4),
+    (4.0, 4),
+    (6.0, 3),
+    (5.0, 3),
+    (4.0, 3),
+    (6.0, 2),
+)
 
 
 def export_netlist(schematic: Path, target: Path) -> Path:
@@ -89,52 +101,8 @@ def order_components(
     components: dict[str, dict],
     nets: dict[str, list[tuple[str, str]]],
 ) -> list[str]:
-    """Order components so parts sharing nets sit next to each other.
-
-    Connectors go first so they land on the board edge, then a greedy walk:
-    start from the component with the most connections, then repeatedly pick
-    the unplaced component that shares the most nets with the already placed
-    ones. This keeps related parts close, which gives the router short, open
-    paths.
-    """
-    # Component -> set of nets it touches.
-    comp_nets: dict[str, set[str]] = {ref: set() for ref in components}
-    for net_name, members in nets.items():
-        for ref, _pin in members:
-            if ref in comp_nets:
-                comp_nets[ref].add(net_name)
-
-    if not comp_nets:
-        return sorted(components)
-
-    # Connectors first: their references start with J, P, CN or CON.
-    connectors = sorted(
-        ref for ref in comp_nets
-        if ref.upper().startswith(("J", "P", "CN", "CON"))
-    )
-    remaining = set(comp_nets) - set(connectors)
-    order = list(connectors)
-
-    # Seed the greedy walk from the most connected non-connector part.
-    if remaining:
-        first = max(remaining, key=lambda r: (len(comp_nets[r]), r))
-        order.append(first)
-        remaining.remove(first)
-        placed_nets: set[str] = set(comp_nets[first])
-        for ref in connectors:
-            placed_nets |= comp_nets[ref]
-
-        while remaining:
-            best = max(
-                remaining,
-                key=lambda r: (
-                    len(comp_nets[r] & placed_nets), -len(comp_nets[r]), r
-                ),
-            )
-            order.append(best)
-            remaining.remove(best)
-            placed_nets |= comp_nets[best]
-    return order
+    """Placement order from the shared rule set (see placement_rules.py)."""
+    return placement_rules.order_components(components, nets)
 
 
 def build_board(
@@ -142,6 +110,8 @@ def build_board(
     components: dict[str, dict],
     nets: dict[str, list[tuple[str, str]]],
     target: Path,
+    gap: float = 5.0,
+    max_per_row: int = 4,
 ) -> Path:
     board = pcbnew.BOARD()
 
@@ -159,13 +129,10 @@ def build_board(
             pin_net[(ref, pin)] = net_name
 
     # Placement: pack footprints in rows using their real courtyard size so
-    # nothing overlaps. A 4 mm gap keeps routing channels open. Components
-    # are ordered by shared nets so related parts sit close together.
-    # Rows hold at most 4 parts so the board stays tall enough for routing.
+    # nothing overlaps. The gap and the row length are parameters so the
+    # caller can try several layouts and keep the one that routes best.
     refs = order_components(components, nets)
-    gap = 5.0
     max_row_width = 100.0
-    max_per_row = 4
     origin_x, origin_y = 30.0, 30.0
     cursor_x, cursor_y = origin_x, origin_y
     row_height = 0.0
@@ -239,9 +206,25 @@ def build_board(
     return target
 
 
+def build_variants(
+    name: str,
+    components: dict[str, dict],
+    nets: dict[str, list[tuple[str, str]]],
+    target: Path,
+) -> list[Path]:
+    """Write every placement variant next to the target and return the paths."""
+    paths = []
+    for gap, per_row in VARIANTS:
+        candidate = target.with_name(f"{target.stem}_v{gap}_{per_row}.kicad_pcb")
+        build_board(name, components, nets, candidate, gap, per_row)
+        paths.append(candidate)
+    return paths
+
+
 def main() -> int:
     work = HERE / "_pcb_work"
     work.mkdir(exist_ok=True)
+    variants = "--variants" in sys.argv
     for name in DEMOS:
         schematic = HERE / f"{name}.kicad_sch"
         if not schematic.is_file():
@@ -251,8 +234,14 @@ def main() -> int:
         xml = export_netlist(schematic, work)
         components, nets = read_netlist(xml)
         target = HERE / f"{name}.kicad_pcb"
-        build_board(name, components, nets, target)
-        print(f"  wrote {target} ({len(components)} components, {len(nets)} nets)")
+        if variants:
+            paths = build_variants(name, components, nets, target)
+            for path in paths:
+                print(f"  wrote {path.name}")
+        else:
+            build_board(name, components, nets, target)
+            print(f"  wrote {target} "
+                  f"({len(components)} components, {len(nets)} nets)")
     return 0
 
 

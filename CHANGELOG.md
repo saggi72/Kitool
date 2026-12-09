@@ -5,6 +5,26 @@ Format follows Keep a Changelog; versions use semantic versioning.
 
 ## [Unreleased]
 
+### M17 — Placement rules and 100% routing (complete)
+- New `tests/demo_circuits/placement_rules.py`: the placement rules as pure
+  functions, so every rule is tested without KiCad.
+  - R1 connectors first: connectors land on the board edge.
+  - R2 signal flow: BFS from the connectors through signal nets (power nets
+    skipped), so input parts come before output parts.
+  - R3 decoupling adjacency: a capacitor across an IC's power pin and GND is
+    placed next to that IC.
+  - R4 signal cluster: parts sharing a non-power net with an IC are placed
+    next to that IC.
+  - R5 power chain: power parts follow the input-to-output chain.
+  - R6 net clusters: parts joined by signal nets stay in one contiguous block.
+- New `tests/test_m17_placement_rules.py`: 17 tests, one or more per rule,
+  plus the real demo netlists.
+- `generate_pcbs.py --variants` writes several layouts (gap and row length
+  combinations); new `select_placement.py` routes each one with the project's
+  own router and keeps the best. All three demo boards now route 100% of
+  their nets with zero new DRC violations.
+- New `plot_board.py`: plots a routed board to SVG with KiCad's own plotter.
+
 ### M17 — Demo PCBs and router pad fix (complete)
 - New `tests/demo_circuits/generate_pcbs.py`: builds a PCB for each demo
   schematic inside KiCad's own Python interpreter. It exports the netlist,
