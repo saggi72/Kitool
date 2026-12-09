@@ -6,9 +6,7 @@ import pytest
 from phase1.kicad import parse_netlist_xml
 from phase1.knowledge import (
     DATASHEET_VERIFIED,
-    UNKNOWN,
     USER_DEFINED,
-    ComponentDatabase,
     DatasheetError,
     EvidenceStore,
     build_component_knowledge,

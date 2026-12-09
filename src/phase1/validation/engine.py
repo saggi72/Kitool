@@ -17,9 +17,7 @@ from .conflict_resolver import (
 )
 from .findings import (
     FAIL,
-    INFO,
     NEEDS_REVIEW,
-    NOT_VERIFIED,
     PASS,
     WAIVED,
     WARNING,

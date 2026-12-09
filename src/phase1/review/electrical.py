@@ -20,10 +20,7 @@ from .findings import (
     CATEGORY_ELECTRICAL,
     HIGH,
     INFO,
-    LOW,
-    MEDIUM,
     NEEDS_REVIEW,
-    OPEN,
 )
 from .values import parse_capacitance, parse_inductance, parse_resistance
 
@@ -69,7 +66,6 @@ def _float(value) -> float | None:
 
 def review_voltage_compatibility(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """Check logic-level compatibility between driver and receiver pins."""
-    power_nets = ctx.power_nets()
     for net in sorted(ctx.nets_by_name):
         members = ctx.net_members.get(net, [])
         if len(members) < 2:

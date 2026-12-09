@@ -85,7 +85,6 @@ def build_hierarchy(
     config: BlockConfig,
 ) -> dict:
     ctx = CircuitContext(components=components, nets=nets)
-    by_ref = {c.reference: c for c in components}
 
     # Component -> set of blocks (primary + secondary).
     blocks_by_ref: dict[str, set[str]] = {}

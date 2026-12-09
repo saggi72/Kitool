@@ -5,7 +5,12 @@
 - [x] Parse references, values, footprints, library IDs, fields, properties, pins and nets.
 - [x] Parse library pin definitions (`<libparts>`) and resolve pin status CONNECTED/UNCONNECTED/UNKNOWN with a recorded basis.
 - [x] Fail clearly on missing CLI, invalid schematic or failed export.
-- [ ] Test at least one project from the target KiCad major version (requires a real KiCad install; fixtures cover the XML contract).
+- [x] Test at least one project from the target KiCad major version.
+  Evidence (2026-12-09): `pic_programmer.kicad_sch` from the KiCad 10 demo
+  set (`generator_version "10.0"`, file version 20260101) runs the full
+  pipeline with kicad-cli 10.0.7: ERC 0 errors, BOM 56 rows, 63 components.
+  Six further open-source schematics (KiCad 8 and 9 files) also run through
+  the pipeline in `tests/test_m20_external_schematics.py`.
 
 ## M02 — Pin Logic
 - [x] Validate schema version.
@@ -30,6 +35,7 @@
 - [x] Multi-level hierarchy with primary and secondary roles.
 - [x] Block records include input/output/internal nets and dependencies.
 - [ ] User override mechanism is planned before production integration.
+  Deferred to M22 — User Override for Functional Block Assignment.
 
 ## M06 — Local AI
 - [x] Providers for Ollama, LM Studio, OpenAI-compatible endpoints and pre-computed files.

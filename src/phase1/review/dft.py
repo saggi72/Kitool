@@ -15,7 +15,6 @@ from ..circuit.helpers import (
 )
 from .findings import (
     CATEGORY_DFT,
-    HIGH,
     INFO,
     LOW,
     MEDIUM,

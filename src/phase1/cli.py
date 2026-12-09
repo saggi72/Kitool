@@ -223,6 +223,20 @@ def _cmd_pcb_review(args) -> int:
     if args.pcb is None:
         print("ERROR: --pcb is required for pcb-review", file=sys.stderr)
         return 1
+    net_currents = None
+    if args.net_currents is not None:
+        import json
+
+        try:
+            net_currents = {
+                str(net): float(current)
+                for net, current in json.loads(
+                    args.net_currents.read_text(encoding="utf-8")
+                ).items()
+            }
+        except (OSError, ValueError, AttributeError) as exc:
+            print(f"ERROR: cannot read --net-currents: {exc}", file=sys.stderr)
+            return 1
     options = AnalysisOptions(
         out_dir=args.output,
         pin_logic_path=args.pin_logic,
@@ -240,6 +254,8 @@ def _cmd_pcb_review(args) -> int:
         enable_layout=True,
         enable_pcb_review=True,
         pcb_path=args.pcb,
+        pcb_net_currents=net_currents,
+        pcb_copper_oz=args.copper_oz,
     )
     result, ctx, runner = run_pipeline(args.schematic, options)
     out_dir = write_structured_output(ctx, result, runner, args.output)
@@ -685,6 +701,11 @@ def main(argv: list[str] | None = None) -> int:
     _add_understanding(p)
     p.add_argument("--pcb", type=Path, required=True,
                    help="Existing .kicad_pcb file")
+    p.add_argument("--copper-oz", choices=["0.5oz", "1oz", "2oz", "3oz"],
+                   help="Copper weight for track sizing (default: read from "
+                        "the board stackup)")
+    p.add_argument("--net-currents", type=Path,
+                   help="JSON file mapping net name to current in A")
     p.add_argument("--project-name", help="Override the project name in outputs")
     p.set_defaults(func=_cmd_pcb_review)
 

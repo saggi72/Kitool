@@ -8,9 +8,7 @@ from phase1.ai import AIConfig, AIProvider, AIProviderError, AIRequest, AIRespon
 from phase1.kicad import parse_netlist_xml
 from phase1.understanding import (
     FACT,
-    HYPOTHESIS,
     INFERENCE,
-    CircuitReasoning,
     build_reasoning_payload,
     parse_reasoning,
     run_ai_reasoning,
@@ -229,7 +227,6 @@ def test_reasoning_never_changes_netlist():
 
 
 def test_payload_contains_no_raw_kicad():
-    data = _data()
     payload = build_reasoning_payload(
         {"project": {"name": "board"}, "summary": {}, "components": []},
         {"blocks": []}, {}, [], [], type("S", (), {"all": lambda self: []})(),

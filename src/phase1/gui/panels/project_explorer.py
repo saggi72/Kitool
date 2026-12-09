@@ -82,7 +82,7 @@ class ProjectExplorer(QWidget):
         project_name = (
             context.options.project_name or context.schematic.stem
         )
-        root = self.set_project(project_name)
+        self.set_project(project_name)
 
         # Schematic
         schematic = self.add_group("Schematic", "schematic", str(context.schematic))

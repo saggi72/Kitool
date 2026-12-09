@@ -308,7 +308,6 @@ def is_comparator(ctx: CircuitContext, ref: str) -> bool:
     """Comparator: op-amp structure without a feedback path to the inverting input."""
     if not is_opamp(ctx, ref):
         return False
-    names = ctx.pin_names(ref)
     text = ctx.text(ref)
     if "COMPARATOR" in text or "CMP" in text:
         return True

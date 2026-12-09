@@ -1,8 +1,6 @@
 """M09 knowledge model tests: evidence, component knowledge, functions, relationships."""
 from pathlib import Path
 
-import pytest
-
 from phase1.blocks import build_hierarchy, classify_blocks, load_block_config
 from phase1.circuit import analyze_topology
 from phase1.circuit.helpers import CircuitContext

@@ -13,7 +13,6 @@ from ..review.findings import (
     INFO,
     NEEDS_REVIEW,
     NOT_VERIFIED,
-    STATUS_INFO,
     STATUS_WARNING,
     WARNING,
     PCBFindingCollector,

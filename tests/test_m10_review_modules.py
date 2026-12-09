@@ -1,8 +1,6 @@
 """M10 review module tests: electrical, power, signal, protection, DFM, DFT."""
 from pathlib import Path
 
-import pytest
-
 from phase1.circuit.helpers import CircuitContext
 from phase1.kicad import parse_netlist_xml
 from phase1.knowledge import EvidenceStore, build_component_knowledge
@@ -58,7 +56,6 @@ def test_electrical_review_never_passes_without_data():
 
 def test_power_review_detects_missing_fuse():
     collector = _review("dcdc_converter", run_power_review)
-    ids = _rule_ids(collector)
     # The DC/DC fixture has a fuse, so PWR-001 must not fire for J1.
     fuse_findings = [f for f in collector.all() if f.rule_id == "PWR-001"]
     assert all(f.subject != "J1" for f in fuse_findings)

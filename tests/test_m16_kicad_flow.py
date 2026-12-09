@@ -1,7 +1,4 @@
 """M16 tests: ERC, BOM export and the end-to-end flow."""
-import json
-import shutil
-import tempfile
 from pathlib import Path
 
 import pytest

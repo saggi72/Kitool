@@ -70,7 +70,6 @@ class PlacementPriority:
 
 def _category_for(comp, roles: list[str], blocks: list[str]) -> tuple[str, list[str]]:
     """Determine the priority category for one component."""
-    evidence: list[str] = []
     ref = comp.reference.upper()
 
     if comp.locked:

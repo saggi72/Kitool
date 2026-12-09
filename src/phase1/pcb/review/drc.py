@@ -17,7 +17,6 @@ from pathlib import Path
 
 from ..review.findings import (
     CAT_DRC,
-    CRITICAL,
     ERROR,
     FAIL,
     INFO,

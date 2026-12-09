@@ -1,19 +1,12 @@
 """M14 auto-layout tests: models, roles, topology, groups, zones, geometry,
 constraints, initial placement, optimizer, routing, thermal, ranking, export."""
-import json
-import shutil
-import tempfile
 from pathlib import Path
 
 import pytest
 
 from phase1.pcb.autolayout import (
     BACK,
-    FLEXIBLE,
     FRONT,
-    RIGID,
-    SEMI_RIGID,
-    SOLUTION_INFEASIBLE,
     SOLUTION_INVALID,
     SOLUTION_VALID,
     CandidateScore,
@@ -24,25 +17,20 @@ from phase1.pcb.autolayout import (
     PlacementSolution,
     Rect,
     allocate_zones,
-    analyze_placement_topology,
-    build_placement_groups,
     check_geometry,
     classify_net_name,
-    classify_role,
     estimate_routing,
     estimate_thermal,
     evaluate_hard_constraints,
     evaluate_soft_constraints,
     footprint_rect,
     generate_initial_placement,
-    group_membership,
     layer_from_side,
     mm_to_nm,
     nm_to_mm,
     normalize_rotation,
     optimize_placement,
     place_connectors,
-    placements_to_rects,
     rank_candidates,
     rotated_bounds,
     side_from_layer,
@@ -50,11 +38,7 @@ from phase1.pcb.autolayout import (
 from phase1.pcb.autolayout.connectors import ConnectorSpec
 from phase1.pcb.autolayout.roles import (
     ACTUATOR_DRIVER,
-    CONNECTOR,
-    MCU,
     PASSIVE,
-    POWER_CONVERSION,
-    UNKNOWN_ROLE,
 )
 
 ROOT = Path(__file__).resolve().parents[1]

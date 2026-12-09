@@ -10,7 +10,6 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from ... import __version__
-from ..project import load_pcb_project
 from .board_growth import (
     BoardGrowthResult,
     BoardGrowthStep,
@@ -18,19 +17,17 @@ from .board_growth import (
     grown_board_rect,
 )
 from .connectors import connector_specs_from_components
-from .constraints import evaluate_hard_constraints, evaluate_soft_constraints
 from .export import ExportResult, export_solution
-from .feedback import FeedbackResult, feedback_penalty, review_candidate
+from .feedback import FeedbackResult, review_candidate
 from .geometry import Rect, footprint_rect
 from .groups import build_placement_groups, group_membership
-from .initial import generate_initial_placement, placements_to_rects
+from .initial import generate_initial_placement
 from .layout_check import LAYOUT_FAIL, LayoutCheck, check_layout
 from .models import (
     SOLUTION_INFEASIBLE,
     SOLUTION_INVALID,
     SOLUTION_VALID,
     CandidateScore,
-    ComponentPlacement,
     OptimizationConfig,
     PlacementComponent,
     PlacementSolution,
@@ -430,8 +427,6 @@ def _build_solution(
 ) -> PlacementSolution:
     """Assemble a PlacementSolution from an optimization result."""
     placements = optimization.best_placements
-    rects = placements_to_rects(placements, components)
-    by_ref = {c.reference: c for c in components}
 
     routing = estimate_routing(placements, components, context)
     thermal = estimate_thermal(placements, components)

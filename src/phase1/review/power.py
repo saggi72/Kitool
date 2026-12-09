@@ -26,7 +26,7 @@ from .findings import (
     MEDIUM,
     NEEDS_REVIEW,
 )
-from .values import parse_capacitance, parse_inductance
+from .values import parse_inductance
 
 
 def _parameter(knowledge, group: str, name_part: str):
@@ -47,7 +47,6 @@ def _float(value) -> float | None:
 def review_input_power(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """Input connector should have a fuse and TVS protection."""
     power_nets = ctx.power_nets()
-    ground_nets = ctx.ground_nets()
     for comp in ctx.components:
         ref = comp.reference
         if not is_connector(ctx, ref):
@@ -93,8 +92,6 @@ def review_input_power(ctx: CircuitContext, knowledge_by_ref, collector) -> None
 
 def review_dcdc(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """DC-DC converter needs inductor, output capacitor and feedback network."""
-    power_nets = ctx.power_nets()
-    ground_nets = ctx.ground_nets()
     for comp in ctx.components:
         ref = comp.reference
         if not is_regulator(ctx, ref):
@@ -103,7 +100,6 @@ def review_dcdc(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
         if not switch_nets:
             continue  # LDO path handled separately
 
-        knowledge = knowledge_by_ref.get(ref)
         inductor = None
         for net in switch_nets:
             for other in ctx.refs_on(net):
@@ -234,7 +230,6 @@ def review_ldo(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
 def review_power_tree(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """Build the power tree and flag domains without a known source."""
     power_nets = ctx.power_nets()
-    ground_nets = ctx.ground_nets()
 
     # A power net is sourced when a regulator output or a connector feeds it.
     sourced: set[str] = set()

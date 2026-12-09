@@ -9,8 +9,6 @@ from __future__ import annotations
 
 from ..review.findings import (
     CAT_ZONE,
-    ERROR,
-    FAIL,
     INFO,
     NEEDS_REVIEW,
     NOT_VERIFIED,

@@ -1,5 +1,4 @@
 """M08 consistency, unified model, waiver and conflict tests."""
-import json
 from pathlib import Path
 
 import pytest

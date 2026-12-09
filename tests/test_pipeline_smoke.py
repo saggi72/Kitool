@@ -10,7 +10,6 @@ FIXTURES = ROOT / "tests" / "fixtures"
 
 def _fake_export_factory(fixture_name: str):
     def fake_export(schematic, cli=None, netlist_format="kicadxml"):
-        temp_dir = Path(fixture_name).parent
         # Copy into a fresh temp dir because the pipeline removes the parent.
         import tempfile
         out_dir = Path(tempfile.mkdtemp(prefix="phase1_test_"))

@@ -15,7 +15,6 @@ from .helpers import (
     is_inductor,
     is_regulator,
     is_resistor,
-    ref_prefix,
 )
 
 

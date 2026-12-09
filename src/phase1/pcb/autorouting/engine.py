@@ -12,7 +12,6 @@ from pathlib import Path
 
 from ..review.data_analyzer import PCBAnalysisModel
 from .connectivity import ConnectivityReport, analyze_connectivity
-from .constraints import build_constraints
 from .drc import RoutingValidation, validate_routing
 from .grid import build_grid
 from .kicad_adapter import RoutingExportResult, apply_routing

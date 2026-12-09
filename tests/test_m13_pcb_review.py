@@ -1,23 +1,12 @@
 """M13 PCB review tests: findings, data analyzer, DRC, review modules."""
-import json
-import shutil
-import subprocess
-import tempfile
 from pathlib import Path
 
 import pytest
 
 from phase1.pcb.review import (
-    CAT_CONNECTIVITY,
     CAT_DFM,
     CAT_DRC,
-    CAT_PLACEMENT,
     CAT_POWER,
-    CAT_ROUTING,
-    CAT_SIGNAL,
-    CAT_THERMAL,
-    CAT_ZONE,
-    CRITICAL,
     ERROR,
     FAIL,
     INFO,
@@ -34,7 +23,6 @@ from phase1.pcb.review import (
     PCBReviewResult,
     PCBTrack,
     PCBVia,
-    PCBZone,
     DesignSettings,
     analyze_pcb,
     build_recommendations,

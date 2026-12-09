@@ -9,7 +9,6 @@ NOT_VERIFIED is never turned into PASS.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
 
 # Severity levels.
 CRITICAL = "CRITICAL"
@@ -46,12 +45,13 @@ CAT_SIGNAL = "SIGNAL_INTEGRITY"
 CAT_MECHANICAL = "MECHANICAL"
 CAT_DFM = "DFM"
 CAT_DRC = "KICAD_DRC"
+CAT_TRACK_SIZING = "TRACK_SIZING"
 CAT_USER = "USER_CUSTOM"
 
 CATEGORIES = {
     CAT_ELECTRICAL, CAT_CONNECTIVITY, CAT_PLACEMENT, CAT_ZONE,
     CAT_POWER, CAT_THERMAL, CAT_ROUTING, CAT_SIGNAL, CAT_MECHANICAL,
-    CAT_DFM, CAT_DRC, CAT_USER,
+    CAT_DFM, CAT_DRC, CAT_TRACK_SIZING, CAT_USER,
 }
 
 # Verification methods.

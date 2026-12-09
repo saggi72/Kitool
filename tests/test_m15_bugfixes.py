@@ -6,13 +6,12 @@ import pytest
 
 from phase1.pcb.autorouting import (
     RoutingNet,
-    RoutingObstacle,
     RoutingPad,
     build_grid,
     find_path,
     generate_tracks,
 )
-from phase1.pcb.autorouting.engine import build_nets, build_obstacles
+from phase1.pcb.autorouting.engine import build_obstacles
 from phase1.pcb.review.data_analyzer import DesignSettings, PCBAnalysisModel
 
 

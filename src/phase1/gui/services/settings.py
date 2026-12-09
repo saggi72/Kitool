@@ -6,7 +6,7 @@ never written in plaintext (the AI api_key field is kept in memory only).
 from __future__ import annotations
 
 import json
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass
 from pathlib import Path
 
 

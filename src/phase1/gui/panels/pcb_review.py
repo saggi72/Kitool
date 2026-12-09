@@ -22,8 +22,6 @@ from PyQt6.QtWidgets import (
     QWidget,
 )
 
-from ..theme import SEVERITY_COLORS
-
 _SEVERITY_COLORS = {
     "CRITICAL": "#cf222e",
     "ERROR": "#cf222e",

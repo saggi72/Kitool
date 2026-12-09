@@ -11,7 +11,7 @@ from dataclasses import dataclass, field
 
 from .connectors import ConnectorPlacement, place_connectors
 from .geometry import Rect, footprint_rect
-from .models import ComponentPlacement, PlacementComponent, PlacementSolution
+from .models import ComponentPlacement, PlacementComponent
 from .zones import ZoneAllocation
 
 
@@ -107,11 +107,7 @@ def _grid_offsets(members: list[str], by_ref, step_mm: float) -> list[tuple[floa
     # Row heights and total block size.
     row_heights = [max(h for _, _, h in row) for row in rows]
     block_height = sum(row_heights)
-    block_width = max(
-        (sum(w for _, w, _ in row) for row in rows), default=0.0
-    )
 
-    offsets: list[tuple[float, float]] = []
     offset_by_ref: dict[str, tuple[float, float]] = {}
     y_cursor = -block_height / 2.0
     for row, row_height in zip(rows, row_heights):

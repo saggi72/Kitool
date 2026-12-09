@@ -1,5 +1,4 @@
 """M09 knowledge base storage tests: SQLite schema, migration, import/export."""
-from pathlib import Path
 
 import pytest
 

@@ -105,7 +105,7 @@ def test_cli_config(capsys):
 
 
 def test_cli_doctor(capsys):
-    code = main(["doctor"])
+    main(["doctor"])
     payload = json.loads(capsys.readouterr().out)
     assert payload["checks"]["python"]["status"] == "OK"
     assert payload["checks"]["pyyaml"]["status"] == "OK"

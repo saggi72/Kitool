@@ -7,8 +7,6 @@ import shutil
 import tempfile
 from pathlib import Path
 
-import pytest
-
 from phase1.gui.panels import (
     AIAssistant,
     BlockExplorer,

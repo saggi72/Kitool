@@ -12,7 +12,6 @@ from pathlib import Path
 import yaml
 
 from .component_model import (
-    CROSS_ZONE_COMPONENT,
     PRIMARY_ZONE,
     SECONDARY_ZONE,
     SHARED_COMPONENT,

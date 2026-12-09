@@ -21,7 +21,6 @@ from phase1.knowledge import (
     rule_findings,
     signal_destinations,
 )
-from phase1.understanding import analyze_topologies
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "tests" / "fixtures"

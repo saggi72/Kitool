@@ -7,19 +7,14 @@ from __future__ import annotations
 
 from ..circuit.helpers import (
     CAN_PIN_NAMES,
-    I2C_PIN_NAMES,
     RESET_PIN_NAMES,
-    SPI_PIN_NAMES,
-    UART_PIN_NAMES,
     CircuitContext,
-    is_adc,
     is_crystal,
     is_i2c_device,
     is_mcu,
     is_opamp,
     is_resistor,
     is_spi_device,
-    is_transceiver,
 )
 from .findings import (
     CATEGORY_SIGNAL,

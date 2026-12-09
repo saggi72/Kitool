@@ -13,7 +13,6 @@ from ..circuit.helpers import (
     is_fet,
     is_fuse,
     is_inductor,
-    is_resistor,
 )
 from .findings import (
     CATEGORY_PROTECTION,
@@ -111,7 +110,6 @@ def review_overcurrent(ctx: CircuitContext, knowledge_by_ref, collector) -> None
 
 def review_esd(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """External connectors should have ESD protection."""
-    ground_nets = ctx.ground_nets()
     for comp in ctx.components:
         ref = comp.reference
         if not is_connector(ctx, ref):
@@ -144,8 +142,6 @@ def review_esd(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
 
 def review_inductive_load(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """Inductive loads need a flyback path."""
-    ground_nets = ctx.ground_nets()
-    power_nets = ctx.power_nets()
     for comp in ctx.components:
         ref = comp.reference
         if not is_fet(ctx, ref):

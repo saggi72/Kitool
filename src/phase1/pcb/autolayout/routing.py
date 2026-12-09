@@ -100,7 +100,6 @@ def estimate_routing(
     context=None,
 ) -> RoutingEstimate:
     """Estimate routing cost from the placement."""
-    by_ref = {c.reference: c for c in components}
     position = {p.reference: (p.x_mm, p.y_mm) for p in placements}
 
     # Net membership from the schematic context when available.

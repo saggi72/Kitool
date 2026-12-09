@@ -9,7 +9,6 @@ from phase1.review import (
     INFO,
     LOW,
     MEDIUM,
-    NEEDS_REVIEW,
     OPEN,
     FindingCollector,
     ReviewFinding,

@@ -12,7 +12,6 @@ from .helpers import (
     RESET_PIN_NAMES,
     CircuitContext,
     is_adc,
-    is_capacitor,
     is_crystal,
     is_fet,
     is_gate_driver,

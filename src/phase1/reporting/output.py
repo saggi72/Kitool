@@ -6,14 +6,12 @@ when the data supports them; otherwise they record INSUFFICIENT_DATA and why.
 """
 from __future__ import annotations
 
-import json
 import re
-from dataclasses import asdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 from ..orchestration.runner import AnalysisResult, ai_analysis_output
-from ..report import write_json, write_yaml
+from ..report import write_json
 from ..reporting import build_manifest, write_html_report
 
 

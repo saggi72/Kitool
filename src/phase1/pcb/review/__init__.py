@@ -39,6 +39,7 @@ from .findings import (
     CAT_ROUTING,
     CAT_SIGNAL,
     CAT_THERMAL,
+    CAT_TRACK_SIZING,
     CAT_USER,
     CAT_ZONE,
     CRITICAL,
@@ -64,6 +65,7 @@ from .report import REVIEW_FILES, build_recommendations, write_pcb_review_output
 from .routing import run_routing_review
 from .signal import run_signal_review
 from .thermal import run_thermal_review
+from .track_sizing_review import run_track_sizing_review
 from .zone_compliance import run_zone_review
 
 __all__ = [
@@ -78,6 +80,7 @@ __all__ = [
     "CAT_ROUTING",
     "CAT_SIGNAL",
     "CAT_THERMAL",
+    "CAT_TRACK_SIZING",
     "CAT_USER",
     "CAT_ZONE",
     "CRITICAL",
@@ -127,6 +130,7 @@ __all__ = [
     "run_routing_review",
     "run_signal_review",
     "run_thermal_review",
+    "run_track_sizing_review",
     "run_zone_review",
     "validate_pcb_review",
     "write_pcb_review_output",

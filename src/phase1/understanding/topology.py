@@ -12,11 +12,8 @@ from dataclasses import dataclass, field
 from ..circuit.helpers import (
     ADC_PIN_NAMES,
     CAN_PIN_NAMES,
-    CLOCK_PIN_NAMES,
     DAC_PIN_NAMES,
     DEBUG_PIN_NAMES,
-    FB_PIN_NAMES,
-    GATE_DRIVER_PIN_NAMES,
     I2C_PIN_NAMES,
     LIN_PIN_NAMES,
     OUTPUT_PIN_NAMES,
@@ -25,13 +22,10 @@ from ..circuit.helpers import (
     SPI_PIN_NAMES,
     SWITCH_PIN_NAMES,
     UART_PIN_NAMES,
-    USB_PIN_NAMES,
     CircuitContext,
     is_adc,
-    is_bjt,
     is_capacitor,
     is_comparator,
-    is_connector,
     is_crystal,
     is_current_sense,
     is_dac,
@@ -39,7 +33,6 @@ from ..circuit.helpers import (
     is_eth_phy,
     is_fet,
     is_fuse,
-    is_gate_driver,
     is_h_bridge,
     is_half_bridge,
     is_i2c_device,
@@ -54,7 +47,6 @@ from ..circuit.helpers import (
     is_rs485_device,
     is_sensor,
     is_spi_device,
-    is_transceiver,
     is_voltage_divider,
 )
 
@@ -248,7 +240,6 @@ def _ldo(ctx: CircuitContext) -> list[TopologyMatch]:
 def _input_protection(ctx: CircuitContext) -> list[TopologyMatch]:
     matches = []
     power_nets = ctx.power_nets()
-    ground_nets = ctx.ground_nets()
     fuses = [c.reference for c in ctx.components if is_fuse(ctx, c.reference)]
     tvs = [
         c.reference for c in ctx.components
@@ -796,7 +787,6 @@ def _opamp_topologies(ctx: CircuitContext) -> list[TopologyMatch]:
         ref = comp.reference
         if not is_opamp(ctx, ref):
             continue
-        names = ctx.pin_names(ref)
         in_plus = ctx.nets_with_pin_name(ref, "+")
         in_minus = ctx.nets_with_pin_name(ref, "-")
         out_nets = ctx.nets_with_pin_name(ref, "OUT", "OUTPUT", "~")

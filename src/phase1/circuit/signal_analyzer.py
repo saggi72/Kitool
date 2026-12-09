@@ -6,7 +6,6 @@ from .helpers import (
     ADC_PIN_NAMES,
     BOOT_PIN_NAMES,
     CAN_PIN_NAMES,
-    CLOCK_PIN_NAMES,
     DEBUG_PIN_NAMES,
     RESET_PIN_NAMES,
     UART_PIN_NAMES,
@@ -25,7 +24,6 @@ from .helpers import (
     is_resistor,
     is_sensor,
     is_transceiver,
-    ref_prefix,
 )
 
 

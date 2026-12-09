@@ -127,7 +127,6 @@ class RoutingRelationship:
 
 def classify_net(ctx: CircuitContext, net_name: str) -> NetClass:
     """Classify one net from connectivity and naming evidence."""
-    evidence: list[str] = []
     upper = net_name.upper()
 
     if ctx.is_ground_net(net_name):

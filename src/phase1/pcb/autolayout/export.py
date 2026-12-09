@@ -10,13 +10,12 @@ A small script runs inside KiCad's Python interpreter and returns JSON.
 from __future__ import annotations
 
 import json
-import shutil
 import subprocess
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from ..pcbnew_bridge import PCBNewBridge, PCBNewError
-from .models import BACK, ComponentPlacement, PlacementSolution, layer_from_side
+from ..pcbnew_bridge import PCBNewBridge
+from .models import PlacementSolution, layer_from_side
 
 _APPLY_SCRIPT = r'''
 import json

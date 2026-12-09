@@ -84,6 +84,8 @@ class AnalysisOptions:
     routing_max_nets: int | None = None
     routing_time_limit_s: float = 120.0
     pcb_path: Path | None = None
+    pcb_net_currents: dict[str, float] | None = None
+    pcb_copper_oz: str | None = None
 
 
 @dataclass
@@ -452,6 +454,8 @@ def _stage_pcb_review(ctx: PipelineContext):
         groups=layout_result.groups if layout_result else None,
         board=layout_result.board if layout_result else None,
         kicad_cli=ctx.options.kicad_cli,
+        net_currents=ctx.options.pcb_net_currents,
+        copper_oz=ctx.options.pcb_copper_oz,
         ai_config=ctx.ai_config,
     )
     ctx.extras["pcb_review_result"] = review_result

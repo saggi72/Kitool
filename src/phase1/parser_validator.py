@@ -61,7 +61,6 @@ def validate_netlist(
     findings: list[Finding] = []
     components = data.components
     nets = data.nets
-    by_ref = {c.reference: c for c in components}
 
     # INP-001 duplicate reference (parser keeps the first occurrence).
     for ref in data.duplicate_references:

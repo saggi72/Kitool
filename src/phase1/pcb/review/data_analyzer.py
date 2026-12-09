@@ -122,6 +122,7 @@ class PCBAnalysisModel:
     net_class_by_net: dict[str, str] = field(default_factory=dict)
     copper_drawings: list[dict] = field(default_factory=list)
     design_settings: DesignSettings = field(default_factory=DesignSettings)
+    copper_thickness_mm: float | None = None
     warnings: list[str] = field(default_factory=list)
 
     @property
@@ -170,6 +171,7 @@ class PCBAnalysisModel:
             "via_count": self.via_count,
             "zone_count": self.zone_count,
             "net_class_count": len(self.net_classes),
+            "copper_thickness_mm": self.copper_thickness_mm,
             "footprints": self.footprints,
             "tracks": [t.to_dict() for t in self.tracks],
             "vias": [v.to_dict() for v in self.vias],
@@ -178,6 +180,59 @@ class PCBAnalysisModel:
             "design_settings": self.design_settings.to_dict(),
             "warnings": list(self.warnings),
         }
+
+
+def read_copper_thickness_mm(pcb_path: Path) -> float | None:
+    """Copper thickness of the outer layers, read from the board stackup.
+
+    pcbnew does not expose the stackup through its Python binding, so the
+    value is read from the board file. Returns None when the file has no
+    stackup or no copper layer thickness: the caller must then report
+    NOT_VERIFIED instead of assuming a copper weight.
+    """
+    try:
+        text = Path(pcb_path).read_text(encoding="utf-8", errors="ignore")
+    except OSError:
+        return None
+    # Find the stackup block.
+    start = text.find("(stackup")
+    if start < 0:
+        return None
+    block = _sexp_block(text, start)
+    if block is None:
+        return None
+    # The first copper layer carries the outer-layer thickness.
+    for layer_name in ('"F.Cu"', '"B.Cu"'):
+        layer_start = block.find(f"(layer {layer_name}")
+        if layer_start < 0:
+            continue
+        layer_block = _sexp_block(block, layer_start)
+        if layer_block is None:
+            continue
+        thickness_start = layer_block.find("(thickness ")
+        if thickness_start < 0:
+            continue
+        value_start = thickness_start + len("(thickness ")
+        value_end = layer_block.find(")", value_start)
+        try:
+            return float(layer_block[value_start:value_end].strip())
+        except ValueError:
+            continue
+    return None
+
+
+def _sexp_block(text: str, start: int) -> str | None:
+    """Return the balanced S-expression starting at ``start``."""
+    depth = 0
+    for index in range(start, len(text)):
+        char = text[index]
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            depth -= 1
+            if depth == 0:
+                return text[start:index + 1]
+    return None
 
 
 def analyze_pcb(
@@ -249,5 +304,11 @@ def analyze_pcb(
             filled=bool(zone.get("filled", False)),
             priority=int(zone.get("priority", 0)),
         ))
+
+    # Copper thickness from the board stackup. pcbnew does not expose the
+    # stackup through its Python binding, so the value is read from the
+    # board file itself. Missing stackup leaves the value None: the track
+    # sizing rules then report NOT_VERIFIED instead of assuming a weight.
+    model.copper_thickness_mm = read_copper_thickness_mm(pcb_path)
 
     return model

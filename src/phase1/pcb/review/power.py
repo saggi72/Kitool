@@ -11,7 +11,6 @@ from ..review.findings import (
     ERROR,
     FAIL,
     INFO,
-    NEEDS_REVIEW,
     NOT_VERIFIED,
     STATUS_INFO,
     STATUS_WARNING,

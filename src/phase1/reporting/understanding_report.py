@@ -7,7 +7,6 @@ from __future__ import annotations
 
 import html
 import json
-from dataclasses import asdict
 from pathlib import Path
 
 from ..report import write_json

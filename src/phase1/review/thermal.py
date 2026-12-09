@@ -24,11 +24,7 @@ from ..circuit.helpers import (
 )
 from .findings import (
     CATEGORY_THERMAL,
-    CRITICAL,
-    HIGH,
     INFO,
-    LOW,
-    MEDIUM,
     NEEDS_REVIEW,
 )
 from .values import parse_resistance
@@ -179,7 +175,6 @@ def review_resistor_dissipation(ctx: CircuitContext, knowledge_by_ref, collector
 
 def review_ldo_thermal(ctx: CircuitContext, knowledge_by_ref, collector) -> None:
     """LDO dissipation and junction temperature when inputs are known."""
-    power_nets = ctx.power_nets()
     for comp in ctx.components:
         ref = comp.reference
         if not is_regulator(ctx, ref):

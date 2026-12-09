@@ -25,6 +25,7 @@ REVIEW_FILES = [
     "dfm_report.json",
     "signal_integrity_report.json",
     "kicad_drc_report.json",
+    "track_sizing_report.json",
     "engineering_findings.json",
     "recommendations.json",
     "pcb_review_summary.json",
@@ -43,6 +44,7 @@ _CATEGORY_FILES = {
     "DFM": "dfm_report.json",
     "SIGNAL_INTEGRITY": "signal_integrity_report.json",
     "KICAD_DRC": "kicad_drc_report.json",
+    "TRACK_SIZING": "track_sizing_report.json",
 }
 
 
@@ -254,11 +256,14 @@ def write_pcb_review_html(
 <h2>13. KiCad DRC</h2>
 {_findings_table(by_category.get('KICAD_DRC', []))}
 
-<h2>14. Recommendations</h2>
+<h2>14. Track sizing (IPC-2221B)</h2>
+{_findings_table(by_category.get('TRACK_SIZING', []))}
+
+<h2>15. Recommendations</h2>
 <table><tr><th>Recommendation</th><th>Finding</th><th>Action</th></tr>
 {recommendation_rows}</table>
 
-<h2>15. Analysis limitations</h2>
+<h2>16. Analysis limitations</h2>
 <p>Geometric and rule-based review only. Not a substitute for ERC/DRC sign-off,
 SI/EM simulation, thermal simulation or fabrication approval. Checks without
 data return NOT_VERIFIED. The PCB file is never modified.</p>

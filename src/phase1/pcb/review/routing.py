@@ -8,7 +8,6 @@ from __future__ import annotations
 from ..review.findings import (
     CAT_ROUTING,
     INFO,
-    NEEDS_REVIEW,
     NOT_VERIFIED,
     STATUS_INFO,
     STATUS_WARNING,
@@ -95,7 +94,6 @@ def check_layer_changes(model, collector: PCBFindingCollector) -> None:
 def check_differential_pairs(model, collector: PCBFindingCollector) -> None:
     """Differential pairs need matching length and layer usage."""
     lengths = model.net_lengths()
-    layers = model.net_layers()
     pairs = [
         ("D+", "D-"), ("DP", "DM"), ("CANH", "CANL"),
         ("TX+", "TX-"), ("RX+", "RX-"),

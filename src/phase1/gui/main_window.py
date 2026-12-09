@@ -19,7 +19,6 @@ from PyQt6.QtWidgets import (
     QProgressBar,
     QTabWidget,
     QToolBar,
-    QWidget,
 )
 
 from .dialogs import SettingsDialog

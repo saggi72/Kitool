@@ -17,7 +17,6 @@ from phase1.pcb import (
     SOFT,
     LayoutAIError,
     build_layout_payload,
-    build_layout_specification,
     load_layout_specification,
     parse_layout_review,
     perimeter_ring,

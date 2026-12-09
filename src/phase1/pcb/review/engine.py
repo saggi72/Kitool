@@ -19,6 +19,7 @@ from .power import run_power_review
 from .routing import run_routing_review
 from .signal import run_signal_review
 from .thermal import run_thermal_review
+from .track_sizing_review import run_track_sizing_review
 from .zone_compliance import run_zone_review
 
 # Review modules in execution order: (name, runner).
@@ -83,6 +84,10 @@ def run_pcb_review(
     kicad_cli: str | None = None,
     run_drc: bool = True,
     net_currents: dict[str, float] | None = None,
+    net_voltages: dict[str, float] | None = None,
+    net_clearances: dict[str, float] | None = None,
+    matched_length_nets: dict[str, float] | None = None,
+    copper_oz: str | None = None,
     ai_config=None,
     ai_provider=None,
 ) -> PCBReviewResult:
@@ -107,6 +112,19 @@ def run_pcb_review(
         before = len(collector.all())
         runner(*module_args[name])
         module_findings[name] = len(collector.all()) - before
+
+    # Track sizing (M21.1): IPC-2221B rules with their own category and IDs.
+    before = len(collector.all())
+    run_track_sizing_review(
+        model,
+        collector,
+        net_currents=net_currents,
+        net_voltages=net_voltages,
+        net_clearances=net_clearances,
+        matched_length_nets=matched_length_nets,
+        copper_oz=copper_oz,
+    )
+    module_findings["track_sizing"] = len(collector.all()) - before
 
     # KiCad DRC integration.
     drc_report = None
