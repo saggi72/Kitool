@@ -203,6 +203,17 @@ def place_connectors(
 
     placements: list[ConnectorPlacement] = []
 
+    # Connectors already placed act as keepouts for the next connector, so
+    # two connectors never land on the same spot.
+    placed_rects: list = []
+
+    def _blocked_any(x_mm: float, y_mm: float, w_mm: float, h_mm: float,
+                     rotation: float) -> bool:
+        if _blocked(x_mm, y_mm, w_mm, h_mm, rotation):
+            return True
+        rect = footprint_rect(x_mm, y_mm, w_mm, h_mm, rotation)
+        return any(rect.intersects(other) for other in placed_rects)
+
     for spec in specs:
         w = spec.width_mm or 5.0
         h = spec.height_mm or 5.0
@@ -215,6 +226,10 @@ def place_connectors(
                 rotation=spec.orientation or 0.0,
                 edge=USER_DEFINED,
                 reason="Fixed by the user.",
+            ))
+            placed_rects.append(footprint_rect(
+                spec.fixed_x_mm, spec.fixed_y_mm, w, h,
+                spec.orientation or 0.0,
             ))
             continue
 
@@ -247,7 +262,7 @@ def place_connectors(
             for x, y, _ in _edge_positions(
                 candidate_edge, span_w, span_h, offset
             ):
-                if not _blocked(x, y, w, h, rotation):
+                if not _blocked_any(x, y, w, h, rotation):
                     chosen = (x, y, rotation, candidate_edge)
                     break
             if chosen is not None:
@@ -266,6 +281,7 @@ def place_connectors(
             chosen = (first[0], first[1], rotation, edge)
 
         x, y, rotation, chosen_edge = chosen
+        placed_rects.append(footprint_rect(x, y, w, h, rotation))
         placements.append(ConnectorPlacement(
             reference=spec.reference,
             x_mm=x,

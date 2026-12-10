@@ -29,7 +29,7 @@ import placement_rules  # noqa: E402
 KICAD_CLI = Path(r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe")
 FP_LIB = Path(r"C:\Program Files\KiCad\10.0\share\kicad\footprints")
 
-DEMOS = ("power_module", "control_module", "signal_module")
+DEMOS = ("power_module", "control_module", "signal_module", "sensor_module")
 
 # Placement variants tried when searching for the best layout:
 # (gap mm, parts per row). Small gaps keep connected parts close, matching
