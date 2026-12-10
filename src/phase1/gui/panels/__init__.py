@@ -7,6 +7,7 @@ from .connectivity import ConnectivityExplorer
 from .datasheet_browser import DatasheetBrowser
 from .log_panel import LogPanel
 from .pcb_review import PCBReviewDashboard
+from .placement_feedback import PlacementFeedbackPanel
 from .pcb_workspace import PCBWorkspace
 from .power_tree import PowerTreeViewer, SignalFlowViewer
 from .project_explorer import ProjectExplorer
@@ -25,6 +26,7 @@ __all__ = [
     "DatasheetBrowser",
     "LogPanel",
     "PCBReviewDashboard",
+    "PlacementFeedbackPanel",
     "PCBWorkspace",
     "PowerTreeViewer",
     "ProjectExplorer",
