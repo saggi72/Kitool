@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "record_count": 33,
+  "records": [
+    {
+      "evidence_id": "EV-LIBRARY-C1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C1",
+      "description": "Component C1 (100nF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-C2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "C2",
+      "description": "Component C2 (100nF) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-D1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "D1",
+      "description": "Component D1 (STATUS) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:LED",
+        "footprint": "LED_SMD:LED_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-D2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "D2",
+      "description": "Component D2 (1N4148) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:D_Schottky",
+        "footprint": "Diode_SMD:D_SMA"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J1",
+      "description": "Component J1 (5V_IN) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Connector_Generic:Conn_01x02",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J2",
+      "description": "Component J2 (NTC) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Connector_Generic:Conn_01x02",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-J3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "J3",
+      "description": "Component J3 (RELAY) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Connector_Generic:Conn_01x02",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-Q1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "Q1",
+      "description": "Component Q1 (BC817) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Transistor_BJT:Q_NPN_BCE",
+        "footprint": "Package_TO_SOT_SMD:SOT-23"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R1",
+      "description": "Component R1 (10k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R2",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R2",
+      "description": "Component R2 (330R) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R3",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R3",
+      "description": "Component R3 (10k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R4",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R4",
+      "description": "Component R4 (10k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-R5",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "R5",
+      "description": "Component R5 (1k) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-SW1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "SW1",
+      "description": "Component SW1 (RESET) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "Switch:SW_Push",
+        "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P"
+      }
+    },
+    {
+      "evidence_id": "EV-LIBRARY-U1",
+      "kind": "LIBRARY",
+      "source_module": "kicad",
+      "source_object_id": "U1",
+      "description": "Component U1 (ATtiny85-20P) parsed from the netlist with a library part definition.",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "library_id": "MCU_Microchip_ATtiny:ATtiny85-20P",
+        "footprint": "Package_DIP:DIP-8_W7.62mm"
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R4-C2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R4-C2",
+      "description": "RC_FILTER: R4 and C2 share signal net /NTC_TOP; C2 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R4",
+          "C2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-COND-RC-R3-C2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "COND-RC-R3-C2",
+      "description": "RC_FILTER: R3 and C2 share signal net /NTC_TOP; C2 returns to ground",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "RC_FILTER",
+        "components": [
+          "R3",
+          "C2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-MCU-U1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "MCU-U1",
+      "description": "MCU: U1 identified as MCU by value/library text or pin structure; Pin count: 8",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "kind": "MCU",
+        "components": [
+          "U1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-DRV-FLYBACK-D2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "DRV-FLYBACK-D2",
+      "description": "FLYBACK_DIODE: D2 is a Schottky diode near a switching load",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.6,
+      "requires_review": true,
+      "data": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-DRV-BJT-Q1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "DRV-BJT-Q1",
+      "description": "BJT: Q1 has B/C/E pin structure",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "kind": "BJT",
+        "components": [
+          "Q1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-INPUT-J1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-INPUT-J1",
+      "description": "POWER_INPUT: J1 is a passive connector; Connects to power net(s): +5V",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.8,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_INPUT",
+        "components": [
+          "J1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-DIST-+5V",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-DIST-+5V",
+      "description": "POWER_DISTRIBUTION: Power net +5V feeds 6 component(s): C1, D2, J1, R1, R3, U1",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_DISTRIBUTION",
+        "components": [
+          "C1",
+          "D2",
+          "J1",
+          "R1",
+          "R3",
+          "U1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-PWR-CAP-C1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "PWR-CAP-C1",
+      "description": "POWER_CAPACITOR: C1 is a capacitor between power and ground; Power net(s): +5V",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "POWER_CAPACITOR",
+        "components": [
+          "C1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-DEC-U1",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "DEC-U1",
+      "description": "DECOUPLING: Capacitor(s) between power and ground: C1",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "kind": "DECOUPLING",
+        "components": [
+          "U1",
+          "C1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-SENS-J2",
+      "kind": "RULE",
+      "source_module": "circuit",
+      "source_object_id": "SENS-J2",
+      "description": "SENSOR: J2 identified as sensor by value/library text: NTC CONNECTOR_GENERIC:CONN_01X02 GENERIC CONNECTOR, SINGLE ROW, 01X02",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "kind": "SENSOR",
+        "components": [
+          "J2"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-U1.8",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "U1.8",
+      "description": "U1 pin 8 (VCC) is power_in on +5V",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.9,
+      "requires_review": false,
+      "data": {
+        "net": "+5V"
+      }
+    },
+    {
+      "evidence_id": "EV-PARSER-GND",
+      "kind": "PARSER",
+      "source_module": "kicad",
+      "source_object_id": "GND",
+      "description": "Ground net GND shared by 10 components",
+      "provenance": "LIBRARY_DERIVED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "net": "GND",
+        "components": [
+          "C1",
+          "C2",
+          "D1",
+          "J1",
+          "J2",
+          "J3",
+          "Q1",
+          "R4",
+          "SW1",
+          "U1"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-RC_FILTER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "RC_FILTER",
+      "description": "Topology RC Filter matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.75,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R4",
+          "R3",
+          "C2"
+        ],
+        "nets": [
+          "/NTC_TOP"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-SENSOR_SIGNAL_CONDITIONING",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "SENSOR_SIGNAL_CONDITIONING",
+      "description": "Topology Sensor Signal Conditioning matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.5,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "J2"
+        ],
+        "nets": [
+          "/NTC_TOP",
+          "GND"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-GPIO_INTERFACE",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "GPIO_INTERFACE",
+      "description": "Topology GPIO Interface matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "U1"
+        ],
+        "nets": [
+          "/LED_CTRL",
+          "/NTC_TOP",
+          "/RELAY_CTRL",
+          "/RESET",
+          "unconnected-(U1-AREF/PB0-Pad5)",
+          "unconnected-(U1-XTAL1/PB3-Pad2)"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-MCU_MINIMUM_SYSTEM",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "MCU_MINIMUM_SYSTEM",
+      "description": "Topology MCU Minimum System matched with status PARTIAL_MATCH",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.6,
+      "requires_review": true,
+      "data": {
+        "components": [
+          "U1"
+        ],
+        "nets": []
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-LED_DRIVER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "LED_DRIVER",
+      "description": "Topology LED Driver matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.7,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "D1"
+        ],
+        "nets": [
+          "/LED_A",
+          "GND"
+        ]
+      }
+    },
+    {
+      "evidence_id": "EV-RULE-VOLTAGE_DIVIDER",
+      "kind": "RULE",
+      "source_module": "understanding.principle",
+      "source_object_id": "VOLTAGE_DIVIDER",
+      "description": "Topology Voltage Divider matched with status CONFIRMED",
+      "provenance": "RULE_INFERRED",
+      "confidence": 0.85,
+      "requires_review": false,
+      "data": {
+        "components": [
+          "R3",
+          "R4"
+        ],
+        "nets": [
+          "/NTC_TOP"
+        ]
+      }
+    }
+  ]
+}

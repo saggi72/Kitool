@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "category": "TRACK_SIZING",
+  "finding_count": 4,
+  "findings": [
+    {
+      "finding_id": "PCB-TS-001-current",
+      "rule_id": "TS-001",
+      "category": "TRACK_SIZING",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "No net current data: track current capacity not verified.",
+      "component": "",
+      "net": "current",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "rationale": "A track narrower than its current needs overheats.",
+      "recommended_action": "Widen the track or reduce the current.",
+      "confidence": 0.0,
+      "verification_method": "NONE",
+      "provenance": "IPC-2221B"
+    },
+    {
+      "finding_id": "PCB-TS-003-voltage",
+      "rule_id": "TS-003",
+      "category": "TRACK_SIZING",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "No net voltage data: voltage spacing not verified.",
+      "component": "",
+      "net": "voltage",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "rationale": "Too little spacing risks a voltage breakdown.",
+      "recommended_action": "Increase the clearance or reduce the voltage.",
+      "confidence": 0.0,
+      "verification_method": "NONE",
+      "provenance": "IPC-2221B"
+    },
+    {
+      "finding_id": "PCB-TS-004-via",
+      "rule_id": "TS-004",
+      "category": "TRACK_SIZING",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "No manufacturer minimum via drill: via drill not verified.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "rationale": "A via drill below the manufacturer minimum cannot be made.",
+      "recommended_action": "Use a larger via drill.",
+      "confidence": 0.0,
+      "verification_method": "NONE",
+      "provenance": "IPC-2221B"
+    },
+    {
+      "finding_id": "PCB-TS-005-length",
+      "rule_id": "TS-005",
+      "category": "TRACK_SIZING",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "No matched-length nets: length matching not verified.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "rationale": "A length mismatch degrades a matched-length signal.",
+      "recommended_action": "Match the net length to its group.",
+      "confidence": 0.0,
+      "verification_method": "NONE",
+      "provenance": "IPC-2221B"
+    }
+  ]
+}

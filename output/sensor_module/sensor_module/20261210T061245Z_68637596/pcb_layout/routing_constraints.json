@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "net_classes": [
+    {
+      "net": "+5V",
+      "classification": "POWER",
+      "evidence": [
+        "power net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "/LED_A",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/LED_CTRL",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.6 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/NTC_TOP",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.3 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/Q1_BASE",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RELAY_COIL",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RELAY_CTRL",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.7 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RESET",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.1 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "GND",
+      "classification": "GROUND",
+      "evidence": [
+        "ground net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "unconnected-(U1-AREF/PB0-Pad5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U1-XTAL1/PB3-Pad2)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    }
+  ],
+  "requirements": [
+    {
+      "net": "+5V",
+      "classification": "POWER",
+      "priority": 3,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/LED_A",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/LED_CTRL",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/NTC_TOP",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/Q1_BASE",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/RELAY_COIL",
+      "classification": "GENERAL",
+      "priority": 11,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/RELAY_CTRL",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "/RESET",
+      "classification": "DIGITAL",
+      "priority": 10,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "GND",
+      "classification": "GROUND",
+      "priority": 9,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U1-AREF/PB0-Pad5)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    },
+    {
+      "net": "unconnected-(U1-XTAL1/PB3-Pad2)",
+      "classification": "DIFFERENTIAL",
+      "priority": 4,
+      "min_width_mm": 0.25,
+      "preferred_width_mm": 0.25,
+      "max_width_mm": null,
+      "clearance_mm": 0.2,
+      "via_restriction": "",
+      "layer_preference": [],
+      "length_matching": "",
+      "differential_impedance_ohm": null,
+      "net_class_name": "Default",
+      "source": "kicad_netclass",
+      "status": "DEFINED"
+    }
+  ],
+  "relationships": [
+    {
+      "net": "+5V",
+      "source_component": "C1",
+      "source_pin": "1",
+      "target_component": "D2",
+      "target_pin": "2",
+      "priority": 3,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/LED_A",
+      "source_component": "D1",
+      "source_pin": "2",
+      "target_component": "R2",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/LED_CTRL",
+      "source_component": "R2",
+      "source_pin": "1",
+      "target_component": "U1",
+      "target_pin": "6",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/NTC_TOP",
+      "source_component": "C2",
+      "source_pin": "1",
+      "target_component": "J2",
+      "target_pin": "1",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/Q1_BASE",
+      "source_component": "Q1",
+      "source_pin": "1",
+      "target_component": "R5",
+      "target_pin": "2",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/RELAY_COIL",
+      "source_component": "D2",
+      "source_pin": "1",
+      "target_component": "J3",
+      "target_pin": "1",
+      "priority": 11,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/RELAY_CTRL",
+      "source_component": "R5",
+      "source_pin": "1",
+      "target_component": "U1",
+      "target_pin": "7",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "/RESET",
+      "source_component": "R1",
+      "source_pin": "2",
+      "target_component": "SW1",
+      "target_pin": "1",
+      "priority": 10,
+      "preferred_corridor": "",
+      "zones": []
+    },
+    {
+      "net": "GND",
+      "source_component": "C1",
+      "source_pin": "2",
+      "target_component": "C2",
+      "target_pin": "2",
+      "priority": 9,
+      "preferred_corridor": "",
+      "zones": []
+    }
+  ],
+  "undefined_count": 0
+}

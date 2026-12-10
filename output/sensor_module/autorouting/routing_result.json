@@ -1,0 +1,2270 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETED",
+  "reason": "",
+  "result": {
+    "schema_version": 1,
+    "status": "COMPLETED",
+    "routed_nets": [
+      "/RELAY_CTRL",
+      "/RESET"
+    ],
+    "unrouted_nets": [
+      "+5V",
+      "/LED_A",
+      "/LED_CTRL",
+      "/NTC_TOP",
+      "/Q1_BASE",
+      "/RELAY_COIL",
+      "GND"
+    ],
+    "routed_count": 2,
+    "unrouted_count": 7,
+    "completion_pct": 22.22,
+    "total_length_mm": 102.624,
+    "total_vias": 1,
+    "elapsed_s": 3.14,
+    "created_utc": "2026-12-10T06:12:48.119678+00:00",
+    "provenance": "m15",
+    "candidates": [
+      {
+        "net": "GND",
+        "status": "UNROUTED",
+        "segment_count": 12,
+        "via_count": 2,
+        "length_mm": 78.263,
+        "cost": 0.0,
+        "reason": "7 pad pair(s) could not be routed: C2.2->R4.2, C2.2->Q1.3, C2.2->D1.1",
+        "segments": [
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 82.9332,
+            "start_y_mm": 58.2775,
+            "end_x_mm": 82.9332,
+            "end_y_mm": 57.9668,
+            "width_mm": 0.8,
+            "length_mm": 0.3107
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 82.9332,
+            "start_y_mm": 57.9668,
+            "end_x_mm": 82.95,
+            "end_y_mm": 57.95,
+            "width_mm": 0.8,
+            "length_mm": 0.0238
+          },
+          {
+            "net": "GND",
+            "layer": "B.Cu",
+            "start_x_mm": 82.95,
+            "start_y_mm": 57.95,
+            "end_x_mm": 76.95,
+            "end_y_mm": 51.95,
+            "width_mm": 0.8,
+            "length_mm": 8.4853
+          },
+          {
+            "net": "GND",
+            "layer": "B.Cu",
+            "start_x_mm": 76.95,
+            "start_y_mm": 51.95,
+            "end_x_mm": 76.95,
+            "end_y_mm": 35.95,
+            "width_mm": 0.8,
+            "length_mm": 16.0
+          },
+          {
+            "net": "GND",
+            "layer": "B.Cu",
+            "start_x_mm": 76.95,
+            "start_y_mm": 35.95,
+            "end_x_mm": 77.1689,
+            "end_y_mm": 36.2473,
+            "width_mm": 0.8,
+            "length_mm": 0.3692
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 77.1689,
+            "start_y_mm": 36.2473,
+            "end_x_mm": 77.1689,
+            "end_y_mm": 36.1689,
+            "width_mm": 0.8,
+            "length_mm": 0.0784
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 77.1689,
+            "start_y_mm": 36.1689,
+            "end_x_mm": 76.95,
+            "end_y_mm": 35.95,
+            "width_mm": 0.8,
+            "length_mm": 0.3096
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 76.95,
+            "start_y_mm": 35.95,
+            "end_x_mm": 68.95,
+            "end_y_mm": 35.95,
+            "width_mm": 0.8,
+            "length_mm": 8.0
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 68.95,
+            "start_y_mm": 35.95,
+            "end_x_mm": 62.95,
+            "end_y_mm": 41.95,
+            "width_mm": 0.8,
+            "length_mm": 8.4853
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 62.95,
+            "start_y_mm": 41.95,
+            "end_x_mm": 29.95,
+            "end_y_mm": 41.95,
+            "width_mm": 0.8,
+            "length_mm": 33.0
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 29.95,
+            "start_y_mm": 41.95,
+            "end_x_mm": 27.95,
+            "end_y_mm": 43.95,
+            "width_mm": 0.8,
+            "length_mm": 2.8284
+          },
+          {
+            "net": "GND",
+            "layer": "F.Cu",
+            "start_x_mm": 27.95,
+            "start_y_mm": 43.95,
+            "end_x_mm": 27.6605,
+            "end_y_mm": 44.1845,
+            "width_mm": 0.8,
+            "length_mm": 0.3726
+          }
+        ],
+        "vias": [
+          {
+            "net": "GND",
+            "x_mm": 82.95,
+            "y_mm": 57.95,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          },
+          {
+            "net": "GND",
+            "x_mm": 76.95,
+            "y_mm": 35.95,
+            "diameter_mm": 0.8,
+            "drill_mm": 0.4,
+            "from_layer": "B.Cu",
+            "to_layer": "F.Cu"
+          }
+        ]
+      },
+      {
+        "net": "+5V",
+        "status": "UNROUTED",
+        "segment_count": 13,
+        "via_count": 0,
+        "length_mm": 73.186,
+        "cost": 0.0,
+        "reason": "4 pad pair(s) could not be routed: D2.2->J1.1, D2.2->R3.2, D2.2->R1.1",
+        "segments": [
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 50.1553,
+            "start_y_mm": 59.8057,
+            "end_x_mm": 50.0943,
+            "end_y_mm": 59.8057,
+            "width_mm": 0.8,
+            "length_mm": 0.061
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 50.0943,
+            "start_y_mm": 59.8057,
+            "end_x_mm": 49.95,
+            "end_y_mm": 59.95,
+            "width_mm": 0.8,
+            "length_mm": 0.2041
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 49.95,
+            "start_y_mm": 59.95,
+            "end_x_mm": 50.95,
+            "end_y_mm": 59.95,
+            "width_mm": 0.8,
+            "length_mm": 1.0
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 50.95,
+            "start_y_mm": 59.95,
+            "end_x_mm": 54.95,
+            "end_y_mm": 55.95,
+            "width_mm": 0.8,
+            "length_mm": 5.6569
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 54.95,
+            "start_y_mm": 55.95,
+            "end_x_mm": 56.95,
+            "end_y_mm": 55.95,
+            "width_mm": 0.8,
+            "length_mm": 2.0
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 56.95,
+            "start_y_mm": 55.95,
+            "end_x_mm": 62.95,
+            "end_y_mm": 49.95,
+            "width_mm": 0.8,
+            "length_mm": 8.4853
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 62.95,
+            "start_y_mm": 49.95,
+            "end_x_mm": 76.95,
+            "end_y_mm": 49.95,
+            "width_mm": 0.8,
+            "length_mm": 14.0
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 76.95,
+            "start_y_mm": 49.95,
+            "end_x_mm": 77.95,
+            "end_y_mm": 48.95,
+            "width_mm": 0.8,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 77.95,
+            "start_y_mm": 48.95,
+            "end_x_mm": 96.95,
+            "end_y_mm": 48.95,
+            "width_mm": 0.8,
+            "length_mm": 19.0
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 96.95,
+            "start_y_mm": 48.95,
+            "end_x_mm": 105.95,
+            "end_y_mm": 39.95,
+            "width_mm": 0.8,
+            "length_mm": 12.7279
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 105.95,
+            "start_y_mm": 39.95,
+            "end_x_mm": 106.95,
+            "end_y_mm": 39.95,
+            "width_mm": 0.8,
+            "length_mm": 1.0
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 106.95,
+            "start_y_mm": 39.95,
+            "end_x_mm": 111.95,
+            "end_y_mm": 34.95,
+            "width_mm": 0.8,
+            "length_mm": 7.0711
+          },
+          {
+            "net": "+5V",
+            "layer": "F.Cu",
+            "start_x_mm": 111.95,
+            "start_y_mm": 34.95,
+            "end_x_mm": 111.5679,
+            "end_y_mm": 34.5334,
+            "width_mm": 0.8,
+            "length_mm": 0.5653
+          }
+        ],
+        "vias": []
+      },
+      {
+        "net": "/NTC_TOP",
+        "status": "UNROUTED",
+        "segment_count": 12,
+        "via_count": 0,
+        "length_mm": 44.885,
+        "cost": 0.0,
+        "reason": "3 pad pair(s) could not be routed: C2.1->R3.1, C2.1->R4.1, C2.1->U1.3",
+        "segments": [
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 82.9332,
+            "start_y_mm": 59.8275,
+            "end_x_mm": 82.9332,
+            "end_y_mm": 59.9332,
+            "width_mm": 0.25,
+            "length_mm": 0.1056
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 82.9332,
+            "start_y_mm": 59.9332,
+            "end_x_mm": 82.95,
+            "end_y_mm": 59.95,
+            "width_mm": 0.25,
+            "length_mm": 0.0238
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 82.95,
+            "start_y_mm": 59.95,
+            "end_x_mm": 82.95,
+            "end_y_mm": 60.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 82.95,
+            "start_y_mm": 60.95,
+            "end_x_mm": 80.95,
+            "end_y_mm": 62.95,
+            "width_mm": 0.25,
+            "length_mm": 2.8284
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 80.95,
+            "start_y_mm": 62.95,
+            "end_x_mm": 80.95,
+            "end_y_mm": 63.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 80.95,
+            "start_y_mm": 63.95,
+            "end_x_mm": 76.95,
+            "end_y_mm": 63.95,
+            "width_mm": 0.25,
+            "length_mm": 4.0
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 76.95,
+            "start_y_mm": 63.95,
+            "end_x_mm": 71.95,
+            "end_y_mm": 68.95,
+            "width_mm": 0.25,
+            "length_mm": 7.0711
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 71.95,
+            "start_y_mm": 68.95,
+            "end_x_mm": 48.95,
+            "end_y_mm": 68.95,
+            "width_mm": 0.25,
+            "length_mm": 23.0
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 48.95,
+            "start_y_mm": 68.95,
+            "end_x_mm": 47.95,
+            "end_y_mm": 67.95,
+            "width_mm": 0.25,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 47.95,
+            "start_y_mm": 67.95,
+            "end_x_mm": 47.95,
+            "end_y_mm": 66.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 47.95,
+            "start_y_mm": 66.95,
+            "end_x_mm": 44.95,
+            "end_y_mm": 66.95,
+            "width_mm": 0.25,
+            "length_mm": 3.0
+          },
+          {
+            "net": "/NTC_TOP",
+            "layer": "F.Cu",
+            "start_x_mm": 44.95,
+            "start_y_mm": 66.95,
+            "end_x_mm": 44.7108,
+            "end_y_mm": 67.3215,
+            "width_mm": 0.25,
+            "length_mm": 0.4419
+          }
+        ],
+        "vias": []
+      },
+      {
+        "net": "/RELAY_COIL",
+        "status": "UNROUTED",
+        "segment_count": 11,
+        "via_count": 0,
+        "length_mm": 29.674,
+        "cost": 0.0,
+        "reason": "1 pad pair(s) could not be routed: D2.1->Q1.2",
+        "segments": [
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 50.1553,
+            "start_y_mm": 63.8057,
+            "end_x_mm": 50.0943,
+            "end_y_mm": 63.8057,
+            "width_mm": 0.25,
+            "length_mm": 0.061
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 50.0943,
+            "start_y_mm": 63.8057,
+            "end_x_mm": 49.95,
+            "end_y_mm": 63.95,
+            "width_mm": 0.25,
+            "length_mm": 0.2041
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 49.95,
+            "start_y_mm": 63.95,
+            "end_x_mm": 48.95,
+            "end_y_mm": 63.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 48.95,
+            "start_y_mm": 63.95,
+            "end_x_mm": 47.95,
+            "end_y_mm": 62.95,
+            "width_mm": 0.25,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 47.95,
+            "start_y_mm": 62.95,
+            "end_x_mm": 46.95,
+            "end_y_mm": 62.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 46.95,
+            "start_y_mm": 62.95,
+            "end_x_mm": 44.95,
+            "end_y_mm": 60.95,
+            "width_mm": 0.25,
+            "length_mm": 2.8284
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 44.95,
+            "start_y_mm": 60.95,
+            "end_x_mm": 43.95,
+            "end_y_mm": 60.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 43.95,
+            "start_y_mm": 60.95,
+            "end_x_mm": 36.95,
+            "end_y_mm": 53.95,
+            "width_mm": 0.25,
+            "length_mm": 9.8995
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 36.95,
+            "start_y_mm": 53.95,
+            "end_x_mm": 34.95,
+            "end_y_mm": 53.95,
+            "width_mm": 0.25,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 34.95,
+            "start_y_mm": 53.95,
+            "end_x_mm": 27.95,
+            "end_y_mm": 46.95,
+            "width_mm": 0.25,
+            "length_mm": 9.8995
+          },
+          {
+            "net": "/RELAY_COIL",
+            "layer": "F.Cu",
+            "start_x_mm": 27.95,
+            "start_y_mm": 46.95,
+            "end_x_mm": 27.6605,
+            "end_y_mm": 46.7245,
+            "width_mm": 0.25,
+            "length_mm": 0.367
+          }
+        ],
+        "vias": []
+      },
+      {
+        "net": "/RESET",
+        "status": "ROUTED",
+        "segment_count": 20,
+        "via_count": 0,
+        "length_mm": 56.191,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 85.0659,
+            "start_y_mm": 31.7285,
+            "end_x_mm": 85.0659,
+            "end_y_mm": 31.8341,
+            "width_mm": 0.25,
+            "length_mm": 0.1056
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 85.0659,
+            "start_y_mm": 31.8341,
+            "end_x_mm": 84.95,
+            "end_y_mm": 31.95,
+            "width_mm": 0.25,
+            "length_mm": 0.1639
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 84.95,
+            "start_y_mm": 31.95,
+            "end_x_mm": 84.95,
+            "end_y_mm": 30.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 84.95,
+            "start_y_mm": 30.95,
+            "end_x_mm": 82.95,
+            "end_y_mm": 30.95,
+            "width_mm": 0.25,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 82.95,
+            "start_y_mm": 30.95,
+            "end_x_mm": 82.95,
+            "end_y_mm": 31.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 82.95,
+            "start_y_mm": 31.95,
+            "end_x_mm": 80.95,
+            "end_y_mm": 33.95,
+            "width_mm": 0.25,
+            "length_mm": 2.8284
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 80.95,
+            "start_y_mm": 33.95,
+            "end_x_mm": 80.95,
+            "end_y_mm": 35.95,
+            "width_mm": 0.25,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 80.95,
+            "start_y_mm": 35.95,
+            "end_x_mm": 79.95,
+            "end_y_mm": 36.95,
+            "width_mm": 0.25,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 79.95,
+            "start_y_mm": 36.95,
+            "end_x_mm": 79.95,
+            "end_y_mm": 38.95,
+            "width_mm": 0.25,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 79.95,
+            "start_y_mm": 38.95,
+            "end_x_mm": 77.95,
+            "end_y_mm": 38.95,
+            "width_mm": 0.25,
+            "length_mm": 2.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 77.95,
+            "start_y_mm": 38.95,
+            "end_x_mm": 76.95,
+            "end_y_mm": 39.95,
+            "width_mm": 0.25,
+            "length_mm": 1.4142
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 76.95,
+            "start_y_mm": 39.95,
+            "end_x_mm": 77.1689,
+            "end_y_mm": 39.6473,
+            "width_mm": 0.25,
+            "length_mm": 0.3735
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 85.0659,
+            "start_y_mm": 31.7285,
+            "end_x_mm": 85.0659,
+            "end_y_mm": 31.8341,
+            "width_mm": 0.25,
+            "length_mm": 0.1056
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 85.0659,
+            "start_y_mm": 31.8341,
+            "end_x_mm": 84.95,
+            "end_y_mm": 31.95,
+            "width_mm": 0.25,
+            "length_mm": 0.1639
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 84.95,
+            "start_y_mm": 31.95,
+            "end_x_mm": 84.95,
+            "end_y_mm": 30.95,
+            "width_mm": 0.25,
+            "length_mm": 1.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 84.95,
+            "start_y_mm": 30.95,
+            "end_x_mm": 89.95,
+            "end_y_mm": 30.95,
+            "width_mm": 0.25,
+            "length_mm": 5.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 89.95,
+            "start_y_mm": 30.95,
+            "end_x_mm": 96.95,
+            "end_y_mm": 37.95,
+            "width_mm": 0.25,
+            "length_mm": 9.8995
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 96.95,
+            "start_y_mm": 37.95,
+            "end_x_mm": 115.95,
+            "end_y_mm": 37.95,
+            "width_mm": 0.25,
+            "length_mm": 19.0
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 115.95,
+            "start_y_mm": 37.95,
+            "end_x_mm": 118.95,
+            "end_y_mm": 34.95,
+            "width_mm": 0.25,
+            "length_mm": 4.2426
+          },
+          {
+            "net": "/RESET",
+            "layer": "F.Cu",
+            "start_x_mm": 118.95,
+            "start_y_mm": 34.95,
+            "end_x_mm": 119.1879,
+            "end_y_mm": 34.5334,
+            "width_mm": 0.25,
+            "length_mm": 0.4797
+          }
+        ],
+        "vias": []
+      },
+      {
+        "net": "/LED_A",
+        "status": "UNROUTED",
+        "segment_count": 0,
+        "via_count": 0,
+        "length_mm": 0,
+        "cost": 0.0,
+        "reason": "1 pad pair(s) could not be routed: R2.2->D1.2",
+        "segments": [],
+        "vias": []
+      },
+      {
+        "net": "/LED_CTRL",
+        "status": "UNROUTED",
+        "segment_count": 0,
+        "via_count": 0,
+        "length_mm": 0,
+        "cost": 0.0,
+        "reason": "1 pad pair(s) could not be routed: R2.1->U1.6",
+        "segments": [],
+        "vias": []
+      },
+      {
+        "net": "/Q1_BASE",
+        "status": "UNROUTED",
+        "segment_count": 0,
+        "via_count": 0,
+        "length_mm": 0,
+        "cost": 0.0,
+        "reason": "1 pad pair(s) could not be routed: R5.2->Q1.1",
+        "segments": [],
+        "vias": []
+      },
+      {
+        "net": "/RELAY_CTRL",
+        "status": "ROUTED",
+        "segment_count": 5,
+        "via_count": 1,
+        "length_mm": 46.433,
+        "cost": 0.0,
+        "reason": "",
+        "segments": [
+          {
+            "net": "/RELAY_CTRL",
+            "layer": "F.Cu",
+            "start_x_mm": 78.6435,
+            "start_y_mm": 61.4552,
+            "end_x_mm": 78.6435,
+            "end_y_mm": 61.6435,
+            "width_mm": 0.25,
+            "length_mm": 0.1882
+          },
+          {
+            "net": "/RELAY_CTRL",
+            "layer": "F.Cu",
+            "start_x_mm": 78.6435,
+            "start_y_mm": 61.6435,
+            "end_x_mm": 78.95,
+            "end_y_mm": 61.95,
+            "width_mm": 0.25,
+            "length_mm": 0.4335
+          },
+          {
+            "net": "/RELAY_CTRL",
+            "layer": "B.Cu",
+            "start_x_mm": 78.95,
+            "start_y_mm": 61.95,
+            "end_x_mm": 108.95,
+            "end_y_mm": 31.95,
+            "width_mm": 0.25,
+            "length_mm": 42.4264
+          },
+          {
+            "net": "/RELAY_CTRL",
+            "layer": "B.Cu",
+            "start_x_mm": 108.95,
+            "start_y_mm": 31.95,
+            "end_x_mm": 111.95,
+            "end_y_mm": 31.95,
+            "width_mm": 0.25,
+            "length_mm": 3.0
+          },
+          {
+            "net": "/RELAY_CTRL",
+            "layer": "B.Cu",
+            "start_x_mm": 111.95,
+            "start_y_mm": 31.95,
+            "end_x_mm": 111.5679,
+            "end_y_mm": 31.9934,
+            "width_mm": 0.25,
+            "length_mm": 0.3846
+          }
+        ],
+        "vias": [
+          {
+            "net": "/RELAY_CTRL",
+            "x_mm": 78.95,
+            "y_mm": 61.95,
+            "diameter_mm": 0.6,
+            "drill_mm": 0.3,
+            "from_layer": "F.Cu",
+            "to_layer": "B.Cu"
+          }
+        ]
+      }
+    ]
+  },
+  "connectivity": {
+    "schema_version": 1,
+    "net_count": 9,
+    "unconnected_count": 26,
+    "nets_needing_routing": [
+      "+5V",
+      "/LED_A",
+      "/LED_CTRL",
+      "/NTC_TOP",
+      "/Q1_BASE",
+      "/RELAY_COIL",
+      "/RELAY_CTRL",
+      "/RESET",
+      "GND"
+    ],
+    "islands": {
+      "+5V": 6,
+      "/LED_A": 2,
+      "/LED_CTRL": 2,
+      "/NTC_TOP": 5,
+      "/Q1_BASE": 2,
+      "/RELAY_COIL": 3,
+      "/RELAY_CTRL": 2,
+      "/RESET": 3,
+      "GND": 10
+    },
+    "invalid_nets": [],
+    "unconnected": [
+      {
+        "net": "+5V",
+        "reference_a": "D2",
+        "pin_a": "2",
+        "reference_b": "C1",
+        "pin_b": "1",
+        "distance_mm": 63.31
+      },
+      {
+        "net": "+5V",
+        "reference_a": "C1",
+        "pin_a": "1",
+        "reference_b": "R1",
+        "pin_b": "1",
+        "distance_mm": 42.801
+      },
+      {
+        "net": "+5V",
+        "reference_a": "R1",
+        "pin_a": "1",
+        "reference_b": "R3",
+        "pin_b": "2",
+        "distance_mm": 23.565
+      },
+      {
+        "net": "+5V",
+        "reference_a": "R3",
+        "pin_a": "2",
+        "reference_b": "U1",
+        "pin_b": "8",
+        "distance_mm": 35.105
+      },
+      {
+        "net": "+5V",
+        "reference_a": "U1",
+        "pin_a": "8",
+        "reference_b": "J1",
+        "pin_b": "1",
+        "distance_mm": 86.96
+      },
+      {
+        "net": "/LED_A",
+        "reference_a": "R2",
+        "pin_a": "2",
+        "reference_b": "D1",
+        "pin_b": "2",
+        "distance_mm": 30.727
+      },
+      {
+        "net": "/LED_CTRL",
+        "reference_a": "R2",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "6",
+        "distance_mm": 42.936
+      },
+      {
+        "net": "/NTC_TOP",
+        "reference_a": "C2",
+        "pin_a": "1",
+        "reference_b": "J2",
+        "pin_b": "1",
+        "distance_mm": 38.95
+      },
+      {
+        "net": "/NTC_TOP",
+        "reference_a": "J2",
+        "pin_a": "1",
+        "reference_b": "R4",
+        "pin_b": "1",
+        "distance_mm": 37.508
+      },
+      {
+        "net": "/NTC_TOP",
+        "reference_a": "R4",
+        "pin_a": "1",
+        "reference_b": "R3",
+        "pin_b": "1",
+        "distance_mm": 4.272
+      },
+      {
+        "net": "/NTC_TOP",
+        "reference_a": "R3",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "3",
+        "distance_mm": 45.267
+      },
+      {
+        "net": "/Q1_BASE",
+        "reference_a": "R5",
+        "pin_a": "2",
+        "reference_b": "Q1",
+        "pin_b": "1",
+        "distance_mm": 25.374
+      },
+      {
+        "net": "/RELAY_COIL",
+        "reference_a": "D2",
+        "pin_a": "1",
+        "reference_b": "J3",
+        "pin_b": "1",
+        "distance_mm": 28.245
+      },
+      {
+        "net": "/RELAY_COIL",
+        "reference_a": "J3",
+        "pin_a": "1",
+        "reference_b": "Q1",
+        "pin_b": "2",
+        "distance_mm": 32.576
+      },
+      {
+        "net": "/RELAY_CTRL",
+        "reference_a": "R5",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "7",
+        "distance_mm": 44.182
+      },
+      {
+        "net": "/RESET",
+        "reference_a": "R1",
+        "pin_a": "2",
+        "reference_b": "SW1",
+        "pin_b": "1",
+        "distance_mm": 11.183
+      },
+      {
+        "net": "/RESET",
+        "reference_a": "SW1",
+        "pin_a": "1",
+        "reference_b": "U1",
+        "pin_b": "1",
+        "distance_mm": 42.329
+      },
+      {
+        "net": "GND",
+        "reference_a": "C2",
+        "pin_a": "2",
+        "reference_b": "J3",
+        "pin_b": "2",
+        "distance_mm": 57.041
+      },
+      {
+        "net": "GND",
+        "reference_a": "J3",
+        "pin_a": "2",
+        "reference_b": "D1",
+        "pin_b": "1",
+        "distance_mm": 33.842
+      },
+      {
+        "net": "GND",
+        "reference_a": "D1",
+        "pin_a": "1",
+        "reference_b": "C1",
+        "pin_b": "2",
+        "distance_mm": 61.596
+      },
+      {
+        "net": "GND",
+        "reference_a": "C1",
+        "pin_a": "2",
+        "reference_b": "J2",
+        "pin_b": "2",
+        "distance_mm": 70.163
+      },
+      {
+        "net": "GND",
+        "reference_a": "J2",
+        "pin_a": "2",
+        "reference_b": "R4",
+        "pin_b": "2",
+        "distance_mm": 39.856
+      },
+      {
+        "net": "GND",
+        "reference_a": "R4",
+        "pin_a": "2",
+        "reference_b": "SW1",
+        "pin_b": "2",
+        "distance_mm": 21.131
+      },
+      {
+        "net": "GND",
+        "reference_a": "SW1",
+        "pin_a": "2",
+        "reference_b": "Q1",
+        "pin_b": "3",
+        "distance_mm": 34.158
+      },
+      {
+        "net": "GND",
+        "reference_a": "Q1",
+        "pin_a": "3",
+        "reference_b": "U1",
+        "pin_b": "4",
+        "distance_mm": 73.487
+      },
+      {
+        "net": "GND",
+        "reference_a": "U1",
+        "pin_a": "4",
+        "reference_b": "J1",
+        "pin_b": "2",
+        "distance_mm": 94.282
+      }
+    ]
+  },
+  "export": {
+    "schema_version": 1,
+    "status": "COMPLETED",
+    "output_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\output\\sensor_module\\routed_board.kicad_pcb",
+    "applied_segments": 25,
+    "applied_vias": 1,
+    "skipped": [],
+    "output_tracks": 26,
+    "unconnected": 23,
+    "error": ""
+  },
+  "validation": {
+    "schema_version": 1,
+    "status": "INCOMPLETE",
+    "violation_count": 3,
+    "unconnected_count": 23,
+    "baseline_violation_count": 3,
+    "new_violation_count": 0,
+    "new_violations": [],
+    "error": "",
+    "drc": {
+      "schema_version": 1,
+      "kicad_version": "10.0.7",
+      "source": "routed_board.kicad_pcb",
+      "violation_count": 3,
+      "unconnected_count": 23,
+      "parity_count": 0,
+      "violations": [
+        {
+          "type": "silk_overlap",
+          "severity": "warning",
+          "description": "Silkscreen clearance",
+          "items": [
+            {
+              "description": "Segment of D2 on F.Silkscreen",
+              "x_mm": 51.805315,
+              "y_mm": 65.315653,
+              "uuid": "7f3887cd-1249-406d-90ed-3dbcbf2ee976"
+            },
+            {
+              "description": "Reference field of Q1",
+              "x_mm": 52.118956,
+              "y_mm": 62.753629,
+              "uuid": "f987c958-5154-46a7-9e7c-1e8a55cb01b0"
+            }
+          ]
+        },
+        {
+          "type": "silk_over_copper",
+          "severity": "warning",
+          "description": "Silkscreen clipped by solder mask",
+          "items": [
+            {
+              "description": "Reference field of R3",
+              "x_mm": 83.112715,
+              "y_mm": 57.763184,
+              "uuid": "1491fe75-6b84-407d-b9eb-aad3aec76214"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 58.277538,
+              "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+            }
+          ]
+        },
+        {
+          "type": "silk_over_copper",
+          "severity": "warning",
+          "description": "Silkscreen clipped by solder mask",
+          "items": [
+            {
+              "description": "Reference field of R3",
+              "x_mm": 83.112715,
+              "y_mm": 57.763184,
+              "uuid": "1491fe75-6b84-407d-b9eb-aad3aec76214"
+            },
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            }
+          ]
+        }
+      ],
+      "unconnected_items": [
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+              "x_mm": 80.693427,
+              "y_mm": 56.735205,
+              "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+            },
+            {
+              "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 59.827538,
+              "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+              "x_mm": 80.693427,
+              "y_mm": 56.735205,
+              "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+            },
+            {
+              "description": "PTH pad 1 [/NTC_TOP] of J2",
+              "x_mm": 44.710756,
+              "y_mm": 67.321505,
+              "uuid": "ef23de8c-fd83-4887-a495-a033eb41d84c"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 59.827538,
+              "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+            },
+            {
+              "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 58.588184,
+              "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 58.588184,
+              "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+            },
+            {
+              "description": "PTH pad 3 [/NTC_TOP] of U1",
+              "x_mm": 119.1879,
+              "y_mm": 29.453445,
+              "uuid": "c0803f30-4756-42ab-90e3-e14e911b8c8e"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J3",
+              "x_mm": 27.660477,
+              "y_mm": 44.184515,
+              "uuid": "98348448-377c-4d39-bab4-0e4bb7030d6d"
+            },
+            {
+              "description": "PTH pad 2 [GND] of J1",
+              "x_mm": 31.228809,
+              "y_mm": 60.858979,
+              "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J1",
+              "x_mm": 31.228809,
+              "y_mm": 60.858979,
+              "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+            },
+            {
+              "description": "PTH pad 2 [GND] of J2",
+              "x_mm": 44.710756,
+              "y_mm": 69.861505,
+              "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J2",
+              "x_mm": 44.710756,
+              "y_mm": 69.861505,
+              "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+            },
+            {
+              "description": "Pad 1 [GND] of D1 on F.Cu",
+              "x_mm": 53.156083,
+              "y_mm": 66.439543,
+              "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [GND] of D1 on F.Cu",
+              "x_mm": 53.156083,
+              "y_mm": 66.439543,
+              "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+            },
+            {
+              "description": "Pad 3 [GND] of Q1 on F.Cu",
+              "x_mm": 54.518956,
+              "y_mm": 61.816129,
+              "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of SW1 on F.Cu",
+              "x_mm": 77.168894,
+              "y_mm": 36.24731,
+              "uuid": "80eb2114-c457-40d6-a20f-764acf759948"
+            },
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 58.277538,
+              "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            },
+            {
+              "description": "Pad 3 [GND] of Q1 on F.Cu",
+              "x_mm": 54.518956,
+              "y_mm": 61.816129,
+              "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of C1 on F.Cu",
+              "x_mm": 114.746358,
+              "y_mm": 65.637138,
+              "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 58.277538,
+              "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of C1 on F.Cu",
+              "x_mm": 114.746358,
+              "y_mm": 65.637138,
+              "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+            },
+            {
+              "description": "PTH pad 4 [GND] of U1",
+              "x_mm": 119.1879,
+              "y_mm": 26.913445,
+              "uuid": "1d446b0a-632f-4697-86ca-6c03ea5b51af"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [/RELAY_COIL] of J3",
+              "x_mm": 27.660477,
+              "y_mm": 46.724515,
+              "uuid": "7d45356b-4a06-43be-8e6b-36fe8d2258cd"
+            },
+            {
+              "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 63.805653,
+              "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 63.805653,
+              "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+            },
+            {
+              "description": "Pad 2 [/RELAY_COIL] of Q1 on F.Cu",
+              "x_mm": 55.468956,
+              "y_mm": 63.691129,
+              "uuid": "c0f3f355-74f2-4c78-a1f8-494cc75fd178"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [+5V] of J1",
+              "x_mm": 28.688809,
+              "y_mm": 60.858979,
+              "uuid": "1566e16f-fb34-4dc8-8206-c998b81e95a3"
+            },
+            {
+              "description": "Pad 2 [+5V] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 59.805653,
+              "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [+5V] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 59.805653,
+              "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+            },
+            {
+              "description": "Pad 2 [+5V] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 56.938184,
+              "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [+5V] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 56.938184,
+              "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+            },
+            {
+              "description": "Pad 1 [+5V] of C1 on F.Cu",
+              "x_mm": 113.196358,
+              "y_mm": 65.637138,
+              "uuid": "a165ed74-ae41-4a74-be74-cddc88247e54"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [+5V] of R1 on F.Cu",
+              "x_mm": 85.065891,
+              "y_mm": 33.378523,
+              "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+            },
+            {
+              "description": "Pad 2 [+5V] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 56.938184,
+              "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 8 [+5V] of U1",
+              "x_mm": 111.5679,
+              "y_mm": 34.533445,
+              "uuid": "1ab31f90-0213-4c89-b77c-6fd265f55acf"
+            },
+            {
+              "description": "Pad 1 [+5V] of R1 on F.Cu",
+              "x_mm": 85.065891,
+              "y_mm": 33.378523,
+              "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/LED_CTRL] of R2 on F.Cu",
+              "x_mm": 71.392661,
+              "y_mm": 44.601689,
+              "uuid": "4251dce0-6111-4968-aa48-c083ff2639f1"
+            },
+            {
+              "description": "PTH pad 6 [/LED_CTRL] of U1",
+              "x_mm": 111.5679,
+              "y_mm": 29.453445,
+              "uuid": "e87b10af-fe0c-47ce-bad7-88fe8c1d5e2c"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [/LED_A] of D1 on F.Cu",
+              "x_mm": 51.581083,
+              "y_mm": 66.439543,
+              "uuid": "2d1abba7-c85a-4ebe-8155-1808a5d7b5d2"
+            },
+            {
+              "description": "Pad 2 [/LED_A] of R2 on F.Cu",
+              "x_mm": 71.392661,
+              "y_mm": 42.951689,
+              "uuid": "168b715b-c2dd-443e-8f0d-82b37ee5e2af"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/Q1_BASE] of Q1 on F.Cu",
+              "x_mm": 53.568956,
+              "y_mm": 63.691129,
+              "uuid": "60bc381c-9353-47eb-9b87-50449b52c8f5"
+            },
+            {
+              "description": "Pad 2 [/Q1_BASE] of R5 on F.Cu",
+              "x_mm": 78.643453,
+              "y_mm": 59.805214,
+              "uuid": "b6fb5172-687c-45b5-9f16-5f510b823b14"
+            }
+          ]
+        }
+      ],
+      "schematic_parity": [],
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ]
+    },
+    "baseline_drc": {
+      "schema_version": 1,
+      "kicad_version": "10.0.7",
+      "source": "routing_baseline.kicad_pcb",
+      "violation_count": 3,
+      "unconnected_count": 26,
+      "parity_count": 0,
+      "violations": [
+        {
+          "type": "silk_overlap",
+          "severity": "warning",
+          "description": "Silkscreen clearance",
+          "items": [
+            {
+              "description": "Segment of D2 on F.Silkscreen",
+              "x_mm": 51.805315,
+              "y_mm": 65.315653,
+              "uuid": "7f3887cd-1249-406d-90ed-3dbcbf2ee976"
+            },
+            {
+              "description": "Reference field of Q1",
+              "x_mm": 52.118956,
+              "y_mm": 62.753629,
+              "uuid": "f987c958-5154-46a7-9e7c-1e8a55cb01b0"
+            }
+          ]
+        },
+        {
+          "type": "silk_over_copper",
+          "severity": "warning",
+          "description": "Silkscreen clipped by solder mask",
+          "items": [
+            {
+              "description": "Reference field of R3",
+              "x_mm": 83.112715,
+              "y_mm": 57.763184,
+              "uuid": "1491fe75-6b84-407d-b9eb-aad3aec76214"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 58.277538,
+              "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+            }
+          ]
+        },
+        {
+          "type": "silk_over_copper",
+          "severity": "warning",
+          "description": "Silkscreen clipped by solder mask",
+          "items": [
+            {
+              "description": "Reference field of R3",
+              "x_mm": 83.112715,
+              "y_mm": 57.763184,
+              "uuid": "1491fe75-6b84-407d-b9eb-aad3aec76214"
+            },
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            }
+          ]
+        }
+      ],
+      "unconnected_items": [
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+              "x_mm": 80.693427,
+              "y_mm": 56.735205,
+              "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+            },
+            {
+              "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 59.827538,
+              "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+              "x_mm": 80.693427,
+              "y_mm": 56.735205,
+              "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+            },
+            {
+              "description": "PTH pad 1 [/NTC_TOP] of J2",
+              "x_mm": 44.710756,
+              "y_mm": 67.321505,
+              "uuid": "ef23de8c-fd83-4887-a495-a033eb41d84c"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 59.827538,
+              "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+            },
+            {
+              "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 58.588184,
+              "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 58.588184,
+              "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+            },
+            {
+              "description": "PTH pad 3 [/NTC_TOP] of U1",
+              "x_mm": 119.1879,
+              "y_mm": 29.453445,
+              "uuid": "c0803f30-4756-42ab-90e3-e14e911b8c8e"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J3",
+              "x_mm": 27.660477,
+              "y_mm": 44.184515,
+              "uuid": "98348448-377c-4d39-bab4-0e4bb7030d6d"
+            },
+            {
+              "description": "PTH pad 2 [GND] of J1",
+              "x_mm": 31.228809,
+              "y_mm": 60.858979,
+              "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J1",
+              "x_mm": 31.228809,
+              "y_mm": 60.858979,
+              "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+            },
+            {
+              "description": "PTH pad 2 [GND] of J2",
+              "x_mm": 44.710756,
+              "y_mm": 69.861505,
+              "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 2 [GND] of J2",
+              "x_mm": 44.710756,
+              "y_mm": 69.861505,
+              "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+            },
+            {
+              "description": "Pad 1 [GND] of D1 on F.Cu",
+              "x_mm": 53.156083,
+              "y_mm": 66.439543,
+              "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [GND] of D1 on F.Cu",
+              "x_mm": 53.156083,
+              "y_mm": 66.439543,
+              "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+            },
+            {
+              "description": "Pad 3 [GND] of Q1 on F.Cu",
+              "x_mm": 54.518956,
+              "y_mm": 61.816129,
+              "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of SW1 on F.Cu",
+              "x_mm": 77.168894,
+              "y_mm": 36.24731,
+              "uuid": "80eb2114-c457-40d6-a20f-764acf759948"
+            },
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 58.277538,
+              "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of R4 on F.Cu",
+              "x_mm": 82.343427,
+              "y_mm": 56.735205,
+              "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+            },
+            {
+              "description": "Pad 3 [GND] of Q1 on F.Cu",
+              "x_mm": 54.518956,
+              "y_mm": 61.816129,
+              "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of C1 on F.Cu",
+              "x_mm": 114.746358,
+              "y_mm": 65.637138,
+              "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+            },
+            {
+              "description": "Pad 2 [GND] of C2 on F.Cu",
+              "x_mm": 82.933183,
+              "y_mm": 58.277538,
+              "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [GND] of C1 on F.Cu",
+              "x_mm": 114.746358,
+              "y_mm": 65.637138,
+              "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+            },
+            {
+              "description": "PTH pad 4 [GND] of U1",
+              "x_mm": 119.1879,
+              "y_mm": 26.913445,
+              "uuid": "1d446b0a-632f-4697-86ca-6c03ea5b51af"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [/RELAY_COIL] of J3",
+              "x_mm": 27.660477,
+              "y_mm": 46.724515,
+              "uuid": "7d45356b-4a06-43be-8e6b-36fe8d2258cd"
+            },
+            {
+              "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 63.805653,
+              "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 63.805653,
+              "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+            },
+            {
+              "description": "Pad 2 [/RELAY_COIL] of Q1 on F.Cu",
+              "x_mm": 55.468956,
+              "y_mm": 63.691129,
+              "uuid": "c0f3f355-74f2-4c78-a1f8-494cc75fd178"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [+5V] of J1",
+              "x_mm": 28.688809,
+              "y_mm": 60.858979,
+              "uuid": "1566e16f-fb34-4dc8-8206-c998b81e95a3"
+            },
+            {
+              "description": "Pad 2 [+5V] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 59.805653,
+              "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [+5V] of D2 on F.Cu",
+              "x_mm": 50.155315,
+              "y_mm": 59.805653,
+              "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+            },
+            {
+              "description": "Pad 2 [+5V] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 56.938184,
+              "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [+5V] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 56.938184,
+              "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+            },
+            {
+              "description": "Pad 1 [+5V] of C1 on F.Cu",
+              "x_mm": 113.196358,
+              "y_mm": 65.637138,
+              "uuid": "a165ed74-ae41-4a74-be74-cddc88247e54"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [+5V] of R1 on F.Cu",
+              "x_mm": 85.065891,
+              "y_mm": 33.378523,
+              "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+            },
+            {
+              "description": "Pad 2 [+5V] of R3 on F.Cu",
+              "x_mm": 84.542715,
+              "y_mm": 56.938184,
+              "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 8 [+5V] of U1",
+              "x_mm": 111.5679,
+              "y_mm": 34.533445,
+              "uuid": "1ab31f90-0213-4c89-b77c-6fd265f55acf"
+            },
+            {
+              "description": "Pad 1 [+5V] of R1 on F.Cu",
+              "x_mm": 85.065891,
+              "y_mm": 33.378523,
+              "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/LED_CTRL] of R2 on F.Cu",
+              "x_mm": 71.392661,
+              "y_mm": 44.601689,
+              "uuid": "4251dce0-6111-4968-aa48-c083ff2639f1"
+            },
+            {
+              "description": "PTH pad 6 [/LED_CTRL] of U1",
+              "x_mm": 111.5679,
+              "y_mm": 29.453445,
+              "uuid": "e87b10af-fe0c-47ce-bad7-88fe8c1d5e2c"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [/LED_A] of D1 on F.Cu",
+              "x_mm": 51.581083,
+              "y_mm": 66.439543,
+              "uuid": "2d1abba7-c85a-4ebe-8155-1808a5d7b5d2"
+            },
+            {
+              "description": "Pad 2 [/LED_A] of R2 on F.Cu",
+              "x_mm": 71.392661,
+              "y_mm": 42.951689,
+              "uuid": "168b715b-c2dd-443e-8f0d-82b37ee5e2af"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/RELAY_CTRL] of R5 on F.Cu",
+              "x_mm": 78.643453,
+              "y_mm": 61.455214,
+              "uuid": "7e4d72dc-2b42-4f00-bd3e-3f465b41119c"
+            },
+            {
+              "description": "PTH pad 7 [/RELAY_CTRL] of U1",
+              "x_mm": 111.5679,
+              "y_mm": 31.993445,
+              "uuid": "74ba0008-2d90-4c97-8b3d-3b7dcac78b1a"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 1 [/Q1_BASE] of Q1 on F.Cu",
+              "x_mm": 53.568956,
+              "y_mm": 63.691129,
+              "uuid": "60bc381c-9353-47eb-9b87-50449b52c8f5"
+            },
+            {
+              "description": "Pad 2 [/Q1_BASE] of R5 on F.Cu",
+              "x_mm": 78.643453,
+              "y_mm": 59.805214,
+              "uuid": "b6fb5172-687c-45b5-9f16-5f510b823b14"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "Pad 2 [/RESET] of R1 on F.Cu",
+              "x_mm": 85.065891,
+              "y_mm": 31.728523,
+              "uuid": "c0d4d1e8-124e-4336-8f94-923e8b7fc7e3"
+            },
+            {
+              "description": "Pad 1 [/RESET] of SW1 on F.Cu",
+              "x_mm": 77.168894,
+              "y_mm": 39.64731,
+              "uuid": "1773cb6d-fb57-43f0-8ea3-149e88a75829"
+            }
+          ]
+        },
+        {
+          "type": "unconnected_items",
+          "severity": "error",
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "PTH pad 1 [/RESET] of U1",
+              "x_mm": 119.1879,
+              "y_mm": 34.533445,
+              "uuid": "c13d1741-7225-4838-b61c-ce9a75da3de8"
+            },
+            {
+              "description": "Pad 2 [/RESET] of R1 on F.Cu",
+              "x_mm": 85.065891,
+              "y_mm": 31.728523,
+              "uuid": "c0d4d1e8-124e-4336-8f94-923e8b7fc7e3"
+            }
+          ]
+        }
+      ],
+      "schematic_parity": [],
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "kicad_version": "10.0.7",
+  "source": "routed_board.kicad_pcb",
+  "violation_count": 3,
+  "unconnected_count": 23,
+  "parity_count": 0,
+  "violations": [
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "description": "Silkscreen clearance",
+      "items": [
+        {
+          "description": "Segment of D2 on F.Silkscreen",
+          "x_mm": 51.805315,
+          "y_mm": 65.315653,
+          "uuid": "7f3887cd-1249-406d-90ed-3dbcbf2ee976"
+        },
+        {
+          "description": "Reference field of Q1",
+          "x_mm": 52.118956,
+          "y_mm": 62.753629,
+          "uuid": "f987c958-5154-46a7-9e7c-1e8a55cb01b0"
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "items": [
+        {
+          "description": "Reference field of R3",
+          "x_mm": 83.112715,
+          "y_mm": 57.763184,
+          "uuid": "1491fe75-6b84-407d-b9eb-aad3aec76214"
+        },
+        {
+          "description": "Pad 2 [GND] of C2 on F.Cu",
+          "x_mm": 82.933183,
+          "y_mm": 58.277538,
+          "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "items": [
+        {
+          "description": "Reference field of R3",
+          "x_mm": 83.112715,
+          "y_mm": 57.763184,
+          "uuid": "1491fe75-6b84-407d-b9eb-aad3aec76214"
+        },
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 82.343427,
+          "y_mm": 56.735205,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        }
+      ]
+    }
+  ],
+  "unconnected_items": [
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+          "x_mm": 80.693427,
+          "y_mm": 56.735205,
+          "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+        },
+        {
+          "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+          "x_mm": 82.933183,
+          "y_mm": 59.827538,
+          "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+          "x_mm": 80.693427,
+          "y_mm": 56.735205,
+          "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+        },
+        {
+          "description": "PTH pad 1 [/NTC_TOP] of J2",
+          "x_mm": 44.710756,
+          "y_mm": 67.321505,
+          "uuid": "ef23de8c-fd83-4887-a495-a033eb41d84c"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+          "x_mm": 82.933183,
+          "y_mm": 59.827538,
+          "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+        },
+        {
+          "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+          "x_mm": 84.542715,
+          "y_mm": 58.588184,
+          "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+          "x_mm": 84.542715,
+          "y_mm": 58.588184,
+          "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+        },
+        {
+          "description": "PTH pad 3 [/NTC_TOP] of U1",
+          "x_mm": 119.1879,
+          "y_mm": 29.453445,
+          "uuid": "c0803f30-4756-42ab-90e3-e14e911b8c8e"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J3",
+          "x_mm": 27.660477,
+          "y_mm": 44.184515,
+          "uuid": "98348448-377c-4d39-bab4-0e4bb7030d6d"
+        },
+        {
+          "description": "PTH pad 2 [GND] of J1",
+          "x_mm": 31.228809,
+          "y_mm": 60.858979,
+          "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J1",
+          "x_mm": 31.228809,
+          "y_mm": 60.858979,
+          "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+        },
+        {
+          "description": "PTH pad 2 [GND] of J2",
+          "x_mm": 44.710756,
+          "y_mm": 69.861505,
+          "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J2",
+          "x_mm": 44.710756,
+          "y_mm": 69.861505,
+          "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+        },
+        {
+          "description": "Pad 1 [GND] of D1 on F.Cu",
+          "x_mm": 53.156083,
+          "y_mm": 66.439543,
+          "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [GND] of D1 on F.Cu",
+          "x_mm": 53.156083,
+          "y_mm": 66.439543,
+          "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+        },
+        {
+          "description": "Pad 3 [GND] of Q1 on F.Cu",
+          "x_mm": 54.518956,
+          "y_mm": 61.816129,
+          "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of SW1 on F.Cu",
+          "x_mm": 77.168894,
+          "y_mm": 36.24731,
+          "uuid": "80eb2114-c457-40d6-a20f-764acf759948"
+        },
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 82.343427,
+          "y_mm": 56.735205,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 82.343427,
+          "y_mm": 56.735205,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        },
+        {
+          "description": "Pad 2 [GND] of C2 on F.Cu",
+          "x_mm": 82.933183,
+          "y_mm": 58.277538,
+          "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 82.343427,
+          "y_mm": 56.735205,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        },
+        {
+          "description": "Pad 3 [GND] of Q1 on F.Cu",
+          "x_mm": 54.518956,
+          "y_mm": 61.816129,
+          "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of C1 on F.Cu",
+          "x_mm": 114.746358,
+          "y_mm": 65.637138,
+          "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+        },
+        {
+          "description": "Pad 2 [GND] of C2 on F.Cu",
+          "x_mm": 82.933183,
+          "y_mm": 58.277538,
+          "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of C1 on F.Cu",
+          "x_mm": 114.746358,
+          "y_mm": 65.637138,
+          "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+        },
+        {
+          "description": "PTH pad 4 [GND] of U1",
+          "x_mm": 119.1879,
+          "y_mm": 26.913445,
+          "uuid": "1d446b0a-632f-4697-86ca-6c03ea5b51af"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 1 [/RELAY_COIL] of J3",
+          "x_mm": 27.660477,
+          "y_mm": 46.724515,
+          "uuid": "7d45356b-4a06-43be-8e6b-36fe8d2258cd"
+        },
+        {
+          "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+          "x_mm": 50.155315,
+          "y_mm": 63.805653,
+          "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+          "x_mm": 50.155315,
+          "y_mm": 63.805653,
+          "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+        },
+        {
+          "description": "Pad 2 [/RELAY_COIL] of Q1 on F.Cu",
+          "x_mm": 55.468956,
+          "y_mm": 63.691129,
+          "uuid": "c0f3f355-74f2-4c78-a1f8-494cc75fd178"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 1 [+5V] of J1",
+          "x_mm": 28.688809,
+          "y_mm": 60.858979,
+          "uuid": "1566e16f-fb34-4dc8-8206-c998b81e95a3"
+        },
+        {
+          "description": "Pad 2 [+5V] of D2 on F.Cu",
+          "x_mm": 50.155315,
+          "y_mm": 59.805653,
+          "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [+5V] of D2 on F.Cu",
+          "x_mm": 50.155315,
+          "y_mm": 59.805653,
+          "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+        },
+        {
+          "description": "Pad 2 [+5V] of R3 on F.Cu",
+          "x_mm": 84.542715,
+          "y_mm": 56.938184,
+          "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [+5V] of R3 on F.Cu",
+          "x_mm": 84.542715,
+          "y_mm": 56.938184,
+          "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+        },
+        {
+          "description": "Pad 1 [+5V] of C1 on F.Cu",
+          "x_mm": 113.196358,
+          "y_mm": 65.637138,
+          "uuid": "a165ed74-ae41-4a74-be74-cddc88247e54"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [+5V] of R1 on F.Cu",
+          "x_mm": 85.065891,
+          "y_mm": 33.378523,
+          "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+        },
+        {
+          "description": "Pad 2 [+5V] of R3 on F.Cu",
+          "x_mm": 84.542715,
+          "y_mm": 56.938184,
+          "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 8 [+5V] of U1",
+          "x_mm": 111.5679,
+          "y_mm": 34.533445,
+          "uuid": "1ab31f90-0213-4c89-b77c-6fd265f55acf"
+        },
+        {
+          "description": "Pad 1 [+5V] of R1 on F.Cu",
+          "x_mm": 85.065891,
+          "y_mm": 33.378523,
+          "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/LED_CTRL] of R2 on F.Cu",
+          "x_mm": 71.392661,
+          "y_mm": 44.601689,
+          "uuid": "4251dce0-6111-4968-aa48-c083ff2639f1"
+        },
+        {
+          "description": "PTH pad 6 [/LED_CTRL] of U1",
+          "x_mm": 111.5679,
+          "y_mm": 29.453445,
+          "uuid": "e87b10af-fe0c-47ce-bad7-88fe8c1d5e2c"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [/LED_A] of D1 on F.Cu",
+          "x_mm": 51.581083,
+          "y_mm": 66.439543,
+          "uuid": "2d1abba7-c85a-4ebe-8155-1808a5d7b5d2"
+        },
+        {
+          "description": "Pad 2 [/LED_A] of R2 on F.Cu",
+          "x_mm": 71.392661,
+          "y_mm": 42.951689,
+          "uuid": "168b715b-c2dd-443e-8f0d-82b37ee5e2af"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/Q1_BASE] of Q1 on F.Cu",
+          "x_mm": 53.568956,
+          "y_mm": 63.691129,
+          "uuid": "60bc381c-9353-47eb-9b87-50449b52c8f5"
+        },
+        {
+          "description": "Pad 2 [/Q1_BASE] of R5 on F.Cu",
+          "x_mm": 78.643453,
+          "y_mm": 59.805214,
+          "uuid": "b6fb5172-687c-45b5-9f16-5f510b823b14"
+        }
+      ]
+    }
+  ],
+  "schematic_parity": [],
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ]
+}

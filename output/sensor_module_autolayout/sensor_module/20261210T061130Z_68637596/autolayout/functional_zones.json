@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "status": "ALLOCATED",
+  "reason": "",
+  "zone_count": 6,
+  "zones": [
+    {
+      "zone_id": "CONNECTOR_INTERFACE",
+      "x_mm": 26.357,
+      "y_mm": 26.357,
+      "width_mm": 35.762,
+      "height_mm": 22.048,
+      "area_mm2": 788.47,
+      "priority": 1,
+      "groups": [
+        "CONNECTOR_GROUP"
+      ]
+    },
+    {
+      "zone_id": "POWER_INPUT",
+      "x_mm": 62.119,
+      "y_mm": 26.357,
+      "width_mm": 35.762,
+      "height_mm": 22.048,
+      "area_mm2": 788.47,
+      "priority": 2,
+      "groups": [
+        "POWER_INPUT_GROUP"
+      ]
+    },
+    {
+      "zone_id": "CENTRAL_MCU",
+      "x_mm": 97.881,
+      "y_mm": 26.357,
+      "width_mm": 35.762,
+      "height_mm": 22.048,
+      "area_mm2": 788.47,
+      "priority": 5,
+      "groups": [
+        "MCU_CORE_GROUP"
+      ]
+    },
+    {
+      "zone_id": "DRIVER_ACTUATOR",
+      "x_mm": 26.357,
+      "y_mm": 48.405,
+      "width_mm": 35.762,
+      "height_mm": 22.048,
+      "area_mm2": 788.47,
+      "priority": 9,
+      "groups": [
+        "ACTUATOR_GROUP"
+      ]
+    },
+    {
+      "zone_id": "ANALOG_SENSOR",
+      "x_mm": 62.119,
+      "y_mm": 48.405,
+      "width_mm": 35.762,
+      "height_mm": 22.048,
+      "area_mm2": 788.47,
+      "priority": 11,
+      "groups": [
+        "ANALOG_SIGNAL_CHAIN",
+        "SENSOR_INTERFACE_GROUP"
+      ]
+    },
+    {
+      "zone_id": "POWER_DISTRIBUTION",
+      "x_mm": 97.881,
+      "y_mm": 48.405,
+      "width_mm": 35.762,
+      "height_mm": 22.048,
+      "area_mm2": 788.47,
+      "priority": 14,
+      "groups": [
+        "POWER_DISTRIBUTION_GROUP"
+      ]
+    }
+  ]
+}

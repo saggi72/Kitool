@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "candidate_count": 1,
+  "best_solution_id": "SOL-42",
+  "reason": "Best valid candidate by soft score.",
+  "ranked": [
+    {
+      "solution_id": "SOL-42",
+      "rank": 1,
+      "valid": true,
+      "total_score": 4961.6558,
+      "breakdown": {
+        "hard_violations": 0,
+        "valid": true,
+        "connectivity": 0.0,
+        "group_dispersion": 4.2027,
+        "routing": 4932.4531,
+        "thermal": 10.0,
+        "zone": 20.0,
+        "density": 0.0,
+        "orientation": 0.0,
+        "manufacturing": 0.0,
+        "total": 4961.6558,
+        "weights": {
+          "connectivity": 1.0,
+          "group_dispersion": 1.0,
+          "routing": 1.0,
+          "thermal": 0.5,
+          "zone": 1.0,
+          "density": 0.5,
+          "orientation": 0.3,
+          "manufacturing": 0.5
+        }
+      },
+      "blocking_findings": 0,
+      "warnings": [
+        "POWER_COMPONENTS_CLOSE",
+        "POWER_DENSITY_HIGH"
+      ]
+    }
+  ]
+}

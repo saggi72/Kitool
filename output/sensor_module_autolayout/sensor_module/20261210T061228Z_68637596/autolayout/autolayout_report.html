@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Auto-Layout Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1300px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+</style></head><body>
+<h1>PCB Auto-Layout Report (M14)</h1>
+
+<h2>1. Overview</h2>
+<div class="metric">Status: <b>COMPLETED</b></div>
+<div class="metric">Components: <b>15</b></div>
+<div class="metric">Groups: <b>7</b></div>
+<div class="metric">Zones: <b>6</b></div>
+<div class="metric">Solutions: <b>1</b></div>
+
+<h2>2. Optimization</h2>
+<p>Iterations: <b>2000</b> | Accepted: <b>1381</b> | Rejected: <b>619</b> | Elapsed: <b>0.16s</b> | Stopping: <b>ITERATIONS</b></p><p>Hard violations: <b>0</b> | Soft score: <b>24.20</b></p>
+
+<h2>3. Functional groups</h2>
+<table><tr><th>Group</th><th>Members</th><th>Anchor</th><th>Mobility</th><th>Priority</th></tr>
+<tr><td>CONNECTOR_GROUP</td><td>1</td><td>J3</td><td>RIGID</td><td>1</td></tr><tr><td>POWER_INPUT_GROUP</td><td>1</td><td>J1</td><td>RIGID</td><td>2</td></tr><tr><td>MCU_CORE_GROUP</td><td>1</td><td>U1</td><td>SEMI_RIGID</td><td>5</td></tr><tr><td>ACTUATOR_GROUP</td><td>3</td><td>Q1</td><td>SEMI_RIGID</td><td>9</td></tr><tr><td>ANALOG_SIGNAL_CHAIN</td><td>3</td><td>C2</td><td>SEMI_RIGID</td><td>11</td></tr><tr><td>SENSOR_INTERFACE_GROUP</td><td>1</td><td>J2</td><td>SEMI_RIGID</td><td>12</td></tr><tr><td>POWER_DISTRIBUTION_GROUP</td><td>1</td><td>C1</td><td>FLEXIBLE</td><td>14</td></tr></table>
+
+<h2>4. Functional zones</h2>
+<table><tr><th>Zone</th><th>Size (mm)</th><th>Groups</th></tr>
+<tr><td>CONNECTOR_INTERFACE</td><td>35.8 x 22.0</td><td>CONNECTOR_GROUP</td></tr><tr><td>POWER_INPUT</td><td>35.8 x 22.0</td><td>POWER_INPUT_GROUP</td></tr><tr><td>CENTRAL_MCU</td><td>35.8 x 22.0</td><td>MCU_CORE_GROUP</td></tr><tr><td>DRIVER_ACTUATOR</td><td>35.8 x 22.0</td><td>ACTUATOR_GROUP</td></tr><tr><td>ANALOG_SENSOR</td><td>35.8 x 22.0</td><td>ANALOG_SIGNAL_CHAIN, SENSOR_INTERFACE_GROUP</td></tr><tr><td>POWER_DISTRIBUTION</td><td>35.8 x 22.0</td><td>POWER_DISTRIBUTION_GROUP</td></tr></table>
+
+<h2>5. Ranking</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;candidate_count&quot;: 1,
+  &quot;best_solution_id&quot;: &quot;SOL-42&quot;,
+  &quot;reason&quot;: &quot;Best valid candidate by soft score.&quot;,
+  &quot;ranked&quot;: [
+    {
+      &quot;solution_id&quot;: &quot;SOL-42&quot;,
+      &quot;rank&quot;: 1,
+      &quot;valid&quot;: true,
+      &quot;total_score&quot;: 4961.6558,
+      &quot;breakdown&quot;: {
+        &quot;hard_violations&quot;: 0,
+        &quot;valid&quot;: true,
+        &quot;connectivity&quot;: 0.0,
+        &quot;group_dispersion&quot;: 4.2027,
+        &quot;routing&quot;: 4932.4531,
+        &quot;thermal&quot;: 10.0,
+        &quot;zone&quot;: 20.0,
+        &quot;density&quot;: 0.0,
+        &quot;orientation&quot;: 0.0,
+        &quot;manufacturing&quot;: 0.0,
+        &quot;total&quot;: 4961.6558,
+        &quot;weights&quot;: {
+          &quot;connectivity&quot;: 1.0,
+          &quot;group_dispersion&quot;: 1.0,
+          &quot;routing&quot;: 1.0,
+          &quot;thermal&quot;: 0.5,
+          &quot;zone&quot;: 1.0,
+          &quot;density&quot;: 0.5,
+          &quot;orientation&quot;: 0.3,
+          &quot;manufacturing&quot;: 0.5
+        }
+      },
+      &quot;blocking_findings&quot;: 0,
+      &quot;warnings&quot;: [
+        &quot;POWER_COMPONENTS_CLOSE&quot;,
+        &quot;POWER_DENSITY_HIGH&quot;
+      ]
+    }
+  ]
+}</pre>
+
+<h2>6. Export</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;status&quot;: &quot;COMPLETED&quot;,
+  &quot;ok&quot;: true,
+  &quot;output_path&quot;: &quot;C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\output\\sensor_module_autolayout\\optimized_board.kicad_pcb&quot;,
+  &quot;applied_count&quot;: 15,
+  &quot;skipped_count&quot;: 0,
+  &quot;applied&quot;: [
+    &quot;J1&quot;,
+    &quot;J2&quot;,
+    &quot;J3&quot;,
+    &quot;U1&quot;,
+    &quot;D1&quot;,
+    &quot;D2&quot;,
+    &quot;Q1&quot;,
+    &quot;C2&quot;,
+    &quot;R3&quot;,
+    &quot;R4&quot;,
+    &quot;C1&quot;,
+    &quot;R1&quot;,
+    &quot;R2&quot;,
+    &quot;R5&quot;,
+    &quot;SW1&quot;
+  ],
+  &quot;skipped&quot;: [],
+  &quot;source_footprints&quot;: 15,
+  &quot;output_footprints&quot;: 15,
+  &quot;output_tracks&quot;: 0,
+  &quot;output_zones&quot;: 0,
+  &quot;error&quot;: &quot;&quot;
+}</pre>
+
+<h2>7. Limitations</h2>
+<p>Placement optimization is heuristic (simulated annealing). It does not
+claim a global optimum. Routing, impedance, crosstalk and junction temperature
+are estimated or not verified. The source PCB is never modified; the optimized
+board is written to a separate file. Hard constraint violations make a
+candidate INVALID and it is never selected.</p>
+</body></html>

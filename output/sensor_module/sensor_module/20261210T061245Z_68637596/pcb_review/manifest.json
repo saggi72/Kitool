@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "created_utc": "2026-12-10T06:12:45.630347+00:00",
+  "kicad_version": "10.0.7",
+  "pcb_fingerprint": "a7799d77e319e60a4ea9ee64cb61264f76b007d235020138b051b775e19ffd4a",
+  "schematic_fingerprint": "9bcd5498b3a3a7cdb043231598130a8b9c7297a050fb74386a22e005febcb139",
+  "rulebook_version": 1,
+  "overall_status": "FAIL",
+  "finding_count": 87,
+  "outputs": [
+    "pcb_analysis.json",
+    "connectivity_report.json",
+    "placement_report.json",
+    "functional_zone_report.json",
+    "power_integrity_report.json",
+    "thermal_report.json",
+    "routing_quality_report.json",
+    "dfm_report.json",
+    "signal_integrity_report.json",
+    "kicad_drc_report.json",
+    "track_sizing_report.json",
+    "engineering_findings.json",
+    "recommendations.json",
+    "pcb_review_summary.json",
+    "pcb_review.html",
+    "manifest.json"
+  ],
+  "provenance": "pcbnew + kicad-cli drc"
+}

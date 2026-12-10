@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "status": "WARNING",
+  "counts": {
+    "INFO": 2,
+    "WARNING": 6,
+    "status:INFO": 1,
+    "status:NEEDS_REVIEW": 7,
+    "waived": 0
+  },
+  "findings": [
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "pins": [
+          "2",
+          "5"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D1",
+      "evidence": {
+        "reference": "D1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D2",
+      "evidence": {
+        "reference": "D2",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R1",
+      "evidence": {
+        "reference": "R1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R2",
+      "evidence": {
+        "reference": "R2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R5",
+      "evidence": {
+        "reference": "R5",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "SW1",
+      "evidence": {
+        "reference": "SW1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "SW1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D2",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D2"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D2"
+      ],
+      "related_nets": []
+    }
+  ]
+}

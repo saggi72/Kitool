@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "category": "PLACEMENT",
+  "finding_count": 2,
+  "findings": [
+    {
+      "finding_id": "PCB-PLC-005-J2",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "J2 is 0.17 mm from the board edge (required 0.50 mm).",
+      "component": "J2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 44.710756,
+        "y_mm": 67.321505
+      },
+      "evidence": [
+        "margin 0.173 mm",
+        "required 0.500 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-PLC-005-U1",
+      "rule_id": "PLC-005",
+      "category": "PLACEMENT",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "U1 is 0.40 mm from the board edge (required 0.50 mm).",
+      "component": "U1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 119.1879,
+        "y_mm": 34.533445
+      },
+      "evidence": [
+        "margin 0.398 mm",
+        "required 0.500 mm"
+      ],
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "recommended_action": "Move the footprint away from the edge.",
+      "confidence": 0.8,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "zone_count": 6,
+  "zones": [
+    {
+      "zone_id": "POWER_INPUT",
+      "name": "Power Input",
+      "priority": 1,
+      "components": [
+        "J1",
+        "J1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "DRIVER_ACTUATOR",
+        "MCU_CONTROL",
+        "POWER_DISTRIBUTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "J1: functional block POWER_INPUT",
+        "J1: circuit role POWER_INPUT"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "priority": 3,
+      "components": [
+        "C1",
+        "C1",
+        "C1",
+        "U1",
+        "U1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "CONNECTOR_INTERFACE",
+        "DRIVER_ACTUATOR",
+        "MCU_CONTROL",
+        "POWER_INPUT"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C1: functional block POWER_DISTRIBUTION",
+        "C1: circuit role POWER_DISTRIBUTION",
+        "C1: circuit role DECOUPLING",
+        "U1: functional block POWER_DISTRIBUTION",
+        "U1: circuit role DECOUPLING"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "MCU_CONTROL",
+      "name": "MCU / Central Control",
+      "priority": 4,
+      "components": [
+        "U1",
+        "U1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "CONNECTOR_INTERFACE",
+        "DRIVER_ACTUATOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "U1: functional block MCU",
+        "U1: circuit role MCU"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "ANALOG_SENSOR",
+      "name": "Analog / Sensor",
+      "priority": 6,
+      "components": [
+        "C2",
+        "C2",
+        "J2",
+        "J2",
+        "R3",
+        "R3",
+        "R4",
+        "R4"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "CONNECTOR_INTERFACE",
+        "DRIVER_ACTUATOR",
+        "MCU_CONTROL",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "C2: functional block SIGNAL_CONDITIONING",
+        "C2: circuit role SIGNAL_CONDITIONING",
+        "J2: functional block SENSOR",
+        "J2: circuit role SENSOR",
+        "R3: functional block SIGNAL_CONDITIONING",
+        "R3: circuit role SIGNAL_CONDITIONING",
+        "R4: functional block SIGNAL_CONDITIONING",
+        "R4: circuit role SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "DRIVER_ACTUATOR",
+      "name": "Driver / Actuator",
+      "priority": 7,
+      "components": [
+        "D2",
+        "D2",
+        "Q1",
+        "Q1"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "CONNECTOR_INTERFACE",
+        "MCU_CONTROL",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "D2: functional block ACTUATOR_DRIVER",
+        "D2: circuit role ACTUATOR_DRIVER",
+        "Q1: functional block ACTUATOR_DRIVER",
+        "Q1: circuit role ACTUATOR_DRIVER"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    },
+    {
+      "zone_id": "CONNECTOR_INTERFACE",
+      "name": "Connector / Interface",
+      "priority": 10,
+      "components": [
+        "J2",
+        "J2",
+        "J3",
+        "J3"
+      ],
+      "preferred_location": "",
+      "allowed_region": "",
+      "dependencies": [
+        "ANALOG_SENSOR",
+        "DRIVER_ACTUATOR",
+        "MCU_CONTROL",
+        "POWER_DISTRIBUTION"
+      ],
+      "adjacency": [],
+      "separation": [],
+      "keepout": false,
+      "evidence": [
+        "J2: functional block OUTPUT_CONNECTOR",
+        "J2: circuit role CONNECTOR",
+        "J3: functional block OUTPUT_CONNECTOR",
+        "J3: circuit role CONNECTOR"
+      ],
+      "confidence": 0.7,
+      "user_override": false
+    }
+  ]
+}

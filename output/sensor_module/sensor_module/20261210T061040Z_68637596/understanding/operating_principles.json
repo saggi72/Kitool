@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "subject_id": "RC_FILTER",
+      "subject_name": "RC Filter",
+      "purpose": "Implement the RC Filter function.",
+      "input": [
+        "/NTC_TOP"
+      ],
+      "processing": "The resistor and capacitor form a low-pass filter that attenuates high frequencies.",
+      "output": [
+        "/NTC_TOP"
+      ],
+      "power": [
+        "/NTC_TOP"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R3; electrical limits not verified.",
+        "No datasheet operating conditions for R4; electrical limits not verified.",
+        "No datasheet operating conditions for C2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-RC_FILTER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "SENSOR_SIGNAL_CONDITIONING",
+      "subject_name": "Sensor Signal Conditioning",
+      "purpose": "Implement the Sensor Signal Conditioning function.",
+      "input": [],
+      "processing": "The sensor output is amplified, filtered or buffered before reaching the ADC or controller.",
+      "output": [],
+      "power": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: conditioning stage",
+        "No datasheet operating conditions for J2; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-SENSOR_SIGNAL_CONDITIONING"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "GPIO_INTERFACE",
+      "subject_name": "GPIO Interface",
+      "purpose": "Implement the GPIO Interface function.",
+      "input": [],
+      "processing": "Bidirectional GPIO pins carry digital signals between the MCU and other devices.",
+      "output": [],
+      "power": [
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-GPIO_INTERFACE"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_MINIMUM_SYSTEM",
+      "subject_name": "MCU Minimum System",
+      "purpose": "Implement the MCU Minimum System function.",
+      "input": [],
+      "processing": "The MCU runs from its supply rails with a clock source, reset network, boot configuration and debug interface.",
+      "output": [],
+      "power": [
+        "+5V"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "Topology only partially matched: clock, reset, debug",
+        "No datasheet operating conditions for U1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU_MINIMUM_SYSTEM"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "LED_DRIVER",
+      "subject_name": "LED Driver",
+      "purpose": "Implement the LED Driver function.",
+      "input": [],
+      "processing": "A resistor or driver sets the current through the LED.",
+      "output": [],
+      "power": [
+        "/LED_A",
+        "GND"
+      ],
+      "control": [],
+      "protection": [
+        "D1"
+      ],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D1; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-LED_DRIVER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "VOLTAGE_DIVIDER",
+      "subject_name": "Voltage Divider",
+      "purpose": "Implement the Voltage Divider function.",
+      "input": [],
+      "processing": "Two resistors in series scale the input voltage down to a lower voltage at their midpoint.",
+      "output": [
+        "/NTC_TOP"
+      ],
+      "power": [
+        "/NTC_TOP"
+      ],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for R3; electrical limits not verified.",
+        "No datasheet operating conditions for R4; electrical limits not verified."
+      ],
+      "evidence_ids": [
+        "EV-RULE-VOLTAGE_DIVIDER"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "ANALOG_CONDITIONING",
+      "subject_name": "Analog Signal Conditioning",
+      "purpose": "Implement the Analog Signal Conditioning function.",
+      "input": [
+        "/NTC_TOP"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C2.",
+        "No datasheet operating conditions for R3.",
+        "No datasheet operating conditions for R4."
+      ],
+      "evidence_ids": [
+        "EV-RULE-COND-RC-R3-C2",
+        "EV-RULE-COND-RC-R4-C2"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MCU_CONTROL",
+      "subject_name": "MCU Control",
+      "purpose": "Implement the MCU Control function.",
+      "input": [
+        "+5V",
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET",
+        "GND",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-MCU-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "MOSFET_DRIVER",
+      "subject_name": "MOSFET Driver",
+      "purpose": "Implement the MOSFET Driver function.",
+      "input": [
+        "+5V",
+        "/Q1_BASE",
+        "/RELAY_COIL",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for Q1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-DRV-FLYBACK-D2",
+        "EV-RULE-DRV-BJT-Q1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "POWER_SUPPLY",
+      "subject_name": "Power Supply",
+      "purpose": "Implement the Power Supply function.",
+      "input": [
+        "+5V",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for C1.",
+        "No datasheet operating conditions for D2.",
+        "No datasheet operating conditions for J1.",
+        "No datasheet operating conditions for R1.",
+        "No datasheet operating conditions for R3.",
+        "No datasheet operating conditions for U1."
+      ],
+      "evidence_ids": [
+        "EV-RULE-PWR-INPUT-J1",
+        "EV-RULE-PWR-DIST-+5V",
+        "EV-RULE-PWR-CAP-C1",
+        "EV-RULE-DEC-U1"
+      ],
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "subject_id": "SENSOR_INTERFACE",
+      "subject_name": "Sensor Interface",
+      "purpose": "Implement the Sensor Interface function.",
+      "input": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "processing": "",
+      "output": [],
+      "power": [],
+      "control": [],
+      "protection": [],
+      "feedback": [],
+      "dependencies": [],
+      "limitations": [
+        "No datasheet operating conditions for J2."
+      ],
+      "evidence_ids": [
+        "EV-RULE-SENS-J2"
+      ],
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

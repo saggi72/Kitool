@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Design Review Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1300px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+.sev-CRITICAL{color:#cf222e;font-weight:bold}
+.sev-HIGH{color:#bc4c00;font-weight:bold}
+.sev-MEDIUM{color:#9a6700}
+.sev-LOW{color:#57606a}
+.sev-INFO{color:#1a7f37}
+</style></head><body>
+<h1>Design Review Report (M10)</h1>
+
+<h2>1. Project overview</h2>
+<pre>{
+  &quot;name&quot;: &quot;sensor_module&quot;,
+  &quot;kicad_version&quot;: &quot;10.0.7&quot;,
+  &quot;schematic_path&quot;: &quot;C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\tests\\demo_circuits\\sensor_module.kicad_sch&quot;,
+  &quot;schematic_sha256&quot;: &quot;9bcd5498b3a3a7cdb043231598130a8b9c7297a050fb74386a22e005febcb139&quot;,
+  &quot;project_uuid&quot;: &quot;&quot;,
+  &quot;analysis_timestamp&quot;: &quot;2026-12-10T06:13:11.136939+00:00&quot;,
+  &quot;parser_version&quot;: &quot;1.0.0&quot;,
+  &quot;engine_version&quot;: &quot;0.7.0&quot;
+}</pre>
+
+<h2>2. Overall review status</h2>
+<div class="metric">Findings: <b>25</b></div>
+<div class="metric">Overall risk: <b>HIGH</b></div>
+<div class="metric">Recommendations: <b>25</b></div>
+<div class="metric">AI review: <b>DISABLED</b></div>
+
+<h2>3. Finding summary</h2>
+<pre>{
+  &quot;INFO&quot;: 16,
+  &quot;MEDIUM&quot;: 5,
+  &quot;LOW&quot;: 4
+}</pre>
+<pre>{
+  &quot;electrical&quot;: 8,
+  &quot;power&quot;: 2,
+  &quot;signal&quot;: 2,
+  &quot;protection&quot;: 6,
+  &quot;thermal&quot;: 5,
+  &quot;dfm&quot;: 0,
+  &quot;dft&quot;: 2
+}</pre>
+
+<h2>4. Critical and high findings</h2>
+<p>No findings.</p>
+
+<h2>5. Electrical compatibility</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-006-C1</td><td>ELECTRICAL</td><td>Capacitor voltage rating not verified</td><td>C1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-010-D1</td><td>ELECTRICAL</td><td>Diode reverse voltage not verified</td><td>D1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-010-D2</td><td>ELECTRICAL</td><td>Diode reverse voltage not verified</td><td>D2</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R1</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R2</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R2</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R3</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R3</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R4</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R4</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R5</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R5</td><td></td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>6. Power design</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-PWR-001-J1</td><td>POWER</td><td>Input power has no fuse</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-PWR-002-J1</td><td>POWER</td><td>Input power has no TVS protection</td><td>J1</td><td></td><td>OPEN</td></tr></table>
+
+<h2>7. Signal and interface</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-INFO'>INFO</td><td>FND-SIG-002-U1</td><td>SIGNAL</td><td>MCU has no external clock</td><td>U1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-SIG-010-/Q1_BASE</td><td>SIGNAL</td><td>Signal net has no driver</td><td></td><td></td><td>OPEN</td></tr></table>
+
+<h2>8. Protection</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-002-+5V</td><td>PROTECTION</td><td>Power net has no overvoltage clamp</td><td>C1, D2, J1, R1, R3, U1</td><td></td><td>OPEN</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-PRT-003-J1</td><td>PROTECTION</td><td>No overcurrent protection</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-004-J1</td><td>PROTECTION</td><td>Connector has no ESD protection</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-004-J2</td><td>PROTECTION</td><td>Connector has no ESD protection</td><td>J2</td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-004-J3</td><td>PROTECTION</td><td>Connector has no ESD protection</td><td>J3</td><td></td><td>OPEN</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-PRT-008-project</td><td>PROTECTION</td><td>Surge protection requirement not declared</td><td></td><td></td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>9. Thermal</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R1</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R2</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R2</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R3</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R3</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R4</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R4</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R5</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R5</td><td></td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>10. DFM</h2>
+<p>No findings.</p>
+
+<h2>11. DFT</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-DFT-001-U1</td><td>DFT</td><td>MCU has no debug interface</td><td>U1</td><td></td><td>OPEN</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-DFT-003-U1</td><td>DFT</td><td>MCU reset not identified</td><td>U1</td><td></td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>12. AI recommendations</h2>
+<p>AI review disabled or not available.</p>
+
+<h2>13. Evidence and datasheet references</h2>
+<pre>{
+  &quot;LOW&quot;: 16,
+  &quot;HIGH&quot;: 5,
+  &quot;MEDIUM&quot;: 4
+}</pre>
+
+<h2>14. Items requiring human review</h2>
+<table><tr><th>Severity</th><th>Finding</th><th>Category</th><th>Title</th><th>Components</th><th>Risk</th><th>Status</th></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-006-C1</td><td>ELECTRICAL</td><td>Capacitor voltage rating not verified</td><td>C1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-010-D1</td><td>ELECTRICAL</td><td>Diode reverse voltage not verified</td><td>D1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-010-D2</td><td>ELECTRICAL</td><td>Diode reverse voltage not verified</td><td>D2</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R1</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R2</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R2</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R3</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R3</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R4</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R4</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-ELC-008-R5</td><td>ELECTRICAL</td><td>Resistor power rating not verified</td><td>R5</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-PWR-001-J1</td><td>POWER</td><td>Input power has no fuse</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-PWR-002-J1</td><td>POWER</td><td>Input power has no TVS protection</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-SIG-002-U1</td><td>SIGNAL</td><td>MCU has no external clock</td><td>U1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-SIG-010-/Q1_BASE</td><td>SIGNAL</td><td>Signal net has no driver</td><td></td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-002-+5V</td><td>PROTECTION</td><td>Power net has no overvoltage clamp</td><td>C1, D2, J1, R1, R3, U1</td><td></td><td>OPEN</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-PRT-003-J1</td><td>PROTECTION</td><td>No overcurrent protection</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-004-J1</td><td>PROTECTION</td><td>Connector has no ESD protection</td><td>J1</td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-004-J2</td><td>PROTECTION</td><td>Connector has no ESD protection</td><td>J2</td><td></td><td>OPEN</td></tr><tr><td class='sev-LOW'>LOW</td><td>FND-PRT-004-J3</td><td>PROTECTION</td><td>Connector has no ESD protection</td><td>J3</td><td></td><td>OPEN</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-PRT-008-project</td><td>PROTECTION</td><td>Surge protection requirement not declared</td><td></td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R1</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R1</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R2</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R2</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R3</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R3</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R4</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R4</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-THM-001-R5</td><td>THERMAL</td><td>Resistor power rating not verified</td><td>R5</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td class='sev-MEDIUM'>MEDIUM</td><td>FND-DFT-001-U1</td><td>DFT</td><td>MCU has no debug interface</td><td>U1</td><td></td><td>OPEN</td></tr><tr><td class='sev-INFO'>INFO</td><td>FND-DFT-003-U1</td><td>DFT</td><td>MCU reset not identified</td><td>U1</td><td></td><td>NEEDS_REVIEW</td></tr></table>
+<p>No review decisions recorded.</p>
+
+<h2>15. Analysis limitations</h2>
+<p>Structural and rule-based review only. Not ERC/DRC, simulation, safety or
+EMC certification. Checks without datasheet data return NOT_VERIFIED. AI review
+is a semantic aid, never a verified engineering result.</p>
+
+<h2>Recommendations</h2>
+<table><tr><th>Recommendation</th><th>Finding</th><th>Class</th><th>Action</th></tr><tr><td>REC-FND-ELC-006-C1</td><td>FND-ELC-006-C1</td><td>INFORMATIONAL</td><td>Provide the capacitor voltage rating.</td></tr><tr><td>REC-FND-ELC-010-D1</td><td>FND-ELC-010-D1</td><td>INFORMATIONAL</td><td>Provide the diode reverse voltage rating.</td></tr><tr><td>REC-FND-ELC-010-D2</td><td>FND-ELC-010-D2</td><td>INFORMATIONAL</td><td>Provide the diode reverse voltage rating.</td></tr><tr><td>REC-FND-ELC-008-R1</td><td>FND-ELC-008-R1</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-ELC-008-R2</td><td>FND-ELC-008-R2</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-ELC-008-R3</td><td>FND-ELC-008-R3</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-ELC-008-R4</td><td>FND-ELC-008-R4</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-ELC-008-R5</td><td>FND-ELC-008-R5</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-PWR-001-J1</td><td>FND-PWR-001-J1</td><td>RECOMMENDED</td><td>Add a fuse sized for the maximum input current.</td></tr><tr><td>REC-FND-PWR-002-J1</td><td>FND-PWR-002-J1</td><td>RECOMMENDED</td><td>Add a TVS diode across the input supply.</td></tr><tr><td>REC-FND-SIG-002-U1</td><td>FND-SIG-002-U1</td><td>INFORMATIONAL</td><td>Confirm the clock source is intentional.</td></tr><tr><td>REC-FND-SIG-010-/Q1_BASE</td><td>FND-SIG-010-/Q1_BASE</td><td>RECOMMENDED</td><td>Confirm the signal source for this net.</td></tr><tr><td>REC-FND-PRT-002-+5V</td><td>FND-PRT-002-+5V</td><td>OPTIONAL</td><td>Add a TVS diode if the net is exposed to transients.</td></tr><tr><td>REC-FND-PRT-003-J1</td><td>FND-PRT-003-J1</td><td>RECOMMENDED</td><td>Add a fuse or current-limiting device.</td></tr><tr><td>REC-FND-PRT-004-J1</td><td>FND-PRT-004-J1</td><td>OPTIONAL</td><td>Add ESD protection on externally accessible signals.</td></tr><tr><td>REC-FND-PRT-004-J2</td><td>FND-PRT-004-J2</td><td>OPTIONAL</td><td>Add ESD protection on externally accessible signals.</td></tr><tr><td>REC-FND-PRT-004-J3</td><td>FND-PRT-004-J3</td><td>OPTIONAL</td><td>Add ESD protection on externally accessible signals.</td></tr><tr><td>REC-FND-PRT-008-project</td><td>FND-PRT-008-project</td><td>INFORMATIONAL</td><td>Declare the surge requirement if the product needs it.</td></tr><tr><td>REC-FND-THM-001-R1</td><td>FND-THM-001-R1</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-THM-001-R2</td><td>FND-THM-001-R2</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-THM-001-R3</td><td>FND-THM-001-R3</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-THM-001-R4</td><td>FND-THM-001-R4</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-THM-001-R5</td><td>FND-THM-001-R5</td><td>INFORMATIONAL</td><td>Provide the resistor power rating.</td></tr><tr><td>REC-FND-DFT-001-U1</td><td>FND-DFT-001-U1</td><td>RECOMMENDED</td><td>Expose SWD/JTAG on a programming header.</td></tr><tr><td>REC-FND-DFT-003-U1</td><td>FND-DFT-003-U1</td><td>INFORMATIONAL</td><td>Confirm the reset wiring.</td></tr></table>
+</body></html>

@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "status": "INVALID",
+  "reason": "Layout quality check failed; not exported.",
+  "component_count": 15,
+  "group_count": 7,
+  "zone_count": 6,
+  "solution_count": 1,
+  "best_solution_id": "",
+  "optimization": {
+    "schema_version": 1,
+    "status": "INFEASIBLE",
+    "iterations_run": 2000,
+    "accepted_moves": 0,
+    "rejected_moves": 2000,
+    "elapsed_s": 0.171,
+    "stopping_reason": "ITERATIONS",
+    "seed": 42,
+    "best_score": {
+      "hard_violations": 3,
+      "valid": false,
+      "connectivity": 0.0,
+      "group_dispersion": 5.8333,
+      "routing": 0.0,
+      "thermal": 0.0,
+      "zone": 30.0,
+      "density": 0.0,
+      "orientation": 0.0,
+      "manufacturing": 0.0,
+      "total": 35.8333,
+      "weights": {
+        "connectivity": 1.0,
+        "group_dispersion": 1.0,
+        "routing": 1.0,
+        "thermal": 0.5,
+        "zone": 1.0,
+        "density": 0.5,
+        "orientation": 0.3,
+        "manufacturing": 0.5
+      }
+    },
+    "best_evaluation": {
+      "schema_version": 1,
+      "valid": false,
+      "hard_violations": 3,
+      "hard_results": [
+        {
+          "constraint_id": "HC-OVERLAP-J3-J1",
+          "constraint_type": "HARD",
+          "kind": "OVERLAP",
+          "result": "VIOLATED",
+          "subject": "J3/J1",
+          "message": "Courtyard distance 0.00 mm is below the required 0.00 mm.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "HC-OVERLAP-J3-J2",
+          "constraint_type": "HARD",
+          "kind": "OVERLAP",
+          "result": "VIOLATED",
+          "subject": "J3/J2",
+          "message": "Courtyard distance 0.00 mm is below the required 0.00 mm.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "HC-OVERLAP-J1-J2",
+          "constraint_type": "HARD",
+          "kind": "OVERLAP",
+          "result": "VIOLATED",
+          "subject": "J1/J2",
+          "message": "Courtyard distance 0.00 mm is below the required 0.00 mm.",
+          "penalty": 0.0
+        }
+      ],
+      "soft_results": [
+        {
+          "constraint_id": "SC-GROUP-ACTUATOR_GROUP",
+          "constraint_type": "SOFT",
+          "kind": "GROUP_DISPERSION",
+          "result": "SATISFIED",
+          "subject": "ACTUATOR_GROUP",
+          "message": "Mean member distance from centroid 3.47 mm.",
+          "penalty": 3.4667
+        },
+        {
+          "constraint_id": "SC-GROUP-ANALOG_SIGNAL_CHAIN",
+          "constraint_type": "SOFT",
+          "kind": "GROUP_DISPERSION",
+          "result": "SATISFIED",
+          "subject": "ANALOG_SIGNAL_CHAIN",
+          "message": "Mean member distance from centroid 2.37 mm.",
+          "penalty": 2.3667
+        },
+        {
+          "constraint_id": "SC-ZONE-J3",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "VIOLATED",
+          "subject": "J3",
+          "message": "Component centre outside zone CONNECTOR_INTERFACE.",
+          "penalty": 10.0
+        },
+        {
+          "constraint_id": "SC-ZONE-J1",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "VIOLATED",
+          "subject": "J1",
+          "message": "Component centre outside zone POWER_INPUT.",
+          "penalty": 10.0
+        },
+        {
+          "constraint_id": "SC-ZONE-U1",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "U1",
+          "message": "Component centre inside zone CENTRAL_MCU.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-D1",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "D1",
+          "message": "Component centre inside zone DRIVER_ACTUATOR.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-D2",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "D2",
+          "message": "Component centre inside zone DRIVER_ACTUATOR.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-Q1",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "Q1",
+          "message": "Component centre inside zone DRIVER_ACTUATOR.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-C2",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "C2",
+          "message": "Component centre inside zone ANALOG_SENSOR.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-R3",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "R3",
+          "message": "Component centre inside zone ANALOG_SENSOR.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-R4",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "R4",
+          "message": "Component centre inside zone ANALOG_SENSOR.",
+          "penalty": 0.0
+        },
+        {
+          "constraint_id": "SC-ZONE-J2",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "VIOLATED",
+          "subject": "J2",
+          "message": "Component centre outside zone ANALOG_SENSOR.",
+          "penalty": 10.0
+        },
+        {
+          "constraint_id": "SC-ZONE-C1",
+          "constraint_type": "SOFT",
+          "kind": "ZONE_COMPLIANCE",
+          "result": "SATISFIED",
+          "subject": "C1",
+          "message": "Component centre inside zone POWER_DISTRIBUTION.",
+          "penalty": 0.0
+        }
+      ],
+      "geometry": {
+        "schema_version": 1,
+        "clean": false,
+        "collision_count": 3,
+        "out_of_board": [],
+        "keepout_hits": [],
+        "collisions": [
+          {
+            "reference_a": "J3",
+            "reference_b": "J1",
+            "category": "COURTYARD",
+            "distance_mm": 0.0,
+            "required_mm": 0.0
+          },
+          {
+            "reference_a": "J3",
+            "reference_b": "J2",
+            "category": "COURTYARD",
+            "distance_mm": 0.0,
+            "required_mm": 0.0
+          },
+          {
+            "reference_a": "J1",
+            "reference_b": "J2",
+            "category": "COURTYARD",
+            "distance_mm": 0.0,
+            "required_mm": 0.0
+          }
+        ]
+      }
+    },
+    "placement_count": 15
+  },
+  "ranking": null,
+  "layout_check": {
+    "schema_version": 1,
+    "status": "FAIL",
+    "component_count": 15,
+    "board_area_mm2": 5164.8,
+    "component_area_mm2": 266.5,
+    "fill_ratio": 0.052,
+    "mean_distance_mm": 26.8,
+    "spread_ratio": 0.224,
+    "overlap_count": 3,
+    "outside_count": 0,
+    "estimated_routing_mm": 0.0,
+    "findings": [
+      {
+        "kind": "OVERLAP",
+        "subject": "J1/J2",
+        "message": "Courtyards overlap."
+      },
+      {
+        "kind": "OVERLAP",
+        "subject": "J1/J3",
+        "message": "Courtyards overlap."
+      },
+      {
+        "kind": "OVERLAP",
+        "subject": "J2/J3",
+        "message": "Courtyards overlap."
+      }
+    ]
+  },
+  "growth": {
+    "schema_version": 1,
+    "status": "FAILED",
+    "original_width_mm": 110.1,
+    "original_height_mm": 46.91,
+    "final_width_mm": 160.1,
+    "final_height_mm": 96.91,
+    "step_count": 6,
+    "steps": [
+      {
+        "step": 0,
+        "width_mm": 110.1,
+        "height_mm": 46.91,
+        "hard_violations": 3,
+        "layout_status": "FAIL",
+        "accepted": false
+      },
+      {
+        "step": 1,
+        "width_mm": 120.1,
+        "height_mm": 56.91,
+        "hard_violations": 3,
+        "layout_status": "FAIL",
+        "accepted": false
+      },
+      {
+        "step": 2,
+        "width_mm": 130.1,
+        "height_mm": 66.91,
+        "hard_violations": 3,
+        "layout_status": "FAIL",
+        "accepted": false
+      },
+      {
+        "step": 3,
+        "width_mm": 140.1,
+        "height_mm": 76.91,
+        "hard_violations": 3,
+        "layout_status": "FAIL",
+        "accepted": false
+      },
+      {
+        "step": 4,
+        "width_mm": 150.1,
+        "height_mm": 86.91,
+        "hard_violations": 3,
+        "layout_status": "FAIL",
+        "accepted": false
+      },
+      {
+        "step": 5,
+        "width_mm": 160.1,
+        "height_mm": 96.91,
+        "hard_violations": 3,
+        "layout_status": "FAIL",
+        "accepted": false
+      }
+    ],
+    "reason": "Layout still has hard violations after 6 board sizes."
+  },
+  "feedback": null,
+  "export": null
+}

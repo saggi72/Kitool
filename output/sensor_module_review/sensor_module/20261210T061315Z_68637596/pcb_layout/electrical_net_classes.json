@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "net_classes": [
+    {
+      "net": "+5V",
+      "classification": "POWER",
+      "evidence": [
+        "power net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "/LED_A",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/LED_CTRL",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.6 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/NTC_TOP",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.3 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/Q1_BASE",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RELAY_COIL",
+      "classification": "GENERAL",
+      "evidence": [
+        "no classification evidence"
+      ],
+      "confidence": 0.0,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RELAY_CTRL",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.7 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "/RESET",
+      "classification": "DIGITAL",
+      "evidence": [
+        "U1.1 is a digital driver"
+      ],
+      "confidence": 0.5,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "GND",
+      "classification": "GROUND",
+      "evidence": [
+        "ground net"
+      ],
+      "confidence": 0.9,
+      "review_status": "SUGGESTED"
+    },
+    {
+      "net": "unconnected-(U1-AREF/PB0-Pad5)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "net": "unconnected-(U1-XTAL1/PB3-Pad2)",
+      "classification": "DIFFERENTIAL",
+      "evidence": [
+        "differential pair naming"
+      ],
+      "confidence": 0.6,
+      "review_status": "NEEDS_REVIEW"
+    }
+  ]
+}

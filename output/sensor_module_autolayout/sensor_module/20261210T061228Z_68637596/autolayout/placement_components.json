@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "component_count": 15,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "100nF",
+      "footprint_id": "Capacitor_SMD:C_0603_1608Metric",
+      "library_id": "Device:C",
+      "role": "POWER_DISTRIBUTION",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role POWER_DISTRIBUTION"
+      ],
+      "functional_group": "POWER_DISTRIBUTION_GROUP",
+      "functional_zone": "POWER_DISTRIBUTION",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": -7.105427357601002e-15,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "+5V",
+        "GND"
+      ],
+      "x_mm": 46.285,
+      "y_mm": 41.895,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "C2",
+      "value": "100nF",
+      "footprint_id": "Capacitor_SMD:C_0603_1608Metric",
+      "library_id": "Device:C",
+      "role": "ANALOG_FRONTEND",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role SIGNAL_CONDITIONING"
+      ],
+      "functional_group": "ANALOG_SIGNAL_CHAIN",
+      "functional_zone": "ANALOG_SENSOR",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": -7.105427357601002e-15,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "x_mm": 54.295,
+      "y_mm": 41.895,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "D1",
+      "value": "STATUS",
+      "footprint_id": "LED_SMD:LED_0603_1608Metric",
+      "library_id": "Device:LED",
+      "role": "ACTUATOR_DRIVER",
+      "role_confidence": 0.6,
+      "role_evidence": [
+        "relay or LED load"
+      ],
+      "functional_group": "ACTUATOR_GROUP",
+      "functional_zone": "",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "/LED_A",
+        "GND"
+      ],
+      "x_mm": 41.375,
+      "y_mm": 64.155,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "D2",
+      "value": "1N4148",
+      "footprint_id": "Diode_SMD:D_SMA",
+      "library_id": "Device:D_Schottky",
+      "role": "ACTUATOR_DRIVER",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role ACTUATOR_DRIVER"
+      ],
+      "functional_group": "ACTUATOR_GROUP",
+      "functional_zone": "DRIVER_ACTUATOR",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 7.09,
+      "courtyard_h_mm": 3.59,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 7.09,
+      "courtyard_y_mm": 3.59,
+      "pad_count": 2,
+      "pad_nets": [
+        "+5V",
+        "/RELAY_COIL"
+      ],
+      "x_mm": 59.3175,
+      "y_mm": 31.775,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "J1",
+      "value": "5V_IN",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "role": "POWER_INPUT",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role POWER_INPUT"
+      ],
+      "functional_group": "POWER_INPUT_GROUP",
+      "functional_zone": "POWER_INPUT",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.63,
+      "courtyard_h_mm": 6.18,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 1.2749999999999986,
+      "courtyard_x_mm": 3.63,
+      "courtyard_y_mm": 6.18,
+      "pad_count": 2,
+      "pad_nets": [
+        "+5V",
+        "GND"
+      ],
+      "x_mm": 31.795,
+      "y_mm": 33.07,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "J2",
+      "value": "NTC",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "role": "SENSOR_INTERFACE",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role SENSOR",
+        "secondary circuit role CONNECTOR"
+      ],
+      "functional_group": "SENSOR_INTERFACE_GROUP",
+      "functional_zone": "ANALOG_SENSOR",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.63,
+      "courtyard_h_mm": 6.18,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 1.2749999999999986,
+      "courtyard_x_mm": 3.63,
+      "courtyard_y_mm": 6.18,
+      "pad_count": 2,
+      "pad_nets": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "x_mm": 40.385,
+      "y_mm": 33.07,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "J3",
+      "value": "RELAY",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "role": "CONNECTOR",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role CONNECTOR"
+      ],
+      "functional_group": "CONNECTOR_GROUP",
+      "functional_zone": "CONNECTOR_INTERFACE",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.63,
+      "courtyard_h_mm": 6.18,
+      "courtyard_offset_x_mm": -7.105427357601002e-15,
+      "courtyard_offset_y_mm": 1.2749999999999986,
+      "courtyard_x_mm": 3.63,
+      "courtyard_y_mm": 6.18,
+      "pad_count": 2,
+      "pad_nets": [
+        "/RELAY_COIL",
+        "GND"
+      ],
+      "x_mm": 48.975,
+      "y_mm": 33.07,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "Q1",
+      "value": "BC817",
+      "footprint_id": "Package_TO_SOT_SMD:SOT-23",
+      "library_id": "Transistor_BJT:Q_NPN_BCE",
+      "role": "ACTUATOR_DRIVER",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role ACTUATOR_DRIVER"
+      ],
+      "functional_group": "ACTUATOR_GROUP",
+      "functional_zone": "DRIVER_ACTUATOR",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.95,
+      "courtyard_h_mm": 3.49,
+      "courtyard_offset_x_mm": 7.105427357601002e-15,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 3.95,
+      "courtyard_y_mm": 3.49,
+      "pad_count": 3,
+      "pad_nets": [
+        "/Q1_BASE",
+        "/RELAY_COIL",
+        "GND"
+      ],
+      "x_mm": 49.855,
+      "y_mm": 65.084999,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "R1",
+      "value": "10k",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "role": "PASSIVE",
+      "role_confidence": 0.6,
+      "role_evidence": [
+        "two-pin passive"
+      ],
+      "functional_group": "",
+      "functional_zone": "",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": -7.105427357601002e-15,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "+5V",
+        "/RESET"
+      ],
+      "x_mm": 62.305,
+      "y_mm": 41.895,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "R2",
+      "value": "330R",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "role": "PASSIVE",
+      "role_confidence": 0.6,
+      "role_evidence": [
+        "two-pin passive"
+      ],
+      "functional_group": "",
+      "functional_zone": "",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "/LED_A",
+        "/LED_CTRL"
+      ],
+      "x_mm": 31.505,
+      "y_mm": 57.605,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "R3",
+      "value": "10k",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "role": "ANALOG_FRONTEND",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role SIGNAL_CONDITIONING"
+      ],
+      "functional_group": "ANALOG_SIGNAL_CHAIN",
+      "functional_zone": "ANALOG_SENSOR",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "+5V",
+        "/NTC_TOP"
+      ],
+      "x_mm": 39.515,
+      "y_mm": 57.605,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "R4",
+      "value": "10k",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "role": "ANALOG_FRONTEND",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role SIGNAL_CONDITIONING"
+      ],
+      "functional_group": "ANALOG_SIGNAL_CHAIN",
+      "functional_zone": "ANALOG_SENSOR",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "x_mm": 47.525,
+      "y_mm": 57.605,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "R5",
+      "value": "1k",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "role": "PASSIVE",
+      "role_confidence": 0.6,
+      "role_evidence": [
+        "two-pin passive"
+      ],
+      "functional_group": "",
+      "functional_zone": "",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 3.05,
+      "courtyard_h_mm": 1.55,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 3.05,
+      "courtyard_y_mm": 1.55,
+      "pad_count": 2,
+      "pad_nets": [
+        "/Q1_BASE",
+        "/RELAY_CTRL"
+      ],
+      "x_mm": 55.535,
+      "y_mm": 57.605,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "SW1",
+      "value": "RESET",
+      "footprint_id": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "library_id": "Switch:SW_Push",
+      "role": "UNKNOWN_ROLE",
+      "role_confidence": 0.0,
+      "role_evidence": [
+        "no role evidence"
+      ],
+      "functional_group": "",
+      "functional_zone": "",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 4.89,
+      "courtyard_h_mm": 3.39,
+      "courtyard_offset_x_mm": 0.0,
+      "courtyard_offset_y_mm": 0.0,
+      "courtyard_x_mm": 4.89,
+      "courtyard_y_mm": 3.39,
+      "pad_count": 2,
+      "pad_nets": [
+        "/RESET",
+        "GND"
+      ],
+      "x_mm": 32.424999,
+      "y_mm": 65.035,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    },
+    {
+      "reference": "U1",
+      "value": "ATtiny85-20P",
+      "footprint_id": "Package_DIP:DIP-8_W7.62mm",
+      "library_id": "MCU_Microchip_ATtiny:ATtiny85-20P",
+      "role": "MCU",
+      "role_confidence": 0.8,
+      "role_evidence": [
+        "circuit role MCU",
+        "secondary circuit role DECOUPLING"
+      ],
+      "functional_group": "MCU_CORE_GROUP",
+      "functional_zone": "MCU_CONTROL",
+      "priority": 0,
+      "priority_category": "",
+      "electrical_criticality": "",
+      "courtyard_w_mm": 9.82,
+      "courtyard_h_mm": 10.75,
+      "courtyard_offset_x_mm": 3.8049999999999926,
+      "courtyard_offset_y_mm": 3.8100000000000023,
+      "courtyard_x_mm": 9.82,
+      "courtyard_y_mm": 10.75,
+      "pad_count": 8,
+      "pad_nets": [
+        "+5V",
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET",
+        "GND",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "x_mm": 34.89,
+      "y_mm": 46.495,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "locked": false,
+      "fixed": false,
+      "allowed_rotations": [],
+      "allowed_sides": [
+        "FRONT",
+        "BACK"
+      ],
+      "geometry_verified": true,
+      "provenance": "m14.16"
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "solution_id": "SOL-42",
+  "source_fingerprint": "",
+  "pcb_fingerprint": "",
+  "engine_version": "0.7.0",
+  "schema_version": 1,
+  "status": "VALID",
+  "component_count": 15,
+  "component_placements": [
+    {
+      "reference": "J1",
+      "x_mm": 28.6888,
+      "y_mm": 60.859,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed on the BOTTOM edge for CUSTOM.",
+      "score_breakdown": {},
+      "provenance": "m14.5"
+    },
+    {
+      "reference": "J2",
+      "x_mm": 44.7108,
+      "y_mm": 67.3215,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed on the BOTTOM edge for CUSTOM.",
+      "score_breakdown": {},
+      "provenance": "m14.5"
+    },
+    {
+      "reference": "J3",
+      "x_mm": 27.6605,
+      "y_mm": 46.7245,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed on the BOTTOM edge for CUSTOM.",
+      "score_breakdown": {},
+      "provenance": "m14.5"
+    },
+    {
+      "reference": "U1",
+      "x_mm": 119.1879,
+      "y_mm": 34.5334,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "zone_id": "CENTRAL_MCU",
+      "group_id": "MCU_CORE_GROUP",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group MCU_CORE_GROUP zone CENTRAL_MCU",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "D1",
+      "x_mm": 52.3686,
+      "y_mm": 66.4395,
+      "rotation": 180.0,
+      "side": "FRONT",
+      "zone_id": "DRIVER_ACTUATOR",
+      "group_id": "ACTUATOR_GROUP",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group ACTUATOR_GROUP zone DRIVER_ACTUATOR",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "D2",
+      "x_mm": 50.1553,
+      "y_mm": 61.8057,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "DRIVER_ACTUATOR",
+      "group_id": "ACTUATOR_GROUP",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group ACTUATOR_GROUP zone DRIVER_ACTUATOR",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "Q1",
+      "x_mm": 54.519,
+      "y_mm": 62.7536,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "DRIVER_ACTUATOR",
+      "group_id": "ACTUATOR_GROUP",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group ACTUATOR_GROUP zone DRIVER_ACTUATOR",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "C2",
+      "x_mm": 82.9332,
+      "y_mm": 59.0525,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "ANALOG_SENSOR",
+      "group_id": "ANALOG_SIGNAL_CHAIN",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group ANALOG_SIGNAL_CHAIN zone ANALOG_SENSOR",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "R3",
+      "x_mm": 84.5427,
+      "y_mm": 57.7632,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "ANALOG_SENSOR",
+      "group_id": "ANALOG_SIGNAL_CHAIN",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group ANALOG_SIGNAL_CHAIN zone ANALOG_SENSOR",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "R4",
+      "x_mm": 81.5184,
+      "y_mm": 56.7352,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "zone_id": "ANALOG_SENSOR",
+      "group_id": "ANALOG_SIGNAL_CHAIN",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group ANALOG_SIGNAL_CHAIN zone ANALOG_SENSOR",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "C1",
+      "x_mm": 113.9714,
+      "y_mm": 65.6371,
+      "rotation": 0.0,
+      "side": "FRONT",
+      "zone_id": "POWER_DISTRIBUTION",
+      "group_id": "POWER_DISTRIBUTION_GROUP",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in group POWER_DISTRIBUTION_GROUP zone POWER_DISTRIBUTION",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "R1",
+      "x_mm": 85.0659,
+      "y_mm": 32.5535,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in the remaining board area.",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "R2",
+      "x_mm": 71.3927,
+      "y_mm": 43.7767,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in the remaining board area.",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "R5",
+      "x_mm": 78.6435,
+      "y_mm": 60.6302,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in the remaining board area.",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    },
+    {
+      "reference": "SW1",
+      "x_mm": 77.1689,
+      "y_mm": 37.9473,
+      "rotation": 90.0,
+      "side": "FRONT",
+      "zone_id": "",
+      "group_id": "",
+      "locked": false,
+      "fixed": false,
+      "placement_reason": "Placed in the remaining board area.",
+      "score_breakdown": {},
+      "provenance": "m14.8"
+    }
+  ],
+  "group_placements": [],
+  "zone_assignments": {
+    "U1": "CENTRAL_MCU",
+    "D1": "DRIVER_ACTUATOR",
+    "D2": "DRIVER_ACTUATOR",
+    "Q1": "DRIVER_ACTUATOR",
+    "C2": "ANALOG_SENSOR",
+    "R3": "ANALOG_SENSOR",
+    "R4": "ANALOG_SENSOR",
+    "C1": "POWER_DISTRIBUTION"
+  },
+  "score": {
+    "hard_violations": 0,
+    "valid": true,
+    "connectivity": 0.0,
+    "group_dispersion": 4.2027,
+    "routing": 4932.4531,
+    "thermal": 10.0,
+    "zone": 20.0,
+    "density": 0.0,
+    "orientation": 0.0,
+    "manufacturing": 0.0,
+    "total": 4961.6558,
+    "weights": {
+      "connectivity": 1.0,
+      "group_dispersion": 1.0,
+      "routing": 1.0,
+      "thermal": 0.5,
+      "zone": 1.0,
+      "density": 0.5,
+      "orientation": 0.3,
+      "manufacturing": 0.5
+    }
+  },
+  "hard_constraint_results": [],
+  "soft_constraint_results": [
+    {
+      "constraint_id": "SC-GROUP-ACTUATOR_GROUP",
+      "constraint_type": "SOFT",
+      "kind": "GROUP_DISPERSION",
+      "result": "SATISFIED",
+      "subject": "ACTUATOR_GROUP",
+      "message": "Mean member distance from centroid 2.67 mm.",
+      "penalty": 2.668
+    },
+    {
+      "constraint_id": "SC-GROUP-ANALOG_SIGNAL_CHAIN",
+      "constraint_type": "SOFT",
+      "kind": "GROUP_DISPERSION",
+      "result": "SATISFIED",
+      "subject": "ANALOG_SIGNAL_CHAIN",
+      "message": "Mean member distance from centroid 1.53 mm.",
+      "penalty": 1.5346
+    },
+    {
+      "constraint_id": "SC-ZONE-J3",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "J3",
+      "message": "Component centre inside zone CONNECTOR_INTERFACE.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-J1",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "VIOLATED",
+      "subject": "J1",
+      "message": "Component centre outside zone POWER_INPUT.",
+      "penalty": 10.0
+    },
+    {
+      "constraint_id": "SC-ZONE-U1",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "U1",
+      "message": "Component centre inside zone CENTRAL_MCU.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-D1",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "D1",
+      "message": "Component centre inside zone DRIVER_ACTUATOR.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-D2",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "D2",
+      "message": "Component centre inside zone DRIVER_ACTUATOR.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-Q1",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "Q1",
+      "message": "Component centre inside zone DRIVER_ACTUATOR.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-C2",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "C2",
+      "message": "Component centre inside zone ANALOG_SENSOR.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-R3",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "R3",
+      "message": "Component centre inside zone ANALOG_SENSOR.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-R4",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "R4",
+      "message": "Component centre inside zone ANALOG_SENSOR.",
+      "penalty": 0.0
+    },
+    {
+      "constraint_id": "SC-ZONE-J2",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "VIOLATED",
+      "subject": "J2",
+      "message": "Component centre outside zone ANALOG_SENSOR.",
+      "penalty": 10.0
+    },
+    {
+      "constraint_id": "SC-ZONE-C1",
+      "constraint_type": "SOFT",
+      "kind": "ZONE_COMPLIANCE",
+      "result": "SATISFIED",
+      "subject": "C1",
+      "message": "Component centre inside zone POWER_DISTRIBUTION.",
+      "penalty": 0.0
+    }
+  ],
+  "routing_estimation": {
+    "schema_version": 1,
+    "estimated": true,
+    "total_cost": 4932.453,
+    "congestion": 0.471,
+    "net_count": 9,
+    "warnings": [],
+    "nets": [
+      {
+        "net": "+5V",
+        "net_class": "POWER",
+        "manhattan_mm": 894.797,
+        "weighted_cost": 1789.594,
+        "pin_count": 6
+      },
+      {
+        "net": "/LED_A",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 41.687,
+        "weighted_cost": 41.687,
+        "pin_count": 2
+      },
+      {
+        "net": "/LED_CTRL",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 57.038,
+        "weighted_cost": 57.038,
+        "pin_count": 2
+      },
+      {
+        "net": "/NTC_TOP",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 439.744,
+        "weighted_cost": 439.744,
+        "pin_count": 5
+      },
+      {
+        "net": "/Q1_BASE",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 26.248,
+        "weighted_cost": 26.248,
+        "pin_count": 2
+      },
+      {
+        "net": "/RELAY_COIL",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 85.775,
+        "weighted_cost": 85.775,
+        "pin_count": 3
+      },
+      {
+        "net": "/RELAY_CTRL",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 66.641,
+        "weighted_cost": 66.641,
+        "pin_count": 2
+      },
+      {
+        "net": "/RESET",
+        "net_class": "GENERAL_DIGITAL",
+        "manhattan_mm": 94.826,
+        "weighted_cost": 94.826,
+        "pin_count": 3
+      },
+      {
+        "net": "GND",
+        "net_class": "GROUND",
+        "manhattan_mm": 2330.899,
+        "weighted_cost": 2330.899,
+        "pin_count": 10
+      }
+    ]
+  },
+  "thermal_estimation": {
+    "schema_version": 1,
+    "estimated": true,
+    "power_component_count": 3,
+    "power_density": 14.836,
+    "close_pairs": [
+      {
+        "reference_a": "D1",
+        "reference_b": "Q1",
+        "distance_mm": 4.267
+      },
+      {
+        "reference_a": "D2",
+        "reference_b": "Q1",
+        "distance_mm": 4.465
+      }
+    ],
+    "warnings": [
+      "POWER_COMPONENTS_CLOSE",
+      "POWER_DENSITY_HIGH"
+    ]
+  },
+  "m13_review_reference": {},
+  "optimization_metadata": {
+    "iterations": 2000,
+    "accepted": 1381,
+    "rejected": 619,
+    "stopping_reason": "ITERATIONS",
+    "seed": 42,
+    "power_path": {
+      "status": "NOT_VERIFIED",
+      "reason": "Power chain has fewer than two placed components.",
+      "chain": [
+        "D2"
+      ]
+    }
+  },
+  "created_utc": "2026-12-10T06:12:28.100928+00:00",
+  "provenance": "m14.16"
+}

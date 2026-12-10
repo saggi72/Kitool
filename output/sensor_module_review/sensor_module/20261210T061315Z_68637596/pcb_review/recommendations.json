@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "recommendation_count": 29,
+  "recommendations": [
+    {
+      "recommendation_id": "REC-PCB-CON-004-U1",
+      "finding_id": "PCB-CON-004-U1",
+      "action": "Re-sync the PCB from the schematic.",
+      "rationale": "PCB and schematic net assignments differ.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-+5V",
+      "finding_id": "PCB-CON-005-+5V",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/LED_A",
+      "finding_id": "PCB-CON-005-/LED_A",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/LED_CTRL",
+      "finding_id": "PCB-CON-005-/LED_CTRL",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/NTC_TOP",
+      "finding_id": "PCB-CON-005-/NTC_TOP",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/Q1_BASE",
+      "finding_id": "PCB-CON-005-/Q1_BASE",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-/RELAY_COIL",
+      "finding_id": "PCB-CON-005-/RELAY_COIL",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-CON-005-GND",
+      "finding_id": "PCB-CON-005-GND",
+      "action": "Route the net or confirm it is intentionally unrouted.",
+      "rationale": "No copper connects the pads of this net.",
+      "severity": "ERROR",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-005-J2",
+      "finding_id": "PCB-PLC-005-J2",
+      "action": "Move the footprint away from the edge.",
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PLC-005-U1",
+      "finding_id": "PCB-PLC-005-U1",
+      "action": "Move the footprint away from the edge.",
+      "rationale": "A part too close to the edge is hard to assemble.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R2",
+      "finding_id": "PCB-ZON-002-R2",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R5",
+      "finding_id": "PCB-ZON-002-R5",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-D1",
+      "finding_id": "PCB-ZON-002-D1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-R1",
+      "finding_id": "PCB-ZON-002-R1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-002-SW1",
+      "finding_id": "PCB-ZON-002-SW1",
+      "action": "Assign the component to a functional zone.",
+      "rationale": "Unzoned components cannot be checked for placement intent.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-ZON-003-GRP-DECOUPLING-U1",
+      "finding_id": "PCB-ZON-003-GRP-DECOUPLING-U1",
+      "action": "Move the group members closer.",
+      "rationale": "Critical groups should be placed close together.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-PWR-006-current",
+      "finding_id": "PCB-PWR-006-current",
+      "action": "Provide net currents to verify capacity.",
+      "rationale": "Current values were not provided.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-002-density",
+      "finding_id": "PCB-THM-002-density",
+      "action": "Confirm thermal performance with a simulation.",
+      "rationale": "Geometric thermal density indicator.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-003-D2/Q1",
+      "finding_id": "PCB-THM-003-D2/Q1",
+      "action": "Separate the power components or add copper.",
+      "rationale": "Two heat sources close together raise local temperature.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-003-D1/Q1",
+      "finding_id": "PCB-THM-003-D1/Q1",
+      "action": "Separate the power components or add copper.",
+      "rationale": "Two heat sources close together raise local temperature.",
+      "severity": "WARNING",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-004-zones",
+      "finding_id": "PCB-THM-004-zones",
+      "action": "Consider copper pours for thermal spreading.",
+      "rationale": "Copper zones spread heat across the board.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-THM-005-junction",
+      "finding_id": "PCB-THM-005-junction",
+      "action": "Run a thermal simulation for junction temperature.",
+      "rationale": "A thermal model and boundary conditions are required.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-RTG-005-impedance",
+      "finding_id": "PCB-RTG-005-impedance",
+      "action": "Provide the stackup to verify impedance.",
+      "rationale": "Impedance needs stackup and material data.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-SIG-003-ground",
+      "finding_id": "PCB-SIG-003-ground",
+      "action": "Consider a ground pour on a signal layer.",
+      "rationale": "A ground plane provides a low-inductance return path.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-SIG-004-crosstalk",
+      "finding_id": "PCB-SIG-004-crosstalk",
+      "action": "Run an SI simulation for crosstalk.",
+      "rationale": "Crosstalk depends on stackup, spacing and signal edges.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-TS-001-current",
+      "finding_id": "PCB-TS-001-current",
+      "action": "Widen the track or reduce the current.",
+      "rationale": "A track narrower than its current needs overheats.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-TS-003-voltage",
+      "finding_id": "PCB-TS-003-voltage",
+      "action": "Increase the clearance or reduce the voltage.",
+      "rationale": "Too little spacing risks a voltage breakdown.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-TS-004-via",
+      "finding_id": "PCB-TS-004-via",
+      "action": "Use a larger via drill.",
+      "rationale": "A via drill below the manufacturer minimum cannot be made.",
+      "severity": "INFO",
+      "human_approval_required": true
+    },
+    {
+      "recommendation_id": "REC-PCB-TS-005-length",
+      "finding_id": "PCB-TS-005-length",
+      "action": "Match the net length to its group.",
+      "rationale": "A length mismatch degrades a matched-length signal.",
+      "severity": "INFO",
+      "human_approval_required": true
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "schema_version": 1,
+  "footprints": [
+    {
+      "reference": "C1",
+      "footprint_id": "Capacitor_SMD:C_0603_1608Metric",
+      "footprint": {
+        "fpid": "C_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 1.4210854715202004e-14,
+        "courtyard_offset_y_mm": 1.4210854715202004e-14,
+        "fab_w_mm": 3.05,
+        "fab_h_mm": 1.55,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 113.1964,
+            "y_mm": 65.6371,
+            "w_mm": 0.9,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 114.7464,
+            "y_mm": 65.6371,
+            "w_mm": 0.9,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "C2",
+      "footprint_id": "Capacitor_SMD:C_0603_1608Metric",
+      "footprint": {
+        "fpid": "C_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 1.55,
+        "fab_h_mm": 3.05,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/NTC_TOP",
+            "x_mm": 82.9332,
+            "y_mm": 59.8275,
+            "w_mm": 0.9,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 82.9332,
+            "y_mm": 58.2775,
+            "w_mm": 0.9,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D1",
+      "footprint_id": "LED_SMD:LED_0603_1608Metric",
+      "footprint": {
+        "fpid": "LED_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": -0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 3.05,
+        "fab_h_mm": 1.55,
+        "pads": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x_mm": 53.1561,
+            "y_mm": 66.4395,
+            "w_mm": 0.875,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED_A",
+            "x_mm": 51.5811,
+            "y_mm": 66.4395,
+            "w_mm": 0.875,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "D2",
+      "footprint_id": "Diode_SMD:D_SMA",
+      "footprint": {
+        "fpid": "D_SMA",
+        "library": "",
+        "width_mm": 7.09,
+        "height_mm": 3.59,
+        "courtyard_w_mm": 7.09,
+        "courtyard_h_mm": 3.59,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 3.59,
+        "fab_h_mm": 7.09,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/RELAY_COIL",
+            "x_mm": 50.1553,
+            "y_mm": 63.8057,
+            "w_mm": 2.5,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "+5V",
+            "x_mm": 50.1553,
+            "y_mm": 59.8057,
+            "w_mm": 2.5,
+            "h_mm": 1.8,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J1",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "footprint": {
+        "fpid": "PinHeader_1x02_P2.54mm_Vertical",
+        "library": "",
+        "width_mm": 3.63,
+        "height_mm": 6.18,
+        "courtyard_w_mm": 3.63,
+        "courtyard_h_mm": 6.18,
+        "courtyard_offset_x_mm": 7.80712334456439e-17,
+        "courtyard_offset_y_mm": 1.2750000000000021,
+        "fab_w_mm": 6.18,
+        "fab_h_mm": 3.63,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 28.6888,
+            "y_mm": 60.859,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 31.2288,
+            "y_mm": 60.859,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J2",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "footprint": {
+        "fpid": "PinHeader_1x02_P2.54mm_Vertical",
+        "library": "",
+        "width_mm": 3.63,
+        "height_mm": 6.18,
+        "courtyard_w_mm": 3.63,
+        "courtyard_h_mm": 6.18,
+        "courtyard_offset_x_mm": -7.105427357601002e-15,
+        "courtyard_offset_y_mm": 1.2750000000000057,
+        "fab_w_mm": 3.63,
+        "fab_h_mm": 6.18,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/NTC_TOP",
+            "x_mm": 44.7108,
+            "y_mm": 67.3215,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 44.7108,
+            "y_mm": 69.8615,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "J3",
+      "footprint_id": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "footprint": {
+        "fpid": "PinHeader_1x02_P2.54mm_Vertical",
+        "library": "",
+        "width_mm": 3.63,
+        "height_mm": 6.18,
+        "courtyard_w_mm": 3.63,
+        "courtyard_h_mm": 6.18,
+        "courtyard_offset_x_mm": 1.5614246689128649e-16,
+        "courtyard_offset_y_mm": 1.2749999999999915,
+        "fab_w_mm": 3.63,
+        "fab_h_mm": 6.18,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/RELAY_COIL",
+            "x_mm": 27.6605,
+            "y_mm": 46.7245,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 27.6605,
+            "y_mm": 44.1845,
+            "w_mm": 1.7,
+            "h_mm": 1.7,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "Q1",
+      "footprint_id": "Package_TO_SOT_SMD:SOT-23",
+      "footprint": {
+        "fpid": "SOT-23",
+        "library": "",
+        "width_mm": 3.95,
+        "height_mm": 3.49,
+        "courtyard_w_mm": 3.95,
+        "courtyard_h_mm": 3.49,
+        "courtyard_offset_x_mm": -7.105427357601002e-15,
+        "courtyard_offset_y_mm": -7.105427357601001e-15,
+        "fab_w_mm": 3.49,
+        "fab_h_mm": 3.95,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/Q1_BASE",
+            "x_mm": 53.569,
+            "y_mm": 63.6911,
+            "w_mm": 1.475,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/RELAY_COIL",
+            "x_mm": 55.469,
+            "y_mm": 63.6911,
+            "w_mm": 1.475,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "3",
+            "net": "GND",
+            "x_mm": 54.519,
+            "y_mm": 61.8161,
+            "w_mm": 1.475,
+            "h_mm": 0.6,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R1",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": {
+        "fpid": "R_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 8.701638870060103e-31,
+        "courtyard_offset_y_mm": 1.4210854715202004e-14,
+        "fab_w_mm": 1.55,
+        "fab_h_mm": 3.05,
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x_mm": 85.0659,
+            "y_mm": 33.3785,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/RESET",
+            "x_mm": 85.0659,
+            "y_mm": 31.7285,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R2",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": {
+        "fpid": "R_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 1.55,
+        "fab_h_mm": 3.05,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/LED_CTRL",
+            "x_mm": 71.3927,
+            "y_mm": 44.6017,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/LED_A",
+            "x_mm": 71.3927,
+            "y_mm": 42.9517,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R3",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": {
+        "fpid": "R_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 7.105427357601002e-15,
+        "courtyard_offset_y_mm": -4.350819435030051e-31,
+        "fab_w_mm": 1.55,
+        "fab_h_mm": 3.05,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/NTC_TOP",
+            "x_mm": 84.5427,
+            "y_mm": 58.5882,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "+5V",
+            "x_mm": 84.5427,
+            "y_mm": 56.9382,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R4",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": {
+        "fpid": "R_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 3.05,
+        "fab_h_mm": 1.55,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/NTC_TOP",
+            "x_mm": 80.6934,
+            "y_mm": 56.7352,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 82.3434,
+            "y_mm": 56.7352,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "R5",
+      "footprint_id": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": {
+        "fpid": "R_0603_1608Metric",
+        "library": "",
+        "width_mm": 3.05,
+        "height_mm": 1.55,
+        "courtyard_w_mm": 3.05,
+        "courtyard_h_mm": 1.55,
+        "courtyard_offset_x_mm": 7.105427357601003e-15,
+        "courtyard_offset_y_mm": 1.4210854715202004e-14,
+        "fab_w_mm": 1.55,
+        "fab_h_mm": 3.05,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/RELAY_CTRL",
+            "x_mm": 78.6435,
+            "y_mm": 61.4552,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "/Q1_BASE",
+            "x_mm": 78.6435,
+            "y_mm": 59.8052,
+            "w_mm": 0.8,
+            "h_mm": 0.95,
+            "pad_type": "1",
+            "shape": "4"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "SW1",
+      "footprint_id": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "footprint": {
+        "fpid": "SW_SPST_B3U-1000P",
+        "library": "",
+        "width_mm": 4.89,
+        "height_mm": 3.39,
+        "courtyard_w_mm": 4.89,
+        "courtyard_h_mm": 3.39,
+        "courtyard_offset_x_mm": 0.0,
+        "courtyard_offset_y_mm": 0.0,
+        "fab_w_mm": 3.39,
+        "fab_h_mm": 4.89,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/RESET",
+            "x_mm": 77.1689,
+            "y_mm": 39.6473,
+            "w_mm": 0.9,
+            "h_mm": 1.7,
+            "pad_type": "1",
+            "shape": "1"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x_mm": 77.1689,
+            "y_mm": 36.2473,
+            "w_mm": 0.9,
+            "h_mm": 1.7,
+            "pad_type": "1",
+            "shape": "1"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    },
+    {
+      "reference": "U1",
+      "footprint_id": "Package_DIP:DIP-8_W7.62mm",
+      "footprint": {
+        "fpid": "DIP-8_W7.62mm",
+        "library": "",
+        "width_mm": 9.82,
+        "height_mm": 10.75,
+        "courtyard_w_mm": 9.82,
+        "courtyard_h_mm": 10.75,
+        "courtyard_offset_x_mm": 3.8050000000000073,
+        "courtyard_offset_y_mm": 3.8099999999999983,
+        "fab_w_mm": 9.82,
+        "fab_h_mm": 10.75,
+        "pads": [
+          {
+            "number": "1",
+            "net": "/RESET",
+            "x_mm": 119.1879,
+            "y_mm": 34.5334,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "4"
+          },
+          {
+            "number": "2",
+            "net": "unconnected-(U1-XTAL1/PB3-Pad2)",
+            "x_mm": 119.1879,
+            "y_mm": 31.9934,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "3",
+            "net": "/NTC_TOP",
+            "x_mm": 119.1879,
+            "y_mm": 29.4534,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "4",
+            "net": "GND",
+            "x_mm": 119.1879,
+            "y_mm": 26.9134,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "5",
+            "net": "unconnected-(U1-AREF/PB0-Pad5)",
+            "x_mm": 111.5679,
+            "y_mm": 26.9134,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "6",
+            "net": "/LED_CTRL",
+            "x_mm": 111.5679,
+            "y_mm": 29.4534,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "7",
+            "net": "/RELAY_CTRL",
+            "x_mm": 111.5679,
+            "y_mm": 31.9934,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          },
+          {
+            "number": "8",
+            "net": "+5V",
+            "x_mm": 111.5679,
+            "y_mm": 34.5334,
+            "w_mm": 1.6,
+            "h_mm": 1.6,
+            "pad_type": "0",
+            "shape": "0"
+          }
+        ],
+        "status": "VERIFIED",
+        "source": "pcbnew"
+      }
+    }
+  ]
+}

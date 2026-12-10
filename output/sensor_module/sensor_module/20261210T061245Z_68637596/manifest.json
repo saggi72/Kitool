@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.7.0",
+  "module_versions": {
+    "parser": "1.0.0",
+    "pin_logic": "1.0.0",
+    "circuit": "1.0.0",
+    "graph": "1.0.0",
+    "blocks": "1.0.0",
+    "ai": "1.0.0",
+    "validation": "1.0.0",
+    "reporting": "1.0.0"
+  },
+  "created_utc": "2026-12-10T06:12:45.453247+00:00",
+  "input": {
+    "schematic": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\tests\\demo_circuits\\sensor_module.kicad_sch",
+    "sha256": "9bcd5498b3a3a7cdb043231598130a8b9c7297a050fb74386a22e005febcb139"
+  },
+  "pin_logic": null,
+  "configuration": {
+    "dir": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\src\\phase1\\config",
+    "sha256": "68637596179dc66c9bd667e435130dfd2eb16e044d63354cbc7fb682ab898a6c"
+  },
+  "kicad_version": "10.0.7",
+  "ai": {
+    "enabled": false,
+    "provider": "ollama",
+    "model": "qwen2.5:7b",
+    "status": "DISABLED"
+  },
+  "analysis_status": "WARNING",
+  "outputs": [
+    "circuit_model.json",
+    "components.json",
+    "connectivity_graph.json",
+    "functional_blocks.json",
+    "power_tree.json",
+    "signal_paths.json",
+    "validation_report.json",
+    "ai_analysis.json",
+    "conflicts.json",
+    "pipeline_log.json",
+    "manifest.json",
+    "analysis_report.html"
+  ],
+  "analysis_id": "20261210T061245Z_68637596",
+  "project": "sensor_module",
+  "pipeline_status": "COMPLETED",
+  "consistency_status": "PASS",
+  "conflict_count": 0
+}

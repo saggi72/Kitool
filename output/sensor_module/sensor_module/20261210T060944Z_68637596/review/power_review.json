@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "category": "POWER",
+  "finding_count": 2,
+  "findings": [
+    {
+      "finding_id": "FND-PWR-001-J1",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J1 on +5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-002-J1",
+      "rule_id": "PWR-002",
+      "category": "POWER",
+      "title": "Input power has no TVS protection",
+      "description": "Input connector J1 has no TVS/ESD diode on the power net.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a TVS diode across the input supply.",
+      "source": ""
+    }
+  ]
+}

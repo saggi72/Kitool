@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETED",
+  "stage_count": 23,
+  "failed_stages": [],
+  "stages": [
+    {
+      "name": "config",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:10.461982+00:00",
+      "finished_at": "2026-12-10T06:13:10.473417+00:00",
+      "duration_ms": 16.82,
+      "error": "",
+      "output_key": "config",
+      "notes": []
+    },
+    {
+      "name": "export",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:10.473417+00:00",
+      "finished_at": "2026-12-10T06:13:11.120588+00:00",
+      "duration_ms": 641.98,
+      "error": "",
+      "output_key": "export",
+      "notes": []
+    },
+    {
+      "name": "parse",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.120588+00:00",
+      "finished_at": "2026-12-10T06:13:11.122597+00:00",
+      "duration_ms": 2.76,
+      "error": "",
+      "output_key": "data",
+      "notes": []
+    },
+    {
+      "name": "pin_logic",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.126613+00:00",
+      "finished_at": "2026-12-10T06:13:11.126613+00:00",
+      "duration_ms": 0.05,
+      "error": "",
+      "output_key": "pin_logic_result",
+      "notes": []
+    },
+    {
+      "name": "classify",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.126613+00:00",
+      "finished_at": "2026-12-10T06:13:11.128743+00:00",
+      "duration_ms": 2.6,
+      "error": "",
+      "output_key": "classify",
+      "notes": []
+    },
+    {
+      "name": "topology",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.128743+00:00",
+      "finished_at": "2026-12-10T06:13:11.128743+00:00",
+      "duration_ms": 1.95,
+      "error": "",
+      "output_key": "topology",
+      "notes": []
+    },
+    {
+      "name": "blocks",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.128743+00:00",
+      "finished_at": "2026-12-10T06:13:11.134399+00:00",
+      "duration_ms": 3.97,
+      "error": "",
+      "output_key": "functional_blocks",
+      "notes": []
+    },
+    {
+      "name": "ai",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.134399+00:00",
+      "finished_at": "2026-12-10T06:13:11.134399+00:00",
+      "duration_ms": 0.01,
+      "error": "",
+      "output_key": "ai_result",
+      "notes": []
+    },
+    {
+      "name": "validation",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.134399+00:00",
+      "finished_at": "2026-12-10T06:13:11.134399+00:00",
+      "duration_ms": 0.29,
+      "error": "",
+      "output_key": "validation",
+      "notes": []
+    },
+    {
+      "name": "graph",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.134399+00:00",
+      "finished_at": "2026-12-10T06:13:11.134399+00:00",
+      "duration_ms": 0.42,
+      "error": "",
+      "output_key": "graph_analysis",
+      "notes": []
+    },
+    {
+      "name": "consistency",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.134399+00:00",
+      "finished_at": "2026-12-10T06:13:11.134399+00:00",
+      "duration_ms": 0.06,
+      "error": "",
+      "output_key": "consistency",
+      "notes": []
+    },
+    {
+      "name": "unified_model",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.134399+00:00",
+      "finished_at": "2026-12-10T06:13:11.136939+00:00",
+      "duration_ms": 1.72,
+      "error": "",
+      "output_key": "unified_model",
+      "notes": []
+    },
+    {
+      "name": "knowledge",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.136939+00:00",
+      "finished_at": "2026-12-10T06:13:11.136939+00:00",
+      "duration_ms": 0.48,
+      "error": "",
+      "output_key": "knowledge",
+      "notes": []
+    },
+    {
+      "name": "knowledge_rules",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.136939+00:00",
+      "finished_at": "2026-12-10T06:13:11.145859+00:00",
+      "duration_ms": 7.96,
+      "error": "",
+      "output_key": "knowledge_rules",
+      "notes": []
+    },
+    {
+      "name": "topology_understanding",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.145859+00:00",
+      "finished_at": "2026-12-10T06:13:11.146871+00:00",
+      "duration_ms": 1.29,
+      "error": "",
+      "output_key": "topology_understanding",
+      "notes": []
+    },
+    {
+      "name": "knowledge_graph",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.146871+00:00",
+      "finished_at": "2026-12-10T06:13:11.146871+00:00",
+      "duration_ms": 0.12,
+      "error": "",
+      "output_key": "knowledge_graph",
+      "notes": []
+    },
+    {
+      "name": "ai_reasoning",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.146871+00:00",
+      "finished_at": "2026-12-10T06:13:11.146871+00:00",
+      "duration_ms": 0.06,
+      "error": "",
+      "output_key": "ai_reasoning",
+      "notes": []
+    },
+    {
+      "name": "design_review",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.146871+00:00",
+      "finished_at": "2026-12-10T06:13:11.147921+00:00",
+      "duration_ms": 1.62,
+      "error": "",
+      "output_key": "design_review",
+      "notes": []
+    },
+    {
+      "name": "layout_preparation",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.147921+00:00",
+      "finished_at": "2026-12-10T06:13:11.895761+00:00",
+      "duration_ms": 746.52,
+      "error": "",
+      "output_key": "layout_preparation",
+      "notes": []
+    },
+    {
+      "name": "net_class",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.895761+00:00",
+      "finished_at": "2026-12-10T06:13:11.902271+00:00",
+      "duration_ms": 7.83,
+      "error": "",
+      "output_key": "net_class",
+      "notes": []
+    },
+    {
+      "name": "pcb_review",
+      "status": "COMPLETED",
+      "started_at": "2026-12-10T06:13:11.902271+00:00",
+      "finished_at": "2026-12-10T06:13:15.430846+00:00",
+      "duration_ms": 3528.83,
+      "error": "",
+      "output_key": "pcb_review",
+      "notes": []
+    },
+    {
+      "name": "autolayout",
+      "status": "SKIPPED",
+      "started_at": "",
+      "finished_at": "",
+      "duration_ms": 0.0,
+      "error": "",
+      "output_key": "",
+      "notes": [
+        "auto-layout disabled or no PCB file"
+      ]
+    },
+    {
+      "name": "autorouting",
+      "status": "SKIPPED",
+      "started_at": "",
+      "finished_at": "",
+      "duration_ms": 0.0,
+      "error": "",
+      "output_key": "",
+      "notes": [
+        "auto-routing disabled or no PCB file"
+      ]
+    }
+  ]
+}

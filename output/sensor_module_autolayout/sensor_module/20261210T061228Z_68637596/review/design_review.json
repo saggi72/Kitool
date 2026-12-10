@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "sensor_module",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\tests\\demo_circuits\\sensor_module.kicad_sch",
+    "schematic_sha256": "9bcd5498b3a3a7cdb043231598130a8b9c7297a050fb74386a22e005febcb139",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-10T06:12:22.992280+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "finding_count": 25,
+  "severity_counts": {
+    "INFO": 16,
+    "MEDIUM": 5,
+    "LOW": 4
+  },
+  "overall_risk": "HIGH",
+  "module_findings": {
+    "electrical": 8,
+    "power": 2,
+    "signal": 2,
+    "protection": 6,
+    "thermal": 5,
+    "dfm": 0,
+    "dft": 2
+  },
+  "recommendation_count": 25,
+  "ai_review_status": "DISABLED"
+}

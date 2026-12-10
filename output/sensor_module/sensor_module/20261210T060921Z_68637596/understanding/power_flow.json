@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "SUGGESTED",
+  "powered_components": {
+    "component:/VIN_5V": [
+      "U1"
+    ]
+  },
+  "power_topologies": [
+    {
+      "topology_id": "VOLTAGE_DIVIDER",
+      "name": "Voltage Divider",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "R3",
+        "R4"
+      ],
+      "pins": [],
+      "nets": [
+        "/NTC_TOP"
+      ],
+      "inputs": [],
+      "outputs": [
+        "/NTC_TOP"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R3 and R4 form a divider via /NTC_TOP"
+      ],
+      "confidence": 0.85
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "block_id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "parent": null,
+      "components": [
+        "D2",
+        "Q1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/Q1_BASE",
+        "/RELAY_COIL"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "OUTPUT_CONNECTOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "D2: DRV-FLYBACK-D2: D2 is a Schottky diode near a switching load",
+        "Q1: DRV-BJT-Q1: Q1 has B/C/E pin structure"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "MCU",
+      "name": "MCU Control",
+      "parent": "CONTROL",
+      "components": [
+        "U1"
+      ],
+      "input_nets": [
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET",
+        "/VIN_5V"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "dependencies": [
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "U1: MCU-U1: U1 identified as MCU by value/library text or pin structure",
+        "U1: MCU-U1: Pin count: 8"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "D1",
+        "R1",
+        "R2",
+        "R5",
+        "SW1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "J2",
+        "J3"
+      ],
+      "input_nets": [
+        "/NTC_TOP",
+        "/RELAY_COIL"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "POWER_DISTRIBUTION",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "J2: SENS-J2: J2 identified as sensor by value/library text: NTC CONNECTOR_GENERIC:CONN_01X02 GENERIC CONNECTOR, SINGLE ROW, 01X02",
+        "J2: CONN-J2: J2 is a passive connector",
+        "J3: CONN-J3: J3 is a passive connector",
+        "J3: CONN-J3: Signal net(s): /RELAY_COIL"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "parent": "POWER",
+      "components": [
+        "C1",
+        "U1"
+      ],
+      "input_nets": [
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET",
+        "/VIN_5V"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "dependencies": [
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "C1: PWR-CAP-C1: C1 is a capacitor between power and ground",
+        "C1: PWR-CAP-C1: Power net(s): /VIN_5V",
+        "U1: MCU-U1: U1 identified as MCU by value/library text or pin structure",
+        "U1: MCU-U1: Pin count: 8"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_INPUT",
+      "name": "Power Input",
+      "parent": "POWER",
+      "components": [
+        "J1"
+      ],
+      "input_nets": [
+        "/VIN_5V"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "MCU",
+        "POWER_DISTRIBUTION"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "J1: PWR-INPUT-J1: J1 is a passive connector",
+        "J1: PWR-INPUT-J1: Connects to power net(s): /VIN_5V"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SENSOR",
+      "name": "Sensor",
+      "parent": null,
+      "components": [
+        "J2"
+      ],
+      "input_nets": [
+        "/NTC_TOP"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "J2: SENS-J2: J2 identified as sensor by value/library text: NTC CONNECTOR_GENERIC:CONN_01X02 GENERIC CONNECTOR, SINGLE ROW, 01X02",
+        "J2: CONN-J2: J2 is a passive connector"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C2",
+        "R3",
+        "R4"
+      ],
+      "input_nets": [
+        "+5V",
+        "/NTC_TOP"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "SENSOR"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C2: COND-RC-R3-C2: R3 and C2 share signal net /NTC_TOP",
+        "C2: COND-RC-R3-C2: C2 returns to ground",
+        "R3: COND-RC-R3-C2: R3 and C2 share signal net /NTC_TOP",
+        "R3: COND-RC-R3-C2: C2 returns to ground",
+        "R4: COND-RC-R4-C2: R4 and C2 share signal net /NTC_TOP",
+        "R4: COND-RC-R4-C2: C2 returns to ground"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "children": []
+    },
+    {
+      "id": "CONTROL",
+      "name": "Control",
+      "children": [
+        {
+          "id": "MCU",
+          "name": "MCU Control",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "children": []
+    },
+    {
+      "id": "POWER",
+      "name": "Power",
+      "children": [
+        {
+          "id": "OUTPUT_CONNECTOR",
+          "name": "Output Connector",
+          "children": []
+        },
+        {
+          "id": "POWER_DISTRIBUTION",
+          "name": "Power Distribution",
+          "children": []
+        },
+        {
+          "id": "POWER_INPUT",
+          "name": "Power Input",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "SENSOR",
+      "name": "Sensor",
+      "children": []
+    },
+    {
+      "id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "children": []
+    }
+  ]
+}

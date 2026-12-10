@@ -1,0 +1,384 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Circuit Understanding Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1200px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+</style></head><body>
+<h1>Circuit Understanding Report (M09)</h1>
+
+<h2>1. Circuit overview</h2>
+<pre>{
+  &quot;name&quot;: &quot;sensor_module&quot;,
+  &quot;kicad_version&quot;: &quot;10.0.7&quot;,
+  &quot;schematic_path&quot;: &quot;C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\tests\\demo_circuits\\sensor_module.kicad_sch&quot;,
+  &quot;schematic_sha256&quot;: &quot;9b96c5dfcf8d3073853474b8808630db088dc110be424425931e10b8edc05738&quot;,
+  &quot;project_uuid&quot;: &quot;&quot;,
+  &quot;analysis_timestamp&quot;: &quot;2026-12-10T06:09:21.231154+00:00&quot;,
+  &quot;parser_version&quot;: &quot;1.0.0&quot;,
+  &quot;engine_version&quot;: &quot;0.7.0&quot;
+}</pre>
+<div class="metric">Components: <b>0</b></div>
+<div class="metric">Functions: <b>5</b></div>
+<div class="metric">Topologies: <b>6</b></div>
+
+<h2>2. Functional blocks and functions</h2>
+<pre>[
+  {
+    &quot;function_id&quot;: &quot;ANALOG_CONDITIONING&quot;,
+    &quot;function_name&quot;: &quot;Analog Signal Conditioning&quot;,
+    &quot;category&quot;: &quot;ANALOG&quot;,
+    &quot;inputs&quot;: [
+      &quot;/NTC_TOP&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;C2&quot;,
+      &quot;R3&quot;,
+      &quot;R4&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-COND-RC-R3-C2&quot;,
+      &quot;EV-RULE-COND-RC-R4-C2&quot;
+    ],
+    &quot;confidence&quot;: 0.7,
+    &quot;review_status&quot;: &quot;SUGGESTED&quot;
+  },
+  {
+    &quot;function_id&quot;: &quot;MCU_CONTROL&quot;,
+    &quot;function_name&quot;: &quot;MCU Control&quot;,
+    &quot;category&quot;: &quot;CONTROL&quot;,
+    &quot;inputs&quot;: [
+      &quot;/LED_CTRL&quot;,
+      &quot;/NTC_TOP&quot;,
+      &quot;/RELAY_CTRL&quot;,
+      &quot;/RESET&quot;,
+      &quot;/VIN_5V&quot;,
+      &quot;GND&quot;,
+      &quot;unconnected-(U1-AREF/PB0-Pad5)&quot;,
+      &quot;unconnected-(U1-XTAL1/PB3-Pad2)&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;U1&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-MCU-U1&quot;
+    ],
+    &quot;confidence&quot;: 0.85,
+    &quot;review_status&quot;: &quot;SUGGESTED&quot;
+  },
+  {
+    &quot;function_id&quot;: &quot;MOSFET_DRIVER&quot;,
+    &quot;function_name&quot;: &quot;MOSFET Driver&quot;,
+    &quot;category&quot;: &quot;DRIVER&quot;,
+    &quot;inputs&quot;: [
+      &quot;+5V&quot;,
+      &quot;/Q1_BASE&quot;,
+      &quot;/RELAY_COIL&quot;,
+      &quot;GND&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;D2&quot;,
+      &quot;Q1&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-DRV-FLYBACK-D2&quot;,
+      &quot;EV-RULE-DRV-BJT-Q1&quot;
+    ],
+    &quot;confidence&quot;: 0.85,
+    &quot;review_status&quot;: &quot;NEEDS_REVIEW&quot;
+  },
+  {
+    &quot;function_id&quot;: &quot;POWER_SUPPLY&quot;,
+    &quot;function_name&quot;: &quot;Power Supply&quot;,
+    &quot;category&quot;: &quot;POWER&quot;,
+    &quot;inputs&quot;: [
+      &quot;+5V&quot;,
+      &quot;/VIN_5V&quot;,
+      &quot;GND&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;C1&quot;,
+      &quot;D2&quot;,
+      &quot;J1&quot;,
+      &quot;R1&quot;,
+      &quot;R3&quot;,
+      &quot;U1&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-PWR-INPUT-J1&quot;,
+      &quot;EV-RULE-PWR-DIST-+5V&quot;,
+      &quot;EV-RULE-PWR-DIST-/VIN_5V&quot;,
+      &quot;EV-RULE-PWR-CAP-C1&quot;,
+      &quot;EV-RULE-DEC-U1&quot;
+    ],
+    &quot;confidence&quot;: 0.8,
+    &quot;review_status&quot;: &quot;SUGGESTED&quot;
+  },
+  {
+    &quot;function_id&quot;: &quot;SENSOR_INTERFACE&quot;,
+    &quot;function_name&quot;: &quot;Sensor Interface&quot;,
+    &quot;category&quot;: &quot;ANALOG&quot;,
+    &quot;inputs&quot;: [
+      &quot;/NTC_TOP&quot;,
+      &quot;GND&quot;
+    ],
+    &quot;outputs&quot;: [],
+    &quot;power_requirement&quot;: [],
+    &quot;main_components&quot;: [
+      &quot;J2&quot;
+    ],
+    &quot;supporting_components&quot;: [],
+    &quot;operating_principle&quot;: &quot;&quot;,
+    &quot;required_conditions&quot;: [],
+    &quot;dependencies&quot;: [],
+    &quot;evidence_ids&quot;: [
+      &quot;EV-RULE-SENS-J2&quot;
+    ],
+    &quot;confidence&quot;: 0.75,
+    &quot;review_status&quot;: &quot;SUGGESTED&quot;
+  }
+]</pre>
+
+<h2>3. Topology analysis</h2>
+<table><tr><th>Topology</th><th>Domain</th><th>Status</th><th>Components</th><th>Confidence</th></tr>
+<tr><td>RC Filter</td><td>ANALOG</td><td>CONFIRMED</td><td>R3, R4, C2</td><td>0.75</td></tr><tr><td>Sensor Signal Conditioning</td><td>ANALOG</td><td>PARTIAL_MATCH</td><td>J2</td><td>0.50</td></tr><tr><td>GPIO Interface</td><td>CONTROL</td><td>CONFIRMED</td><td>U1</td><td>0.70</td></tr><tr><td>MCU Minimum System</td><td>CONTROL</td><td>PARTIAL_MATCH</td><td>U1</td><td>0.60</td></tr><tr><td>LED Driver</td><td>DRIVER</td><td>CONFIRMED</td><td>D1</td><td>0.70</td></tr><tr><td>Voltage Divider</td><td>POWER</td><td>CONFIRMED</td><td>R3, R4</td><td>0.85</td></tr></table>
+
+<h2>4. Operating principles</h2>
+<table><tr><th>Subject</th><th>Purpose</th><th>Processing</th><th>Status</th></tr>
+<tr><td>RC Filter</td><td>Implement the RC Filter function.</td><td>The resistor and capacitor form a low-pass filter that attenuates high frequencies.</td><td>NEEDS_REVIEW</td></tr><tr><td>Sensor Signal Conditioning</td><td>Implement the Sensor Signal Conditioning function.</td><td>The sensor output is amplified, filtered or buffered before reaching the ADC or controller.</td><td>NEEDS_REVIEW</td></tr><tr><td>GPIO Interface</td><td>Implement the GPIO Interface function.</td><td>Bidirectional GPIO pins carry digital signals between the MCU and other devices.</td><td>NEEDS_REVIEW</td></tr><tr><td>MCU Minimum System</td><td>Implement the MCU Minimum System function.</td><td>The MCU runs from its supply rails with a clock source, reset network, boot configuration and debug interface.</td><td>NEEDS_REVIEW</td></tr><tr><td>LED Driver</td><td>Implement the LED Driver function.</td><td>A resistor or driver sets the current through the LED.</td><td>NEEDS_REVIEW</td></tr><tr><td>Voltage Divider</td><td>Implement the Voltage Divider function.</td><td>Two resistors in series scale the input voltage down to a lower voltage at their midpoint.</td><td>NEEDS_REVIEW</td></tr><tr><td>Analog Signal Conditioning</td><td>Implement the Analog Signal Conditioning function.</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td>MCU Control</td><td>Implement the MCU Control function.</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td>MOSFET Driver</td><td>Implement the MOSFET Driver function.</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td>Power Supply</td><td>Implement the Power Supply function.</td><td></td><td>NEEDS_REVIEW</td></tr><tr><td>Sensor Interface</td><td>Implement the Sensor Interface function.</td><td></td><td>NEEDS_REVIEW</td></tr></table>
+
+<h2>5. Power flow</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;status&quot;: &quot;SUGGESTED&quot;,
+  &quot;powered_components&quot;: {
+    &quot;component:/VIN_5V&quot;: [
+      &quot;U1&quot;
+    ]
+  },
+  &quot;power_topologies&quot;: [
+    {
+      &quot;topology_id&quot;: &quot;VOLTAGE_DIVIDER&quot;,
+      &quot;name&quot;: &quot;Voltage Divider&quot;,
+      &quot;domain&quot;: &quot;POWER&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;R3&quot;,
+        &quot;R4&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;/NTC_TOP&quot;
+      ],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [
+        &quot;/NTC_TOP&quot;
+      ],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;R3 and R4 form a divider via /NTC_TOP&quot;
+      ],
+      &quot;confidence&quot;: 0.85
+    }
+  ]
+}</pre>
+
+<h2>6. Signal flow</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;status&quot;: &quot;SUGGESTED&quot;,
+  &quot;signal_edges&quot;: [],
+  &quot;signal_topologies&quot;: [
+    {
+      &quot;topology_id&quot;: &quot;RC_FILTER&quot;,
+      &quot;name&quot;: &quot;RC Filter&quot;,
+      &quot;domain&quot;: &quot;ANALOG&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;R3&quot;,
+        &quot;R4&quot;,
+        &quot;C2&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;/NTC_TOP&quot;
+      ],
+      &quot;inputs&quot;: [
+        &quot;/NTC_TOP&quot;
+      ],
+      &quot;outputs&quot;: [
+        &quot;/NTC_TOP&quot;
+      ],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;R3, R4 and C2 form an RC filter on /NTC_TOP&quot;
+      ],
+      &quot;confidence&quot;: 0.75
+    },
+    {
+      &quot;topology_id&quot;: &quot;SENSOR_SIGNAL_CONDITIONING&quot;,
+      &quot;name&quot;: &quot;Sensor Signal Conditioning&quot;,
+      &quot;domain&quot;: &quot;ANALOG&quot;,
+      &quot;status&quot;: &quot;PARTIAL_MATCH&quot;,
+      &quot;components&quot;: [
+        &quot;J2&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;/NTC_TOP&quot;,
+        &quot;GND&quot;
+      ],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [
+        &quot;conditioning stage&quot;
+      ],
+      &quot;evidence&quot;: [
+        &quot;J2 sensor with conditioning: none&quot;
+      ],
+      &quot;confidence&quot;: 0.5
+    },
+    {
+      &quot;topology_id&quot;: &quot;GPIO_INTERFACE&quot;,
+      &quot;name&quot;: &quot;GPIO Interface&quot;,
+      &quot;domain&quot;: &quot;CONTROL&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;U1&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;/LED_CTRL&quot;,
+        &quot;/NTC_TOP&quot;,
+        &quot;/RELAY_CTRL&quot;,
+        &quot;/RESET&quot;,
+        &quot;unconnected-(U1-AREF/PB0-Pad5)&quot;,
+        &quot;unconnected-(U1-XTAL1/PB3-Pad2)&quot;
+      ],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;6 bidirectional GPIO net(s) on U1&quot;
+      ],
+      &quot;confidence&quot;: 0.7
+    },
+    {
+      &quot;topology_id&quot;: &quot;MCU_MINIMUM_SYSTEM&quot;,
+      &quot;name&quot;: &quot;MCU Minimum System&quot;,
+      &quot;domain&quot;: &quot;CONTROL&quot;,
+      &quot;status&quot;: &quot;PARTIAL_MATCH&quot;,
+      &quot;components&quot;: [
+        &quot;U1&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [],
+      &quot;power&quot;: [
+        &quot;/VIN_5V&quot;
+      ],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [
+        &quot;clock&quot;,
+        &quot;reset&quot;,
+        &quot;debug&quot;
+      ],
+      &quot;evidence&quot;: [
+        &quot;U1 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no&quot;
+      ],
+      &quot;confidence&quot;: 0.6
+    },
+    {
+      &quot;topology_id&quot;: &quot;LED_DRIVER&quot;,
+      &quot;name&quot;: &quot;LED Driver&quot;,
+      &quot;domain&quot;: &quot;DRIVER&quot;,
+      &quot;status&quot;: &quot;CONFIRMED&quot;,
+      &quot;components&quot;: [
+        &quot;D1&quot;
+      ],
+      &quot;pins&quot;: [],
+      &quot;nets&quot;: [
+        &quot;/LED_A&quot;,
+        &quot;GND&quot;
+      ],
+      &quot;inputs&quot;: [],
+      &quot;outputs&quot;: [],
+      &quot;power&quot;: [],
+      &quot;signal_path&quot;: [],
+      &quot;supporting&quot;: [],
+      &quot;missing&quot;: [],
+      &quot;evidence&quot;: [
+        &quot;D1 identified as LED&quot;
+      ],
+      &quot;confidence&quot;: 0.7
+    }
+  ]
+}</pre>
+
+<h2>7. Component knowledge</h2>
+<table><tr><th>Reference</th><th>Value</th><th>Category</th><th>Provenance</th></tr>
+<tr><td>C1</td><td>100nF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>C2</td><td>100nF</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>D1</td><td>STATUS</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>D2</td><td>1N4148</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>J1</td><td>5V_IN</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>J2</td><td>NTC</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>J3</td><td>RELAY</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>Q1</td><td>BC817</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R1</td><td>10k</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R2</td><td>330R</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R3</td><td>10k</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R4</td><td>10k</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>R5</td><td>1k</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>SW1</td><td>RESET</td><td>-</td><td>LIBRARY_DERIVED</td></tr><tr><td>U1</td><td>ATtiny85-20P</td><td>-</td><td>LIBRARY_DERIVED</td></tr></table>
+
+<h2>8. Datasheet coverage</h2>
+<pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;component_count&quot;: 15,
+  &quot;datasheet_verified&quot;: 0,
+  &quot;user_defined&quot;: 0,
+  &quot;without_datasheet&quot;: 15
+}</pre>
+
+<h2>9. Engineering review</h2>
+<table><tr><th>Rule</th><th>Subject</th><th>Status</th><th>Message</th></tr>
+</table>
+
+<h2>10. AI reasoning and open items</h2>
+<p>AI reasoning disabled or not available.</p>
+<pre>{
+  &quot;missing_information&quot;: [],
+  &quot;recommended_review_actions&quot;: []
+}</pre>
+
+<p>Structural analysis only. Not ERC/DRC, simulation, safety or EMC certification.
+Datasheet values are only reported when a source provides them.</p>
+</body></html>

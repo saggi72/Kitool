@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Auto-Layout Report</title><style>
+body{font-family:Arial,sans-serif;margin:32px;color:#20242a;max-width:1300px}
+table{border-collapse:collapse;width:100%;margin-bottom:24px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+th{background:#f2f4f7}
+.metric{display:inline-block;padding:12px;margin:6px;background:#f2f4f7;border-radius:6px}
+h2{margin-top:32px;border-bottom:1px solid #ddd;padding-bottom:4px}
+</style></head><body>
+<h1>PCB Auto-Layout Report (M14)</h1>
+
+<h2>1. Overview</h2>
+<div class="metric">Status: <b>INVALID</b></div>
+<div class="metric">Components: <b>15</b></div>
+<div class="metric">Groups: <b>7</b></div>
+<div class="metric">Zones: <b>6</b></div>
+<div class="metric">Solutions: <b>1</b></div>
+
+<h2>2. Optimization</h2>
+<p>Iterations: <b>2000</b> | Accepted: <b>0</b> | Rejected: <b>2000</b> | Elapsed: <b>0.17s</b> | Stopping: <b>ITERATIONS</b></p><p>Hard violations: <b>3</b> | Soft score: <b>35.83</b></p>
+
+<h2>3. Functional groups</h2>
+<table><tr><th>Group</th><th>Members</th><th>Anchor</th><th>Mobility</th><th>Priority</th></tr>
+<tr><td>CONNECTOR_GROUP</td><td>1</td><td>J3</td><td>RIGID</td><td>1</td></tr><tr><td>POWER_INPUT_GROUP</td><td>1</td><td>J1</td><td>RIGID</td><td>2</td></tr><tr><td>MCU_CORE_GROUP</td><td>1</td><td>U1</td><td>SEMI_RIGID</td><td>5</td></tr><tr><td>ACTUATOR_GROUP</td><td>3</td><td>Q1</td><td>SEMI_RIGID</td><td>9</td></tr><tr><td>ANALOG_SIGNAL_CHAIN</td><td>3</td><td>C2</td><td>SEMI_RIGID</td><td>11</td></tr><tr><td>SENSOR_INTERFACE_GROUP</td><td>1</td><td>J2</td><td>SEMI_RIGID</td><td>12</td></tr><tr><td>POWER_DISTRIBUTION_GROUP</td><td>1</td><td>C1</td><td>FLEXIBLE</td><td>14</td></tr></table>
+
+<h2>4. Functional zones</h2>
+<table><tr><th>Zone</th><th>Size (mm)</th><th>Groups</th></tr>
+<tr><td>CONNECTOR_INTERFACE</td><td>35.8 x 22.0</td><td>CONNECTOR_GROUP</td></tr><tr><td>POWER_INPUT</td><td>35.8 x 22.0</td><td>POWER_INPUT_GROUP</td></tr><tr><td>CENTRAL_MCU</td><td>35.8 x 22.0</td><td>MCU_CORE_GROUP</td></tr><tr><td>DRIVER_ACTUATOR</td><td>35.8 x 22.0</td><td>ACTUATOR_GROUP</td></tr><tr><td>ANALOG_SENSOR</td><td>35.8 x 22.0</td><td>ANALOG_SIGNAL_CHAIN, SENSOR_INTERFACE_GROUP</td></tr><tr><td>POWER_DISTRIBUTION</td><td>35.8 x 22.0</td><td>POWER_DISTRIBUTION_GROUP</td></tr></table>
+
+<h2>5. Ranking</h2>
+<pre>{}</pre>
+
+<h2>6. Export</h2>
+<pre>{}</pre>
+
+<h2>7. Limitations</h2>
+<p>Placement optimization is heuristic (simulated annealing). It does not
+claim a global optimum. Routing, impedance, crosstalk and junction temperature
+are estimated or not verified. The source PCB is never modified; the optimized
+board is written to a separate file. Hard constraint violations make a
+candidate INVALID and it is never selected.</p>
+</body></html>

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "category": "SIGNAL_INTEGRITY",
+  "finding_count": 2,
+  "findings": [
+    {
+      "finding_id": "PCB-SIG-003-ground",
+      "rule_id": "SIG-003",
+      "category": "SIGNAL_INTEGRITY",
+      "severity": "INFO",
+      "status": "NEEDS_REVIEW",
+      "description": "No filled ground zone found; return path may be weak.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "A ground plane provides a low-inductance return path.",
+      "recommended_action": "Consider a ground pour on a signal layer.",
+      "confidence": 0.4,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-SIG-004-crosstalk",
+      "rule_id": "SIG-004",
+      "category": "SIGNAL_INTEGRITY",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Crosstalk not verified: requires field simulation.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Crosstalk depends on stackup, spacing and signal edges.",
+      "recommended_action": "Run an SI simulation for crosstalk.",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "m13"
+    }
+  ]
+}

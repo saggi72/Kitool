@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "status": "WARNING",
+  "hard_conflicts": 0,
+  "can_handoff": true,
+  "finding_count": 8,
+  "findings": [
+    {
+      "rule_id": "LAY-004",
+      "severity": "WARNING",
+      "message": "PCB pad nets not present in the schematic component.",
+      "subject": "U1",
+      "evidence": {
+        "nets": [
+          "unconnected-(U1-AREF/PB0-Pad5)",
+          "unconnected-(U1-XTAL1/PB3-Pad2)"
+        ]
+      },
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "D1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R2",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "R5",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-005",
+      "severity": "WARNING",
+      "message": "Component has no functional zone.",
+      "subject": "SW1",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(U1-AREF/PB0-Pad5)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "rule_id": "LAY-010",
+      "severity": "WARNING",
+      "message": "Differential pair classification needs review.",
+      "subject": "unconnected-(U1-XTAL1/PB3-Pad2)",
+      "evidence": {},
+      "status": "NEEDS_REVIEW"
+    }
+  ]
+}

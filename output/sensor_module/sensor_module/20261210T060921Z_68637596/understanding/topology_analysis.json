@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "match_count": 6,
+  "matches": [
+    {
+      "topology_id": "RC_FILTER",
+      "name": "RC Filter",
+      "domain": "ANALOG",
+      "status": "CONFIRMED",
+      "components": [
+        "R3",
+        "R4",
+        "C2"
+      ],
+      "pins": [],
+      "nets": [
+        "/NTC_TOP"
+      ],
+      "inputs": [
+        "/NTC_TOP"
+      ],
+      "outputs": [
+        "/NTC_TOP"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R3, R4 and C2 form an RC filter on /NTC_TOP"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "topology_id": "SENSOR_SIGNAL_CONDITIONING",
+      "name": "Sensor Signal Conditioning",
+      "domain": "ANALOG",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "J2"
+      ],
+      "pins": [],
+      "nets": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "conditioning stage"
+      ],
+      "evidence": [
+        "J2 sensor with conditioning: none"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "topology_id": "GPIO_INTERFACE",
+      "name": "GPIO Interface",
+      "domain": "CONTROL",
+      "status": "CONFIRMED",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET",
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "6 bidirectional GPIO net(s) on U1"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "MCU_MINIMUM_SYSTEM",
+      "name": "MCU Minimum System",
+      "domain": "CONTROL",
+      "status": "PARTIAL_MATCH",
+      "components": [
+        "U1"
+      ],
+      "pins": [],
+      "nets": [],
+      "inputs": [],
+      "outputs": [],
+      "power": [
+        "/VIN_5V"
+      ],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [
+        "clock",
+        "reset",
+        "debug"
+      ],
+      "evidence": [
+        "U1 MCU: power=yes, ground=yes, clock=no, reset=no, debug=no"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "topology_id": "LED_DRIVER",
+      "name": "LED Driver",
+      "domain": "DRIVER",
+      "status": "CONFIRMED",
+      "components": [
+        "D1"
+      ],
+      "pins": [],
+      "nets": [
+        "/LED_A",
+        "GND"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "D1 identified as LED"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "topology_id": "VOLTAGE_DIVIDER",
+      "name": "Voltage Divider",
+      "domain": "POWER",
+      "status": "CONFIRMED",
+      "components": [
+        "R3",
+        "R4"
+      ],
+      "pins": [],
+      "nets": [
+        "/NTC_TOP"
+      ],
+      "inputs": [],
+      "outputs": [
+        "/NTC_TOP"
+      ],
+      "power": [],
+      "signal_path": [],
+      "supporting": [],
+      "missing": [],
+      "evidence": [
+        "R3 and R4 form a divider via /NTC_TOP"
+      ],
+      "confidence": 0.85
+    }
+  ]
+}

@@ -1,0 +1,1327 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "sensor_module",
+    "kicad_version": "10.0.7",
+    "schematic_path": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\tests\\demo_circuits\\sensor_module.kicad_sch",
+    "schematic_sha256": "9bcd5498b3a3a7cdb043231598130a8b9c7297a050fb74386a22e005febcb139",
+    "project_uuid": "",
+    "analysis_timestamp": "2026-12-10T06:09:44.907844+00:00",
+    "parser_version": "1.0.0",
+    "engine_version": "0.7.0"
+  },
+  "summary": null,
+  "components": [
+    {
+      "reference": "C1",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "library_id": "Device:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_DISTRIBUTION",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "POWER_DISTRIBUTION"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "library_id": "Device:C",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/NTC_TOP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "STATUS",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "library_id": "Device:LED",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "/LED_A",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "1N4148",
+      "footprint": "Diode_SMD:D_SMA",
+      "library_id": "Device:D_Schottky",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "electrical_type": "passive",
+          "net": "/RELAY_COIL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "5V_IN",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "POWER_INPUT"
+      ],
+      "functional_blocks": [
+        "POWER_INPUT"
+      ]
+    },
+    {
+      "reference": "J2",
+      "value": "NTC",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "/NTC_TOP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SENSOR",
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR",
+        "SENSOR"
+      ]
+    },
+    {
+      "reference": "J3",
+      "value": "RELAY",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "library_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "electrical_type": "passive",
+          "net": "/RELAY_COIL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "CONNECTOR"
+      ],
+      "functional_blocks": [
+        "OUTPUT_CONNECTOR"
+      ]
+    },
+    {
+      "reference": "Q1",
+      "value": "BC817",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "library_id": "Transistor_BJT:Q_NPN_BCE",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "B",
+          "electrical_type": "input",
+          "net": "/Q1_BASE",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "C",
+          "electrical_type": "passive",
+          "net": "/RELAY_COIL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "ACTUATOR_DRIVER"
+      ],
+      "functional_blocks": [
+        "ACTUATOR_DRIVER"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/RESET",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "330R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED_CTRL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/LED_A",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/NTC_TOP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/NTC_TOP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "SIGNAL_CONDITIONING"
+      ],
+      "functional_blocks": [
+        "SIGNAL_CONDITIONING"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "library_id": "Device:R",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/RELAY_CTRL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "",
+          "electrical_type": "passive",
+          "net": "/Q1_BASE",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "SW1",
+      "value": "RESET",
+      "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "library_id": "Switch:SW_Push",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "electrical_type": "passive",
+          "net": "/RESET",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "electrical_type": "passive",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [],
+      "functional_blocks": [
+        "NEEDS_REVIEW"
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "ATtiny85-20P",
+      "footprint": "Package_DIP:DIP-8_W7.62mm",
+      "library_id": "MCU_Microchip_ATtiny:ATtiny85-20P",
+      "datasheet": "",
+      "properties": {
+        "Sheetname": "Root",
+        "Sheetfile": "tests/demo_circuits/sensor_module.kicad_sch"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "~{RESET}/PB5",
+          "electrical_type": "bidirectional",
+          "net": "/RESET",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "2",
+          "name": "XTAL1/PB3",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "3",
+          "name": "XTAL2/PB4",
+          "electrical_type": "bidirectional",
+          "net": "/NTC_TOP",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "4",
+          "name": "GND",
+          "electrical_type": "power_in",
+          "net": "GND",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "5",
+          "name": "AREF/PB0",
+          "electrical_type": "bidirectional",
+          "net": null,
+          "status": "UNCONNECTED",
+          "status_basis": "UNCONNECTED_NET_MARKER",
+          "logic": {}
+        },
+        {
+          "number": "6",
+          "name": "PB1",
+          "electrical_type": "bidirectional",
+          "net": "/LED_CTRL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "7",
+          "name": "PB2",
+          "electrical_type": "bidirectional",
+          "net": "/RELAY_CTRL",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        },
+        {
+          "number": "8",
+          "name": "VCC",
+          "electrical_type": "power_in",
+          "net": "+5V",
+          "status": "CONNECTED",
+          "status_basis": "NET_MEMBERSHIP",
+          "logic": {}
+        }
+      ],
+      "functional_roles": [
+        "MCU",
+        "DECOUPLING"
+      ],
+      "functional_blocks": [
+        "MCU",
+        "POWER_DISTRIBUTION"
+      ]
+    }
+  ],
+  "connectivity": {
+    "nets": [
+      {
+        "name": "+5V",
+        "code": "1",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D2",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J1",
+            "pin": "1",
+            "pinfunction": "Pin_1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R1",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R3",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "8",
+            "pinfunction": "VCC_8",
+            "pintype": "power_in"
+          }
+        ]
+      },
+      {
+        "name": "/LED_A",
+        "code": "2",
+        "nodes": [
+          {
+            "reference": "D1",
+            "pin": "2",
+            "pinfunction": "A_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/LED_CTRL",
+        "code": "3",
+        "nodes": [
+          {
+            "reference": "R2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "6",
+            "pinfunction": "PB1_6",
+            "pintype": "bidirectional"
+          }
+        ]
+      },
+      {
+        "name": "/NTC_TOP",
+        "code": "4",
+        "nodes": [
+          {
+            "reference": "C2",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J2",
+            "pin": "1",
+            "pinfunction": "Pin_1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R3",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R4",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "3",
+            "pinfunction": "XTAL2/PB4_3",
+            "pintype": "bidirectional"
+          }
+        ]
+      },
+      {
+        "name": "/Q1_BASE",
+        "code": "5",
+        "nodes": [
+          {
+            "reference": "Q1",
+            "pin": "1",
+            "pinfunction": "B_1",
+            "pintype": "input"
+          },
+          {
+            "reference": "R5",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/RELAY_COIL",
+        "code": "6",
+        "nodes": [
+          {
+            "reference": "D2",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J3",
+            "pin": "1",
+            "pinfunction": "Pin_1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q1",
+            "pin": "2",
+            "pinfunction": "C_2",
+            "pintype": "passive"
+          }
+        ]
+      },
+      {
+        "name": "/RELAY_CTRL",
+        "code": "7",
+        "nodes": [
+          {
+            "reference": "R5",
+            "pin": "1",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "7",
+            "pinfunction": "PB2_7",
+            "pintype": "bidirectional"
+          }
+        ]
+      },
+      {
+        "name": "/RESET",
+        "code": "8",
+        "nodes": [
+          {
+            "reference": "R1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "SW1",
+            "pin": "1",
+            "pinfunction": "1_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "1",
+            "pinfunction": "~{RESET}/PB5_1",
+            "pintype": "bidirectional"
+          }
+        ]
+      },
+      {
+        "name": "GND",
+        "code": "9",
+        "nodes": [
+          {
+            "reference": "C1",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "C2",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "D1",
+            "pin": "1",
+            "pinfunction": "K_1",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J1",
+            "pin": "2",
+            "pinfunction": "Pin_2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J2",
+            "pin": "2",
+            "pinfunction": "Pin_2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "J3",
+            "pin": "2",
+            "pinfunction": "Pin_2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "Q1",
+            "pin": "3",
+            "pinfunction": "E_3",
+            "pintype": "passive"
+          },
+          {
+            "reference": "R4",
+            "pin": "2",
+            "pinfunction": "",
+            "pintype": "passive"
+          },
+          {
+            "reference": "SW1",
+            "pin": "2",
+            "pinfunction": "2_2",
+            "pintype": "passive"
+          },
+          {
+            "reference": "U1",
+            "pin": "4",
+            "pinfunction": "GND_4",
+            "pintype": "power_in"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U1-AREF/PB0-Pad5)",
+        "code": "10",
+        "nodes": [
+          {
+            "reference": "U1",
+            "pin": "5",
+            "pinfunction": "AREF/PB0_5",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      },
+      {
+        "name": "unconnected-(U1-XTAL1/PB3-Pad2)",
+        "code": "11",
+        "nodes": [
+          {
+            "reference": "U1",
+            "pin": "2",
+            "pinfunction": "XTAL1/PB3_2",
+            "pintype": "bidirectional+no_connect"
+          }
+        ]
+      }
+    ],
+    "relationships": [],
+    "power_relationships": [],
+    "signal_relationships": [],
+    "unconnected_pins": [
+      {
+        "reference": "U1",
+        "pin": "2",
+        "basis": "UNCONNECTED_NET_MARKER"
+      },
+      {
+        "reference": "U1",
+        "pin": "5",
+        "basis": "UNCONNECTED_NET_MARKER"
+      }
+    ],
+    "unknown_pins": []
+  },
+  "functional_blocks": [
+    {
+      "block_id": "ACTUATOR_DRIVER",
+      "name": "Actuator Driver",
+      "parent": null,
+      "components": [
+        "D2",
+        "Q1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/Q1_BASE",
+        "/RELAY_COIL"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "D2: DRV-FLYBACK-D2: D2 is a Schottky diode near a switching load",
+        "Q1: DRV-BJT-Q1: Q1 has B/C/E pin structure"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "MCU",
+      "name": "MCU Control",
+      "parent": "CONTROL",
+      "components": [
+        "U1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "U1: MCU-U1: U1 identified as MCU by value/library text or pin structure",
+        "U1: MCU-U1: Pin count: 8"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "NEEDS_REVIEW",
+      "name": "Needs Review",
+      "parent": null,
+      "components": [
+        "D1",
+        "R1",
+        "R2",
+        "R5",
+        "SW1"
+      ],
+      "input_nets": [],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [],
+      "confidence": 0.0,
+      "evidence": [
+        "Components without a confident functional block"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    },
+    {
+      "block_id": "OUTPUT_CONNECTOR",
+      "name": "Output Connector",
+      "parent": "POWER",
+      "components": [
+        "J2",
+        "J3"
+      ],
+      "input_nets": [
+        "/NTC_TOP",
+        "/RELAY_COIL"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "POWER_DISTRIBUTION",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "J2: SENS-J2: J2 identified as sensor by value/library text: NTC CONNECTOR_GENERIC:CONN_01X02 GENERIC CONNECTOR, SINGLE ROW, 01X02",
+        "J2: CONN-J2: J2 is a passive connector",
+        "J3: CONN-J3: J3 is a passive connector",
+        "J3: CONN-J3: Signal net(s): /RELAY_COIL"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_DISTRIBUTION",
+      "name": "Power Distribution",
+      "parent": "POWER",
+      "components": [
+        "C1",
+        "U1"
+      ],
+      "input_nets": [
+        "+5V",
+        "/LED_CTRL",
+        "/NTC_TOP",
+        "/RELAY_CTRL",
+        "/RESET"
+      ],
+      "output_nets": [],
+      "internal_nets": [
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_INPUT",
+        "SENSOR",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        "C1: PWR-CAP-C1: C1 is a capacitor between power and ground",
+        "C1: PWR-CAP-C1: Power net(s): +5V",
+        "U1: MCU-U1: U1 identified as MCU by value/library text or pin structure",
+        "U1: MCU-U1: Pin count: 8"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "POWER_INPUT",
+      "name": "Power Input",
+      "parent": "POWER",
+      "components": [
+        "J1"
+      ],
+      "input_nets": [
+        "+5V"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "POWER_DISTRIBUTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        "J1: PWR-INPUT-J1: J1 is a passive connector",
+        "J1: PWR-INPUT-J1: Connects to power net(s): +5V"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SENSOR",
+      "name": "Sensor",
+      "parent": null,
+      "components": [
+        "J2"
+      ],
+      "input_nets": [
+        "/NTC_TOP"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "SIGNAL_CONDITIONING"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "J2: SENS-J2: J2 identified as sensor by value/library text: NTC CONNECTOR_GENERIC:CONN_01X02 GENERIC CONNECTOR, SINGLE ROW, 01X02",
+        "J2: CONN-J2: J2 is a passive connector"
+      ],
+      "review_status": "SUGGESTED"
+    },
+    {
+      "block_id": "SIGNAL_CONDITIONING",
+      "name": "Signal Conditioning",
+      "parent": null,
+      "components": [
+        "C2",
+        "R3",
+        "R4"
+      ],
+      "input_nets": [
+        "+5V",
+        "/NTC_TOP"
+      ],
+      "output_nets": [],
+      "internal_nets": [],
+      "dependencies": [
+        "ACTUATOR_DRIVER",
+        "MCU",
+        "OUTPUT_CONNECTOR",
+        "POWER_DISTRIBUTION",
+        "POWER_INPUT",
+        "SENSOR"
+      ],
+      "confidence": 0.7,
+      "evidence": [
+        "C2: COND-RC-R4-C2: R4 and C2 share signal net /NTC_TOP",
+        "C2: COND-RC-R4-C2: C2 returns to ground",
+        "R3: COND-RC-R3-C2: R3 and C2 share signal net /NTC_TOP",
+        "R3: COND-RC-R3-C2: C2 returns to ground",
+        "R4: COND-RC-R4-C2: R4 and C2 share signal net /NTC_TOP",
+        "R4: COND-RC-R4-C2: C2 returns to ground"
+      ],
+      "review_status": "SUGGESTED"
+    }
+  ],
+  "validation": [
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "pins": [
+          "2",
+          "5"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D1",
+      "evidence": {
+        "reference": "D1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D2",
+      "evidence": {
+        "reference": "D2",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R1",
+      "evidence": {
+        "reference": "R1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R2",
+      "evidence": {
+        "reference": "R2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R5",
+      "evidence": {
+        "reference": "R5",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "SW1",
+      "evidence": {
+        "reference": "SW1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "SW1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D2",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D2"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D2"
+      ],
+      "related_nets": []
+    }
+  ]
+}

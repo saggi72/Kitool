@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "estimated": true,
+  "power_component_count": 3,
+  "power_density": 14.836,
+  "close_pairs": [
+    {
+      "reference_a": "D1",
+      "reference_b": "Q1",
+      "distance_mm": 4.267
+    },
+    {
+      "reference_a": "D2",
+      "reference_b": "Q1",
+      "distance_mm": 4.465
+    }
+  ],
+  "warnings": [
+    "POWER_COMPONENTS_CLOSE",
+    "POWER_DENSITY_HIGH"
+  ]
+}

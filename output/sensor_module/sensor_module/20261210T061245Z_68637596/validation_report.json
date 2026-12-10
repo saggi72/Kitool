@@ -1,0 +1,1151 @@
+{
+  "schema_version": 1,
+  "status": "WARNING",
+  "counts": {
+    "INFO": 2,
+    "WARNING": 6,
+    "status:INFO": 1,
+    "status:NEEDS_REVIEW": 7,
+    "waived": 0
+  },
+  "findings": [
+    {
+      "rule_id": "INP-005",
+      "severity": "INFO",
+      "message": "Component has unconnected pin(s).",
+      "subject": "U1",
+      "evidence": {
+        "reference": "U1",
+        "pins": [
+          "2",
+          "5"
+        ]
+      },
+      "status": "INFO",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Confirm the pin is intentionally unconnected or add a no-connect flag.",
+      "related_components": [
+        "U1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D1",
+      "evidence": {
+        "reference": "D1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "D2",
+      "evidence": {
+        "reference": "D2",
+        "roles": [
+          "ACTUATOR_DRIVER"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R1",
+      "evidence": {
+        "reference": "R1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R2",
+      "evidence": {
+        "reference": "R2",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "R5",
+      "evidence": {
+        "reference": "R5",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "R5"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-001",
+      "severity": "WARNING",
+      "message": "Component circuit role needs review.",
+      "subject": "SW1",
+      "evidence": {
+        "reference": "SW1",
+        "roles": []
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Review the component function and add a Pin Logic entry if known.",
+      "related_components": [
+        "SW1"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "CIR-002",
+      "severity": "INFO",
+      "message": "Circuit insight is not conclusive.",
+      "subject": "DRV-FLYBACK-D2",
+      "evidence": {
+        "kind": "FLYBACK_DIODE",
+        "components": [
+          "D2"
+        ]
+      },
+      "status": "NEEDS_REVIEW",
+      "source": "engine",
+      "rule_version": 1,
+      "suggested_action": "Provide additional design data or confirm the circuit function.",
+      "related_components": [
+        "DRV-FLYBACK-D2"
+      ],
+      "related_nets": []
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol '+5V' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0001 [+5V]"
+        ],
+        "x_mm": 25.4,
+        "y_mm": 59.69
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #FLG0004 [PWR_FLAG]"
+        ],
+        "x_mm": 25.4,
+        "y_mm": 59.69
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0008 [GND]"
+        ],
+        "x_mm": 25.4,
+        "y_mm": 62.23
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol J1 [Conn_01x02]"
+        ],
+        "x_mm": 30.48,
+        "y_mm": 59.69
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'SW_Push' doesn't match copy in library 'Switch'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol SW1 [SW_Push]"
+        ],
+        "x_mm": 39.37,
+        "y_mm": 90.17
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0010 [GND]"
+        ],
+        "x_mm": 44.45,
+        "y_mm": 90.17
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol '+5V' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0003 [+5V]"
+        ],
+        "x_mm": 54.61,
+        "y_mm": 66.04
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'C' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol C1 [C]"
+        ],
+        "x_mm": 54.61,
+        "y_mm": 69.85
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0005 [GND]"
+        ],
+        "x_mm": 54.61,
+        "y_mm": 73.66
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #FLG0007 [PWR_FLAG]"
+        ],
+        "x_mm": 54.61,
+        "y_mm": 73.66
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol '+5V' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0009 [+5V]"
+        ],
+        "x_mm": 54.61,
+        "y_mm": 86.36
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'R' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol R1 [R]"
+        ],
+        "x_mm": 54.61,
+        "y_mm": 90.17
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol '+5V' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0002 [+5V]"
+        ],
+        "x_mm": 80.01,
+        "y_mm": 64.77
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'ATtiny85-20P' doesn't match copy in library 'MCU_Microchip_ATtiny'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol U1 [ATtiny85-20P]"
+        ],
+        "x_mm": 80.01,
+        "y_mm": 80.01
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0006 [GND]"
+        ],
+        "x_mm": 80.01,
+        "y_mm": 95.25
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'R' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol R2 [R]"
+        ],
+        "x_mm": 105.41,
+        "y_mm": 64.77
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'R' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol R5 [R]"
+        ],
+        "x_mm": 105.41,
+        "y_mm": 95.25
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'R' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol R3 [R]"
+        ],
+        "x_mm": 105.41,
+        "y_mm": 110.49
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol '+5V' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0012 [+5V]"
+        ],
+        "x_mm": 105.41,
+        "y_mm": 114.3
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0011 [GND]"
+        ],
+        "x_mm": 115.57,
+        "y_mm": 64.77
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'LED' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol D1 [LED]"
+        ],
+        "x_mm": 119.38,
+        "y_mm": 64.77
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'Q_NPN_BCE' doesn't match copy in library 'Transistor_BJT'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol Q1 [Q_NPN_BCE]"
+        ],
+        "x_mm": 119.38,
+        "y_mm": 95.25
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'R' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol R4 [R]"
+        ],
+        "x_mm": 119.38,
+        "y_mm": 110.49
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0013 [GND]"
+        ],
+        "x_mm": 119.38,
+        "y_mm": 114.3
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0017 [GND]"
+        ],
+        "x_mm": 121.92,
+        "y_mm": 100.33
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'D_Schottky' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol D2 [D_Schottky]"
+        ],
+        "x_mm": 134.62,
+        "y_mm": 95.25
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'C' doesn't match copy in library 'Device'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol C2 [C]"
+        ],
+        "x_mm": 134.62,
+        "y_mm": 110.49
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0014 [GND]"
+        ],
+        "x_mm": 134.62,
+        "y_mm": 114.3
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol '+5V' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0016 [+5V]"
+        ],
+        "x_mm": 138.43,
+        "y_mm": 95.25
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0018 [GND]"
+        ],
+        "x_mm": 144.78,
+        "y_mm": 97.79
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'GND' doesn't match copy in library 'power'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol #PWR0015 [GND]"
+        ],
+        "x_mm": 144.78,
+        "y_mm": 113.03
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol J3 [Conn_01x02]"
+        ],
+        "x_mm": 149.86,
+        "y_mm": 95.25
+      },
+      "status": "WARNING"
+    },
+    {
+      "rule_id": "ERC-lib_symbol_mismatch",
+      "severity": "WARNING",
+      "message": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+      "subject": "lib_symbol_mismatch",
+      "evidence": {
+        "sheet_path": "/",
+        "items": [
+          "Symbol J2 [Conn_01x02]"
+        ],
+        "x_mm": 149.86,
+        "y_mm": 110.49
+      },
+      "status": "WARNING"
+    }
+  ],
+  "erc": {
+    "schema_version": 1,
+    "kicad_version": "10.0.7",
+    "source": "sensor_module.kicad_sch",
+    "date": "2026-12-10T13:12:39",
+    "ignored_checks": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "error_count": 0,
+    "warning_count": 33,
+    "exclusion_count": 0,
+    "violation_count": 33,
+    "violations": [
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol '+5V' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0001 [+5V]",
+            "x_mm": 25.4,
+            "y_mm": 59.69,
+            "uuid": "081e2e54-0dad-4af6-b9e4-5dca5f6c08cc"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #FLG0004 [PWR_FLAG]",
+            "x_mm": 25.4,
+            "y_mm": 59.69,
+            "uuid": "9dbc2f50-f9ca-4571-bf4e-516ce733cd37"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0008 [GND]",
+            "x_mm": 25.4,
+            "y_mm": 62.23,
+            "uuid": "4b92c426-13c6-4ae2-a708-04eee75ad6df"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol J1 [Conn_01x02]",
+            "x_mm": 30.48,
+            "y_mm": 59.69,
+            "uuid": "6a4aca86-c62e-41ad-b745-76d58c771404"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'SW_Push' doesn't match copy in library 'Switch'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol SW1 [SW_Push]",
+            "x_mm": 39.37,
+            "y_mm": 90.17,
+            "uuid": "56cf7087-982b-4e90-99b6-859004b2868a"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0010 [GND]",
+            "x_mm": 44.45,
+            "y_mm": 90.17,
+            "uuid": "e4c2768d-07dc-4800-b373-bdca11c6c45b"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol '+5V' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0003 [+5V]",
+            "x_mm": 54.61,
+            "y_mm": 66.04,
+            "uuid": "10a077fb-3122-44fc-aafd-769ab9f0442b"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'C' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol C1 [C]",
+            "x_mm": 54.61,
+            "y_mm": 69.85,
+            "uuid": "f19d3b80-0b9d-4482-b55b-cf289acd59c3"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0005 [GND]",
+            "x_mm": 54.61,
+            "y_mm": 73.66,
+            "uuid": "36844eeb-3860-4cf4-b164-4a628d5c12f7"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #FLG0007 [PWR_FLAG]",
+            "x_mm": 54.61,
+            "y_mm": 73.66,
+            "uuid": "c14be39a-014d-4a23-b693-5330e5de8eb5"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol '+5V' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0009 [+5V]",
+            "x_mm": 54.61,
+            "y_mm": 86.36,
+            "uuid": "43ecbe03-4622-4655-886f-6996a6c5c0f4"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'R' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol R1 [R]",
+            "x_mm": 54.61,
+            "y_mm": 90.17,
+            "uuid": "83ea0d19-386b-4d1c-84b2-c4069f69ffcc"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol '+5V' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0002 [+5V]",
+            "x_mm": 80.01,
+            "y_mm": 64.77,
+            "uuid": "53add95a-ac4c-4b42-8406-adf491a9769e"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'ATtiny85-20P' doesn't match copy in library 'MCU_Microchip_ATtiny'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol U1 [ATtiny85-20P]",
+            "x_mm": 80.01,
+            "y_mm": 80.01,
+            "uuid": "6e25e689-8045-4de6-b3f6-cfbb1d2b5332"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0006 [GND]",
+            "x_mm": 80.01,
+            "y_mm": 95.25,
+            "uuid": "553451bd-f504-4ec9-b96c-55da6229e3ad"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'R' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol R2 [R]",
+            "x_mm": 105.41,
+            "y_mm": 64.77,
+            "uuid": "fec3b3cf-4e7b-4df1-bbcc-12c540fb8ce1"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'R' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol R5 [R]",
+            "x_mm": 105.41,
+            "y_mm": 95.25,
+            "uuid": "db1a49c2-2be7-4a36-9535-32059eb88ca1"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'R' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol R3 [R]",
+            "x_mm": 105.41,
+            "y_mm": 110.49,
+            "uuid": "7961e0dc-fb4b-477a-a22f-85879d0f2bc0"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol '+5V' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0012 [+5V]",
+            "x_mm": 105.41,
+            "y_mm": 114.3,
+            "uuid": "bc1d2128-7e61-4bc9-9411-eaa108244420"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0011 [GND]",
+            "x_mm": 115.57,
+            "y_mm": 64.77,
+            "uuid": "284c2dc7-155c-4ca3-ba9a-55eb9deb7093"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'LED' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol D1 [LED]",
+            "x_mm": 119.38,
+            "y_mm": 64.77,
+            "uuid": "fe8c7658-807b-415c-a213-136d24aa9236"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'Q_NPN_BCE' doesn't match copy in library 'Transistor_BJT'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol Q1 [Q_NPN_BCE]",
+            "x_mm": 119.38,
+            "y_mm": 95.25,
+            "uuid": "66d102bd-98ca-497d-b872-ff18139d84bf"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'R' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol R4 [R]",
+            "x_mm": 119.38,
+            "y_mm": 110.49,
+            "uuid": "67cc0672-43bb-4adf-8d08-8120ee797e4b"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0013 [GND]",
+            "x_mm": 119.38,
+            "y_mm": 114.3,
+            "uuid": "d82eb0d6-8372-48b3-9829-91c8842b673c"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0017 [GND]",
+            "x_mm": 121.92,
+            "y_mm": 100.33,
+            "uuid": "ae35b683-325f-4080-bafa-03cd2407ff46"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'D_Schottky' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol D2 [D_Schottky]",
+            "x_mm": 134.62,
+            "y_mm": 95.25,
+            "uuid": "87820d42-4f54-4f48-94eb-c91eb2ce2a27"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'C' doesn't match copy in library 'Device'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol C2 [C]",
+            "x_mm": 134.62,
+            "y_mm": 110.49,
+            "uuid": "6eda800a-8132-4555-9db7-d84d016835cd"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0014 [GND]",
+            "x_mm": 134.62,
+            "y_mm": 114.3,
+            "uuid": "de367f5e-6117-42a4-b7be-569ae4b6dcc6"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol '+5V' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0016 [+5V]",
+            "x_mm": 138.43,
+            "y_mm": 95.25,
+            "uuid": "d4439725-64ac-4589-b161-33b2a4bccaf5"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0018 [GND]",
+            "x_mm": 144.78,
+            "y_mm": 97.79,
+            "uuid": "ac537420-9911-48e9-a0ce-97380476829f"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'GND' doesn't match copy in library 'power'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol #PWR0015 [GND]",
+            "x_mm": 144.78,
+            "y_mm": 113.03,
+            "uuid": "dafc98b1-7de3-48c9-b066-b229a03c3f6c"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol J3 [Conn_01x02]",
+            "x_mm": 149.86,
+            "y_mm": 95.25,
+            "uuid": "09ec510b-ef3b-4df3-8b79-f77c46498ede"
+          }
+        ]
+      },
+      {
+        "type": "lib_symbol_mismatch",
+        "severity": "warning",
+        "description": "Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'",
+        "sheet_path": "/",
+        "items": [
+          {
+            "description": "Symbol J2 [Conn_01x02]",
+            "x_mm": 149.86,
+            "y_mm": 110.49,
+            "uuid": "9ba96cc8-bfaa-4cd0-93f1-8a9ef7bc7697"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "kicad_version": "10.0.7",
+  "source": "sensor_module.kicad_pcb",
+  "violation_count": 0,
+  "unconnected_count": 26,
+  "parity_count": 32,
+  "violations": [],
+  "unconnected_items": [
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 3 [/NTC_TOP] of U1",
+          "x_mm": 34.89,
+          "y_mm": 51.575,
+          "uuid": "c0803f30-4756-42ab-90e3-e14e911b8c8e"
+        },
+        {
+          "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+          "x_mm": 38.69,
+          "y_mm": 57.605,
+          "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+          "x_mm": 38.69,
+          "y_mm": 57.605,
+          "uuid": "5ce8e68a-089b-4cf1-bedb-ba4c116c3726"
+        },
+        {
+          "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+          "x_mm": 46.7,
+          "y_mm": 57.605,
+          "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+          "x_mm": 46.7,
+          "y_mm": 57.605,
+          "uuid": "037aa582-618b-429a-8ffc-7b097a26274d"
+        },
+        {
+          "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+          "x_mm": 53.52,
+          "y_mm": 41.895,
+          "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+          "x_mm": 53.52,
+          "y_mm": 41.895,
+          "uuid": "76c865d2-518f-4941-a6c2-158510647263"
+        },
+        {
+          "description": "PTH pad 1 [/NTC_TOP] of J2",
+          "x_mm": 40.385,
+          "y_mm": 33.07,
+          "uuid": "ef23de8c-fd83-4887-a495-a033eb41d84c"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of SW1 on F.Cu",
+          "x_mm": 34.124999,
+          "y_mm": 65.035,
+          "uuid": "80eb2114-c457-40d6-a20f-764acf759948"
+        },
+        {
+          "description": "Pad 1 [GND] of D1 on F.Cu",
+          "x_mm": 40.5875,
+          "y_mm": 64.155,
+          "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 4 [GND] of U1",
+          "x_mm": 34.89,
+          "y_mm": 54.115,
+          "uuid": "1d446b0a-632f-4697-86ca-6c03ea5b51af"
+        },
+        {
+          "description": "Pad 2 [GND] of SW1 on F.Cu",
+          "x_mm": 34.124999,
+          "y_mm": 65.035,
+          "uuid": "80eb2114-c457-40d6-a20f-764acf759948"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J2",
+          "x_mm": 40.385,
+          "y_mm": 35.61,
+          "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+        },
+        {
+          "description": "PTH pad 2 [GND] of J1",
+          "x_mm": 31.795,
+          "y_mm": 35.61,
+          "uuid": "69c6f512-268d-468b-8fb3-269dbc664986"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of C1 on F.Cu",
+          "x_mm": 47.06,
+          "y_mm": 41.895,
+          "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+        },
+        {
+          "description": "PTH pad 2 [GND] of J3",
+          "x_mm": 48.975,
+          "y_mm": 35.61,
+          "uuid": "98348448-377c-4d39-bab4-0e4bb7030d6d"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of C1 on F.Cu",
+          "x_mm": 47.06,
+          "y_mm": 41.895,
+          "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+        },
+        {
+          "description": "Pad 2 [GND] of C2 on F.Cu",
+          "x_mm": 55.07,
+          "y_mm": 41.895,
+          "uuid": "fb06b75b-924f-4521-be4f-ce8d97e06dbe"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of C1 on F.Cu",
+          "x_mm": 47.06,
+          "y_mm": 41.895,
+          "uuid": "73f52213-0785-48ee-b056-b79136a112fb"
+        },
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 48.35,
+          "y_mm": 57.605,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 48.35,
+          "y_mm": 57.605,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        },
+        {
+          "description": "Pad 1 [GND] of D1 on F.Cu",
+          "x_mm": 40.5875,
+          "y_mm": 64.155,
+          "uuid": "155d6e7d-bf3e-450f-851d-efd3eaf1b853"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J3",
+          "x_mm": 48.975,
+          "y_mm": 35.61,
+          "uuid": "98348448-377c-4d39-bab4-0e4bb7030d6d"
+        },
+        {
+          "description": "PTH pad 2 [GND] of J2",
+          "x_mm": 40.385,
+          "y_mm": 35.61,
+          "uuid": "4a2788a7-5979-4cfb-b0e3-8d068b161d66"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 3 [GND] of Q1 on F.Cu",
+          "x_mm": 50.7925,
+          "y_mm": 65.084999,
+          "uuid": "fcbb66d2-2462-4ff5-807d-d804277b1c6b"
+        },
+        {
+          "description": "Pad 2 [GND] of R4 on F.Cu",
+          "x_mm": 48.35,
+          "y_mm": 57.605,
+          "uuid": "6d97e906-45ea-4242-b222-73cc91df484b"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 1 [/RELAY_COIL] of J3",
+          "x_mm": 48.975,
+          "y_mm": 33.07,
+          "uuid": "7d45356b-4a06-43be-8e6b-36fe8d2258cd"
+        },
+        {
+          "description": "Pad 2 [/RELAY_COIL] of Q1 on F.Cu",
+          "x_mm": 48.9175,
+          "y_mm": 66.034999,
+          "uuid": "c0f3f355-74f2-4c78-a1f8-494cc75fd178"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+          "x_mm": 57.3175,
+          "y_mm": 31.775,
+          "uuid": "90fc0449-2eb9-483d-beb4-3716be81fc73"
+        },
+        {
+          "description": "PTH pad 1 [/RELAY_COIL] of J3",
+          "x_mm": 48.975,
+          "y_mm": 33.07,
+          "uuid": "7d45356b-4a06-43be-8e6b-36fe8d2258cd"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [+5V] of R3 on F.Cu",
+          "x_mm": 40.34,
+          "y_mm": 57.605,
+          "uuid": "33b5d128-b183-472a-a056-661bd1d716d3"
+        },
+        {
+          "description": "PTH pad 8 [+5V] of U1",
+          "x_mm": 42.51,
+          "y_mm": 46.495,
+          "uuid": "1ab31f90-0213-4c89-b77c-6fd265f55acf"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 8 [+5V] of U1",
+          "x_mm": 42.51,
+          "y_mm": 46.495,
+          "uuid": "1ab31f90-0213-4c89-b77c-6fd265f55acf"
+        },
+        {
+          "description": "Pad 1 [+5V] of C1 on F.Cu",
+          "x_mm": 45.51,
+          "y_mm": 41.895,
+          "uuid": "a165ed74-ae41-4a74-be74-cddc88247e54"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [+5V] of C1 on F.Cu",
+          "x_mm": 45.51,
+          "y_mm": 41.895,
+          "uuid": "a165ed74-ae41-4a74-be74-cddc88247e54"
+        },
+        {
+          "description": "PTH pad 1 [+5V] of J1",
+          "x_mm": 31.795,
+          "y_mm": 33.07,
+          "uuid": "1566e16f-fb34-4dc8-8206-c998b81e95a3"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [+5V] of R1 on F.Cu",
+          "x_mm": 61.48,
+          "y_mm": 41.895,
+          "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+        },
+        {
+          "description": "Pad 2 [+5V] of D2 on F.Cu",
+          "x_mm": 61.3175,
+          "y_mm": 31.775,
+          "uuid": "632512da-af0b-4eb7-88d2-9a6c212232e8"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [+5V] of R1 on F.Cu",
+          "x_mm": 61.48,
+          "y_mm": 41.895,
+          "uuid": "7d6b3fd2-b110-483d-970c-a8b70aaf5004"
+        },
+        {
+          "description": "Pad 1 [+5V] of C1 on F.Cu",
+          "x_mm": 45.51,
+          "y_mm": 41.895,
+          "uuid": "a165ed74-ae41-4a74-be74-cddc88247e54"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/LED_CTRL] of R2 on F.Cu",
+          "x_mm": 30.68,
+          "y_mm": 57.605,
+          "uuid": "4251dce0-6111-4968-aa48-c083ff2639f1"
+        },
+        {
+          "description": "PTH pad 6 [/LED_CTRL] of U1",
+          "x_mm": 42.51,
+          "y_mm": 51.575,
+          "uuid": "e87b10af-fe0c-47ce-bad7-88fe8c1d5e2c"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [/LED_A] of R2 on F.Cu",
+          "x_mm": 32.33,
+          "y_mm": 57.605,
+          "uuid": "168b715b-c2dd-443e-8f0d-82b37ee5e2af"
+        },
+        {
+          "description": "Pad 2 [/LED_A] of D1 on F.Cu",
+          "x_mm": 42.1625,
+          "y_mm": 64.155,
+          "uuid": "2d1abba7-c85a-4ebe-8155-1808a5d7b5d2"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 7 [/RELAY_CTRL] of U1",
+          "x_mm": 42.51,
+          "y_mm": 49.035,
+          "uuid": "74ba0008-2d90-4c97-8b3d-3b7dcac78b1a"
+        },
+        {
+          "description": "Pad 1 [/RELAY_CTRL] of R5 on F.Cu",
+          "x_mm": 54.71,
+          "y_mm": 57.605,
+          "uuid": "7e4d72dc-2b42-4f00-bd3e-3f465b41119c"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [/Q1_BASE] of Q1 on F.Cu",
+          "x_mm": 48.9175,
+          "y_mm": 64.134999,
+          "uuid": "60bc381c-9353-47eb-9b87-50449b52c8f5"
+        },
+        {
+          "description": "Pad 2 [/Q1_BASE] of R5 on F.Cu",
+          "x_mm": 56.36,
+          "y_mm": 57.605,
+          "uuid": "b6fb5172-687c-45b5-9f16-5f510b823b14"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad 1 [/RESET] of U1",
+          "x_mm": 34.89,
+          "y_mm": 46.495,
+          "uuid": "c13d1741-7225-4838-b61c-ce9a75da3de8"
+        },
+        {
+          "description": "Pad 1 [/RESET] of SW1 on F.Cu",
+          "x_mm": 30.724999,
+          "y_mm": 65.035,
+          "uuid": "1773cb6d-fb57-43f0-8ea3-149e88a75829"
+        }
+      ]
+    },
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [/RESET] of R1 on F.Cu",
+          "x_mm": 63.13,
+          "y_mm": 41.895,
+          "uuid": "c0d4d1e8-124e-4336-8f94-923e8b7fc7e3"
+        },
+        {
+          "description": "PTH pad 1 [/RESET] of U1",
+          "x_mm": 34.89,
+          "y_mm": 46.495,
+          "uuid": "c13d1741-7225-4838-b61c-ce9a75da3de8"
+        }
+      ]
+    }
+  ],
+  "schematic_parity": [
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint C1",
+          "x_mm": 46.285,
+          "y_mm": 41.895,
+          "uuid": "5b9622f9-a483-44f6-aabd-b54a0f4a7ab7"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+      "items": [
+        {
+          "description": "Footprint C1",
+          "x_mm": 46.285,
+          "y_mm": 41.895,
+          "uuid": "5b9622f9-a483-44f6-aabd-b54a0f4a7ab7"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint C2",
+          "x_mm": 54.295,
+          "y_mm": 41.895,
+          "uuid": "1172577e-9ec3-42af-a59d-9d7a5c202a80"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+      "items": [
+        {
+          "description": "Footprint C2",
+          "x_mm": 54.295,
+          "y_mm": 41.895,
+          "uuid": "1172577e-9ec3-42af-a59d-9d7a5c202a80"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "LED_0603_1608Metric doesn't match footprint given by symbol (LED_SMD:LED_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint D1",
+          "x_mm": 41.375,
+          "y_mm": 64.155,
+          "uuid": "59981b11-34d8-4c96-b81f-647eafa89380"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Light emitting diode')",
+      "items": [
+        {
+          "description": "Footprint D1",
+          "x_mm": 41.375,
+          "y_mm": 64.155,
+          "uuid": "59981b11-34d8-4c96-b81f-647eafa89380"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "D_SMA doesn't match footprint given by symbol (Diode_SMD:D_SMA)",
+      "items": [
+        {
+          "description": "Footprint D2",
+          "x_mm": 59.3175,
+          "y_mm": 31.775,
+          "uuid": "2ce0900a-f632-4bf9-87d7-1a8a98ce15ae"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Schottky diode')",
+      "items": [
+        {
+          "description": "Footprint D2",
+          "x_mm": 59.3175,
+          "y_mm": 31.775,
+          "uuid": "2ce0900a-f632-4bf9-87d7-1a8a98ce15ae"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "PinHeader_1x02_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical)",
+      "items": [
+        {
+          "description": "Footprint J1",
+          "x_mm": 31.795,
+          "y_mm": 33.07,
+          "uuid": "e3d607ea-fc73-45b3-98dd-5526894c2c9d"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x02')",
+      "items": [
+        {
+          "description": "Footprint J1",
+          "x_mm": 31.795,
+          "y_mm": 33.07,
+          "uuid": "e3d607ea-fc73-45b3-98dd-5526894c2c9d"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "PinHeader_1x02_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical)",
+      "items": [
+        {
+          "description": "Footprint J2",
+          "x_mm": 40.385,
+          "y_mm": 33.07,
+          "uuid": "65043d2f-cece-4f45-84e9-64a282c0e0b9"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x02')",
+      "items": [
+        {
+          "description": "Footprint J2",
+          "x_mm": 40.385,
+          "y_mm": 33.07,
+          "uuid": "65043d2f-cece-4f45-84e9-64a282c0e0b9"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "PinHeader_1x02_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical)",
+      "items": [
+        {
+          "description": "Footprint J3",
+          "x_mm": 48.975,
+          "y_mm": 33.07,
+          "uuid": "3103721d-9056-412d-98c7-f0f369f0ee47"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x02')",
+      "items": [
+        {
+          "description": "Footprint J3",
+          "x_mm": 48.975,
+          "y_mm": 33.07,
+          "uuid": "3103721d-9056-412d-98c7-f0f369f0ee47"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)",
+      "items": [
+        {
+          "description": "Footprint Q1",
+          "x_mm": 49.855,
+          "y_mm": 65.084999,
+          "uuid": "882bcc84-762a-4cfc-a01c-775235a74315"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'NPN transistor, base/collector/emitter')",
+      "items": [
+        {
+          "description": "Footprint Q1",
+          "x_mm": 49.855,
+          "y_mm": 65.084999,
+          "uuid": "882bcc84-762a-4cfc-a01c-775235a74315"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint R1",
+          "x_mm": 62.305,
+          "y_mm": 41.895,
+          "uuid": "6f35946f-f25d-4e47-8ab9-7fc7c3e57943"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+      "items": [
+        {
+          "description": "Footprint R1",
+          "x_mm": 62.305,
+          "y_mm": 41.895,
+          "uuid": "6f35946f-f25d-4e47-8ab9-7fc7c3e57943"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint R2",
+          "x_mm": 31.505,
+          "y_mm": 57.605,
+          "uuid": "3391f661-768f-4086-a376-44582703328b"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+      "items": [
+        {
+          "description": "Footprint R2",
+          "x_mm": 31.505,
+          "y_mm": 57.605,
+          "uuid": "3391f661-768f-4086-a376-44582703328b"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint R3",
+          "x_mm": 39.515,
+          "y_mm": 57.605,
+          "uuid": "7f55d7e8-c86c-4fbf-bae6-c4d412056549"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+      "items": [
+        {
+          "description": "Footprint R3",
+          "x_mm": 39.515,
+          "y_mm": 57.605,
+          "uuid": "7f55d7e8-c86c-4fbf-bae6-c4d412056549"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint R4",
+          "x_mm": 47.525,
+          "y_mm": 57.605,
+          "uuid": "756bff6f-5587-4b56-983a-b1e9653d189c"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+      "items": [
+        {
+          "description": "Footprint R4",
+          "x_mm": 47.525,
+          "y_mm": 57.605,
+          "uuid": "756bff6f-5587-4b56-983a-b1e9653d189c"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)",
+      "items": [
+        {
+          "description": "Footprint R5",
+          "x_mm": 55.535,
+          "y_mm": 57.605,
+          "uuid": "3f80ff59-1432-49c7-9079-848909c3a3db"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+      "items": [
+        {
+          "description": "Footprint R5",
+          "x_mm": 55.535,
+          "y_mm": 57.605,
+          "uuid": "3f80ff59-1432-49c7-9079-848909c3a3db"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "SW_SPST_B3U-1000P doesn't match footprint given by symbol (Button_Switch_SMD:SW_SPST_B3U-1000P)",
+      "items": [
+        {
+          "description": "Footprint SW1",
+          "x_mm": 32.424999,
+          "y_mm": 65.035,
+          "uuid": "870f9821-a895-407f-b7cd-65f6c6b0a6ba"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Push button switch, generic, two pins')",
+      "items": [
+        {
+          "description": "Footprint SW1",
+          "x_mm": 32.424999,
+          "y_mm": 65.035,
+          "uuid": "870f9821-a895-407f-b7cd-65f6c6b0a6ba"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_mismatch",
+      "severity": "warning",
+      "description": "DIP-8_W7.62mm doesn't match footprint given by symbol (Package_DIP:DIP-8_W7.62mm)",
+      "items": [
+        {
+          "description": "Footprint U1",
+          "x_mm": 34.89,
+          "y_mm": 46.495,
+          "uuid": "c5d4279c-8cf9-4de4-af32-eb5510bd66c6"
+        }
+      ]
+    },
+    {
+      "type": "footprint_symbol_field_mismatch",
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: '20MHz, 8kB Flash, 512B SRAM, 512B EEPROM, debugWIRE, DIP-8')",
+      "items": [
+        {
+          "description": "Footprint U1",
+          "x_mm": 34.89,
+          "y_mm": 46.495,
+          "uuid": "c5d4279c-8cf9-4de4-af32-eb5510bd66c6"
+        }
+      ]
+    },
+    {
+      "type": "net_conflict",
+      "severity": "warning",
+      "description": "Pad net (unconnected-(U1-XTAL1/PB3-Pad2)) doesn't match net given by schematic (unconnected-(U1-XTAL1{slash}PB3-Pad2))",
+      "items": [
+        {
+          "description": "PTH pad 2 [unconnected-(U1-XTAL1/PB3-Pad2)] of U1",
+          "x_mm": 34.89,
+          "y_mm": 49.035,
+          "uuid": "c5b83638-1243-4692-9d3f-7a7f08e15c0c"
+        }
+      ]
+    },
+    {
+      "type": "net_conflict",
+      "severity": "warning",
+      "description": "Pad net (unconnected-(U1-AREF/PB0-Pad5)) doesn't match net given by schematic (unconnected-(U1-AREF{slash}PB0-Pad5))",
+      "items": [
+        {
+          "description": "PTH pad 5 [unconnected-(U1-AREF/PB0-Pad5)] of U1",
+          "x_mm": 42.51,
+          "y_mm": 54.115,
+          "uuid": "b3dcc780-d543-4eb0-a468-baf0d1485a0d"
+        }
+      ]
+    }
+  ],
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ]
+}

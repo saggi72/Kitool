@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "category": "CONNECTIVITY",
+  "finding_count": 8,
+  "findings": [
+    {
+      "finding_id": "PCB-CON-004-U1",
+      "rule_id": "CON-004",
+      "category": "CONNECTIVITY",
+      "severity": "WARNING",
+      "status": "NEEDS_REVIEW",
+      "description": "U1 has PCB pad nets not present in the schematic.",
+      "component": "U1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "rationale": "PCB and schematic net assignments differ.",
+      "recommended_action": "Re-sync the PCB from the schematic.",
+      "confidence": 0.8,
+      "verification_method": "RULE",
+      "provenance": "pcbnew+schematic"
+    },
+    {
+      "finding_id": "PCB-CON-005-+5V",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net +5V has 6 pads but no routing evidence.",
+      "component": "",
+      "net": "+5V",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "6 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-CON-005-/LED_A",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net /LED_A has 2 pads but no routing evidence.",
+      "component": "",
+      "net": "/LED_A",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "2 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-CON-005-/LED_CTRL",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net /LED_CTRL has 2 pads but no routing evidence.",
+      "component": "",
+      "net": "/LED_CTRL",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "2 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-CON-005-/NTC_TOP",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net /NTC_TOP has 5 pads but no routing evidence.",
+      "component": "",
+      "net": "/NTC_TOP",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "5 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-CON-005-/Q1_BASE",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net /Q1_BASE has 2 pads but no routing evidence.",
+      "component": "",
+      "net": "/Q1_BASE",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "2 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-CON-005-/RELAY_COIL",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net /RELAY_COIL has 3 pads but no routing evidence.",
+      "component": "",
+      "net": "/RELAY_COIL",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "3 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-CON-005-GND",
+      "rule_id": "CON-005",
+      "category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "status": "FAIL",
+      "description": "Net GND has 10 pads but no routing evidence.",
+      "component": "",
+      "net": "GND",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "10 pads",
+        "no track, via or zone on this net"
+      ],
+      "rationale": "No copper connects the pads of this net.",
+      "recommended_action": "Route the net or confirm it is intentionally unrouted.",
+      "confidence": 0.85,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    }
+  ]
+}

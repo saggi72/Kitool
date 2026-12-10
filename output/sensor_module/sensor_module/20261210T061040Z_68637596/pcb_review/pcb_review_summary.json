@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "overall_status": "FAIL",
+  "finding_count": 87,
+  "severity_counts": {
+    "WARNING": 38,
+    "ERROR": 35,
+    "INFO": 14
+  },
+  "status_counts": {
+    "NEEDS_REVIEW": 40,
+    "FAIL": 35,
+    "INFO": 4,
+    "NOT_VERIFIED": 8
+  },
+  "module_findings": {
+    "connectivity": 10,
+    "placement": 0,
+    "zone": 8,
+    "power": 1,
+    "thermal": 3,
+    "routing": 1,
+    "dfm": 0,
+    "signal": 2,
+    "track_sizing": 4,
+    "kicad_drc": 58
+  },
+  "drc_violations": 0,
+  "ai_status": "DISABLED"
+}

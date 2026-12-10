@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "category": "POWER",
+  "finding_count": 3,
+  "findings": [
+    {
+      "finding_id": "FND-PWR-001-J1",
+      "rule_id": "PWR-001",
+      "category": "POWER",
+      "title": "Input power has no fuse",
+      "description": "Input connector J1 on /VIN_5V has no fuse in the power path.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/VIN_5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a fuse sized for the maximum input current.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-002-J1",
+      "rule_id": "PWR-002",
+      "category": "POWER",
+      "title": "Input power has no TVS protection",
+      "description": "Input connector J1 has no TVS/ESD diode on the power net.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "J1"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "/VIN_5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.7,
+      "review_status": "OPEN",
+      "suggested_action": "Add a TVS diode across the input supply.",
+      "source": ""
+    },
+    {
+      "finding_id": "FND-PWR-010-+5V",
+      "rule_id": "PWR-010",
+      "category": "POWER",
+      "title": "Power domain has no identified source",
+      "description": "Power net +5V feeds D2, R1, R3 but no regulator output or connector was identified as its source.",
+      "severity": "MEDIUM",
+      "risk_level": "",
+      "related_components": [
+        "D2",
+        "R1",
+        "R3"
+      ],
+      "related_pins": [],
+      "related_nets": [
+        "+5V"
+      ],
+      "evidence_ids": [],
+      "datasheet_references": [],
+      "calculation": {},
+      "assumptions": [],
+      "confidence": 0.6,
+      "review_status": "OPEN",
+      "suggested_action": "Confirm the power source for this domain.",
+      "source": ""
+    }
+  ]
+}

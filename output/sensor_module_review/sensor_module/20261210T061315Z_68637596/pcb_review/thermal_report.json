@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "category": "THERMAL",
+  "finding_count": 5,
+  "findings": [
+    {
+      "finding_id": "PCB-THM-002-density",
+      "rule_id": "THM-002",
+      "category": "THERMAL",
+      "severity": "INFO",
+      "status": "INFO",
+      "description": "4 power components over 5165 mm2 (0.08 per 100 mm2).",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [
+        "4 power parts",
+        "5164.8 mm2"
+      ],
+      "rationale": "Geometric thermal density indicator.",
+      "recommended_action": "Confirm thermal performance with a simulation.",
+      "confidence": 0.5,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D2/Q1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D2 and Q1 are only 4.5 mm apart.",
+      "component": "D2",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 50.155315,
+        "y_mm": 61.805653
+      },
+      "evidence": [
+        "distance 4.47 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-003-D1/Q1",
+      "rule_id": "THM-003",
+      "category": "THERMAL",
+      "severity": "WARNING",
+      "status": "WARNING",
+      "description": "Power components D1 and Q1 are only 4.3 mm apart.",
+      "component": "D1",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {
+        "x_mm": 52.368583,
+        "y_mm": 66.439543
+      },
+      "evidence": [
+        "distance 4.27 mm"
+      ],
+      "rationale": "Two heat sources close together raise local temperature.",
+      "recommended_action": "Separate the power components or add copper.",
+      "confidence": 0.6,
+      "verification_method": "GEOMETRY",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-004-zones",
+      "rule_id": "THM-004",
+      "category": "THERMAL",
+      "severity": "INFO",
+      "status": "NEEDS_REVIEW",
+      "description": "No copper zones found; thermal spreading may be limited.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Copper zones spread heat across the board.",
+      "recommended_action": "Consider copper pours for thermal spreading.",
+      "confidence": 0.4,
+      "verification_method": "RULE",
+      "provenance": "pcbnew"
+    },
+    {
+      "finding_id": "PCB-THM-005-junction",
+      "rule_id": "THM-005",
+      "category": "THERMAL",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Junction temperature not verified: no thermal model.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "A thermal model and boundary conditions are required.",
+      "recommended_action": "Run a thermal simulation for junction temperature.",
+      "confidence": 0.0,
+      "verification_method": "RULE",
+      "provenance": "m13"
+    }
+  ]
+}

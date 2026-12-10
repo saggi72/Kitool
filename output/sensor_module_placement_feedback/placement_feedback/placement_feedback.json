@@ -1,0 +1,2787 @@
+{
+  "schema_version": 1,
+  "optimization_id": "M25-OPT-001",
+  "input_board": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\output\\sensor_module\\routed_board.kicad_pcb",
+  "input_findings": [
+    "PCB-CON-004-U1",
+    "PCB-CON-005-+5V",
+    "PCB-CON-005-/LED_A",
+    "PCB-CON-005-/LED_CTRL",
+    "PCB-CON-005-/NTC_TOP",
+    "PCB-CON-005-/Q1_BASE",
+    "PCB-CON-005-/RELAY_COIL",
+    "PCB-CON-005-GND",
+    "PCB-PLC-005-J2",
+    "PCB-PLC-005-U1",
+    "PCB-ZON-002-R2",
+    "PCB-ZON-002-R5",
+    "PCB-ZON-002-D1",
+    "PCB-ZON-002-R1",
+    "PCB-ZON-002-SW1",
+    "PCB-ZON-003-GRP-DECOUPLING-U1",
+    "PCB-PWR-006-current",
+    "PCB-THM-002-density",
+    "PCB-THM-003-D2/Q1",
+    "PCB-THM-003-D1/Q1",
+    "PCB-THM-004-zones",
+    "PCB-THM-005-junction",
+    "PCB-RTG-005-impedance",
+    "PCB-SIG-003-ground",
+    "PCB-SIG-004-crosstalk",
+    "PCB-TS-001-current",
+    "PCB-TS-003-voltage",
+    "PCB-TS-004-via",
+    "PCB-TS-005-length",
+    "PCB-DRC-silk_overlap-silk_overlap",
+    "PCB-DRC-silk_over_copper-silk_over_copper",
+    "PCB-DRC-silk_over_copper-silk_over_copper-2",
+    "PCB-DRC-unconnected-unconnected",
+    "PCB-DRC-unconnected-unconnected-2",
+    "PCB-DRC-unconnected-unconnected-3",
+    "PCB-DRC-unconnected-unconnected-4",
+    "PCB-DRC-unconnected-unconnected-5",
+    "PCB-DRC-unconnected-unconnected-6",
+    "PCB-DRC-unconnected-unconnected-7",
+    "PCB-DRC-unconnected-unconnected-8",
+    "PCB-DRC-unconnected-unconnected-9",
+    "PCB-DRC-unconnected-unconnected-10",
+    "PCB-DRC-unconnected-unconnected-11",
+    "PCB-DRC-unconnected-unconnected-12",
+    "PCB-DRC-unconnected-unconnected-13",
+    "PCB-DRC-unconnected-unconnected-14",
+    "PCB-DRC-unconnected-unconnected-15",
+    "PCB-DRC-unconnected-unconnected-16",
+    "PCB-DRC-unconnected-unconnected-17",
+    "PCB-DRC-unconnected-unconnected-18",
+    "PCB-DRC-unconnected-unconnected-19",
+    "PCB-DRC-unconnected-unconnected-20",
+    "PCB-DRC-unconnected-unconnected-21",
+    "PCB-DRC-unconnected-unconnected-22",
+    "PCB-DRC-unconnected-unconnected-23"
+  ],
+  "mode": "RECOMMEND_ONLY",
+  "execution_status": "COMPLETED",
+  "feedback_count": 55,
+  "feedbacks": [
+    {
+      "feedback_id": "FB-001",
+      "source_inspection_id": "PCB-CON-004-U1",
+      "affected_components": [
+        "U1"
+      ],
+      "failure_category": "CONNECTIVITY",
+      "severity": "WARNING",
+      "description": "U1 has PCB pad nets not present in the schematic.",
+      "evidence": [
+        "unconnected-(U1-AREF/PB0-Pad5)",
+        "unconnected-(U1-XTAL1/PB3-Pad2)"
+      ],
+      "confidence": 0.8,
+      "target_region": "",
+      "suggested_action": "Re-sync the PCB from the schematic.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-002",
+      "source_inspection_id": "PCB-CON-005-+5V",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net +5V has 6 pads but no routing evidence.",
+      "evidence": [
+        "6 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-003",
+      "source_inspection_id": "PCB-CON-005-/LED_A",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net /LED_A has 2 pads but no routing evidence.",
+      "evidence": [
+        "2 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-004",
+      "source_inspection_id": "PCB-CON-005-/LED_CTRL",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net /LED_CTRL has 2 pads but no routing evidence.",
+      "evidence": [
+        "2 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-005",
+      "source_inspection_id": "PCB-CON-005-/NTC_TOP",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net /NTC_TOP has 5 pads but no routing evidence.",
+      "evidence": [
+        "5 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-006",
+      "source_inspection_id": "PCB-CON-005-/Q1_BASE",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net /Q1_BASE has 2 pads but no routing evidence.",
+      "evidence": [
+        "2 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-007",
+      "source_inspection_id": "PCB-CON-005-/RELAY_COIL",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net /RELAY_COIL has 3 pads but no routing evidence.",
+      "evidence": [
+        "3 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-008",
+      "source_inspection_id": "PCB-CON-005-GND",
+      "affected_components": [],
+      "failure_category": "CONNECTIVITY",
+      "severity": "ERROR",
+      "description": "Net GND has 10 pads but no routing evidence.",
+      "evidence": [
+        "10 pads",
+        "no track, via or zone on this net"
+      ],
+      "confidence": 0.85,
+      "target_region": "",
+      "suggested_action": "Route the net or confirm it is intentionally unrouted.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-009",
+      "source_inspection_id": "PCB-PLC-005-J2",
+      "affected_components": [
+        "J2"
+      ],
+      "failure_category": "PLACEMENT",
+      "severity": "WARNING",
+      "description": "J2 is 0.17 mm from the board edge (required 0.50 mm).",
+      "evidence": [
+        "margin 0.173 mm",
+        "required 0.500 mm"
+      ],
+      "confidence": 0.8,
+      "target_region": "",
+      "suggested_action": "Move the footprint away from the edge.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-010",
+      "source_inspection_id": "PCB-PLC-005-U1",
+      "affected_components": [
+        "U1"
+      ],
+      "failure_category": "PLACEMENT",
+      "severity": "WARNING",
+      "description": "U1 is 0.40 mm from the board edge (required 0.50 mm).",
+      "evidence": [
+        "margin 0.398 mm",
+        "required 0.500 mm"
+      ],
+      "confidence": 0.8,
+      "target_region": "",
+      "suggested_action": "Move the footprint away from the edge.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-011",
+      "source_inspection_id": "PCB-ZON-002-R2",
+      "affected_components": [
+        "R2"
+      ],
+      "failure_category": "FUNCTIONAL_ZONE",
+      "severity": "WARNING",
+      "description": "R2 is not assigned to a functional zone.",
+      "evidence": [],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Assign the component to a functional zone.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-012",
+      "source_inspection_id": "PCB-ZON-002-R5",
+      "affected_components": [
+        "R5"
+      ],
+      "failure_category": "FUNCTIONAL_ZONE",
+      "severity": "WARNING",
+      "description": "R5 is not assigned to a functional zone.",
+      "evidence": [],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Assign the component to a functional zone.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-013",
+      "source_inspection_id": "PCB-ZON-002-D1",
+      "affected_components": [
+        "D1"
+      ],
+      "failure_category": "FUNCTIONAL_ZONE",
+      "severity": "WARNING",
+      "description": "D1 is not assigned to a functional zone.",
+      "evidence": [],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Assign the component to a functional zone.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-014",
+      "source_inspection_id": "PCB-ZON-002-R1",
+      "affected_components": [
+        "R1"
+      ],
+      "failure_category": "FUNCTIONAL_ZONE",
+      "severity": "WARNING",
+      "description": "R1 is not assigned to a functional zone.",
+      "evidence": [],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Assign the component to a functional zone.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-015",
+      "source_inspection_id": "PCB-ZON-002-SW1",
+      "affected_components": [
+        "SW1"
+      ],
+      "failure_category": "FUNCTIONAL_ZONE",
+      "severity": "WARNING",
+      "description": "SW1 is not assigned to a functional zone.",
+      "evidence": [],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Assign the component to a functional zone.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-016",
+      "source_inspection_id": "PCB-ZON-003-GRP-DECOUPLING-U1",
+      "affected_components": [],
+      "failure_category": "FUNCTIONAL_ZONE",
+      "severity": "WARNING",
+      "description": "Critical group GRP-DECOUPLING-U1 is spread over 31.1 mm.",
+      "evidence": [
+        "C1",
+        "U1"
+      ],
+      "confidence": 0.7,
+      "target_region": "",
+      "suggested_action": "Move the group members closer.",
+      "classification": "ACTIONABLE",
+      "status": "SUGGESTED"
+    },
+    {
+      "feedback_id": "FB-017",
+      "source_inspection_id": "PCB-PWR-006-current",
+      "affected_components": [],
+      "failure_category": "POWER_INTEGRITY",
+      "severity": "INFO",
+      "description": "Current capacity not verified: no net current data.",
+      "evidence": [],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Provide net currents to verify capacity.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-018",
+      "source_inspection_id": "PCB-THM-002-density",
+      "affected_components": [],
+      "failure_category": "THERMAL",
+      "severity": "INFO",
+      "description": "4 power components over 5165 mm2 (0.08 per 100 mm2).",
+      "evidence": [
+        "4 power parts",
+        "5164.8 mm2"
+      ],
+      "confidence": 0.5,
+      "target_region": "",
+      "suggested_action": "Confirm thermal performance with a simulation.",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-019",
+      "source_inspection_id": "PCB-THM-003-D2/Q1",
+      "affected_components": [
+        "D2"
+      ],
+      "failure_category": "THERMAL",
+      "severity": "WARNING",
+      "description": "Power components D2 and Q1 are only 4.5 mm apart.",
+      "evidence": [
+        "distance 4.47 mm"
+      ],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Separate the power components or add copper.",
+      "classification": "NOT_ACTIONABLE",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-020",
+      "source_inspection_id": "PCB-THM-003-D1/Q1",
+      "affected_components": [
+        "D1"
+      ],
+      "failure_category": "THERMAL",
+      "severity": "WARNING",
+      "description": "Power components D1 and Q1 are only 4.3 mm apart.",
+      "evidence": [
+        "distance 4.27 mm"
+      ],
+      "confidence": 0.6,
+      "target_region": "",
+      "suggested_action": "Separate the power components or add copper.",
+      "classification": "NOT_ACTIONABLE",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-021",
+      "source_inspection_id": "PCB-THM-004-zones",
+      "affected_components": [],
+      "failure_category": "THERMAL",
+      "severity": "INFO",
+      "description": "No copper zones found; thermal spreading may be limited.",
+      "evidence": [],
+      "confidence": 0.4,
+      "target_region": "",
+      "suggested_action": "Consider copper pours for thermal spreading.",
+      "classification": "NOT_ACTIONABLE",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-022",
+      "source_inspection_id": "PCB-THM-005-junction",
+      "affected_components": [],
+      "failure_category": "THERMAL",
+      "severity": "INFO",
+      "description": "Junction temperature not verified: no thermal model.",
+      "evidence": [],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Run a thermal simulation for junction temperature.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-023",
+      "source_inspection_id": "PCB-RTG-005-impedance",
+      "affected_components": [],
+      "failure_category": "ROUTING",
+      "severity": "INFO",
+      "description": "Impedance not verified: no PCB stackup provided.",
+      "evidence": [],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Provide the stackup to verify impedance.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-024",
+      "source_inspection_id": "PCB-SIG-003-ground",
+      "affected_components": [],
+      "failure_category": "SIGNAL_INTEGRITY",
+      "severity": "INFO",
+      "description": "No filled ground zone found; return path may be weak.",
+      "evidence": [],
+      "confidence": 0.4,
+      "target_region": "",
+      "suggested_action": "Consider a ground pour on a signal layer.",
+      "classification": "NOT_ACTIONABLE",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-025",
+      "source_inspection_id": "PCB-SIG-004-crosstalk",
+      "affected_components": [],
+      "failure_category": "SIGNAL_INTEGRITY",
+      "severity": "INFO",
+      "description": "Crosstalk not verified: requires field simulation.",
+      "evidence": [],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Run an SI simulation for crosstalk.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-026",
+      "source_inspection_id": "PCB-TS-001-current",
+      "affected_components": [],
+      "failure_category": "TRACK_SIZING",
+      "severity": "INFO",
+      "description": "No net current data: track current capacity not verified.",
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Widen the track or reduce the current.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-027",
+      "source_inspection_id": "PCB-TS-003-voltage",
+      "affected_components": [],
+      "failure_category": "TRACK_SIZING",
+      "severity": "INFO",
+      "description": "No net voltage data: voltage spacing not verified.",
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Increase the clearance or reduce the voltage.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-028",
+      "source_inspection_id": "PCB-TS-004-via",
+      "affected_components": [],
+      "failure_category": "TRACK_SIZING",
+      "severity": "INFO",
+      "description": "No manufacturer minimum via drill: via drill not verified.",
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Use a larger via drill.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-029",
+      "source_inspection_id": "PCB-TS-005-length",
+      "affected_components": [],
+      "failure_category": "TRACK_SIZING",
+      "severity": "INFO",
+      "description": "No matched-length nets: length matching not verified.",
+      "evidence": [
+        "copper thickness: not available"
+      ],
+      "confidence": 0.0,
+      "target_region": "",
+      "suggested_action": "Match the net length to its group.",
+      "classification": "MANUAL_REVIEW",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-030",
+      "source_inspection_id": "PCB-DRC-silk_overlap-silk_overlap",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "WARNING",
+      "description": "Silkscreen clearance",
+      "evidence": [
+        "Segment of D2 on F.Silkscreen",
+        "Reference field of Q1"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-031",
+      "source_inspection_id": "PCB-DRC-silk_over_copper-silk_over_copper",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "WARNING",
+      "description": "Silkscreen clipped by solder mask",
+      "evidence": [
+        "Reference field of R3",
+        "Pad 2 [GND] of C2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-032",
+      "source_inspection_id": "PCB-DRC-silk_over_copper-silk_over_copper-2",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "WARNING",
+      "description": "Silkscreen clipped by solder mask",
+      "evidence": [
+        "Reference field of R3",
+        "Pad 2 [GND] of R4 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-033",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+        "Pad 1 [/NTC_TOP] of C2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-034",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-2",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/NTC_TOP] of R4 on F.Cu",
+        "PTH pad 1 [/NTC_TOP] of J2"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-035",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-3",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/NTC_TOP] of C2 on F.Cu",
+        "Pad 1 [/NTC_TOP] of R3 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-036",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-4",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/NTC_TOP] of R3 on F.Cu",
+        "PTH pad 3 [/NTC_TOP] of U1"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-037",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-5",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "PTH pad 2 [GND] of J3",
+        "PTH pad 2 [GND] of J1"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-038",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-6",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "PTH pad 2 [GND] of J1",
+        "PTH pad 2 [GND] of J2"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-039",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-7",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "PTH pad 2 [GND] of J2",
+        "Pad 1 [GND] of D1 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-040",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-8",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [GND] of D1 on F.Cu",
+        "Pad 3 [GND] of Q1 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-041",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-9",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [GND] of SW1 on F.Cu",
+        "Pad 2 [GND] of R4 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-042",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-10",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [GND] of R4 on F.Cu",
+        "Pad 2 [GND] of C2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-043",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-11",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [GND] of R4 on F.Cu",
+        "Pad 3 [GND] of Q1 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-044",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-12",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [GND] of C1 on F.Cu",
+        "Pad 2 [GND] of C2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-045",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-13",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [GND] of C1 on F.Cu",
+        "PTH pad 4 [GND] of U1"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-046",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-14",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "PTH pad 1 [/RELAY_COIL] of J3",
+        "Pad 1 [/RELAY_COIL] of D2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-047",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-15",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/RELAY_COIL] of D2 on F.Cu",
+        "Pad 2 [/RELAY_COIL] of Q1 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-048",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-16",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "PTH pad 1 [+5V] of J1",
+        "Pad 2 [+5V] of D2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-049",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-17",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [+5V] of D2 on F.Cu",
+        "Pad 2 [+5V] of R3 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-050",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-18",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [+5V] of R3 on F.Cu",
+        "Pad 1 [+5V] of C1 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-051",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-19",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [+5V] of R1 on F.Cu",
+        "Pad 2 [+5V] of R3 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-052",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-20",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "PTH pad 8 [+5V] of U1",
+        "Pad 1 [+5V] of R1 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-053",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-21",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/LED_CTRL] of R2 on F.Cu",
+        "PTH pad 6 [/LED_CTRL] of U1"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-054",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-22",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 2 [/LED_A] of D1 on F.Cu",
+        "Pad 2 [/LED_A] of R2 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    },
+    {
+      "feedback_id": "FB-055",
+      "source_inspection_id": "PCB-DRC-unconnected-unconnected-23",
+      "affected_components": [],
+      "failure_category": "KICAD_DRC",
+      "severity": "ERROR",
+      "description": "Missing connection between items",
+      "evidence": [
+        "Pad 1 [/Q1_BASE] of Q1 on F.Cu",
+        "Pad 2 [/Q1_BASE] of R5 on F.Cu"
+      ],
+      "confidence": 1.0,
+      "target_region": "",
+      "suggested_action": "",
+      "classification": "INFORMATIONAL",
+      "status": "REPORTED"
+    }
+  ],
+  "generated_count": 51,
+  "generated_candidates": [
+    {
+      "candidate_id": "CAND-0001",
+      "component_reference": "U1",
+      "kind": "GROUP_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 121.1879,
+      "candidate_y_mm": 34.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-001"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.6218563615796415,
+        "congestion": 0.0
+      },
+      "total_score": 0.6219,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "component_reference": "U1",
+      "kind": "GROUP_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 117.1879,
+      "candidate_y_mm": 34.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-001"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.37950428124265784,
+        "congestion": 0.0
+      },
+      "total_score": 0.3795,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0003",
+      "component_reference": "U1",
+      "kind": "GROUP_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 119.1879,
+      "candidate_y_mm": 36.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-001"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4482701805743949,
+        "congestion": 0.0
+      },
+      "total_score": 0.4483,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "component_reference": "U1",
+      "kind": "GROUP_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 121.1879,
+      "candidate_y_mm": 36.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-001"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5715476892176491,
+        "congestion": 0.0
+      },
+      "total_score": 0.5715,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "component_reference": "U1",
+      "kind": "GROUP_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 117.1879,
+      "candidate_y_mm": 36.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-001"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.3263173884830195,
+        "congestion": 0.0
+      },
+      "total_score": 0.3263,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 46.7108,
+      "candidate_y_mm": 67.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.44165809428303276,
+        "congestion": 0.3
+      },
+      "total_score": 0.5917,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 42.7108,
+      "candidate_y_mm": 67.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5596604904409105,
+        "congestion": 0.2
+      },
+      "total_score": 0.6597,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0010",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 44.7108,
+      "candidate_y_mm": 65.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4688923956851025,
+        "congestion": 0.2
+      },
+      "total_score": 0.5689,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0014",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 42.7108,
+      "candidate_y_mm": 65.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5288779304583323,
+        "congestion": 0.2
+      },
+      "total_score": 0.6289,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0015",
+      "component_reference": "J2",
+      "kind": "ROTATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 44.7108,
+      "candidate_y_mm": 67.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 0.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5,
+        "congestion": 0.2
+      },
+      "total_score": 0.6,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0016",
+      "component_reference": "J2",
+      "kind": "ROTATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 44.7108,
+      "candidate_y_mm": 67.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 0.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5,
+        "congestion": 0.2
+      },
+      "total_score": 0.6,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0017",
+      "component_reference": "J2",
+      "kind": "ROTATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 44.7108,
+      "candidate_y_mm": 67.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 270.0,
+      "delta_mm": 0.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5,
+        "congestion": 0.2
+      },
+      "total_score": 0.6,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0026",
+      "component_reference": "U1",
+      "kind": "ROTATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 119.1879,
+      "candidate_y_mm": 34.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 270.0,
+      "delta_mm": 0.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-010"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5,
+        "congestion": 0.0
+      },
+      "total_score": 0.5,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0027",
+      "component_reference": "U1",
+      "kind": "ROTATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 119.1879,
+      "candidate_y_mm": 34.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 0.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-010"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5,
+        "congestion": 0.0
+      },
+      "total_score": 0.5,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0028",
+      "component_reference": "U1",
+      "kind": "ROTATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 119.1879,
+      "candidate_y_mm": 34.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 0.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-010"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5,
+        "congestion": 0.0
+      },
+      "total_score": 0.5,
+      "confidence": 0.8,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0029",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 73.3927,
+      "candidate_y_mm": 43.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 1.0,
+        "routing": 0.4968089171751616,
+        "congestion": 0.1
+      },
+      "total_score": 1.5468,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0030",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 69.3927,
+      "candidate_y_mm": 43.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 0.9448246064013975,
+        "routing": 0.5036029154636709,
+        "congestion": 0.1
+      },
+      "total_score": 1.4984,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0031",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 71.3927,
+      "candidate_y_mm": 45.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 0.9362271087101559,
+        "routing": 0.49458323535154297,
+        "congestion": 0.1
+      },
+      "total_score": 1.4808,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0032",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 71.3927,
+      "candidate_y_mm": 41.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 1.0,
+        "routing": 0.5060926796716632,
+        "congestion": 0.1
+      },
+      "total_score": 1.5561,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0033",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 73.3927,
+      "candidate_y_mm": 45.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 0.9826072976046943,
+        "routing": 0.49181708962622994,
+        "congestion": 0.1
+      },
+      "total_score": 1.5244,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0034",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 69.3927,
+      "candidate_y_mm": 45.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 0.8924204086362237,
+        "routing": 0.4977567961615695,
+        "congestion": 0.0
+      },
+      "total_score": 1.3902,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0035",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 73.3927,
+      "candidate_y_mm": 41.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 1.0,
+        "routing": 0.5025117104380733,
+        "congestion": 0.1
+      },
+      "total_score": 1.5525,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0036",
+      "component_reference": "R2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 71.3927,
+      "original_y_mm": 43.7767,
+      "candidate_x_mm": 69.3927,
+      "candidate_y_mm": 41.7767,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R2"
+      ],
+      "triggering_findings": [
+        "FB-011"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "grouping": 0.9989303163191894,
+        "routing": 0.5100858829333822,
+        "congestion": 0.1
+      },
+      "total_score": 1.559,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0037",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 80.6435,
+      "candidate_y_mm": 60.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5016186410699378,
+        "congestion": 0.3
+      },
+      "total_score": 0.6516,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0038",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 76.6435,
+      "candidate_y_mm": 60.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4985093898862154,
+        "congestion": 0.3
+      },
+      "total_score": 0.6485,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0039",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 78.6435,
+      "candidate_y_mm": 62.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5050909496442562,
+        "congestion": 0.3
+      },
+      "total_score": 0.6551,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0040",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 78.6435,
+      "candidate_y_mm": 58.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4960205444611048,
+        "congestion": 0.3
+      },
+      "total_score": 0.646,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0041",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 80.6435,
+      "candidate_y_mm": 62.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5069395473745676,
+        "congestion": 0.3
+      },
+      "total_score": 0.6569,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0042",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 76.6435,
+      "candidate_y_mm": 62.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5033740413306359,
+        "congestion": 0.3
+      },
+      "total_score": 0.6534,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0044",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 76.6435,
+      "candidate_y_mm": 58.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4948258556593357,
+        "congestion": 0.3
+      },
+      "total_score": 0.6448,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0045",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 54.3686,
+      "candidate_y_mm": 66.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.47395924865291844,
+        "congestion": 0.3
+      },
+      "total_score": 0.624,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0046",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 50.3686,
+      "candidate_y_mm": 66.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5307421530406827,
+        "congestion": 0.3
+      },
+      "total_score": 0.6807,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0047",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 52.3686,
+      "candidate_y_mm": 68.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5445543840215262,
+        "congestion": 0.3
+      },
+      "total_score": 0.6946,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0049",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 54.3686,
+      "candidate_y_mm": 68.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5200197489640945,
+        "congestion": 0.3
+      },
+      "total_score": 0.67,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0050",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 50.3686,
+      "candidate_y_mm": 68.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5732425223853471,
+        "congestion": 0.3
+      },
+      "total_score": 0.7232,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0053",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 87.0659,
+      "candidate_y_mm": 32.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.509434946737259,
+        "congestion": 0.0
+      },
+      "total_score": 0.5094,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0054",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 83.0659,
+      "candidate_y_mm": 32.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4925451108602239,
+        "congestion": 0.1
+      },
+      "total_score": 0.5425,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0055",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 85.0659,
+      "candidate_y_mm": 34.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.46679907885453714,
+        "congestion": 0.1
+      },
+      "total_score": 0.5168,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0056",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 85.0659,
+      "candidate_y_mm": 30.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5359273739931032,
+        "congestion": 0.0
+      },
+      "total_score": 0.5359,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0057",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 87.0659,
+      "candidate_y_mm": 34.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.47716586601882627,
+        "congestion": 0.0
+      },
+      "total_score": 0.4772,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0058",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 83.0659,
+      "candidate_y_mm": 34.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.45815244102892366,
+        "congestion": 0.1
+      },
+      "total_score": 0.5082,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0059",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 87.0659,
+      "candidate_y_mm": 30.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5443973131153049,
+        "congestion": 0.0
+      },
+      "total_score": 0.5444,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0060",
+      "component_reference": "R1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 85.0659,
+      "original_y_mm": 32.5535,
+      "candidate_x_mm": 83.0659,
+      "candidate_y_mm": 30.5535,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R1"
+      ],
+      "triggering_findings": [
+        "FB-014"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5295970771678147,
+        "congestion": 0.1
+      },
+      "total_score": 0.5796,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0061",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 79.1689,
+      "candidate_y_mm": 37.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5103649475167871,
+        "congestion": 0.2
+      },
+      "total_score": 0.6104,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0062",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 75.1689,
+      "candidate_y_mm": 37.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.493222931670183,
+        "congestion": 0.1
+      },
+      "total_score": 0.5432,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0063",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 77.1689,
+      "candidate_y_mm": 39.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.45520644999606363,
+        "congestion": 0.1
+      },
+      "total_score": 0.5052,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0064",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 77.1689,
+      "candidate_y_mm": 35.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5485354075577965,
+        "congestion": 0.2
+      },
+      "total_score": 0.6485,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0065",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 79.1689,
+      "candidate_y_mm": 39.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.4670281255295467,
+        "congestion": 0.2
+      },
+      "total_score": 0.567,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0066",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 75.1689,
+      "candidate_y_mm": 39.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.44728056282765494,
+        "congestion": 0.1
+      },
+      "total_score": 0.4973,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0067",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 79.1689,
+      "candidate_y_mm": 35.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.5573576542597319,
+        "congestion": 0.1
+      },
+      "total_score": 0.6074,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0068",
+      "component_reference": "SW1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 77.1689,
+      "original_y_mm": 37.9473,
+      "candidate_x_mm": 75.1689,
+      "candidate_y_mm": 35.9473,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "SW1"
+      ],
+      "triggering_findings": [
+        "FB-015"
+      ],
+      "constraint_results": [],
+      "objective_scores": {
+        "routing": 0.542898051219299,
+        "congestion": 0.1
+      },
+      "total_score": 0.5929,
+      "confidence": 0.6,
+      "status": "VALID",
+      "rejection_reason": ""
+    }
+  ],
+  "rejected_count": 11,
+  "rejected_candidates": [
+    {
+      "candidate_id": "CAND-0004",
+      "component_reference": "U1",
+      "kind": "GROUP_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 119.1879,
+      "candidate_y_mm": 32.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-001"
+      ],
+      "constraint_results": [
+        {
+          "kind": "BOARD_BOUNDARY",
+          "message": "The footprint leaves the board outline."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "The footprint leaves the board outline."
+    },
+    {
+      "candidate_id": "CAND-0009",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 44.7108,
+      "candidate_y_mm": 69.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [
+        {
+          "kind": "BOARD_BOUNDARY",
+          "message": "The footprint leaves the board outline."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "The footprint leaves the board outline."
+    },
+    {
+      "candidate_id": "CAND-0011",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 46.7108,
+      "candidate_y_mm": 69.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [
+        {
+          "kind": "BOARD_BOUNDARY",
+          "message": "The footprint leaves the board outline."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "The footprint leaves the board outline."
+    },
+    {
+      "candidate_id": "CAND-0012",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 42.7108,
+      "candidate_y_mm": 69.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [
+        {
+          "kind": "BOARD_BOUNDARY",
+          "message": "The footprint leaves the board outline."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "The footprint leaves the board outline."
+    },
+    {
+      "candidate_id": "CAND-0013",
+      "component_reference": "J2",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 44.7108,
+      "original_y_mm": 67.3215,
+      "candidate_x_mm": 46.7108,
+      "candidate_y_mm": 65.3215,
+      "original_rotation": 0.0,
+      "candidate_rotation": 0.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "J2"
+      ],
+      "triggering_findings": [
+        "FB-009"
+      ],
+      "constraint_results": [
+        {
+          "kind": "COLLISION",
+          "message": "Courtyard collides with D2."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "Courtyard collides with D2."
+    },
+    {
+      "candidate_id": "CAND-0024",
+      "component_reference": "U1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 121.1879,
+      "candidate_y_mm": 32.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-010"
+      ],
+      "constraint_results": [
+        {
+          "kind": "BOARD_BOUNDARY",
+          "message": "The footprint leaves the board outline."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "The footprint leaves the board outline."
+    },
+    {
+      "candidate_id": "CAND-0025",
+      "component_reference": "U1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 119.1879,
+      "original_y_mm": 34.5334,
+      "candidate_x_mm": 117.1879,
+      "candidate_y_mm": 32.5334,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "U1"
+      ],
+      "triggering_findings": [
+        "FB-010"
+      ],
+      "constraint_results": [
+        {
+          "kind": "BOARD_BOUNDARY",
+          "message": "The footprint leaves the board outline."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.8,
+      "status": "REJECTED",
+      "rejection_reason": "The footprint leaves the board outline."
+    },
+    {
+      "candidate_id": "CAND-0043",
+      "component_reference": "R5",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 78.6435,
+      "original_y_mm": 60.6302,
+      "candidate_x_mm": 80.6435,
+      "candidate_y_mm": 58.6302,
+      "original_rotation": 90.0,
+      "candidate_rotation": 90.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "R5"
+      ],
+      "triggering_findings": [
+        "FB-012"
+      ],
+      "constraint_results": [
+        {
+          "kind": "COLLISION",
+          "message": "Courtyard collides with R4."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.6,
+      "status": "REJECTED",
+      "rejection_reason": "Courtyard collides with R4."
+    },
+    {
+      "candidate_id": "CAND-0048",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 52.3686,
+      "candidate_y_mm": 64.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.0,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [
+        {
+          "kind": "COLLISION",
+          "message": "Courtyard collides with D2."
+        },
+        {
+          "kind": "COLLISION",
+          "message": "Courtyard collides with Q1."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.6,
+      "status": "REJECTED",
+      "rejection_reason": "Courtyard collides with D2.; Courtyard collides with Q1."
+    },
+    {
+      "candidate_id": "CAND-0051",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 54.3686,
+      "candidate_y_mm": 64.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [
+        {
+          "kind": "COLLISION",
+          "message": "Courtyard collides with Q1."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.6,
+      "status": "REJECTED",
+      "rejection_reason": "Courtyard collides with Q1."
+    },
+    {
+      "candidate_id": "CAND-0052",
+      "component_reference": "D1",
+      "kind": "LOCAL_TRANSLATION",
+      "original_x_mm": 52.3686,
+      "original_y_mm": 66.4395,
+      "candidate_x_mm": 50.3686,
+      "candidate_y_mm": 64.4395,
+      "original_rotation": 180.0,
+      "candidate_rotation": 180.0,
+      "delta_mm": 2.8284,
+      "affected_components": [
+        "D1"
+      ],
+      "triggering_findings": [
+        "FB-013"
+      ],
+      "constraint_results": [
+        {
+          "kind": "COLLISION",
+          "message": "Courtyard collides with D2."
+        }
+      ],
+      "objective_scores": {},
+      "total_score": 0.0,
+      "confidence": 0.6,
+      "status": "REJECTED",
+      "rejection_reason": "Courtyard collides with D2."
+    }
+  ],
+  "selected_candidate": {
+    "candidate_id": "CAND-0006",
+    "component_reference": "U1",
+    "kind": "GROUP_TRANSLATION",
+    "original_x_mm": 119.1879,
+    "original_y_mm": 34.5334,
+    "candidate_x_mm": 117.1879,
+    "candidate_y_mm": 36.5334,
+    "original_rotation": 180.0,
+    "candidate_rotation": 180.0,
+    "delta_mm": 2.8284,
+    "affected_components": [
+      "U1"
+    ],
+    "triggering_findings": [
+      "FB-001"
+    ],
+    "constraint_results": [],
+    "objective_scores": {
+      "routing": 0.3263173884830195,
+      "congestion": 0.0
+    },
+    "total_score": 0.3263,
+    "confidence": 0.8,
+    "status": "VALID",
+    "rejection_reason": ""
+  },
+  "pareto_front": [
+    "CAND-0006"
+  ],
+  "changeset": {
+    "schema_version": 1,
+    "changeset_id": "M25-CS-001",
+    "source_board_hash": "c7eb808a9c5d00dd5b3bc32bd63e6677ea58937924f98e42a7fc930f5a81af4c",
+    "candidate_board_hash": "",
+    "change_count": 1,
+    "changes": [
+      {
+        "reference": "U1",
+        "from_x_mm": 119.1879,
+        "from_y_mm": 34.533445,
+        "to_x_mm": 117.1879,
+        "to_y_mm": 36.533445,
+        "from_rotation": 180.0,
+        "to_rotation": 180.0,
+        "candidate_id": "CAND-0006"
+      }
+    ],
+    "validation_results": [
+      {
+        "candidate_id": "CAND-0006",
+        "valid": true,
+        "violations": []
+      }
+    ],
+    "rollback_reference": "C:\\Users\\sangnm5\\PycharmProjects\\phase1_circuit_intelligence\\output\\sensor_module\\routed_board.kicad_pcb",
+    "creation_timestamp": "2026-12-10T06:14:23.586880+00:00",
+    "status": "SUGGESTED"
+  },
+  "baseline_metrics": {
+    "component_count": 15,
+    "group_count": 3,
+    "group_dispersion_mm": {
+      "C2": 18.211,
+      "D2": 29.221,
+      "R2": 14.795
+    },
+    "mean_dispersion_mm": 20.742
+  },
+  "optimized_metrics": {
+    "component_count": 15,
+    "group_count": 3,
+    "group_dispersion_mm": {
+      "C2": 17.491,
+      "D2": 29.221,
+      "R2": 14.795
+    },
+    "mean_dispersion_mm": 20.502
+  },
+  "improvement_summary": {
+    "mean_dispersion_before_mm": 20.742,
+    "mean_dispersion_after_mm": 20.502,
+    "dispersion_change_mm": 0.24,
+    "dispersion_change_ratio": 0.0116,
+    "improved": true
+  },
+  "unresolved_findings": [],
+  "elapsed_s": 0.006,
+  "stopping_reason": "A measurable improvement was found.",
+  "board": "sensor_module"
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "group_count": 7,
+  "groups": [
+    {
+      "group_id": "CONNECTOR_GROUP",
+      "members": [
+        "J3"
+      ],
+      "anchor": "J3",
+      "critical_components": [
+        "J3"
+      ],
+      "critical_nets": [],
+      "mobility": "RIGID",
+      "priority": 1,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "J3: circuit role CONNECTOR"
+      ],
+      "provenance": "m14.3"
+    },
+    {
+      "group_id": "POWER_INPUT_GROUP",
+      "members": [
+        "J1"
+      ],
+      "anchor": "J1",
+      "critical_components": [
+        "J1"
+      ],
+      "critical_nets": [],
+      "mobility": "RIGID",
+      "priority": 2,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "J1: circuit role POWER_INPUT"
+      ],
+      "provenance": "m14.3"
+    },
+    {
+      "group_id": "MCU_CORE_GROUP",
+      "members": [
+        "U1"
+      ],
+      "anchor": "U1",
+      "critical_components": [
+        "U1"
+      ],
+      "critical_nets": [],
+      "mobility": "SEMI_RIGID",
+      "priority": 5,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "U1: circuit role MCU"
+      ],
+      "provenance": "m14.3"
+    },
+    {
+      "group_id": "ACTUATOR_GROUP",
+      "members": [
+        "D1",
+        "D2",
+        "Q1"
+      ],
+      "anchor": "Q1",
+      "critical_components": [
+        "Q1"
+      ],
+      "critical_nets": [
+        "/RELAY_COIL",
+        "GND"
+      ],
+      "mobility": "SEMI_RIGID",
+      "priority": 9,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "D1: relay or LED load",
+        "D2: circuit role ACTUATOR_DRIVER",
+        "Q1: circuit role ACTUATOR_DRIVER"
+      ],
+      "provenance": "m14.3"
+    },
+    {
+      "group_id": "ANALOG_SIGNAL_CHAIN",
+      "members": [
+        "C2",
+        "R3",
+        "R4"
+      ],
+      "anchor": "C2",
+      "critical_components": [
+        "C2"
+      ],
+      "critical_nets": [
+        "/NTC_TOP",
+        "GND"
+      ],
+      "mobility": "SEMI_RIGID",
+      "priority": 11,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "C2: circuit role SIGNAL_CONDITIONING",
+        "R3: circuit role SIGNAL_CONDITIONING",
+        "R4: circuit role SIGNAL_CONDITIONING"
+      ],
+      "provenance": "m14.3"
+    },
+    {
+      "group_id": "SENSOR_INTERFACE_GROUP",
+      "members": [
+        "J2"
+      ],
+      "anchor": "J2",
+      "critical_components": [
+        "J2"
+      ],
+      "critical_nets": [],
+      "mobility": "SEMI_RIGID",
+      "priority": 12,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "J2: circuit role SENSOR"
+      ],
+      "provenance": "m14.3"
+    },
+    {
+      "group_id": "POWER_DISTRIBUTION_GROUP",
+      "members": [
+        "C1"
+      ],
+      "anchor": "C1",
+      "critical_components": [
+        "C1"
+      ],
+      "critical_nets": [],
+      "mobility": "FLEXIBLE",
+      "priority": 14,
+      "preferred_orientation": null,
+      "confidence": 0.8,
+      "evidence": [
+        "C1: circuit role POWER_DISTRIBUTION"
+      ],
+      "provenance": "m14.3"
+    }
+  ]
+}

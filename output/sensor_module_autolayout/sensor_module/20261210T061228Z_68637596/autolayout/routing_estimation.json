@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "estimated": true,
+  "total_cost": 4932.453,
+  "congestion": 0.471,
+  "net_count": 9,
+  "warnings": [],
+  "nets": [
+    {
+      "net": "+5V",
+      "net_class": "POWER",
+      "manhattan_mm": 894.797,
+      "weighted_cost": 1789.594,
+      "pin_count": 6
+    },
+    {
+      "net": "/LED_A",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 41.687,
+      "weighted_cost": 41.687,
+      "pin_count": 2
+    },
+    {
+      "net": "/LED_CTRL",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 57.038,
+      "weighted_cost": 57.038,
+      "pin_count": 2
+    },
+    {
+      "net": "/NTC_TOP",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 439.744,
+      "weighted_cost": 439.744,
+      "pin_count": 5
+    },
+    {
+      "net": "/Q1_BASE",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 26.248,
+      "weighted_cost": 26.248,
+      "pin_count": 2
+    },
+    {
+      "net": "/RELAY_COIL",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 85.775,
+      "weighted_cost": 85.775,
+      "pin_count": 3
+    },
+    {
+      "net": "/RELAY_CTRL",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 66.641,
+      "weighted_cost": 66.641,
+      "pin_count": 2
+    },
+    {
+      "net": "/RESET",
+      "net_class": "GENERAL_DIGITAL",
+      "manhattan_mm": 94.826,
+      "weighted_cost": 94.826,
+      "pin_count": 3
+    },
+    {
+      "net": "GND",
+      "net_class": "GROUND",
+      "manhattan_mm": 2330.899,
+      "weighted_cost": 2330.899,
+      "pin_count": 10
+    }
+  ]
+}

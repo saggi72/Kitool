@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "category": "POWER_INTEGRITY",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "PCB-PWR-006-current",
+      "rule_id": "PWR-006",
+      "category": "POWER_INTEGRITY",
+      "severity": "INFO",
+      "status": "NOT_VERIFIED",
+      "description": "Current capacity not verified: no net current data.",
+      "component": "",
+      "net": "",
+      "footprint": "",
+      "layer": "",
+      "coordinates": {},
+      "evidence": [],
+      "rationale": "Current values were not provided.",
+      "recommended_action": "Provide net currents to verify capacity.",
+      "confidence": 0.0,
+      "verification_method": "CALCULATION",
+      "provenance": "m13"
+    }
+  ]
+}
