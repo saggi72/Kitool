@@ -195,8 +195,14 @@ def score_candidate(
     target_region: str = "",
     reference_positions: dict[str, tuple[float, float]] | None = None,
     config: OptimizationConfig | None = None,
+    visual_costs: dict[str, float] | None = None,
 ) -> ScoredCandidate:
-    """Score one candidate with every objective that has data."""
+    """Score one candidate with every objective that has data.
+
+    ``visual_costs`` maps a candidate id to the OpenCV visual cost. When
+    it is given, the visual objective comes from the OpenCV analysis;
+    otherwise it falls back to the reference layout deviation.
+    """
     config = config or OptimizationConfig()
     objectives: dict = {}
 
@@ -212,7 +218,10 @@ def score_candidate(
     region = _region_cost(candidate, region_centres or {}, target_region)
     if region is not None:
         objectives["region"] = region
-    visual = _visual_cost(candidate, reference_positions or {})
+    if visual_costs is not None:
+        visual = visual_costs.get(candidate.candidate_id)
+    else:
+        visual = _visual_cost(candidate, reference_positions or {})
     if visual is not None:
         objectives["visual"] = visual
 
@@ -257,11 +266,13 @@ def rank_candidates(
     target_regions: dict[str, str] | None = None,
     reference_positions: dict[str, tuple[float, float]] | None = None,
     config: OptimizationConfig | None = None,
+    visual_costs: dict[str, float] | None = None,
 ) -> RankingResult:
     """Score and rank the valid candidates.
 
     Invalid candidates never enter the ranking. The best candidate is the
     lowest total score; the Pareto front keeps the non-dominated ones.
+    ``visual_costs`` feeds the OpenCV visual objective when available.
     """
     config = config or OptimizationConfig()
     result = RankingResult()
@@ -279,6 +290,7 @@ def rank_candidates(
             target_region=target_regions.get(candidate.candidate_id, ""),
             reference_positions=reference_positions,
             config=config,
+            visual_costs=visual_costs,
         ))
         if len(scored) >= config.max_candidates:
             break

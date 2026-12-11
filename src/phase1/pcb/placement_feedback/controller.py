@@ -58,6 +58,9 @@ class ControllerConfig:
     max_changes_per_iteration: int = 5
     max_total_movements: int = 20
     min_improvement: float = 0.01
+    # OpenCV visual objective: analyse candidate layouts when available.
+    use_visual_analysis: bool = True
+    max_visual_candidates: int = 20
     generation: GenerationConfig = field(default_factory=GenerationConfig)
     validation: ValidationConfig = field(default_factory=ValidationConfig)
     optimization: OptimizationConfig = field(
@@ -268,12 +271,24 @@ def run_placement_feedback(
         )
         for c in valid
     }
+    # OpenCV visual objective: analyse each candidate layout. The visual
+    # analysis is optional; when it is not verified the objective is
+    # excluded from the ranking instead of being scored blindly.
+    visual_costs: dict[str, float] = {}
+    if config.use_visual_analysis:
+        from .visual_eval import visual_objective
+
+        for candidate in valid[:config.max_visual_candidates]:
+            cost = visual_objective(footprints, board, candidate)
+            if cost is not None:
+                visual_costs[candidate.candidate_id] = cost
     ranking = rank_candidates(
         valid, positions, groups, nets,
         region_centres=region_centres,
         target_regions=target_regions,
         reference_positions=reference_positions,
         config=config.optimization,
+        visual_costs=visual_costs or None,
     )
     result.generated_candidates = valid
     result.pareto_front = ranking.pareto_front
