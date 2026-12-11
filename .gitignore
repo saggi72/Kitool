@@ -37,3 +37,9 @@ bin-release/
 
 # Test working directories
 tests/demo_circuits/_rules_work/
+
+# ML datasets and training artifacts
+data/datasets/
+data/training_runs/
+*.pt
+

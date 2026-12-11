@@ -1,0 +1,306 @@
+# PCB dataset source catalog (M25.1).
+# Every entry was verified with a real HTTP request on 2026-12-11.
+# See docs/M25_1/DATA_SOURCE_VERIFICATION.md for the raw results.
+schema_version: 1
+verified_on: "2026-12-11"
+
+datasets:
+  - dataset_id: DS-101
+    name: "P-E-R-O/unified-pcb-components-24c"
+    source: huggingface
+    url: "https://huggingface.co/datasets/P-E-R-O/unified-pcb-components-24c"
+    type: detection
+    image_count: 6794
+    image_type: real_photo
+    annotation: yolo
+    classes: 24
+    license: CC-BY-4.0
+    commercial_use: allowed
+    access: public
+    quality: high
+    kitool_compatibility: direct
+    limitations: "Mixed sources; class harmonisation may merge distinct parts."
+    recommendation: use
+
+  - dataset_id: DS-102
+    name: "tutitata/PCB_COMPONENTS_LABELLED"
+    source: huggingface
+    url: "https://huggingface.co/datasets/tutitata/PCB_COMPONENTS_LABELLED"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: 17
+    license: UNKNOWN
+    commercial_use: unclear
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "License unknown; two label sets (5 and 17 classes)."
+    recommendation: evaluate
+
+  - dataset_id: DS-103
+    name: "ParsaVictor/pcb-component-detection"
+    source: huggingface
+    url: "https://huggingface.co/datasets/ParsaVictor/pcb-component-detection"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: other
+    commercial_use: research_only
+    access: public
+    quality: high
+    kitool_compatibility: direct
+    limitations: "Research-use-mixed-sources license."
+    recommendation: evaluate
+
+  - dataset_id: DS-104
+    name: "LibreYOLO/printed-circuit-board"
+    source: huggingface
+    url: "https://huggingface.co/datasets/LibreYOLO/printed-circuit-board"
+    type: detection
+    image_count: 672
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: CC-BY-4.0
+    commercial_use: allowed
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "Roboflow 100 subset; small."
+    recommendation: use
+
+  - dataset_id: DS-105
+    name: "keremberke/pcb-defect-segmentation"
+    source: huggingface
+    url: "https://huggingface.co/datasets/keremberke/pcb-defect-segmentation"
+    type: segmentation
+    image_count: 189
+    image_type: real_photo
+    annotation: masks
+    classes: 4
+    license: UNKNOWN
+    commercial_use: unclear
+    access: public
+    quality: medium
+    kitool_compatibility: convertible
+    limitations: "Small; license unknown."
+    recommendation: evaluate
+
+  - dataset_id: DS-106
+    name: "RobotHuman/PCB_defect"
+    source: huggingface
+    url: "https://huggingface.co/datasets/RobotHuman/PCB_defect"
+    type: detection
+    image_count: 1386
+    image_type: synthetic_defect
+    annotation: voc_xml
+    classes: 6
+    license: MIT
+    commercial_use: allowed
+    access: public
+    quality: medium
+    kitool_compatibility: convertible
+    limitations: "Defects inserted with Photoshop; not real defects."
+    recommendation: use
+
+  - dataset_id: DS-107
+    name: "Tanishjain9/industrial-pcb-defect-detection-dataset"
+    source: huggingface
+    url: "https://huggingface.co/datasets/Tanishjain9/industrial-pcb-defect-detection-dataset"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: MIT
+    commercial_use: allowed
+    access: public
+    quality: high
+    kitool_compatibility: direct
+    limitations: "Image count not stated in the card."
+    recommendation: use
+
+  - dataset_id: DS-108
+    name: "ParsaVictor/pcb-solder-defect-detection"
+    source: huggingface
+    url: "https://huggingface.co/datasets/ParsaVictor/pcb-solder-defect-detection"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: other
+    commercial_use: research_only
+    access: public
+    quality: high
+    kitool_compatibility: direct
+    limitations: "Research-only license."
+    recommendation: evaluate
+
+  - dataset_id: DS-109
+    name: "wangshnegqi/pcb-component-detection-dataset-yolo"
+    source: github
+    url: "https://github.com/wangshnegqi/pcb-component-detection-dataset-yolo"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: NOASSERTION
+    commercial_use: unclear
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "License not recognised by GitHub."
+    recommendation: evaluate
+
+  - dataset_id: DS-110
+    name: "olegofriendz/yolov8-pcb-detection"
+    source: github
+    url: "https://github.com/olegofriendz/yolov8-pcb-detection"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: MIT
+    commercial_use: allowed
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "Large repository (1.5 GB)."
+    recommendation: evaluate
+
+  - dataset_id: DS-111
+    name: "chinthysl/AXI_PCB_defect_detection"
+    source: github
+    url: "https://github.com/chinthysl/AXI_PCB_defect_detection"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: MIT
+    commercial_use: allowed
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "Defect detection, not component detection."
+    recommendation: evaluate
+
+  - dataset_id: DS-112
+    name: "ismh16/PCBA-Dataset"
+    source: github
+    url: "https://github.com/ismh16/PCBA-Dataset"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: null
+    classes: null
+    license: NONE
+    commercial_use: prohibited
+    access: public
+    quality: unverified
+    kitool_compatibility: manual
+    limitations: "No license file."
+    recommendation: reject
+
+  - dataset_id: DS-113
+    name: "VanillaHours/pcbDefectDetectionYOLO"
+    source: github
+    url: "https://github.com/VanillaHours/pcbDefectDetectionYOLO"
+    type: detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo
+    classes: null
+    license: MIT
+    commercial_use: allowed
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "Defect detection."
+    recommendation: evaluate
+
+  - dataset_id: DS-114
+    name: "ajosegun/PCBQualityControl"
+    source: github
+    url: "https://github.com/ajosegun/PCBQualityControl"
+    type: segmentation
+    image_count: null
+    image_type: real_photo
+    annotation: null
+    classes: null
+    license: NONE
+    commercial_use: prohibited
+    access: public
+    quality: unverified
+    kitool_compatibility: manual
+    limitations: "No license file."
+    recommendation: reject
+
+  - dataset_id: DS-115
+    name: "IACA-Electronique/PCB-oriented-object-detection-for-Hailo"
+    source: github
+    url: "https://github.com/IACA-Electronique/PCB-oriented-object-detection-for-Hailo"
+    type: oriented_detection
+    image_count: null
+    image_type: real_photo
+    annotation: yolo_obb
+    classes: null
+    license: GPL-3.0
+    commercial_use: copyleft
+    access: public
+    quality: medium
+    kitool_compatibility: direct
+    limitations: "GPL-3.0 copyleft."
+    recommendation: evaluate
+
+  - dataset_id: DS-116
+    name: "ChungKein4320/pcb-defect-detection-benchmark"
+    source: github
+    url: "https://github.com/ChungKein4320/pcb-defect-detection-benchmark"
+    type: benchmark
+    image_count: null
+    image_type: real_photo
+    annotation: null
+    classes: null
+    license: NONE
+    commercial_use: prohibited
+    access: public
+    quality: unverified
+    kitool_compatibility: manual
+    limitations: "No license file."
+    recommendation: reject
+
+registration_required:
+  - name: Roboflow Universe
+    url: "https://universe.roboflow.com"
+    requirement: "Account and API key"
+  - name: Kaggle
+    url: "https://www.kaggle.com/datasets"
+    requirement: "Account and terms acceptance"
+  - name: FICS-PCB
+    url: "https://www.trust-hub.org"
+    requirement: "Academic registration"
+  - name: Mendeley Data
+    url: "https://data.mendeley.com"
+    requirement: "Account for some datasets"
+
+not_verified:
+  - name: DeepPCB
+    reason: "Guessed URL returned 404"
+  - name: PCB-DSLR
+    reason: "Guessed URL returned 404"
+  - name: HRIPCB
+    reason: "Guessed URL returned 404"
+  - name: PKU-Market-PCB
+    reason: "Guessed URL returned 404"
+  - name: FICS-PCB
+    reason: "Portal not reachable"
+  - name: Roboflow Universe search
+    reason: "403, needs JavaScript and registration"

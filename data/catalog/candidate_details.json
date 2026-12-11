@@ -1,0 +1,266 @@
+{
+  "github": [
+    {
+      "repo": "wangshnegqi/pcb-component-detection-dataset-yolo",
+      "url": "https://github.com/wangshnegqi/pcb-component-detection-dataset-yolo",
+      "stars": 5,
+      "license": "NOASSERTION",
+      "description": "Anonymized real PCB component detection dataset with YOLO labels and a trained YOLOv8s model.",
+      "updated": "2026-10-29T21:35:07Z",
+      "size_kb": 140150,
+      "readme_excerpt": "# PCB Component Detection Dataset and YOLO Model\n\nAn open dataset of real PCB and electronics-board images with YOLO-format object-detection annotations, plus a trained YOLOv8s checkpoint.\n\n## Contents\n\n- `dataset/images/train`, `dataset/images/val`: PCB images.\n- `dataset/labels/train`, `dataset/labels/val`: YOLO labels.\n- `dataset/data.yaml`: dataset configuration and class names.\n- `models/yolov8s_pcb_best.pt`: trained YOLOv8s checkpoint (960 px training resolution).\n- `training/results.csv`: training metrics.\n\n## Classes\n\n1. Resistor\n2. Capacitor\n3. Diode\n4. LED\n5. IC\n6. Connector\n7. Switch/Button\n8. Header\n9. Crystal\n10. Debug/TP\n\n## Usage\n\n```bash\npip install ultralytics\nyolo detect val model=models/yolov8s_pcb_best.pt data=dataset/data.yaml imgsz=960\n```\n\nTo continue training:\n\n```bash\nyolo detect train model=models/yolov8s_pcb_best.pt data=dataset/data.yaml imgsz=960\n```\n\n## Privacy\n\nThe release excludes local paths, account details, author contact information, caches, and machine-specific training configuration. Image metadata is removed from the published copy.\n\n## Licenses\n\n- Dataset images and annotations: CC BY 4.0 (`LICENSE-DATASET`).\n- Model weights, metrics, and repository documentation: Apache License 2.0 (`LICENSE`).\n\n"
+    },
+    {
+      "repo": "olegofriendz/yolov8-pcb-detection",
+      "url": "https://github.com/olegofriendz/yolov8-pcb-detection",
+      "stars": 2,
+      "license": "MIT",
+      "description": "YOLOv8-based object detection for PCB component localization and classification. Trained on custom dataset for electronics manufacturing quality control.",
+      "updated": "2026-09-21T13:37:00Z",
+      "size_kb": 1542015,
+      "readme_excerpt": "<a href=\"./README.md\"><b>English</b></a> &nbsp;|&nbsp;\n<a href=\"./README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a>\n\n# YOLOv8 PCB Detection\n\nReal-time detection and classification of electronic components on printed circuit boards using YOLOv8, optimized for ARM64 edge devices (Raspberry Pi, Orange Pi) with RKNN acceleration.\n\n## Tech Stack\n\n- **Framework:** [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)\n- **Language:** Python 3.10\n- **Deep Learning:** PyTorch\n- **Edge Acceleration:** RKNN Toolkit 2 (for NPU inference on Rockchip SoCs)\n- **Containerization:** Docker & Docker Compose\n\n## Results & Demo\n\n### Training Metrics\n![Training results](runs/detect/one-board-dataset/results.png)\n\n### Real-Time Detection\n![GUI Demo](assets/gui-demo.png)\n\n## Quick Start\n\nPrerequisites: [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/).\n\n1. Clone the repository:\n   ```bash\n   git clone https://github.com/olegofriendz/yolov8-pcb-detection.git\n   cd yolov8-pcb-detection\n   ```\n\n2. Run the application:\n   ```bash\n   ./run.sh\n   # Or manually:\n   # docker compose up --build\n   ```\nThe container will start, mount your local code for hot-reloading, and launch the detection interface.\n\n## Manual Setup\n\n> **Note:** Python 3.10 is required for Orange Pi to ensure compatibility with the pre-built ARM64 dependencies.\n\n1. Clone the repository:\n   ```bash\n   git clone https://github.com/olegofriendz/yolov8-pcb-detection.git\n   cd yolov8-pcb-detection"
+    },
+    {
+      "repo": "chinthysl/AXI_PCB_defect_detection",
+      "url": "https://github.com/chinthysl/AXI_PCB_defect_detection",
+      "stars": 64,
+      "license": "MIT",
+      "description": "This repo contains data pre-processing, classification and defect detection methodologies for images from Advance XRay Inspection from multi-layer PCB boards. Proprietary AXI image dataset is not incl",
+      "updated": "2026-10-09T05:13:34Z",
+      "size_kb": 4204,
+      "readme_excerpt": "# AXI_PCB_defect_detection\n\nThis repo contains data pre-processing, classification and defect detection methodologies for images from **Advance XRay Inspection** from multi-layer PCB boards.\nPlease go through our research paper if you need more details and be kind enough to Cite it if you are going to use this implementation.\n- https://ieeexplore.ieee.org/abstract/document/9442142/?casa_token=FNPEvLNODrgAAAAA:Lwm3mFCDg-BgJiSLl1uhefLUv_ApdkNBMbwECzTi1KEGnGX1PohgRLILGQKf3l7Dugr-vuQ7gDZdt4U\n- @inproceedings{zhang2020deep,\n  title={Deep Learning Based Defect Detection for Solder Joints on Industrial X-Ray Circuit Board Images},\n  author={Zhang, Qianru and Zhang, Meng and Gamanayake, Chinthaka and Yuen, Chau and Geng, Zehao and Jayasekaraand, Hirunima and Zhang, Xuewen and Woo, Chia-wei and Low, Jenny and Liu, Xiang},\n  booktitle={2020 IEEE 18th International Conference on Industrial Informatics (INDIN)},\n  volume={1},\n  pages={74--79},\n  year={2020},\n  organization={IEEE}\n}\n\n- [AXI_PCB_defect_detection](#AXI_PCB_defect_detection)\n  * [Details of the dataset](#general-guidelines)\n  * [General guidelines for contributors](#general-guidelines)\n  * [Project file structure](#project-file-structure)\n  * [Code explanation](#code-explanation)\n    + [solder_joint.py](#solder_joint)\n    + [board_view.py](#board_view)\n    + [solder_joint_container.py](#solder_joint_container)\n    + [main.py](#main)\n  * [DVC integration](#dvc-integration)\n\n## Details of the proprietory dataset\n- Distinct .jp"
+    },
+    {
+      "repo": "ismh16/PCBA-Dataset",
+      "url": "https://github.com/ismh16/PCBA-Dataset",
+      "stars": 47,
+      "license": "NONE",
+      "description": "This is a object detection dataset for PCBA defect detection",
+      "updated": "2026-11-19T09:57:51Z",
+      "size_kb": 15825,
+      "readme_excerpt": "# Note\u2757\n\nPlease note that this project is no longer being maintained.\n\n# PCBA-DET Dataset\n\ud83d\ude0aThis is a object detection dataset for PCBA defect detection\n\n\ud83e\udd73The source code can be accessed in the pcba-yolo folder  \n\n\ud83d\udc4dVOC and PCB defect dataset tags in txt format are available in \"GET\" below  \n\nNOTE!! \n \nPCB dataset is from [https://github.com/Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB](https://github.com/Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB) 4\n\nThanks for their code and dataset. If you need to use the PCB defect dataset please visit their website.\n## Get Dataset\n\nYou can also get some sample datasets in [Google Drive](https://drive.google.com/file/d/1lmMe3o7kZG67zcL2ZbJJFfXPpMLWzV2k/view?usp=sharing)\n\nVOC dataset labels in yolo format in [Google drive](https://drive.google.com/file/d/1T0ogvDWhaGrODb6H5r4KLzpIeFMv5oQO/view?usp=drive_link)\n\nPCB defect dataset labels in yolo format in [Google drive](https://drive.google.com/file/d/1wJ94UB-0KCXy-Ytom7Yf5KwMV4io8Ghw/view?usp=drive_link)\n\n## Cite\nPlease cite our [paper](https://www.nature.com/articles/s41598-024-70176-1) while using the PCBA-DET dataset or related research\n\n[1]Shen, M., Liu, Y., Chen, J. et al. Defect detection of printed circuit board assembly based on YOLOv5. Sci Rep 14, 19287 (2024). https://doi.org/10.1038/s41598-024-70176-1\n\n## About\n### Size\nWe have 4,000 images and a total of 2,384 data augmented images!!\n### Format\nYolo format, we will update when our paper is published.\n### About\nWe photographed fro"
+    },
+    {
+      "repo": "VanillaHours/pcbDefectDetectionYOLO",
+      "url": "https://github.com/VanillaHours/pcbDefectDetectionYOLO",
+      "stars": 26,
+      "license": "MIT",
+      "description": "PCB defect detection using YOLOv3, on DeepPCB dataset.",
+      "updated": "2026-07-28T09:14:58Z",
+      "size_kb": 1474,
+      "readme_excerpt": "# PCB Defect Detection using YOLO\n\n## Introduction\nPrinted circuit boards (PCBs) are the primary component of any electronic design. Because of this surge in the demand for PCBs in the market, manufacturers are required to produce PCBs in large quantities. Therefore, maintaining the quality of such large numbers of PCBs is challenging.\nThe main objective is to develop a PCB defect detection model that reduces the false detection rate and increases the production rate.To tackle this, in this project we are going to identify defects in a PCB using YOLO.\nYou only look once (YOLO) is a state-of-the-art, real-time object detection system that uses algorithm which applies a single neural network to the full image, and then divides the image into regions and predicts bounding boxes and probabilities for each region.\n\n## Dataset Used\n\n- Name: DeepPCB\n- Source: https://www.kaggle.com/yidazhang07/bridge-cracks-image?select=DeepPCB\n![Image](./img/1.png)\n\n\n## Configuring YOLO\nWe need three configuration files and pretrained convolutional weights (darknet53) to start our training process:\n\n- custom.data: This file contains information of resource, input and output of training process. \n- classes.names: This file contains classes that we plan to train.\n- yolov3_custom.cfg: We used the tiny_yolo.cfg and configure it to fit our training requirement.\n- darknet53: For training we use convolutional weights that are pre-trained on Imagenet. We use weights from the darknet53 model. \n- yolov3_cust"
+    },
+    {
+      "repo": "ChungKein4320/pcb-defect-detection-benchmark",
+      "url": "https://github.com/ChungKein4320/pcb-defect-detection-benchmark",
+      "stars": 5,
+      "license": "NONE",
+      "description": "Source-wise PCB defect detection benchmark with YOLOv11s, RT-DETR, Faster R-CNN, and a cleaned 6-class merged dataset.",
+      "updated": "2026-11-11T16:18:56Z",
+      "size_kb": 17868,
+      "readme_excerpt": "# Semi-Supervised Deformable DETR and a Multi-Source PCB Benchmark\n\n[![Repository checks](https://github.com/ChungKein4320/pcb-defect-detection-benchmark/actions/workflows/repository-checks.yml/badge.svg)](https://github.com/ChungKein4320/pcb-defect-detection-benchmark/actions/workflows/repository-checks.yml)\n\nThis repository studies PCB defect localization in two settings. A university team project tests whether unlabeled images help Deformable DETR when few images have annotations. A separate public benchmark compares five detectors on a merged dataset from three sources.\n\n## Semi-Supervised Deformable DETR Research\n\nThe supervised baseline fine-tunes Deformable DETR on 5% or 10% of the training images. In the semi-supervised recipes, an exponential moving average (EMA) of the student acts as a teacher. It predicts boxes on unlabeled images, and the student learns from those pseudo-labels alongside ground-truth boxes.\n\nThe recipes adapt three ideas from Semi-DETR. **SHM** duplicates pseudo-targets within the existing one-to-one matcher. **CQC** matches predictions and penalizes class and box disagreement as a proxy for the paper's decoder-level consistency. **CPM** uses assignment costs and a Gaussian mixture with a quantile fallback to filter the boxes used for consistency. [Semi-DETR (CVPR 2023)](https://arxiv.org/abs/2307.08095)\n\n| Training recipe | Test AP50\u201395 at 5% labeled | Test AP50\u201395 at 10% labeled |\n| --- | ---: | ---: |\n| Supervised Deformable DETR | 0.5422 | 0."
+    },
+    {
+      "repo": "ajosegun/PCBQualityControl",
+      "url": "https://github.com/ajosegun/PCBQualityControl",
+      "stars": 9,
+      "license": "NONE",
+      "description": "PCBQualityControl uses the latest segmentation models to solve this problem of void detection. This solution trained Yolov8 on the target  to automatically select (bounding box). SAM then uses the out",
+      "updated": "2026-07-07T08:03:14Z",
+      "size_kb": 69364,
+      "readme_excerpt": "## PCBQualityControl\n\nQuality control is of vital importance during electronics production. As the methods of producing electronic circuits improve, there is an increasing chance of solder defects during assembling the printed circuit board (PCB). Technology like X-ray imaging is used for inspection.\n\nAI-based models are proposed in the state-of-the art.\n\nWe use one of the latest segmentation models to solve this problem of void detection.\n\nSAM (Segment Anything Model) It is agnostic model that can segment every single region in the image as a new class, using a point or surrounding the target zones.\n\n## Technologies\n\n| Technology   | Description                                                               |\n|--------------|---------------------------------------------------------------------------|\n| Python       | An interpreted, high-level programming language used for general-purpose programming. |\n| Segment Anything Model (SAM) | A new AI model from Meta AI that can \"cut out\" any object, in any image, with a single click. |\n| Yolov8       | An anchor-free, real-time object detection model that can achieve state-of-the-art accuracy and speed. |\n| OpenCV | A free and open-source library of programming functions mainly for real-time computer vision. |\n| Roboflow | An end-to-end computer vision platform that makes it easy to build, train, and deploy computer vision models. |\n\n## Project steps\n**Part 1 - Completed on Roboflow**\n\n  \u25a0 Annotation\n  \n  \u25a0 Augmentation\n  \n\n**Part "
+    },
+    {
+      "repo": "gnmtdt/PCB-IND",
+      "url": "https://github.com/gnmtdt/PCB-IND",
+      "stars": 4,
+      "license": "NOASSERTION",
+      "description": "PCB-IND: A high-quality industrial PCB surface defect dataset with Python tools for data preprocessing, annotation conversion (YOLO/VOC/COCO), statistical analysis, and YOLOv8 benchmark training/testi",
+      "updated": "2026-11-30T11:00:52Z",
+      "size_kb": 20,
+      "readme_excerpt": "# PCB-IND\n\n## Overview\nPCB-IND is a real-world industrial printed circuit board (PCB) surface defect dataset collected from mass production lines. The dataset captures complex illumination variations, background clutter, and large-scale differences, providing a realistic benchmark for PCB defect detection research.\n\nThe dataset is designed for object detection tasks and is fully compatible with YOLO-based detection frameworks.\n\n## Data Source\nThe raw images were collected from real industrial production lines provided by real industrial production lines, using automated optical inspection (AOI) systems.\n\n## Dataset Structure\n```\nPCB-IND/\n\u251c\u2500\u2500 images/\n\u2502   \u251c\u2500\u2500 train/\n\u2502   \u251c\u2500\u2500 val/\n\u2502   \u2514\u2500\u2500 test/\n\u251c\u2500\u2500 labels/\n\u2502   \u251c\u2500\u2500 train/\n\u2502   \u251c\u2500\u2500 val/\n\u2502   \u2514\u2500\u2500 test/\n\u2514\u2500\u2500 data.yaml\n```\n\n## Annotation Format\nAll annotations follow the YOLO format:\n```\n<class_id> <x_center> <y_center> <width> <height>\n```\nBounding box coordinates are normalized by image width and height.\n\n## Defect Categories\n| ID | Category |\n|----|----------|\n| 0 | Missing Hole |\n| 1 | Mouse Bite |\n| 2 | Open Circuit |\n| 3 | Short |\n| 4 | Spur |\n| 5 | Spurious Copper |\n| 6 | Pin Hole |\n| 7 | Scratch |\n\n## Usage\nExample training command using YOLOv8:\n```\nyolo detect train data=data.yaml model=yolov8n.pt\n```\n\n## License\nThis dataset is released under the **CC BY 4.0** license.\n\n\n---\nGenerated on 2025-12-21\n"
+    },
+    {
+      "repo": "IACA-Electronique/PCB-oriented-object-detection-for-Hailo",
+      "url": "https://github.com/IACA-Electronique/PCB-oriented-object-detection-for-Hailo",
+      "stars": 0,
+      "license": "GPL-3.0",
+      "description": "This repository provides a comprehensive guide and tools for building a Printed Circuit Board (PCB) detection model using YOLO11 with Oriented Bounding Boxes (OBB). The model is optimized for deployme",
+      "updated": "2026-04-29T07:07:28Z",
+      "size_kb": 2189,
+      "readme_excerpt": "# PCB Detection with YOLO11 and Hailo-10H\n\n![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)\n![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white)\n[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)\n\nThis repository provides a comprehensive guide and tools for building a Printed Circuit Board (PCB) detection model\nusing YOLO11 with Oriented Bounding Boxes (OBB). The model is optimized for deployment on the Hailo-10H AI accelerator.\n\n> **Note:** This project is inspired by the [SanderGi PCB-Detection](https://github.com/SanderGi/PCB-Detection.git)\n> repository.\n\n## Technologies\n\n### Software\n\n* **[YOLO11](https://docs.ultralytics.com/models/yolo11/):** Specifically utilizing Oriented Bounding Boxes (OBB) for\n  precise PCB orientation detection.\n* **[Python 3.12](https://www.python.org/):** Main programming language for data processing and model management.\n* **[Roboflow Printed Circuit Board Dataset](https://universe.roboflow.com/roboflow-100/printed-circuit-board):** Base\n  dataset used for PCB components.\n\n### Hardware\n\n* **[Hailo-10H Module](https://hailo.ai/products/ai-accelerators/hailo-10h-m-2-ai-acceleration-module/):**\n  High-performance AI acceleration module.\n* **[IACA-BOX board](https://iaca-electronique.com/iaca-box/):** Deployment platform.\n* 1280x800 screen\n* USB camera\n\n---\n\n## Release\n\n\u25b6\ufe0f Download the latest mo"
+    }
+  ],
+  "huggingface": [
+    {
+      "dataset": "ParsaVictor/pcb-component-detection",
+      "url": "https://huggingface.co/datasets/ParsaVictor/pcb-component-detection",
+      "downloads": 492,
+      "likes": 1,
+      "license": "other",
+      "tags": [
+        "task_categories:object-detection",
+        "license:other",
+        "size_categories:1K<n<10K",
+        "region:us",
+        "pcb",
+        "component-detection",
+        "object-detection",
+        "computer-vision",
+        "yolo",
+        "electronics"
+      ],
+      "task_categories": [
+        "object-detection"
+      ],
+      "readme_excerpt": "---\nlicense: other\nlicense_name: research-use-mixed-sources\nlicense_link: LICENSE.md\ntask_categories:\n- object-detection\ntags:\n- pcb\n- component-detection\n- object-detection\n- computer-vision\n- yolo\n- electronics\n- printed-circuit-board\n- pcb-components\n- electronic-components\n- manufacturing\n- industrial-inspection\npretty_name: PCB Component Detection Dataset (High-Resolution)\nsize_categories:\n- 1K<n<10K\n---\n\n# PCB Component Detection Dataset (High-Resolution)\n\nA YOLO-format object detection dataset for locating and classifying **electronic components on a printed circuit board** \u2014 resistors, capacitors, ICs, diodes, connectors, and more \u2014 from full high-resolution board photographs.\n\nThis dataset powers [`ParsaVictor/pcb-component-detection-yolo26`](https://huggingface.co/ParsaVictor/pcb-component-detection-yolo26), part of the [PCB Inspection Suite](https://huggingface.co/ParsaVictor/pcb-inspection-suite).\n\n## Why high-resolution matters\n\nA naive 640\u00d7640 export (the Roboflow default) shrinks small components like resistors down to a handful of pixels, which caps detector accuracy hard. This dataset was rebuilt from **original full-resolution board photographs** (median part size ~19px at the chosen tiling, vs ~6px in the original low-res export), with labels carefully re-mapped back onto the originals.\n\n## Classes (13)\n\n| Class | # instances |\n|---|---|\n| Resistor | 34,470 |\n| Capacitor | 33,923 |\n| IC | 12,015 |\n| Electrolytic Capacitor | 10,508 |\n| Transistor | 4,049 |\n|"
+    },
+    {
+      "dataset": "tutitata/PCB_COMPONENTS_LABELLED",
+      "url": "https://huggingface.co/datasets/tutitata/PCB_COMPONENTS_LABELLED",
+      "downloads": 2458,
+      "likes": 0,
+      "license": "UNKNOWN",
+      "tags": [
+        "task_categories:object-detection",
+        "region:us",
+        "pcb",
+        "electronics",
+        "yolo",
+        "component-detection"
+      ],
+      "task_categories": [
+        "object-detection"
+      ],
+      "readme_excerpt": "---\ntask_categories:\n- object-detection\ntags:\n- pcb\n- electronics\n- yolo\n- component-detection\npretty_name: PCB Components Labelled\n---\n\n# PCB Components Labelled\n\nYOLO-format object detection datasets and trained weights for detecting electronic\ncomponents on PCB (printed circuit board) images. Two dataset/model pairs are\nincluded, covering a coarse 5-class label set and a fine-grained 17-class label set.\n\n## Contents\n\n```\npcb_final_v4/                  17-class dataset (train/valid, YOLO format)\npcb_5class_tiled/               5-class dataset, tiled images (train/valid, YOLO format)\nmodels/17_class_pcb_v5_safe/    best.pt trained on pcb_final_v4\nmodels/5_class_pcb_5class_v1/   best.pt trained on pcb_5class_tiled\n```\n\n## Dataset: `pcb_final_v4` (17 classes)\n\n`data.yaml`:\n```\nnc: 17\nnames: ['IC', 'capacitor', 'connector', 'crystal_oscillator', 'diode', 'ferrite_bead',\n        'fuse', 'inductor', 'led', 'resistor', 'switch', 'transistor', 'button', 'em',\n        'pins', 'pads', 'test_point']\n```\n\n## Dataset: `pcb_5class_tiled` (5 classes)\n\n`data.yaml`:\n```\nnames:\n  0: resistor\n  1: capacitor\n  2: ic\n  3: led\n  4: diode\n```\nImages are tiled crops (higher resolution training strategy), which is why this\ndataset has far more files than `pcb_final_v4` despite covering fewer classes.\n\n**Note: this dataset is only partially uploaded (~40%).** The full local dataset\nhas 27,274 train images / 13,637 train labels / 6,934 valid images / 3,467 valid\nlabels (~51k files, ~22.5 GB). `train/"
+    },
+    {
+      "dataset": "P-E-R-O/unified-pcb-components-24c",
+      "url": "https://huggingface.co/datasets/P-E-R-O/unified-pcb-components-24c",
+      "downloads": 209,
+      "likes": 1,
+      "license": "cc-by-4.0",
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:text",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "pcb"
+      ],
+      "task_categories": [
+        "object-detection"
+      ],
+      "readme_excerpt": "---\nlicense: cc-by-4.0\ntask_categories:\n  - object-detection\ntags:\n  - pcb\n  - electronics\n  - yolo\n  - component-detection\n  - maedrs\npretty_name: Unified PCB & Electronic Component Detection (24 Classes)\n---\n\n# Unified PCB & Electronic Component Detection Dataset (`24 Classes`)\n\nCurated, deduplicated, and class-harmonized benchmark built for **MAEDRS Model 2 (Component & Module Specialist)**, unifying densely populated PCB component detection and standalone electronic component recognition with **zero cross-split board leakage**.\n\n## Summary\n- **Total Unique Labeled Images:** 6,794 (`train`: 5,505 | `val`: 644 | `test`: 645)\n- **Total Clean Bounding Boxes:** 153,255 across **24 Canonical Classes**\n- **Deduplication & Split Isolation:** Exact 128-bit MD5 + 64-bit DCT pHash + Union-Find Board-Cluster Isolation (`Train \u2229 Val = 0`, `Train \u2229 Test = 0`, `Val \u2229 Test = 0`).\n- **Noise Filtering:** Excluded 100% duplicate upstream mirror (`ak00001/pcb-component-detection`), broken empty repo (`zeeshanfarooq6`), and 4,477 non-component pseudo-labels (`pads`, `Other`, `Marker`).\n\n## Upstream Source Attribution\n1. **ParsaVictor / pcb-component-detection** (Hugging Face) \u2014 Populated PCB 1024\u00d71024 tiles\n2. **aryanstein / pcb-component-detection-consolidated-dataset** (Kaggle; consolidating FICS-PCB, PCB-Vision, WACV, CompDetect)\n3. **vyshnavkumars / pcb-component-detection-dataset-yolo-format** (Kaggle) \u2014 Close-up populated PCB crops\n4. **faiyazabdullah / ElectroCom61** (Kaggle) \u2014 Standal"
+    },
+    {
+      "dataset": "LibreYOLO/printed-circuit-board",
+      "url": "https://huggingface.co/datasets/LibreYOLO/printed-circuit-board",
+      "downloads": 1316,
+      "likes": 0,
+      "license": "cc-by-4.0",
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "arxiv:2211.13523",
+        "region:us",
+        "roboflow",
+        "roboflow-100",
+        "rf100",
+        "yolo",
+        "libreyolo"
+      ],
+      "task_categories": [
+        "object-detection"
+      ],
+      "readme_excerpt": "---\nlicense: cc-by-4.0\ntask_categories:\n  - object-detection\ntags:\n  - roboflow\n  - roboflow-100\n  - rf100\n  - yolo\n  - libreyolo\n  - real-world\n  - computer-vision\n  - bounding-box\npretty_name: \"Printed Circuit Board\"\nsize_categories:\n  - 1K<n<10K\ndataset_info:\n  features:\n    - name: image\n      dtype: image\n    - name: label\n      dtype: string\n  splits:\n    - name: train\n      num_examples: 548\n    - name: validation\n      num_examples: 80\n    - name: test\n      num_examples: 44\n---\n\n# Printed Circuit Board\n\nThis dataset is part of the **Roboflow 100** benchmark, a diverse collection of 100 object detection datasets spanning 7 imagery domains.\n\n## Dataset Description\n\n- **Source:** [Roboflow 100](https://github.com/roboflow/roboflow-100-benchmark)\n- **Category:** Real World\n- **License:** CC-BY-4.0\n- **Format:** YOLO (LibreYOLO compatible)\n- **Mirrored on:** 2026-01-20\n\n## Dataset Statistics\n\n| Split | Images |\n|-------|--------|\n| Train | 548 |\n| Validation | 80 |\n| Test | 44 |\n| **Total** | **672** |\n\n## Classes (34)\n\n  - -\n  - Battery\n  - Button\n  - Buzzer\n  - Capacitor Jumper\n  - Capacitor\n  - Clock\n  - Connector\n  - Diode\n  - Display\n  - EM\n  - Electrolytic Capacitor\n  - Ferrite Bead\n  - Fuse\n  - Heatsink\n  - IC\n  - Inductor\n  - Jumper\n  - Led\n  - PS\n  - Pads\n  - Pins\n  - Potentiometer\n  - Resistor Jumper\n  - Resistor Network\n  - Resistor\n  - SK\n  - Switch\n  - Test Point\n  - Transformer\n  - Transistor\n  - Unknown Unlabeled\n  - Zener Diode\n  - iC\n\n## Usage\n\n### With L"
+    },
+    {
+      "dataset": "keremberke/pcb-defect-segmentation",
+      "url": "https://huggingface.co/datasets/keremberke/pcb-defect-segmentation",
+      "downloads": 882,
+      "likes": 15,
+      "license": "UNKNOWN",
+      "tags": [
+        "task_categories:image-segmentation",
+        "size_categories:n<1K",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "roboflow",
+        "roboflow2huggingface"
+      ],
+      "task_categories": [
+        "image-segmentation"
+      ],
+      "readme_excerpt": "---\ntask_categories:\n- image-segmentation\ntags:\n- roboflow\n- roboflow2huggingface\n\n---\n\n<div align=\"center\">\n  <img width=\"640\" alt=\"keremberke/pcb-defect-segmentation\" src=\"https://huggingface.co/datasets/keremberke/pcb-defect-segmentation/resolve/main/thumbnail.jpg\">\n</div>\n\n### Dataset Labels\n\n```\n['dry_joint', 'incorrect_installation', 'pcb_damage', 'short_circuit']\n```\n\n\n### Number of Images\n\n```json\n{'valid': 25, 'train': 128, 'test': 36}\n```\n\n\n### How to Use\n\n- Install [datasets](https://pypi.org/project/datasets/):\n\n```bash\npip install datasets\n```\n\n- Load the dataset:\n\n```python\nfrom datasets import load_dataset\n\nds = load_dataset(\"keremberke/pcb-defect-segmentation\", name=\"full\")\nexample = ds['train'][0]\n```\n\n### Roboflow Dataset Page\n[https://universe.roboflow.com/diplom-qz7q6/defects-2q87r/dataset/8](https://universe.roboflow.com/diplom-qz7q6/defects-2q87r/dataset/8?ref=roboflow2huggingface)\n\n### Citation\n\n```\n@misc{ defects-2q87r_dataset,\n    title = { Defects Dataset },\n    type = { Open Source Dataset },\n    author = { Diplom },\n    howpublished = { \\\\url{ https://universe.roboflow.com/diplom-qz7q6/defects-2q87r } },\n    url = { https://universe.roboflow.com/diplom-qz7q6/defects-2q87r },\n    journal = { Roboflow Universe },\n    publisher = { Roboflow },\n    year = { 2023 },\n    month = { jan },\n    note = { visited on 2023-01-27 },\n}\n```\n\n### License\nCC BY 4.0\n\n### Dataset Summary\nThis dataset was exported via roboflow.com on January 27, 2023 at 1:45 PM GMT\n\nRo"
+    },
+    {
+      "dataset": "RobotHuman/PCB_defect",
+      "url": "https://huggingface.co/datasets/RobotHuman/PCB_defect",
+      "downloads": 1486,
+      "likes": 1,
+      "license": "mit",
+      "tags": [
+        "task_categories:image-classification",
+        "task_categories:object-detection",
+        "language:en",
+        "language:ko",
+        "license:mit",
+        "size_categories:n<1K",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant"
+      ],
+      "task_categories": [
+        "image-classification",
+        "object-detection"
+      ],
+      "readme_excerpt": "---\nlicense: mit\ntask_categories:\n- image-classification\n- object-detection\nlanguage:\n- en\n- ko\npretty_name: PCB Defects Dataset\nsize_categories:\n- 1K<n<10K\n---\n\n\n# \u26a1 \ub370\uc774\ud130\uc14b \uc694\uc57d\n- \ubcf8 \ub370\uc774\ud130\uc14b\uc740 naked PCB(\ubd80\ud488 \uc2e4\uc7a5 \uc804 PCB) \uc774\ubbf8\uc9c0\ub85c \uad6c\uc131\ub418\uc5b4 \uc788\uc73c\uba70, \ucd1d 1386\uc7a5, 6\uc885 \uacb0\ud568, \uc774\ubbf8\uc9c0\ub2f9 3~5\uac1c \uacb0\ud568\uc744 \ud3ec\ud568\n- \uc774\ubbf8\uc9c0\ub294 \uc2e4\uc81c AOI \uc720\uc0ac \ucd2c\uc601 \uc2dc\uc2a4\ud15c\uc73c\ub85c \ud15c\ud50c\ub9bf \ubcf4\ub4dc\ub97c \ucd2c\uc601\ud55c \ub4a4, Photoshop\uc73c\ub85c \uacb0\ud568\uc744 \uc0bd\uc785\ud574 \ud569\uc131\n- \uc989, \u201c\ud604\uc7a5(real) \uacb0\ud568\u201d\uc774 \uc544\ub2c8\ub77c, \uc81c\uc5b4\ub41c \ud569\uc131 \uacb0\ud568\uc774\ub77c\ub294 \uc810\uc774 \ub370\uc774\ud130 \ud574\uc11d/\uc77c\ubc18\ud654\uc5d0\uc11c \uc911\uc694\ud55c \uc804\uc81c\n<br><br>\n\n\n# \ud83c\udf33 \ub370\uc774\ud130\uc14b \uad6c\uc870\n```\nPCB_defect/\n\u251c\u2500\u2500 README.md\n\u251c\u2500\u2500 Meta Data/\n\u2502   \u2514\u2500\u2500 Huang et al.(2019), A PCB Dataset for Defects Detection and Classification.pdf\n\u251c\u2500\u2500 Missing_hole/                      # \uacb0\ud568 \uc720\ud615\n\u2502   \u251c\u2500\u2500 missing_hole01.jpg             # [\uc785\ub825] PCB \uc774\ubbf8\uc9c0\n\u2502   \u251c\u2500\u2500 missing_hole02.jpg\n\u2502   \u251c\u2500\u2500 missing_hole03.jpg\n\u2502   \u251c\u2500\u2500 missing_hole01_annotation.xml  # [\ucd9c\ub825] PCB \uacb0\ud568 \uc601\uc5ed Bounding box \uc88c\ud45c\n\u2502   \u251c\u2500\u2500 missing_hole02_annotation.xml\n\u2502   \u251c\u2500\u2500 missing_hole03_annotation.xml\n\u2502   \u2514\u2500\u2500 ...\n\u251c\u2500\u2500 Mouse_bite/  \n\u251c\u2500\u2500 Open_circuit/  \n\u251c\u2500\u2500 Short/  \n\u251c\u2500\u2500 Spur/  \n\u2514\u2500\u2500 Spurious_copper/  \n```\n\n  **<\uacb0\ud568 \uc720\ud615 6\uac00\uc9c0>**\n- Missing Hole(\uad6c\uba4d \ub204\ub77d): \ub6ab\ub824 \uc788\uc5b4\uc57c \ud560 \uad6c\uba4d\uc774 \uc5c6\uc74c\n- Mouse Bite(\ub9c8\uc6b0\uc2a4 \ubc14\uc774\ud2b8): \ubc30\uc120\uc774\ub098 \ud328\ub4dc \ub05d\ubd80\ubd84\uc774 \uac09\uc544\uba39\uc740 \ub4ef\uc774 \uae4e\uc5ec \ub098\uac10\n- Open Circuit(\ub2e8\uc120): \uc5f0\uacb0\ub418\uc5b4\uc57c \ud560 \ud68c\ub85c\uac00 \ub04a\uc5b4\uc9d0\n- Short(\ub2e8\ub77d): \uc11c\ub85c \ub2ff\uc9c0 \uc54a\uc544\uc57c \ud560 \ud68c\ub85c\uac00 \ubd99\uc5b4\ubc84\ub9bc\n- Spur(\ub3cc\uae30): \ud68c\ub85c \uc606\uc73c\ub85c \uc791\uac8c \ud280\uc5b4\ub098\uc628 \uad6c\ub9ac \uc794\uc5ec\ubb3c\n- Spurious Copper(\uad6c\ub9ac \uc794\uc5ec\ubb3c): \ud68c\ub85c\uc640 \uc0c1\uad00\uc5c6\ub294 \uc704\uce58\uc5d0 \ud769\ubfcc\ub824\uc9c4 \uad6c\ub9ac \uc870\uac01\n<br><br>\n\n\n## \ud83c\udfaf AI \ubaa8\ub378 \uc124\uba85(\ubaa8\ub378 \uac1c\ubc1c \uc644\ub8cc \uc2dc)\n- **\uc0ac\uc6a9 \uc54c\uace0\ub9ac\uc998:** Reference \ube44\uad50 \uae30\ubc18 \uac80\ucd9c \uc54c\uace0\ub9ac\uc998 + CNN\n- **\ubaa8\ub378 \uc0ac\uc6a9 \ubaa9\uc801:** \uacb0\ud568 \uc704\uce58 \uac80\ucd9c, \uacb0\ud568 \uc720\ud615 \ubd84\ub958\n- **\ubaa8\ub378 \uc785\ub825\uac12:** PCB \uc774\ubbf8\uc9c0\n- **\ubaa8\ub378 \ucd9c\ub825\uac12:** PCB \uacb0\ud568 \uc720\ud615\n<br><br>\n\n\n# \u26cf\ufe0f \ub370\uc774\ud130\uc14b \ucd9c\ucc98\n- **\uc800\uc7a5\uc18c:** https://www.kaggle.com/datasets/akhatova/pcb-defects\n- **\ub17c\ubb38:** Huang, Weibo, and Peng Wei. \"A PCB "
+    },
+    {
+      "dataset": "ParsaVictor/pcb-solder-defect-detection",
+      "url": "https://huggingface.co/datasets/ParsaVictor/pcb-solder-defect-detection",
+      "downloads": 3393,
+      "likes": 2,
+      "license": "other",
+      "tags": [
+        "task_categories:object-detection",
+        "license:other",
+        "size_categories:1K<n<10K",
+        "modality:image",
+        "modality:text",
+        "region:us",
+        "pcb",
+        "solder-defect",
+        "pcb-assembly",
+        "defect-detection"
+      ],
+      "task_categories": [
+        "object-detection"
+      ],
+      "readme_excerpt": "---\nlicense: other\nlicense_name: research-use-mixed-sources\nlicense_link: LICENSE.md\ntask_categories:\n- object-detection\ntags:\n- pcb\n- solder-defect\n- pcb-assembly\n- defect-detection\n- object-detection\n- computer-vision\n- yolo\n- manufacturing\n- quality-inspection\n- electronics\n- smt\n- printed-circuit-board\n- industrial-inspection\n- aoi\npretty_name: PCB Solder & Assembly Defect Detection Dataset\nsize_categories:\n- 1K<n<10K\n---\n\n# PCB Solder & Assembly Defect Detection Dataset\n\nA YOLO-format object detection dataset for finding **soldering and assembly defects** on populated PCBs (after components are placed and soldered) \u2014 void, insufficient/excess solder, bridging, missing or shifted components, burns, and more.\n\nThis dataset powers [`ParsaVictor/pcb-solder-defect-detection-yolo26`](https://huggingface.co/ParsaVictor/pcb-solder-defect-detection-yolo26), part of the [PCB Inspection Suite](https://huggingface.co/ParsaVictor/pcb-inspection-suite).\n\n## Why this dataset is different\n\nSolder/assembly defect data is far scarcer online than bare-board defect data, and much of what exists is either tiny, synthetic, or heavily duplicated across re-uploads. This dataset combines **several independent real-world sources** (assembly-line photos, close-up solder-joint photos, and a dedicated solder-splash set), carefully deduplicated and manually reviewed, with **test/val kept as real, unaltered photographs**.\n\n## Classes (9)\n\n| Class | # instances |\n|---|---|\n| solder_bridge | 4,522 |\n| i"
+    },
+    {
+      "dataset": "Tanishjain9/industrial-pcb-defect-detection-dataset",
+      "url": "https://huggingface.co/datasets/Tanishjain9/industrial-pcb-defect-detection-dataset",
+      "downloads": 1020,
+      "likes": 1,
+      "license": "mit",
+      "tags": [
+        "license:mit",
+        "region:us"
+      ],
+      "task_categories": [],
+      "readme_excerpt": "---\nlicense: mit\n---\n# EdgePCB Defect Detection Dataset\n\n## Overview\n\nThe **EdgePCB Defect Detection Dataset** is a large-scale annotated dataset designed for training and evaluating deep learning models for automated PCB (Printed Circuit Board) inspection. The dataset supports real-time object detection tasks and is specifically curated for industrial applications using edge AI systems.\n\nIt is developed as part of the *EdgePCB-AI* project, which focuses on deploying YOLOv8-based defect detection models on NVIDIA Jetson Orin for real-time inference in manufacturing environments.\n\n---\n\n## Dataset Details\n\n* **Total Images:** ~28,000\n* **Task:** Object Detection\n* **Annotation Format:** YOLO (bounding boxes in `.txt` format)\n* **Image Resolution:** 640\u00d7640 / 512\u00d7512 (resized)\n* **Dataset Split:**\n\n  * Train: ~84%\n  * Validation: ~10%\n  * Test: ~6%\n\n---\n\n## Classes\n\nThe dataset includes annotations for the following **6 PCB defect classes**:\n\n1. Missing Hole\n2. Mouse Bite\n3. Open Circuit\n4. Short Circuit\n5. Spur\n6. Spurious Copper\n\n---\n\n## Data Collection and Annotation\n\nThe dataset is compiled from publicly available PCB defect datasets and further processed for consistency and usability. All images are annotated in YOLO format using tools such as Roboflow and LabelImg.\n\nData preprocessing includes:\n\n* Image resizing\n* Normalization\n* Data augmentation (flip, rotation, brightness variation, mosaic augmentation)\n\n---\n\n## Use Cases\n\nThis dataset is suitable for:\n\n* Real-time PCB "
+    }
+  ]
+}

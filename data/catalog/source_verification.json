@@ -1,0 +1,138 @@
+[
+  {
+    "status": "HTTP_ERROR",
+    "http_status": 404,
+    "final_url": "https://github.com/tarikul-islam/DeepPCB",
+    "dataset_id": "DS-001",
+    "name": "DeepPCB",
+    "url": "https://github.com/tarikul-islam/DeepPCB",
+    "kind": "github"
+  },
+  {
+    "status": "HTTP_ERROR",
+    "http_status": 404,
+    "final_url": "https://github.com/IITBM/PCB-DSLR",
+    "dataset_id": "DS-002",
+    "name": "PCB-DSLR",
+    "url": "https://github.com/IITBM/PCB-DSLR",
+    "kind": "github"
+  },
+  {
+    "status": "HTTP_ERROR",
+    "http_status": 404,
+    "final_url": "https://github.com/coalballj/PCB-DATASETS",
+    "dataset_id": "DS-003",
+    "name": "HRIPCB",
+    "url": "https://github.com/coalballj/PCB-DATASETS",
+    "kind": "github"
+  },
+  {
+    "status": "HTTP_ERROR",
+    "http_status": 404,
+    "final_url": "https://github.com/pku-icst-mipl/PKU-Market-PCB",
+    "dataset_id": "DS-004",
+    "name": "PKU-Market-PCB",
+    "url": "https://github.com/pku-icst-mipl/PKU-Market-PCB",
+    "kind": "github"
+  },
+  {
+    "status": "NOT_VERIFIED",
+    "http_status": 0,
+    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain ",
+    "final_url": "https://www.trust-hub.org/#/data",
+    "dataset_id": "DS-005",
+    "name": "FICS-PCB",
+    "url": "https://www.trust-hub.org/#/data",
+    "kind": "portal"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://zenodo.org/records/13329417",
+    "dataset_id": "DS-006",
+    "name": "PCB-Vision",
+    "url": "https://zenodo.org/records/13329417",
+    "kind": "zenodo"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://zenodo.org/records/10943139",
+    "dataset_id": "DS-007",
+    "name": "TDD-PCB",
+    "url": "https://zenodo.org/records/10943139",
+    "kind": "zenodo"
+  },
+  {
+    "status": "HTTP_ERROR",
+    "http_status": 403,
+    "final_url": "https://universe.roboflow.com/search?q=pcb+component",
+    "dataset_id": "DS-008",
+    "name": "Roboflow PCB Detection",
+    "url": "https://universe.roboflow.com/search?q=pcb+component",
+    "kind": "roboflow"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://huggingface.co/datasets?search=pcb",
+    "dataset_id": "DS-009",
+    "name": "Hugging Face PCB datasets",
+    "url": "https://huggingface.co/datasets?search=pcb",
+    "kind": "huggingface"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://www.kaggle.com/datasets?search=pcb+defect",
+    "dataset_id": "DS-010",
+    "name": "Kaggle PCB Defects",
+    "url": "https://www.kaggle.com/datasets?search=pcb+defect",
+    "kind": "kaggle"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://huggingface.co/papers/trending",
+    "dataset_id": "DS-011",
+    "name": "Papers with Code PCB",
+    "url": "https://paperswithcode.com/search?q=pcb+defect+detection",
+    "kind": "pwc"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://github.com/opencv/opencv",
+    "dataset_id": "DS-012",
+    "name": "OpenCV PCB sample",
+    "url": "https://github.com/opencv/opencv",
+    "kind": "github"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://zenodo.org/records/13329417",
+    "dataset_id": "DS-013",
+    "name": "PCB-AoI (Zenodo)",
+    "url": "https://zenodo.org/records/13329417",
+    "kind": "zenodo"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://data.mendeley.com/research-data/?search=pcb",
+    "dataset_id": "DS-014",
+    "name": "Mendeley PCB",
+    "url": "https://data.mendeley.com/research-data/?search=pcb",
+    "kind": "mendeley"
+  },
+  {
+    "status": "REACHABLE",
+    "http_status": 200,
+    "final_url": "https://docs.ultralytics.com/datasets",
+    "dataset_id": "DS-015",
+    "name": "Ultralytics YOLO docs",
+    "url": "https://docs.ultralytics.com/datasets/",
+    "kind": "docs"
+  }
+]
