@@ -6,11 +6,11 @@
 
 | Board | Completion | Routed | DRC | Lỗi error | Via | PCB |
 |---|---|---|---|---|---|---|
-| ecc83 | 100.0% | 8/8 | PASS | 0 | 0 | `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\auto_0\routed_board.kicad_pcb` |
-| pic_programmer | 84.85% | 28/33 | INCOMPLETE | 0 | 5 | `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\auto_0\routed_board.kicad_pcb` |
-| sonde_xilinx | 80.0% | 20/25 | INCOMPLETE | 0 | 4 | `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\auto_0\routed_board.kicad_pcb` |
-| interf_u | 47.71% | 52/109 | FAIL | 2 | 16 | `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\auto_0\routed_board.kicad_pcb` |
-| stickhub | 2.38% | 1/42 | FAIL | 2 | 1 | `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\auto_0\routed_board.kicad_pcb` |
+| ecc83 | 100.0% | 8/8 | PASS | 0 | 0 | `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\auto_0\routed_board.kicad_pcb` |
+| pic_programmer | 84.85% | 28/33 | INCOMPLETE | 0 | 5 | `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\auto_0\routed_board.kicad_pcb` |
+| sonde_xilinx | 80.0% | 20/25 | INCOMPLETE | 0 | 4 | `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\auto_0\routed_board.kicad_pcb` |
+| interf_u | 47.71% | 52/109 | FAIL | 2 | 16 | `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\auto_0\routed_board.kicad_pcb` |
+| stickhub | 2.38% | 1/42 | FAIL | 2 | 1 | `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\auto_0\routed_board.kicad_pcb` |
 
 ## Chi tiết lỗi DRC mới theo board
 
@@ -40,30 +40,30 @@
 
 ### ecc83
 
-- Board chưa route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\unrouted_board.kicad_pcb`
-- PCB đã route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\auto_0\routed_board.kicad_pcb`
-- Báo cáo DRC: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\auto_0`
+- Board chưa route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\unrouted_board.kicad_pcb`
+- PCB đã route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\auto_0\routed_board.kicad_pcb`
+- Báo cáo DRC: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\ecc83\auto_0`
 
 ### pic_programmer
 
-- Board chưa route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\unrouted_board.kicad_pcb`
-- PCB đã route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\auto_0\routed_board.kicad_pcb`
-- Báo cáo DRC: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\auto_0`
+- Board chưa route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\unrouted_board.kicad_pcb`
+- PCB đã route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\auto_0\routed_board.kicad_pcb`
+- Báo cáo DRC: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\pic_programmer\auto_0`
 
 ### sonde_xilinx
 
-- Board chưa route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\unrouted_board.kicad_pcb`
-- PCB đã route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\auto_0\routed_board.kicad_pcb`
-- Báo cáo DRC: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\auto_0`
+- Board chưa route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\unrouted_board.kicad_pcb`
+- PCB đã route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\auto_0\routed_board.kicad_pcb`
+- Báo cáo DRC: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\sonde_xilinx\auto_0`
 
 ### interf_u
 
-- Board chưa route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\unrouted_board.kicad_pcb`
-- PCB đã route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\auto_0\routed_board.kicad_pcb`
-- Báo cáo DRC: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\auto_0`
+- Board chưa route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\unrouted_board.kicad_pcb`
+- PCB đã route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\auto_0\routed_board.kicad_pcb`
+- Báo cáo DRC: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\interf_u\auto_0`
 
 ### stickhub
 
-- Board chưa route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\unrouted_board.kicad_pcb`
-- PCB đã route: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\auto_0\routed_board.kicad_pcb`
-- Báo cáo DRC: `C:\Users\sangnm5\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\auto_0`
+- Board chưa route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\unrouted_board.kicad_pcb`
+- PCB đã route: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\auto_0\routed_board.kicad_pcb`
+- Báo cáo DRC: `C:\Users\user\PycharmProjects\phase1_circuit_intelligence\demo_projects\stickhub\auto_0`
